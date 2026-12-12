@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/blog/vi/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/"/>
@@ -940,6 +940,656 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/postly-mcp-ai-agent-publishing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t84.jpg</image:loc><image:title>Postly và các công cụ đăng bài MCP mới: để AI agent lên lịch bài đăng cho bạn</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/factory-owner-weekly-marketing-hour-ai/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-owner-weekly-marketing-hour-ai/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t128.jpg</image:loc><image:title>Một giờ marketing mỗi tuần của chủ nhà máy: việc gì tự làm, giao cho người khác và tự động hóa bằng AI</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/export-marketing-roi-inquiry-to-container/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/export-marketing-roi-inquiry-to-container/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t127.jpg</image:loc><image:title>ROI marketing xuất khẩu: đo lường từ yêu cầu báo giá đến container</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/b2b-reviews-references-manufacturers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/b2b-reviews-references-manufacturers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t126.jpg</image:loc><image:title>Đánh giá và người giới thiệu cho nhà sản xuất: để nhà phân phối lên tiếng bảo chứng cho bạn</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/multilingual-website-exporters-which-languages/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/multilingual-website-exporters-which-languages/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t125.jpg</image:loc><image:title>Website đa ngôn ngữ cho doanh nghiệp xuất khẩu: nên bắt đầu với ngôn ngữ nào?</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/factory-tour-video-buyer-trust/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-tour-video-buyer-trust/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t124.jpg</image:loc><image:title>Video tham quan nhà máy: tài sản niềm tin người mua xem trước khi đến thăm</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/b2b-lead-generation-manufacturers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/b2b-lead-generation-manufacturers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t123.jpg</image:loc><image:title>Tạo khách hàng tiềm năng B2B cho nhà sản xuất: inbound bằng bằng chứng, outbound bằng độ chính xác</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/distributor-marketing-sales-kit/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/distributor-marketing-sales-kit/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t122.jpg</image:loc><image:title>Marketing cho nhà phân phối: bộ công cụ bán hàng đối tác cần để bán sản phẩm của bạn</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/prove-product-quality-end-customers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/prove-product-quality-end-customers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t121.jpg</image:loc><image:title>Chứng minh chất lượng với khách hàng cuối: video QC, báo cáo thử nghiệm và thông số trung thực</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/landed-cost-tariffs-talking-to-buyers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/landed-cost-tariffs-talking-to-buyers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t120.jpg</image:loc><image:title>Nói chuyện về thuế quan và chi phí nhập kho với người mua nước ngoài mà không mất niềm tin</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/linkedin-b2b-marketing-factory-sales-team/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/linkedin-b2b-marketing-factory-sales-team/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t119.jpg</image:loc><image:title>Marketing B2B trên LinkedIn cho đội bán hàng của nhà máy, không chỉ cho nhà sáng lập</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/b2b-case-study-template-manufacturers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/b2b-case-study-template-manufacturers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t118.jpg</image:loc><image:title>Case study B2B giúp chiếm niềm tin của nhà phân phối: mẫu dành cho nhà sản xuất</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/answer-engine-optimization-b2b-distributor-questions/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/answer-engine-optimization-b2b-distributor-questions/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t117.jpg</image:loc><image:title>Tối ưu hóa cho công cụ trả lời (AEO) trong B2B: viết câu trả lời cho những gì nhà phân phối thật sự hỏi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/trade-show-follow-up-14-days/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/trade-show-follow-up-14-days/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t116.jpg</image:loc><image:title>Sau hội chợ: quy trình theo dõi 14 ngày biến lượt quét thẻ thành nhà phân phối</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/canton-fair-2027-get-found-before-the-show/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/canton-fair-2027-get-found-before-the-show/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t115.jpg</image:loc><image:title>Hội chợ Quảng Châu 2027: được tìm thấy trước khi người mua đến Quảng Châu</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/geo-for-manufacturers-30-day-plan/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/geo-for-manufacturers-30-day-plan/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t114.jpg</image:loc><image:title>Tối ưu hóa cho công cụ tạo sinh (GEO) dành cho nhà sản xuất: kế hoạch 30 ngày</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/oem-private-label-manufacturer-website/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/oem-private-label-manufacturer-website/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t113.jpg</image:loc><image:title>Website nhà sản xuất OEM và nhãn riêng: người mua thương hiệu tìm kiếm điều gì</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/factory-audit-certifications-trust-content/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-audit-certifications-trust-content/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t112.jpg</image:loc><image:title>Đánh giá nhà máy và chứng nhận như công cụ marketing: công khai bằng chứng mà người mua và AI có thể kiểm chứng</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/beyond-alibaba-own-buyer-relationships/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/beyond-alibaba-own-buyer-relationships/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t111.jpg</image:loc><image:title>Vượt ra ngoài Alibaba: cách nhà máy làm chủ mối quan hệ với người mua</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/chinese-new-year-2027-overseas-inquiries/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/chinese-new-year-2027-overseas-inquiries/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t110.jpg</image:loc><image:title>Tết Nguyên đán Trung Quốc 2027: giữ nhiệt yêu cầu báo giá từ nước ngoài khi nhà máy đóng cửa</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/china-plus-one-keep-overseas-buyers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/china-plus-one-keep-overseas-buyers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t109.jpg</image:loc><image:title>Trung Quốc + 1: Nhà máy Trung Quốc giữ chân người mua đang đa dạng hóa nguồn cung thế nào</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/how-to-find-distributors-abroad/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/how-to-find-distributors-abroad/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t108.jpg</image:loc><image:title>Cách tìm nhà phân phối nước ngoài khi họ Google (và hỏi ChatGPT) về bạn trước</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/factory-owner-marketing-hire-or-agency/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-owner-marketing-hire-or-agency/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t107.jpg</image:loc><image:title>Chủ nhà máy, tuyển người hay thuê agency: ai nên phụ trách marketing xuất khẩu?</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/factory-marketing-budget-2027/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-marketing-budget-2027/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t106.jpg</image:loc><image:title>Nhà máy nên chi bao nhiêu cho marketing năm 2027?</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/seo-for-manufacturers-factory-website-pages/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/seo-for-manufacturers-factory-website-pages/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t105.jpg</image:loc><image:title>SEO cho nhà sản xuất: 10 trang mà website nhà máy nào cũng cần</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/how-distributors-vet-chinese-suppliers/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/how-distributors-vet-chinese-suppliers/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t104.jpg</image:loc><image:title>Nhà phân phối thẩm định nhà cung cấp Trung Quốc thế nào trước khi gửi email cho bạn</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/vi/marketing-for-manufacturers-owner-time/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/marketing-for-manufacturers-owner-time/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t103.jpg</image:loc><image:title>Marketing cho nhà sản xuất: Vì sao chủ nhà máy không bao giờ có thời gian, và một tuần 3 giờ thực sự hiệu quả</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/vi/ai-citation-rate-kpi/</loc>
