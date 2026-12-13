@@ -14,8 +14,8 @@ What it produces (a plain static folder; upload its contents to the web root of 
     Baidu Tongji instead once its key is set there.
   * sitemap.xml lists the touchigh.com Chinese URLs only (Baidu requires same-host URLs); robots.txt
     points to it.
-  * ICP / public-security filing numbers and search-engine verification tags come from
-    tools/china_config.json and are added when filled in.
+  * ICP / public-security filing numbers, the China team's first-party tracker snippet (track.js) and
+    search-engine verification tags come from tools/china_config.json and are added when filled in.
 
 The repo is the single source: touchigh.ai is served from main by GitHub Pages, and the GitHub Action
 .github/workflows/china-edition.yml runs this script on every push and publishes the result to the
@@ -134,9 +134,11 @@ def main(out):
             n_zh += 1
             s = fix_alternates(rewrite_urls(s))
             s = s.replace('<html lang="zh-Hans"', '<html lang="zh-Hans" data-edition="cn"', 1)
+        if cfg.get("head_snippet") and not rel.startswith("login/") and "/assets/js/track.js" not in s:
+            s = s.replace("</head>", cfg["head_snippet"] + "\n</head>", 1)
         if rel == "index.html" and verify:
             s = s.replace("</head>", verify + "</head>", 1)
-        if beian:
+        if beian and cfg["icp"] not in s:
             s = s.replace("</body>", beian + "</body>", 1)
         open(dst, "w", encoding="utf-8").write(s)
 
