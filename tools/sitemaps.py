@@ -11,7 +11,7 @@ import sys
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
-from site_config import L, ORDER, SITE, STATIC_PAGES, page_url  # noqa: E402
+from site_config import L, ORDER, SITE, STATIC_PAGES, page_url, CN_SITE, CN_HL  # noqa: E402
 from registry import registry  # noqa: E402
 from localize import static_versions  # noqa: E402
 from hub_i18n import hub_versions  # noqa: E402
@@ -54,6 +54,8 @@ def lastmod_of(path, default=TODAY):
 
 def url_entry(loc, versions, prio, extra="", lastmod=TODAY, freq="weekly"):
     alts = "".join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (h, SITE, E(versions[h])) for h in ORDER if h in versions)
+    if "zh-Hans" in versions:
+        alts += '    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (CN_HL, CN_SITE, E(versions["zh-Hans"]))
     xd = versions.get("zh-Hans") or versions.get("en")
     alts += '    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>\n' % (SITE, E(xd))
     return "  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>\n    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n%s%s  </url>\n" % (

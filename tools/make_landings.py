@@ -142,6 +142,7 @@ def build(P):
 
 <!-- hreflang -->
 <link rel="alternate" hreflang="zh-Hans" href="{url}">
+<link rel="alternate" hreflang="zh-CN" href="{url_cn}">
 <link rel="alternate" hreflang="en" href="{url}?lang=en">
 <link rel="alternate" hreflang="x-default" href="{url}">
 
@@ -179,7 +180,7 @@ def build(P):
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>
+<script async src="/assets/js/ta.js"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}
@@ -188,7 +189,7 @@ def build(P):
 </script>
 {ld}
 {css}
-</head>""".format(title=E(P["title_zh"]), desc=a(P["desc_zh"]), kw=a(P["keywords"]), url=url, ogt=a(P["og_title_zh"]),
+</head>""".format(title=E(P["title_zh"]), desc=a(P["desc_zh"]), kw=a(P["keywords"]), url=url, url_cn=url.replace("https://touchigh.ai", "https://touchigh.com"), ogt=a(P["og_title_zh"]),
                    site=SITE, og=P["og"], gat=P["ga_title"], path=P["path"], ld=jsonld(lds), css=css)
     nav = """<body id="top">
 <a class="skip" href="#main" data-en="Skip to content" data-zh="跳到正文">跳到正文</a>

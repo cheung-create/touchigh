@@ -10,6 +10,10 @@ URL scheme
 x-default is always the Simplified Chinese URL.
 """
 SITE = "https://touchigh.ai"
+# China edition (mainland hosting, ICP). Simplified-Chinese pages are mirrored there and tagged
+# hreflang="zh-CN"; built by tools/build_china.py. Every other language stays canonical on SITE.
+CN_SITE = "https://touchigh.com"
+CN_HL = "zh-CN"
 
 # (hreflang, url code, native name, short label, og:locale, dir)
 LANGS = [

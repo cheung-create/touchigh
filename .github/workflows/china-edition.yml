@@ -1,0 +1,36 @@
+name: China edition (touchigh.com)
+
+# On every push to main, rebuild the China edition with tools/build_china.py and publish it to the
+# `china` branch. The touchigh.com host copies that branch:
+#   https://github.com/farseev/touchigh/archive/refs/heads/china.zip
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: china-edition
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build China edition
+        run: python3 tools/build_china.py "$RUNNER_TEMP/cn"
+      - name: Publish to the china branch
+        run: |
+          cd "$RUNNER_TEMP/cn"
+          git init -q -b china
+          git config user.name "ToucHigh China edition"
+          git config user.email "claude@touchigh.ai"
+          git add -A
+          git commit -q -m "China edition built from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" china:china

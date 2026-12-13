@@ -1,0 +1,11 @@
+{
+  "_note": "China edition settings for touchigh.com, used by tools/build_china.py. Leave a value empty to skip it.",
+  "icp": "",
+  "psb": "",
+  "psb_code": "",
+  "baidu_site_verification": "",
+  "google_site_verification": "",
+  "bing_site_verification": "",
+  "sogou_site_verification": "",
+  "so360_site_verification": ""
+}

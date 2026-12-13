@@ -1,6 +1,6 @@
 """Language menu + hreflang cluster helpers (stdlib only)."""
 import re
-from site_config import L, ORDER, SITE
+from site_config import L, ORDER, SITE, CN_SITE, CN_HL
 
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">'
          '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>')
@@ -39,6 +39,8 @@ def hreflang_html(versions):
     for hl in ORDER:
         if hl in versions:
             out.append('<link rel="alternate" hreflang="%s" href="%s%s">' % (hl, SITE, versions[hl]))
+            if hl == "zh-Hans":
+                out.append('<link rel="alternate" hreflang="%s" href="%s%s">' % (CN_HL, CN_SITE, versions[hl]))
     xd = versions.get("zh-Hans") or versions.get("en") or list(versions.values())[0]
     out.append('<link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, xd))
     out.append(HEND)

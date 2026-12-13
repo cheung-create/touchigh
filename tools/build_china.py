@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Build the China edition of the site for touchigh.com (mainland hosting, ICP).
+
+    python3 tools/build_china.py OUT_DIR
+
+What it produces (a plain static folder; upload its contents to the web root of touchigh.com):
+  * Simplified-Chinese pages are canonical on https://touchigh.com (so Baidu indexes them there) and
+    carry the same hreflang cluster as touchigh.ai: zh-CN -> touchigh.com, every other language and
+    x-default -> touchigh.ai. Google then shows touchigh.com to searchers in mainland China and
+    touchigh.ai everywhere else, with no duplicate-content conflict.
+  * Pages in other languages are copied unchanged (still canonical on touchigh.ai).
+  * Nothing loads from Google: Google Fonts is replaced by self-hosted Inter + system CJK fonts, and the
+    shared analytics loader (/assets/js/ta.js) never loads Google Analytics on touchigh.com; it loads
+    Baidu Tongji instead once its key is set there.
+  * sitemap.xml lists the touchigh.com Chinese URLs only (Baidu requires same-host URLs); robots.txt
+    points to it.
+  * ICP / public-security filing numbers and search-engine verification tags come from
+    tools/china_config.json and are added when filled in.
+
+The repo is the single source: touchigh.ai is served from main by GitHub Pages, and the GitHub Action
+.github/workflows/china-edition.yml runs this script on every push and publishes the result to the
+`china` branch (download: https://github.com/farseev/touchigh/archive/refs/heads/china.zip).
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AI, COM = "https://touchigh.ai", "https://touchigh.com"
+CFG_FILE = os.path.join(ROOT, "tools", "china_config.json")
+
+# Not part of the public site (repo tooling and docs)
+SKIP_TOP = {".git", ".github", "tools", "CNAME", "AEO-GEO-README.md", "CHANGES-BLOG.md", "CHANGES-PRO.md",
+            "README.md", ".gitignore", "i18n"}
+GFONT = re.compile(r'[ \t]*<link[^>]*(?:fonts\.googleapis\.com|fonts\.gstatic\.com)[^>]*>\n?')
+ALT = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="https://touchigh\.(?:ai|com)([^"]*)">')
+URL = re.compile(r'https://touchigh\.ai(/[^"\'\s<>)\\]*)?')
+HTML_LANG = re.compile(r'<html[^>]*\slang="([^"]+)"')
+
+
+def tracked_files():
+    try:
+        out = subprocess.run(["git", "-C", ROOT, "ls-files", "-z"], capture_output=True, check=True).stdout
+        files = [f for f in out.decode("utf-8").split("\0") if f]
+        if files:
+            return files
+    except Exception:
+        pass
+    files = []
+    for r, ds, fs in os.walk(ROOT):
+        ds[:] = [d for d in ds if not d.startswith(".")]
+        for f in fs:
+            files.append(os.path.relpath(os.path.join(r, f), ROOT))
+    return files
+
+
+def page_path(rel):
+    """repo file -> URL path ("blog/zh/x/index.html" -> "/blog/zh/x/")."""
+    if rel == "index.html":
+        return "/"
+    if rel.endswith("/index.html"):
+        return "/" + rel[: -len("index.html")]
+    return "/" + rel
+
+
+def main(out):
+    cfg = json.load(open(CFG_FILE, encoding="utf-8")) if os.path.exists(CFG_FILE) else {}
+    files = [f for f in tracked_files() if f.split("/")[0] not in SKIP_TOP and os.path.exists(os.path.join(ROOT, f))]
+    if os.path.exists(out):
+        shutil.rmtree(out)
+    os.makedirs(out)
+
+    # 1) language of every page, so links can be sent to the right host
+    lang_of = {}
+    for rel in files:
+        if rel.endswith(".html"):
+            head = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read(4000)
+            m = HTML_LANG.search(head)
+            lang_of[page_path(rel)] = m.group(1) if m else ""
+
+    def to_com(path):
+        """True when an absolute touchigh.ai URL with this path should point to touchigh.com."""
+        if not path:
+            return True
+        if "lang=en" in path:
+            return False
+        p = path.split("#")[0].split("?")[0]
+        if p in lang_of or (p + "/") in lang_of:
+            return lang_of.get(p, lang_of.get(p + "/")) == "zh-Hans"
+        return True  # assets, feeds, images: same files on both hosts
+
+    def rewrite_urls(s):
+        return URL.sub(lambda m: (COM if to_com(m.group(1)) else AI) + (m.group(1) or ""), s)
+
+    def fix_alternates(s):
+        return ALT.sub(lambda m: '<link rel="alternate" hreflang="%s" href="%s%s">' % (
+            m.group(1), COM if m.group(1) == "zh-CN" else AI, m.group(2)), s)
+
+    beian = ""
+    if cfg.get("icp"):
+        parts = ['<a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">%s</a>' % cfg["icp"]]
+        if cfg.get("psb") and cfg.get("psb_code"):
+            parts.append('<a href="https://beian.mps.gov.cn/#/query/webSearch?code=%s" target="_blank" rel="noopener">%s</a>'
+                         % (cfg["psb_code"], cfg["psb"]))
+        beian = ('<div class="cn-beian" style="text-align:center;font-size:12px;line-height:1.8;padding:10px 16px 18px;'
+                 'color:#8a8a8a">%s</div>\n' % " &nbsp;·&nbsp; ".join(parts))
+    verify = ""
+    for key, name in (("baidu_site_verification", "baidu-site-verification"),
+                      ("google_site_verification", "google-site-verification"),
+                      ("bing_site_verification", "msvalidate.01"),
+                      ("sogou_site_verification", "sogou_site_verification"),
+                      ("so360_site_verification", "360-site-verification")):
+        if cfg.get(key):
+            verify += '<meta name="%s" content="%s">\n' % (name, cfg[key])
+
+    n_zh = n_html = 0
+    for rel in files:
+        src, dst = os.path.join(ROOT, rel), os.path.join(out, rel)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        if not rel.endswith(".html"):
+            shutil.copy2(src, dst)
+            continue
+        s = open(src, encoding="utf-8").read()
+        n_html += 1
+        # Google Fonts -> self-hosted
+        m = GFONT.search(s)
+        if m:
+            s = GFONT.sub("", s)
+            s = s.replace("</head>", '<link rel="stylesheet" href="/assets/css/fonts-cn.css">\n</head>', 1)
+        if lang_of.get(page_path(rel)) == "zh-Hans":
+            n_zh += 1
+            s = fix_alternates(rewrite_urls(s))
+            s = s.replace('<html lang="zh-Hans"', '<html lang="zh-Hans" data-edition="cn"', 1)
+        if rel == "index.html" and verify:
+            s = s.replace("</head>", verify + "</head>", 1)
+        if beian:
+            s = s.replace("</body>", beian + "</body>", 1)
+        open(dst, "w", encoding="utf-8").write(s)
+
+    # 2) sitemaps: touchigh.com lists only its own (Chinese) URLs
+    for f in os.listdir(out):
+        if f.startswith("sitemap") and f.endswith(".xml"):
+            os.remove(os.path.join(out, f))
+    zh = open(os.path.join(ROOT, "sitemap-zh-hans.xml"), encoding="utf-8").read()
+    zh = re.sub(r"<loc>https://touchigh\.ai", "<loc>" + COM, zh)
+    zh = re.sub(r"<image:loc>https://touchigh\.ai", "<image:loc>" + COM, zh)
+    open(os.path.join(out, "sitemap-zh-hans.xml"), "w", encoding="utf-8").write(zh)
+    idx = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
+    lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", idx)
+    open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <sitemap>\n    <loc>%s/sitemap-zh-hans.xml</loc>\n    <lastmod>%s</lastmod>\n  </sitemap>\n</sitemapindex>\n"
+        % (COM, lastmod.group(1) if lastmod else ""))
+
+    # 3) robots.txt, Chinese RSS feed
+    rb = open(os.path.join(ROOT, "robots.txt"), encoding="utf-8").read()
+    rb = re.sub(r"(?m)^Sitemap:.*\n?", "", rb).rstrip() + "\n\nSitemap: %s/sitemap.xml\n" % COM
+    open(os.path.join(out, "robots.txt"), "w", encoding="utf-8").write(rb)
+    feed = os.path.join(out, "blog", "feed.xml")
+    if os.path.exists(feed):
+        s = open(feed, encoding="utf-8").read()
+        open(feed, "w", encoding="utf-8").write(rewrite_urls(s))
+
+    print("China edition: %d pages (%d Simplified Chinese, canonical on touchigh.com) -> %s" % (n_html, n_zh, out))
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    main(os.path.abspath(sys.argv[1]))

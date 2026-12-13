@@ -102,6 +102,8 @@ def check_page(f, hreflang_map):
             errors.append("%s: canonical %s is not self" % (rel, p.canon))
     hl = {}
     for code, href in p.alts:
+        if href.startswith("https://touchigh.com"):
+            continue  # China edition alternate (zh-CN), served from the mainland host
         u = href.replace(SITE, "")
         tf = target_file(u)
         if not tf or not os.path.exists(tf):

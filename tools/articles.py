@@ -318,7 +318,7 @@ def render(slug, hl, meta, reg, versions):
              '<link href="%s" rel="stylesheet">' % font_link, '<link rel="stylesheet" href="/assets/css/touchigh-blog.css">',
              '<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">',
              '<script src="https://assets.calendly.com/assets/external/widget.js" async></script>',
-             "<!-- Google tag (gtag.js) -->", '<script async src="https://www.googletagmanager.com/gtag/js?id=G-XCXZPEFP94"></script>',
+             "<!-- Google tag (gtag.js) -->", '<script async src="/assets/js/ta.js"></script>',
              "<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n  gtag('config', 'G-XCXZPEFP94');\n</script>",
              '<script type="application/ld+json">%s</script>' % J(posting), '<script type="application/ld+json">%s</script>' % J(faq),
              '<script type="application/ld+json">%s</script>' % J(crumbs), "", langmenu.ASSETS[0], langmenu.ASSETS[1],

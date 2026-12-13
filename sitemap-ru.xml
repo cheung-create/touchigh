@@ -9,6 +9,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/ja/"/>
@@ -50,6 +51,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/pro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/pro/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/zh-hant/pro/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/ja/pro/"/>
@@ -75,6 +77,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/supplier-ai-visibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/supplier-ai-visibility/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/supplier-ai-visibility/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/zh-hant/supplier-ai-visibility/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/ja/supplier-ai-visibility/"/>
@@ -99,6 +102,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/amazon-ads-autopilot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/amazon-ads-autopilot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/amazon-ads-autopilot/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/zh-hant/amazon-ads-autopilot/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/ja/amazon-ads-autopilot/"/>
@@ -123,6 +127,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/"/>
@@ -147,6 +152,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/factory-founder-linkedin-thought-leadership/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/factory-founder-linkedin-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/factory-founder-linkedin-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-founder-linkedin-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-founder-linkedin-thought-leadership/"/>
@@ -172,6 +178,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/seo-aeo-geo-learning-path-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/seo-aeo-geo-learning-path-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/seo-aeo-geo-learning-path-exporters/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-aeo-geo-learning-path-exporters/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-aeo-geo-learning-path-exporters/"/>
@@ -197,6 +204,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/trade-show-to-search-social-assets/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/trade-show-to-search-social-assets/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/trade-show-to-search-social-assets/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/trade-show-to-search-social-assets/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/trade-show-to-search-social-assets/"/>
@@ -222,6 +230,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-algorithms-explained-facebook-instagram/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-algorithms-explained-facebook-instagram/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/social-algorithms-explained-facebook-instagram/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/social-algorithms-explained-facebook-instagram/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-algorithms-explained-facebook-instagram/"/>
@@ -247,6 +256,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ecommerce-video-production-ai-cost/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ecommerce-video-production-ai-cost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ecommerce-video-production-ai-cost/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ecommerce-video-production-ai-cost/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ecommerce-video-production-ai-cost/"/>
@@ -272,6 +282,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/tiktok-ads-playbook-small-advertisers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/tiktok-ads-playbook-small-advertisers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/tiktok-ads-playbook-small-advertisers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/tiktok-ads-playbook-small-advertisers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/tiktok-ads-playbook-small-advertisers/"/>
@@ -297,6 +308,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/what-is-a-social-media-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/what-is-a-social-media-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/what-is-a-social-media-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/what-is-a-social-media-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/what-is-a-social-media-mcp-server/"/>
@@ -322,6 +334,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/tiktok-shop-us-small-creators-video/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/tiktok-shop-us-small-creators-video/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/tiktok-shop-us-small-creators-video/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/tiktok-shop-us-small-creators-video/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/tiktok-shop-us-small-creators-video/"/>
@@ -347,6 +360,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-posts-ai-citations-threads-seo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-posts-ai-citations-threads-seo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/social-posts-ai-citations-threads-seo/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/social-posts-ai-citations-threads-seo/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-posts-ai-citations-threads-seo/"/>
@@ -372,6 +386,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/content-ai-engines-cite-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/content-ai-engines-cite-workflow/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/content-ai-engines-cite-workflow/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/content-ai-engines-cite-workflow/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/content-ai-engines-cite-workflow/"/>
@@ -397,6 +412,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/geo-pymes-que-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/geo-pymes-que-funciona/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/geo-pymes-que-funciona/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/geo-pymes-que-funciona/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/geo-pymes-que-funciona/"/>
@@ -422,6 +438,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/made-in-china-story-localized-thought-leadership/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/made-in-china-story-localized-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/made-in-china-story-localized-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/made-in-china-story-localized-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/made-in-china-story-localized-thought-leadership/"/>
@@ -447,6 +464,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/us-brand-entity-chinese-brands-google-ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/us-brand-entity-chinese-brands-google-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/us-brand-entity-chinese-brands-google-ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/us-brand-entity-chinese-brands-google-ai/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/us-brand-entity-chinese-brands-google-ai/"/>
@@ -472,6 +490,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/best-of-listicles-ai-citations/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/best-of-listicles-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/best-of-listicles-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/best-of-listicles-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/best-of-listicles-ai-citations/"/>
@@ -497,6 +516,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/global-ecommerce-operations-less-is-more/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/global-ecommerce-operations-less-is-more/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/global-ecommerce-operations-less-is-more/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/global-ecommerce-operations-less-is-more/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/global-ecommerce-operations-less-is-more/"/>
@@ -522,6 +542,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ai-crawlers-robots-txt-b2b-website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ai-crawlers-robots-txt-b2b-website/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ai-crawlers-robots-txt-b2b-website/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-crawlers-robots-txt-b2b-website/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-crawlers-robots-txt-b2b-website/"/>
@@ -547,6 +568,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/chinese-manufacturers-founder-thought-leadership/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/chinese-manufacturers-founder-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/chinese-manufacturers-founder-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chinese-manufacturers-founder-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chinese-manufacturers-founder-thought-leadership/"/>
@@ -572,6 +594,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/hybrid-human-ai-video-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/hybrid-human-ai-video-workflow/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/hybrid-human-ai-video-workflow/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/hybrid-human-ai-video-workflow/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/hybrid-human-ai-video-workflow/"/>
@@ -597,6 +620,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/per-seat-social-software-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/per-seat-social-software-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/per-seat-social-software-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/per-seat-social-software-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/per-seat-social-software-ai-agents/"/>
@@ -622,6 +646,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/instagram-algorithm-posting-consistency/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/instagram-algorithm-posting-consistency/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/instagram-algorithm-posting-consistency/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/instagram-algorithm-posting-consistency/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/instagram-algorithm-posting-consistency/"/>
@@ -647,6 +672,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-generated-ads-consumer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-generated-ads-consumer-trust/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-generated-ads-consumer-trust/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-generated-ads-consumer-trust/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-generated-ads-consumer-trust/"/>
@@ -672,6 +698,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/search-console-ai-overviews-ai-mode-traffic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/search-console-ai-overviews-ai-mode-traffic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/search-console-ai-overviews-ai-mode-traffic/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/search-console-ai-overviews-ai-mode-traffic/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/search-console-ai-overviews-ai-mode-traffic/"/>
@@ -697,6 +724,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-media-response-routine-small-team/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-media-response-routine-small-team/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/social-media-response-routine-small-team/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/social-media-response-routine-small-team/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-media-response-routine-small-team/"/>
@@ -722,6 +750,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/predict-social-engagement-before-publishing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/predict-social-engagement-before-publishing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/predict-social-engagement-before-publishing/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/predict-social-engagement-before-publishing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/predict-social-engagement-before-publishing/"/>
@@ -747,6 +776,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/digital-advertising-kpis-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/digital-advertising-kpis-small-business/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/digital-advertising-kpis-small-business/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/digital-advertising-kpis-small-business/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/digital-advertising-kpis-small-business/"/>
@@ -772,6 +802,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/us-buyers-ai-research-citable-content/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/us-buyers-ai-research-citable-content/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/us-buyers-ai-research-citable-content/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/us-buyers-ai-research-citable-content/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/us-buyers-ai-research-citable-content/"/>
@@ -797,6 +828,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/tiktok-shop-shein-channel-mix/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/tiktok-shop-shein-channel-mix/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/tiktok-shop-shein-channel-mix/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/tiktok-shop-shein-channel-mix/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/tiktok-shop-shein-channel-mix/"/>
@@ -822,6 +854,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/seo-aeo-geo-explained-chinese-exporters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/seo-aeo-geo-explained-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/seo-aeo-geo-explained-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-aeo-geo-explained-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-aeo-geo-explained-chinese-exporters/"/>
@@ -847,6 +880,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/instagram-trial-reels-small-brands/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/instagram-trial-reels-small-brands/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/instagram-trial-reels-small-brands/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/instagram-trial-reels-small-brands/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/instagram-trial-reels-small-brands/"/>
@@ -872,6 +906,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/chatgpt-product-recommendations-aeo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/chatgpt-product-recommendations-aeo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/chatgpt-product-recommendations-aeo/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chatgpt-product-recommendations-aeo/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chatgpt-product-recommendations-aeo/"/>
@@ -897,6 +932,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-ad-tools-small-business-compared/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-ad-tools-small-business-compared/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-ad-tools-small-business-compared/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-ad-tools-small-business-compared/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-ad-tools-small-business-compared/"/>
@@ -922,6 +958,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/postly-mcp-ai-agent-publishing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/postly-mcp-ai-agent-publishing/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/postly-mcp-ai-agent-publishing/"/>
@@ -947,6 +984,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-owner-weekly-marketing-hour-ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-owner-weekly-marketing-hour-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-owner-weekly-marketing-hour-ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-owner-weekly-marketing-hour-ai/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-owner-weekly-marketing-hour-ai/"/>
@@ -972,6 +1010,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/export-marketing-roi-inquiry-to-container/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/export-marketing-roi-inquiry-to-container/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/export-marketing-roi-inquiry-to-container/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/export-marketing-roi-inquiry-to-container/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/export-marketing-roi-inquiry-to-container/"/>
@@ -997,6 +1036,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-reviews-references-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/b2b-reviews-references-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-reviews-references-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-reviews-references-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-reviews-references-manufacturers/"/>
@@ -1022,6 +1062,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/multilingual-website-exporters-which-languages/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/multilingual-website-exporters-which-languages/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/multilingual-website-exporters-which-languages/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/multilingual-website-exporters-which-languages/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/multilingual-website-exporters-which-languages/"/>
@@ -1047,6 +1088,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-tour-video-buyer-trust/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-tour-video-buyer-trust/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-tour-video-buyer-trust/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-tour-video-buyer-trust/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-tour-video-buyer-trust/"/>
@@ -1072,6 +1114,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-lead-generation-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/b2b-lead-generation-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-lead-generation-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-lead-generation-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-lead-generation-manufacturers/"/>
@@ -1097,6 +1140,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/distributor-marketing-sales-kit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/distributor-marketing-sales-kit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/distributor-marketing-sales-kit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/distributor-marketing-sales-kit/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/distributor-marketing-sales-kit/"/>
@@ -1122,6 +1166,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/prove-product-quality-end-customers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/prove-product-quality-end-customers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/prove-product-quality-end-customers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/prove-product-quality-end-customers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/prove-product-quality-end-customers/"/>
@@ -1147,6 +1192,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/landed-cost-tariffs-talking-to-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/landed-cost-tariffs-talking-to-buyers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/landed-cost-tariffs-talking-to-buyers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/landed-cost-tariffs-talking-to-buyers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/landed-cost-tariffs-talking-to-buyers/"/>
@@ -1172,6 +1218,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/linkedin-b2b-marketing-factory-sales-team/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/linkedin-b2b-marketing-factory-sales-team/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/linkedin-b2b-marketing-factory-sales-team/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/linkedin-b2b-marketing-factory-sales-team/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/linkedin-b2b-marketing-factory-sales-team/"/>
@@ -1197,6 +1244,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/b2b-case-study-template-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/b2b-case-study-template-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/b2b-case-study-template-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/b2b-case-study-template-manufacturers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/b2b-case-study-template-manufacturers/"/>
@@ -1222,6 +1270,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/answer-engine-optimization-b2b-distributor-questions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/answer-engine-optimization-b2b-distributor-questions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/answer-engine-optimization-b2b-distributor-questions/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/answer-engine-optimization-b2b-distributor-questions/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/answer-engine-optimization-b2b-distributor-questions/"/>
@@ -1247,6 +1296,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/trade-show-follow-up-14-days/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/trade-show-follow-up-14-days/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/trade-show-follow-up-14-days/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/trade-show-follow-up-14-days/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/trade-show-follow-up-14-days/"/>
@@ -1272,6 +1322,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/canton-fair-2027-get-found-before-the-show/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/canton-fair-2027-get-found-before-the-show/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/canton-fair-2027-get-found-before-the-show/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/canton-fair-2027-get-found-before-the-show/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/canton-fair-2027-get-found-before-the-show/"/>
@@ -1297,6 +1348,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/geo-for-manufacturers-30-day-plan/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/geo-for-manufacturers-30-day-plan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/geo-for-manufacturers-30-day-plan/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/geo-for-manufacturers-30-day-plan/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/geo-for-manufacturers-30-day-plan/"/>
@@ -1322,6 +1374,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/oem-private-label-manufacturer-website/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/oem-private-label-manufacturer-website/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/oem-private-label-manufacturer-website/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/oem-private-label-manufacturer-website/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/oem-private-label-manufacturer-website/"/>
@@ -1347,6 +1400,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-audit-certifications-trust-content/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-audit-certifications-trust-content/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-audit-certifications-trust-content/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-audit-certifications-trust-content/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-audit-certifications-trust-content/"/>
@@ -1372,6 +1426,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/beyond-alibaba-own-buyer-relationships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/beyond-alibaba-own-buyer-relationships/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/beyond-alibaba-own-buyer-relationships/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/beyond-alibaba-own-buyer-relationships/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/beyond-alibaba-own-buyer-relationships/"/>
@@ -1397,6 +1452,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/chinese-new-year-2027-overseas-inquiries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/chinese-new-year-2027-overseas-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/chinese-new-year-2027-overseas-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chinese-new-year-2027-overseas-inquiries/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chinese-new-year-2027-overseas-inquiries/"/>
@@ -1422,6 +1478,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/china-plus-one-keep-overseas-buyers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/china-plus-one-keep-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/china-plus-one-keep-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/china-plus-one-keep-overseas-buyers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/china-plus-one-keep-overseas-buyers/"/>
@@ -1447,6 +1504,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/how-to-find-distributors-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/how-to-find-distributors-abroad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/how-to-find-distributors-abroad/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/how-to-find-distributors-abroad/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/how-to-find-distributors-abroad/"/>
@@ -1472,6 +1530,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-owner-marketing-hire-or-agency/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-owner-marketing-hire-or-agency/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-owner-marketing-hire-or-agency/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-owner-marketing-hire-or-agency/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-owner-marketing-hire-or-agency/"/>
@@ -1497,6 +1556,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-marketing-budget-2027/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-marketing-budget-2027/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-marketing-budget-2027/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-marketing-budget-2027/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-marketing-budget-2027/"/>
@@ -1522,6 +1582,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/seo-for-manufacturers-factory-website-pages/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/seo-for-manufacturers-factory-website-pages/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/seo-for-manufacturers-factory-website-pages/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-for-manufacturers-factory-website-pages/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-for-manufacturers-factory-website-pages/"/>
@@ -1547,6 +1608,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/how-distributors-vet-chinese-suppliers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/how-distributors-vet-chinese-suppliers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/how-distributors-vet-chinese-suppliers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/how-distributors-vet-chinese-suppliers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/how-distributors-vet-chinese-suppliers/"/>
@@ -1572,6 +1634,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/marketing-for-manufacturers-owner-time/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/marketing-for-manufacturers-owner-time/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/marketing-for-manufacturers-owner-time/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/marketing-for-manufacturers-owner-time/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/marketing-for-manufacturers-owner-time/"/>
@@ -1597,6 +1660,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-citation-rate-kpi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-citation-rate-kpi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-citation-rate-kpi/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-citation-rate-kpi/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-citation-rate-kpi/"/>
@@ -1622,6 +1686,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/publicidad-ia-pymes-meta-muse/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/publicidad-ia-pymes-meta-muse/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/publicidad-ia-pymes-meta-muse/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/publicidad-ia-pymes-meta-muse/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/publicidad-ia-pymes-meta-muse/"/>
@@ -1647,6 +1712,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-shelf-small-brands-shopping-assistants/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-shelf-small-brands-shopping-assistants/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-shelf-small-brands-shopping-assistants/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-shelf-small-brands-shopping-assistants/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-shelf-small-brands-shopping-assistants/"/>
@@ -1672,6 +1738,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/seo-best-practices-ai-overviews-ai-mode/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/seo-best-practices-ai-overviews-ai-mode/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/seo-best-practices-ai-overviews-ai-mode/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-best-practices-ai-overviews-ai-mode/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-best-practices-ai-overviews-ai-mode/"/>
@@ -1697,6 +1764,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-agents-social-media-whats-real/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-agents-social-media-whats-real/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-agents-social-media-whats-real/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-agents-social-media-whats-real/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-agents-social-media-whats-real/"/>
@@ -1722,6 +1790,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-media-metrics-that-matter-smes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-media-metrics-that-matter-smes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/social-media-metrics-that-matter-smes/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/social-media-metrics-that-matter-smes/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-media-metrics-that-matter-smes/"/>
@@ -1747,6 +1816,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/youtube-ai-overviews-video-citations/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/youtube-ai-overviews-video-citations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/youtube-ai-overviews-video-citations/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/youtube-ai-overviews-video-citations/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/youtube-ai-overviews-video-citations/"/>
@@ -1772,6 +1842,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/google-universal-cart-cart-abandonment/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/google-universal-cart-cart-abandonment/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/google-universal-cart-cart-abandonment/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/google-universal-cart-cart-abandonment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/google-universal-cart-cart-abandonment/"/>
@@ -1797,6 +1868,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/holiday-2026-ai-shopping-agents/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/holiday-2026-ai-shopping-agents/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/holiday-2026-ai-shopping-agents/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/holiday-2026-ai-shopping-agents/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/holiday-2026-ai-shopping-agents/"/>
@@ -1822,6 +1894,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/amazon-break-even-acos-tacos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/amazon-break-even-acos-tacos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/amazon-break-even-acos-tacos/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/amazon-break-even-acos-tacos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/amazon-break-even-acos-tacos/"/>
@@ -1847,6 +1920,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/google-ads-channel-prioritization-budget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/google-ads-channel-prioritization-budget/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/google-ads-channel-prioritization-budget/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/google-ads-channel-prioritization-budget/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/google-ads-channel-prioritization-budget/"/>
@@ -1872,6 +1946,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/buffer-vs-hootsuite-mcp/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/buffer-vs-hootsuite-mcp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/buffer-vs-hootsuite-mcp/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/buffer-vs-hootsuite-mcp/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/buffer-vs-hootsuite-mcp/"/>
@@ -1897,6 +1972,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/meta-ai-video-from-product-photos/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/meta-ai-video-from-product-photos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/meta-ai-video-from-product-photos/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/meta-ai-video-from-product-photos/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/meta-ai-video-from-product-photos/"/>
@@ -1922,6 +1998,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ai-attribution-post-purchase-survey/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ai-attribution-post-purchase-survey/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ai-attribution-post-purchase-survey/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-attribution-post-purchase-survey/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-attribution-post-purchase-survey/"/>
@@ -1947,6 +2024,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/landing-pages-ai-era-search-traffic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/landing-pages-ai-era-search-traffic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/landing-pages-ai-era-search-traffic/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/landing-pages-ai-era-search-traffic/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/landing-pages-ai-era-search-traffic/"/>
@@ -1972,6 +2050,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/de-minimis-end-brand-independent-site/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/de-minimis-end-brand-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/de-minimis-end-brand-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/de-minimis-end-brand-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/de-minimis-end-brand-independent-site/"/>
@@ -1997,6 +2076,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/video-marketing-statistics-small-teams/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/video-marketing-statistics-small-teams/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/video-marketing-statistics-small-teams/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/video-marketing-statistics-small-teams/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/video-marketing-statistics-small-teams/"/>
@@ -2022,6 +2102,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/instagram-seo-google-search-posts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/instagram-seo-google-search-posts/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/instagram-seo-google-search-posts/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/instagram-seo-google-search-posts/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/instagram-seo-google-search-posts/"/>
@@ -2047,6 +2128,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/facebook-algorithm-controls-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/facebook-algorithm-controls-small-business/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/facebook-algorithm-controls-small-business/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/facebook-algorithm-controls-small-business/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/facebook-algorithm-controls-small-business/"/>
@@ -2072,6 +2154,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/measure-influencer-roi-tiktok-shop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/measure-influencer-roi-tiktok-shop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/measure-influencer-roi-tiktok-shop/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/measure-influencer-roi-tiktok-shop/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/measure-influencer-roi-tiktok-shop/"/>
@@ -2097,6 +2180,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/llms-txt-worth-it/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/llms-txt-worth-it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/llms-txt-worth-it/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/llms-txt-worth-it/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/llms-txt-worth-it/"/>
@@ -2122,6 +2206,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-seo-vs-geo-vs-aeo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-seo-vs-geo-vs-aeo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-seo-vs-geo-vs-aeo/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-seo-vs-geo-vs-aeo/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-seo-vs-geo-vs-aeo/"/>
@@ -2147,6 +2232,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/medir-campanas-redes-sociales-pymes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/medir-campanas-redes-sociales-pymes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/medir-campanas-redes-sociales-pymes/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/medir-campanas-redes-sociales-pymes/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/medir-campanas-redes-sociales-pymes/"/>
@@ -2172,6 +2258,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/factory-website-schema-markup/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/factory-website-schema-markup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/factory-website-schema-markup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-website-schema-markup/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-website-schema-markup/"/>
@@ -2197,6 +2284,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/linkedin-ai-slop-b2b-engagement/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/linkedin-ai-slop-b2b-engagement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/linkedin-ai-slop-b2b-engagement/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/linkedin-ai-slop-b2b-engagement/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/linkedin-ai-slop-b2b-engagement/"/>
@@ -2222,6 +2310,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/localized-social-content-frameworks/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/localized-social-content-frameworks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/localized-social-content-frameworks/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/localized-social-content-frameworks/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/localized-social-content-frameworks/"/>
@@ -2247,6 +2336,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/overseas-social-algorithms-thought-leadership/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/overseas-social-algorithms-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/overseas-social-algorithms-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/overseas-social-algorithms-thought-leadership/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/overseas-social-algorithms-thought-leadership/"/>
@@ -2272,6 +2362,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ai-slop-brand-content-standout/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ai-slop-brand-content-standout/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ai-slop-brand-content-standout/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-slop-brand-content-standout/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-slop-brand-content-standout/"/>
@@ -2297,6 +2388,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/amazon-sponsored-products-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/amazon-sponsored-products-first-campaign/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/amazon-sponsored-products-first-campaign/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/amazon-sponsored-products-first-campaign/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/amazon-sponsored-products-first-campaign/"/>
@@ -2322,6 +2414,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/factory-to-brand-seo-aeo-geo-us/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-to-brand-seo-aeo-geo-us/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/factory-to-brand-seo-aeo-geo-us/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-to-brand-seo-aeo-geo-us/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-to-brand-seo-aeo-geo-us/"/>
@@ -2347,6 +2440,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/seo-geo-dual-engine-independent-site/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/seo-geo-dual-engine-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/seo-geo-dual-engine-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/seo-geo-dual-engine-independent-site/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-geo-dual-engine-independent-site/"/>
@@ -2372,6 +2466,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/visibilidad-marca-ia-pymes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/visibilidad-marca-ia-pymes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/visibilidad-marca-ia-pymes/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/visibilidad-marca-ia-pymes/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/visibilidad-marca-ia-pymes/"/>
@@ -2397,6 +2492,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-video-cheaper-test-more/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-video-cheaper-test-more/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-video-cheaper-test-more/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-video-cheaper-test-more/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-video-cheaper-test-more/"/>
@@ -2422,6 +2518,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/short-form-video-plan-small-brand/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/short-form-video-plan-small-brand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/short-form-video-plan-small-brand/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/short-form-video-plan-small-brand/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/short-form-video-plan-small-brand/"/>
@@ -2447,6 +2544,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/content-marketing-trends-2026-primary-sources/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/content-marketing-trends-2026-primary-sources/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/content-marketing-trends-2026-primary-sources/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/content-marketing-trends-2026-primary-sources/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/content-marketing-trends-2026-primary-sources/"/>
@@ -2472,6 +2570,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-avatars-vs-real-ugc-ads/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-avatars-vs-real-ugc-ads/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-avatars-vs-real-ugc-ads/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-avatars-vs-real-ugc-ads/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-avatars-vs-real-ugc-ads/"/>
@@ -2497,6 +2596,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/zero-click-search-what-to-measure/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/zero-click-search-what-to-measure/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/zero-click-search-what-to-measure/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/zero-click-search-what-to-measure/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/zero-click-search-what-to-measure/"/>
@@ -2522,6 +2622,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-agent-social-posting-guardrails/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-agent-social-posting-guardrails/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-agent-social-posting-guardrails/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-agent-social-posting-guardrails/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-agent-social-posting-guardrails/"/>
@@ -2547,6 +2648,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ga4-ai-assistant-channel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ga4-ai-assistant-channel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ga4-ai-assistant-channel/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ga4-ai-assistant-channel/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ga4-ai-assistant-channel/"/>
@@ -2572,6 +2674,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/perfil-empresa-google-redes-pymes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/perfil-empresa-google-redes-pymes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/perfil-empresa-google-redes-pymes/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/perfil-empresa-google-redes-pymes/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/perfil-empresa-google-redes-pymes/"/>
@@ -2597,6 +2700,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/youtube-ai-slop-rules-brands/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/youtube-ai-slop-rules-brands/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/youtube-ai-slop-rules-brands/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/youtube-ai-slop-rules-brands/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/youtube-ai-slop-rules-brands/"/>
@@ -2622,6 +2726,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/seo-tools-buying-guide-ai-search/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/seo-tools-buying-guide-ai-search/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/seo-tools-buying-guide-ai-search/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/seo-tools-buying-guide-ai-search/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/seo-tools-buying-guide-ai-search/"/>
@@ -2647,6 +2752,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-video-production-cost-real-numbers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-video-production-cost-real-numbers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-video-production-cost-real-numbers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-video-production-cost-real-numbers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-video-production-cost-real-numbers/"/>
@@ -2672,6 +2778,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/factory-website-geo-chatgpt-supplier/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/factory-website-geo-chatgpt-supplier/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/factory-website-geo-chatgpt-supplier/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/factory-website-geo-chatgpt-supplier/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/factory-website-geo-chatgpt-supplier/"/>
@@ -2697,6 +2804,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/best-time-to-post-2026/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/best-time-to-post-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/best-time-to-post-2026/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/best-time-to-post-2026/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/best-time-to-post-2026/"/>
@@ -2722,6 +2830,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/meta-advantage-plus-targeting-smb/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/meta-advantage-plus-targeting-smb/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/meta-advantage-plus-targeting-smb/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/meta-advantage-plus-targeting-smb/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/meta-advantage-plus-targeting-smb/"/>
@@ -2747,6 +2856,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-media-management-2026/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-media-management-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/social-media-management-2026/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/social-media-management-2026/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-media-management-2026/"/>
@@ -2772,6 +2882,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/chatgpt-supplier-shortlist-audit/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/chatgpt-supplier-shortlist-audit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/chatgpt-supplier-shortlist-audit/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chatgpt-supplier-shortlist-audit/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chatgpt-supplier-shortlist-audit/"/>
@@ -2797,6 +2908,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/us-shoppers-ai-shelf-discovery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/us-shoppers-ai-shelf-discovery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/us-shoppers-ai-shelf-discovery/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/us-shoppers-ai-shelf-discovery/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/us-shoppers-ai-shelf-discovery/"/>
@@ -2822,6 +2934,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ai-overviews-branded-queries-seo-traffic/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ai-overviews-branded-queries-seo-traffic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ai-overviews-branded-queries-seo-traffic/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-overviews-branded-queries-seo-traffic/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-overviews-branded-queries-seo-traffic/"/>
@@ -2847,6 +2960,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/youtube-chapters-timestamps-ai-citations/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/youtube-chapters-timestamps-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/youtube-chapters-timestamps-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/youtube-chapters-timestamps-ai-citations/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/youtube-chapters-timestamps-ai-citations/"/>
@@ -2872,6 +2986,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/amazon-search-term-report-negative-keywords/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/amazon-search-term-report-negative-keywords/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/amazon-search-term-report-negative-keywords/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/amazon-search-term-report-negative-keywords/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/amazon-search-term-report-negative-keywords/"/>
@@ -2897,6 +3012,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/chatgpt-utm-ai-referral-measurement/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/chatgpt-utm-ai-referral-measurement/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/chatgpt-utm-ai-referral-measurement/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/chatgpt-utm-ai-referral-measurement/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/chatgpt-utm-ai-referral-measurement/"/>
@@ -2922,6 +3038,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ai-mode-ads-chatgpt-ads-new-channels/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ai-mode-ads-chatgpt-ads-new-channels/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ai-mode-ads-chatgpt-ads-new-channels/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-mode-ads-chatgpt-ads-new-channels/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-mode-ads-chatgpt-ads-new-channels/"/>
@@ -2947,6 +3064,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ai-video-generator-after-the-hype/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ai-video-generator-after-the-hype/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ai-video-generator-after-the-hype/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ai-video-generator-after-the-hype/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ai-video-generator-after-the-hype/"/>
@@ -2972,6 +3090,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/reduce-marketing-costs-ai-smes/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/reduce-marketing-costs-ai-smes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/reduce-marketing-costs-ai-smes/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/reduce-marketing-costs-ai-smes/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/reduce-marketing-costs-ai-smes/"/>
@@ -2997,6 +3116,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/backlinks-vs-primary-sources-chatgpt-citations/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/backlinks-vs-primary-sources-chatgpt-citations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/backlinks-vs-primary-sources-chatgpt-citations/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/backlinks-vs-primary-sources-chatgpt-citations/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/backlinks-vs-primary-sources-chatgpt-citations/"/>
@@ -3022,6 +3142,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/affordable-social-media-management-ai/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/affordable-social-media-management-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/affordable-social-media-management-ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/affordable-social-media-management-ai/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/affordable-social-media-management-ai/"/>
@@ -3047,6 +3168,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/hootsuite-alternatives-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/hootsuite-alternatives-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/hootsuite-alternatives-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/hootsuite-alternatives-ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/hootsuite-alternatives-ai-agents/"/>
@@ -3072,6 +3194,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/google-spam-update-seo-trends-cross-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/google-spam-update-seo-trends-cross-border/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/google-spam-update-seo-trends-cross-border/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/google-spam-update-seo-trends-cross-border/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/google-spam-update-seo-trends-cross-border/"/>
@@ -3097,6 +3220,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/localization-not-translation-brand-premium/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/localization-not-translation-brand-premium/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/localization-not-translation-brand-premium/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/localization-not-translation-brand-premium/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/localization-not-translation-brand-premium/"/>
@@ -3122,6 +3246,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/temu-fake-influencers-authentic-brand-voice/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/temu-fake-influencers-authentic-brand-voice/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/temu-fake-influencers-authentic-brand-voice/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/temu-fake-influencers-authentic-brand-voice/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/temu-fake-influencers-authentic-brand-voice/"/>
@@ -3147,6 +3272,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/perplexity-seo-get-cited/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/perplexity-seo-get-cited/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/perplexity-seo-get-cited/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/perplexity-seo-get-cited/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/perplexity-seo-get-cited/"/>
@@ -3172,6 +3298,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/mcp-marketing-stack-small-team/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/mcp-marketing-stack-small-team/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/mcp-marketing-stack-small-team/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/mcp-marketing-stack-small-team/"/>
@@ -3197,6 +3324,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/lean-marketing-stack-smes-under-500/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/lean-marketing-stack-smes-under-500/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/lean-marketing-stack-smes-under-500/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/lean-marketing-stack-smes-under-500/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/lean-marketing-stack-smes-under-500/"/>
@@ -3222,6 +3350,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/lead-generation-strategy-first-outbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/lead-generation-strategy-first-outbound/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/lead-generation-strategy-first-outbound/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/lead-generation-strategy-first-outbound/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/lead-generation-strategy-first-outbound/"/>
@@ -3247,6 +3376,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/amazon-ads-agent-sellers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/amazon-ads-agent-sellers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/amazon-ads-agent-sellers/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/amazon-ads-agent-sellers/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/amazon-ads-agent-sellers/"/>
@@ -3272,6 +3402,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/social-media-system-for-busy-founders/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/social-media-system-for-busy-founders/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/social-media-system-for-busy-founders/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/social-media-system-for-busy-founders/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/social-media-system-for-busy-founders/"/>
@@ -3297,6 +3428,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/ad-creatives-at-scale-prescore/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/ad-creatives-at-scale-prescore/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/en/ad-creatives-at-scale-prescore/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ad-creatives-at-scale-prescore/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ad-creatives-at-scale-prescore/"/>
@@ -3322,6 +3454,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/google-ai-mode-clicks-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/google-ai-mode-clicks-study/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/google-ai-mode-clicks-study/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/google-ai-mode-clicks-study/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/google-ai-mode-clicks-study/"/>
