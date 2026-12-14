@@ -5,7 +5,7 @@
   "psb_code": "",
   "head_snippet": "<!-- ToucHigh track -->\n<script>window.thTrack=window.thTrack||function(){(window.thTrackQ=window.thTrackQ||[]).push(arguments)};</script>\n<script defer src=\"/assets/js/track.js\"></script>",
   "_head_snippet_note": "Added to every page on touchigh.com (except /login/). /assets/js/track.js is the China team's first-party tracking SDK; it lives only on the touchigh.com server, not in this repo.",
-  "baidu_site_verification": "",
+  "baidu_site_verification": "codeva-c4wkp9ok5Y",
   "google_site_verification": "IkvleXGhioZimxl4S4ln3vwdauDiTWWnwyqRtfhcLQk",
   "bing_site_verification": "",
   "sogou_site_verification": "",
