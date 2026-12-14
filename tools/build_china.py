@@ -114,7 +114,7 @@ def main(out):
                       ("sogou_site_verification", "sogou_site_verification"),
                       ("so360_site_verification", "360-site-verification")):
         if cfg.get(key):
-            verify += '<meta name="%s" content="%s">\n' % (name, cfg[key])
+            verify += '<meta name="%s" content="%s" />\n' % (name, cfg[key])
 
     n_zh = n_html = 0
     for rel in files:
