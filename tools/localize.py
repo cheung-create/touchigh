@@ -301,6 +301,10 @@ def render(page, hl, tm):
     global seg_set
     seg_set = set(page_segments(page))
     body = localize_body(body, hl, tm, missing)
+    # screenshots with a per-language interface: Chinese pages keep the Chinese one, the rest use the English one
+    def _src(m):
+        return m.group(1) + ' src="%s"' % (m.group(2) if hl.startswith("zh") else m.group(3))
+    body = re.sub(r'(<img\b[^>]*?)\ssrc="[^"]*" data-src-zh="([^"]*)" data-src-en="([^"]*)"', _src, body)
     # Chinese-only names
     body = body.replace(">赵奎<", ">%s<" % ("趙奎" if hl == "zh-Hant" else ("趙奎" if hl == "ja" else "Zhao Kui")))
     # demo captions: use the translated caption for this language
