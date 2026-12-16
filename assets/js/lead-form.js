@@ -5,7 +5,10 @@
  * The form opens only inside WeChat / WeCom (a desktop browser asks for a WeChat login, a phone
  * browser asks to open it in WeChat), so:
  *   desktop  - the QR code is the main way in; a small link opens the form in the browser.
- *   phone    - the QR code to save and scan from the album, plus "copy link" to paste into WeChat.
+ *   phone    - "在微信里填写" copies the link and opens WeChat (WeChat cannot be told to open a given
+ *              page from outside, so the visitor pastes it into a chat and taps it); "用企业微信打开"
+ *              opens the form straight in WeCom (the same wxwork:// link the form's own page uses);
+ *              the QR code, to save and scan from the album, stays as a fallback.
  *   WeChat   - the button goes straight to the form.
  * Every other language keeps Calendly.
  *
@@ -27,14 +30,19 @@
       title: '预约 30 分钟沟通',
       lead: '留下称呼、电话和方便的时间，我们会在 1 个工作日内通过电话或微信联系您，确认沟通时间。沟通方式可选电话、微信或腾讯会议。',
       steps: ['用微信扫码填写，约 1 分钟', '1 个工作日内，商务同事联系您确认时间', '30 分钟沟通，讲清服务内容和价格'],
+      stepsMob: ['在微信或企业微信里填写，约 1 分钟', '1 个工作日内，商务同事联系您确认时间', '30 分钟沟通，讲清服务内容和价格'],
+      wx: '在微信里填写',
+      wxGo: '已复制链接，正在打开微信…',
+      wxTip: '链接已复制。在微信里把它粘贴发给「文件传输助手」，点开就能填写。',
+      wxTipNoCopy: '请长按下面的链接复制，在微信里粘贴发给「文件传输助手」，点开就能填写：',
+      wk: '用企业微信打开',
+      wkTip: '没有打开？可能没有安装企业微信，请用上面的「在微信里填写」。',
+      qrMore: '也可以用二维码',
       scanForm: '微信扫一扫，填写预约表单',
       scanBiz: '微信扫一扫，直接加商务同事',
       saveQr: '长按保存二维码，在微信「扫一扫」里选相册识别',
       pressBiz: '在微信里长按二维码，直接加商务同事',
       openDesk: '也可以在电脑浏览器打开（需用微信扫码登录）',
-      copy: '复制表单链接',
-      copied: '已复制，请到微信里粘贴打开',
-      copyTip: '表单要在微信里打开：复制链接，粘贴到任意微信聊天，发送后点开。',
       privacy: '提交的信息只用于联系您、安排沟通，详见',
       privacyUrl: 'zh/privacy/',
       privacyLink: '隐私政策',
@@ -44,14 +52,19 @@
       title: '預約 30 分鐘溝通',
       lead: '留下稱呼、電話和方便的時間，我們會在 1 個工作日內透過電話或微信聯繫您，確認溝通時間。溝通方式可選電話、微信或騰訊會議。',
       steps: ['用微信掃碼填寫，約 1 分鐘', '1 個工作日內，商務同事聯繫您確認時間', '30 分鐘溝通，講清服務內容和價格'],
+      stepsMob: ['在微信或企業微信裡填寫，約 1 分鐘', '1 個工作日內，商務同事聯繫您確認時間', '30 分鐘溝通，講清服務內容和價格'],
+      wx: '在微信裡填寫',
+      wxGo: '已複製連結，正在開啟微信…',
+      wxTip: '連結已複製。在微信裡把它貼上傳給「檔案傳輸助手」，點開就能填寫。',
+      wxTipNoCopy: '請長按下面的連結複製，在微信裡貼上傳給「檔案傳輸助手」，點開就能填寫：',
+      wk: '用企業微信開啟',
+      wkTip: '沒有開啟？可能沒有安裝企業微信，請用上面的「在微信裡填寫」。',
+      qrMore: '也可以用二維碼',
       scanForm: '微信掃一掃，填寫預約表單',
       scanBiz: '微信掃一掃，直接加商務同事',
       saveQr: '長按儲存二維碼，在微信「掃一掃」裡選相簿識別',
       pressBiz: '在微信裡長按二維碼，直接加商務同事',
       openDesk: '也可以在電腦瀏覽器開啟（需用微信掃碼登入）',
-      copy: '複製表單連結',
-      copied: '已複製，請到微信裡貼上開啟',
-      copyTip: '表單要在微信裡開啟：複製連結，貼到任一微信聊天，傳送後點開。',
       privacy: '提交的資訊只用於聯繫您、安排溝通，詳見',
       privacyUrl: 'zh-hant/privacy/',
       privacyLink: '隱私政策',
@@ -84,14 +97,44 @@
     '.thlf-qr span{display:block;margin-top:10px;font-size:13px;font-weight:700;line-height:1.5;color:#1D1D1D}' +
     '.thlf-qr span.thlf-mob{display:none}' +
     '.thlf-link{display:inline-block;margin-top:16px;font-size:13px;color:#4D4541;text-decoration:underline}' +
-    '.thlf-btn2{display:none;width:100%;align-items:center;justify-content:center;margin-top:12px;height:46px;padding:0 20px;border-radius:999px;background:#FF934D;color:#1D1D1D;font-size:15px;font-weight:700;border:0;cursor:pointer;font-family:inherit}' +
-    '.thlf-tip{display:none}' +
+    '.thlf-act{display:grid;gap:12px}' +
+    '.thlf-b{display:flex;width:100%;align-items:center;justify-content:center;height:50px;padding:0 20px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;font-family:inherit;cursor:pointer}' +
+    '.thlf-b1{background:#FF934D;color:#1D1D1D}.thlf-b2{background:#FFFFFF;color:#1D1D1D;border:1.5px solid #1D1D1D}' +
+    '.thlf .thlf-tip{margin:-2px 0 0;padding:10px 12px;border-radius:12px;background:#FFF8F3;font-size:13px;line-height:1.6;color:#1D1D1D}' +
+    '.thlf-tip[hidden]{display:none}' +
+    '.thlf-url{display:block;margin-top:6px;font-size:13px;word-break:break-all;-webkit-user-select:all;user-select:all;color:#C2571B}' +
+    '.thlf-more{margin-top:4px;font-size:13px;color:#4D4541}.thlf-more summary{cursor:pointer;text-decoration:underline;list-style:none}.thlf-more summary::-webkit-details-marker{display:none}' +
+    '.thlf-more .thlf-qr{margin-top:12px}.thlf-more .thlf-qr img{width:150px}' +
     '.thlf-note{margin:0;padding:14px 36px 18px;border-top:1px solid #F0E6E0;font-size:12px;line-height:1.6;color:#8A7F7A}' +
     '.thlf-note a{color:#4D4541;text-decoration:underline}' +
     '.thlf-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:999px;border:0;background:#F5EFEB;color:#1D1D1D;font-size:20px;line-height:36px;cursor:pointer}' +
+    '.thlf-in.m{grid-template-columns:1fr;gap:20px}' +
     '@media (max-width:640px){.thlf-in{grid-template-columns:1fr;gap:18px;padding:28px 22px 20px}.thlf h2{font-size:22px}' +
-    '.thlf-qr span.thlf-desk,.thlf-link{display:none}.thlf-qr span.thlf-mob{display:block}.thlf-btn2{display:flex}.thlf-tip{display:block;font-size:13px!important;margin-top:8px!important}' +
+    '.thlf-qr span.thlf-desk{display:none}.thlf-qr span.thlf-mob{display:block}' +
     '.thlf-note{padding:12px 22px 16px}}';
+
+  // phones and tablets: the WeChat / WeCom apps are on the same device
+  var PHONE = /Android|iPhone|iPad|iPod|HarmonyOS|Mobile/i.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  var WECOM = 'wxwork://wedocs/opendocwithurl?url=' + encodeURIComponent(FORM_URL);
+
+  // synchronous copy, so it still counts as part of the tap before WeChat opens
+  function copyNow(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (e) {}
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    if (!ok && navigator.clipboard) {
+      try { navigator.clipboard.writeText(text).then(function () {}, function () {}); } catch (e) {}
+    }
+    return ok;
+  }
 
   var open = null;
 
@@ -116,20 +159,30 @@
       qrs += '<div class="thlf-qr"><img src="' + base + BIZ_QR_IMG + '" alt="" width="180" height="180">' +
         '<span class="thlf-desk">' + t.scanBiz + '</span><span class="thlf-mob">' + t.pressBiz + '</span></div>';
     }
+    var steps = function (list) {
+      return '<ol>' + list.map(function (x, i) { return '<li><b>' + (i + 1) + '</b><span>' + x + '</span></li>'; }).join('') + '</ol>';
+    };
+    var side = PHONE ?
+      '<div class="thlf-act">' +
+        '<a class="thlf-b thlf-b1" href="weixin://" data-wx>' + t.wx + '</a>' +
+        '<p class="thlf-tip" data-wxtip hidden></p>' +
+        '<a class="thlf-b thlf-b2" href="' + WECOM + '" data-wk>' + t.wk + '</a>' +
+        '<p class="thlf-tip" data-wktip hidden>' + t.wkTip + '</p>' +
+        '<details class="thlf-more"><summary>' + t.qrMore + '</summary><div class="thlf-qrs">' + qrs + '</div></details>' +
+      '</div>' :
+      '<div class="thlf-qrs">' + qrs + '</div>';
     var back = document.createElement('div');
     back.className = 'thlf-back';
     back.innerHTML =
       '<div class="thlf" role="dialog" aria-modal="true" aria-labelledby="thlf-t">' +
         '<button type="button" class="thlf-x" aria-label="' + t.close + '">×</button>' +
-        '<div class="thlf-in' + (BIZ_QR_IMG ? ' two' : '') + '"><div>' +
+        '<div class="thlf-in' + (PHONE ? ' m' : (BIZ_QR_IMG ? ' two' : '')) + '"><div>' +
           '<h2 id="thlf-t">' + t.title + '</h2>' +
           '<p>' + t.lead + '</p>' +
-          '<ol>' + t.steps.map(function (s, i) { return '<li><b>' + (i + 1) + '</b><span>' + s + '</span></li>'; }).join('') + '</ol>' +
-          '<a class="thlf-link" href="' + FORM_URL + '" target="_blank" rel="noopener">' + t.openDesk + '</a>' +
+          steps(PHONE ? t.stepsMob : t.steps) +
+          (PHONE ? '' : '<a class="thlf-link" href="' + FORM_URL + '" target="_blank" rel="noopener">' + t.openDesk + '</a>') +
         '</div>' +
-        '<div><div class="thlf-qrs">' + qrs + '</div>' +
-          '<button type="button" class="thlf-btn2" data-copy>' + t.copy + '</button>' +
-          '<p class="thlf-tip">' + t.copyTip + '</p></div>' +
+        '<div>' + side + '</div>' +
         '</div>' +
         '<p class="thlf-note">' + t.privacy + ' <a href="' + base + t.privacyUrl + '" target="_blank" rel="noopener">' + t.privacyLink + '</a>。</p>' +
       '</div>';
@@ -140,14 +193,35 @@
     document.addEventListener('keydown', key);
     back.addEventListener('click', function (e) { if (e.target === back) close(); });
     back.querySelector('.thlf-x').addEventListener('click', close);
-    var cp = back.querySelector('[data-copy]');
-    cp.addEventListener('click', function () {
-      var done = function () { cp.textContent = t.copied; try { gtag('event', 'lead_form_copy', { location: where }); } catch (e) {} };
-      try {
-        navigator.clipboard.writeText(FORM_URL).then(done, function () { window.prompt(t.copy, FORM_URL); });
-      } catch (e) { window.prompt(t.copy, FORM_URL); }
-    });
-    back.querySelector('.thlf-link').addEventListener('click', function () { try { gtag('event', 'lead_form_go', { location: where }); } catch (e) {} });
+    var ev = function (name) { try { gtag('event', name, { location: where }); } catch (e) {} };
+    if (PHONE) {
+      var wx = back.querySelector('[data-wx]'), wxTip = back.querySelector('[data-wxtip]');
+      wx.addEventListener('click', function (e) {
+        var ok = copyNow(FORM_URL);
+        ev('lead_form_wechat');
+        if (ok) {
+          wxTip.textContent = t.wxTip;
+          wx.textContent = t.wxGo;
+          setTimeout(function () { wx.textContent = t.wx; }, 4000);  // ready to tap again on the way back
+        } else {
+          e.preventDefault();  // nothing to paste yet: let them copy it by hand first
+          wxTip.innerHTML = t.wxTipNoCopy + '<span class="thlf-url">' + FORM_URL + '</span>';
+        }
+        wxTip.hidden = false;
+      });
+      var wk = back.querySelector('[data-wk]'), wkTip = back.querySelector('[data-wktip]');
+      wk.addEventListener('click', function () {
+        ev('lead_form_wecom');
+        var left = false, seen = function () { if (document.hidden) left = true; };
+        document.addEventListener('visibilitychange', seen);
+        setTimeout(function () {
+          document.removeEventListener('visibilitychange', seen);
+          if (!left && !document.hidden) wkTip.hidden = false;
+        }, 2500);
+      });
+    } else {
+      back.querySelector('.thlf-link').addEventListener('click', function () { ev('lead_form_go'); });
+    }
     back.querySelector('.thlf-x').focus();
     try { gtag('event', 'lead_form_open', { location: where }); } catch (e) {}
   }
