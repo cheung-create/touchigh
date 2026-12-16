@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from site_config import L, ORDER, SITE  # noqa: E402
 import langmenu  # noqa: E402
 from registry import registry  # noqa: E402
+import blog_chrome  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ART = os.path.join(ROOT, "i18n", "articles")
@@ -452,6 +453,7 @@ def _build(reg, slugs=None, langs=None):
             if langs and h not in langs:
                 continue
             page, d, words = render(slug, h, meta, reg, versions)
+            page = blog_chrome.apply(page, h)  # nav, call to action and footer as on the home page
             f = os.path.join(ROOT, versions[h].strip("/"), "index.html")
             os.makedirs(os.path.dirname(f), exist_ok=True)
             open(f, "w", encoding="utf-8").write(page)
