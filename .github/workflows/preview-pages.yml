@@ -1,0 +1,38 @@
+name: Preview site (GitHub Pages, cheung-create fork only)
+
+# Publishes the whole site for review at https://cheung-create.github.io/touchigh/
+# Runs only in the cheung-create/touchigh fork: in farseev/touchigh the job is skipped.
+# The copy is noindex and its robots.txt disallows everything; analytics do not load
+# there (assets/js/ta.js loads nothing on hosts other than touchigh.ai and touchigh.com).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: preview-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.repository == 'cheung-create/touchigh'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build preview copy
+        run: python3 .github/scripts/build_preview_pages.py "${{ steps.pages.outputs.base_path }}" "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deployment
+        uses: actions/deploy-pages@v4
