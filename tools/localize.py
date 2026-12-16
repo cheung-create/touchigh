@@ -134,6 +134,13 @@ def map_path(path, hl):
     for page, p in STATIC_PAGES.items():
         if base == p:
             return page_url(page, hl) + frag
+    for lp in ("privacy", "terms", "data-deletion"):
+        if base in ("/%s/" % lp, "/zh/%s/" % lp, "/zh-hant/%s/" % lp):
+            if hl == "zh-Hans":
+                return "/zh/%s/" % lp + frag
+            if os.path.exists(os.path.join(ROOT, L[hl]["code"], lp, "index.html")):
+                return "/%s/%s/" % (L[hl]["code"], lp) + frag
+            return "/%s/" % lp + frag
     if base in ("/blog/", "/blog/en/"):
         return page_url("hub", hl) + frag
     if base.startswith("/blog/"):
