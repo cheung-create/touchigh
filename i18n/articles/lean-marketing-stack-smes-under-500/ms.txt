@@ -56,7 +56,7 @@ Sebuah menara blok yang dibina daripada tetingkap laman web, pin peta, gelembung
 <li><strong>Asas memerlukan kos yang sedikit tetapi mengambil beberapa jam.</strong> Lakukannya sendiri pada bulan pertama.</li>
 <li><strong>Iklan mendapat bajet ujian kecil hanya selepas bulan kedua</strong>, dan hanya untuk hantaran yang mengatasi penglibatan biasa anda.</li>
 </ul>
-<p>Pilihan pakej wujud tepat untuk bajet ini. Pakej GEO + Social ToucHigh, contohnya, bermula di bawah $500 sebulan, sebahagian kecil daripada yuran agensi AS, dan merangkumi lapisan jawapan dan media sosial dalam satu aliran kerja.</p>
+<p>Pilihan pakej wujud tepat untuk bajet ini. Pakej GEO + Social ToucHigh, contohnya, bermula di bawah RMB 5,000 sebulan, sebahagian kecil daripada yuran agensi AS, dan merangkumi lapisan jawapan dan media sosial dalam satu aliran kerja.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Apakah yang patut saya lakukan dahulu? Pelan 30 hari</h2>
 <ol>
@@ -90,7 +90,7 @@ Teori pergantungan sumber menyatakan sesiapa yang mengawal sumber yang terhad me
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh memberi perniagaan kecil satu aliran kerja dan dua enjin pertumbuhan: SEO dan GEO serta media sosial AS, secara autopilot dari bawah $500 sebulan.
+ToucHigh memberi perniagaan kecil satu aliran kerja dan dua enjin pertumbuhan: SEO dan GEO serta media sosial AS, secara autopilot dari bawah RMB 5,000 sebulan.
 == prop_items ==
 - <strong>Hari pertama:</strong> audit tentang di mana anda tidak kelihatan dalam carian AI di AS dan di mana media sosial anda kurang.
 - <strong>Berterusan:</strong> GEO Autopilot menulis dan melaksanakan pembetulan serta artikel, dan Social Media Manager Autopilot menulis dan menjadualkan hantaran dalam bahasa Inggeris AS yang asli. Setiap bahan dinilai untuk jangkaan prestasi sebelum disiarkan, satu anggaran dan bukannya jaminan.

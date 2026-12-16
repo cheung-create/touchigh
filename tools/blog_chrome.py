@@ -5,6 +5,9 @@ On every blog hub and article page, in every language:
   - the main nav carries the home page's sections (services, AI engine, how we work, price, FAQ) and Blog;
   - the closing call to action and the dark side box use the home page's closing call to action;
   - the footer has the home page's columns (services, company, get started, legal), tagline and bottom line;
+  - each article's help box ("How ToucHigh helps") tells the home page's story: overseas social media lead
+    generation for Chinese factories, what the monthly service includes, the price and the 30-minute call
+    (the per-article prop_* fields in i18n/articles are no longer shown);
   - Chinese pages (zh-Hans, zh-Hant) load /assets/js/lead-form.js, so booking opens the WeCom form as on the home page.
 
 All wording is read from the home page (index.html: data-zh / data-en), and for the other languages from the
@@ -57,6 +60,34 @@ def css(hl):
             '.lm-btn .lm-txt,.lm-btn .lm-car{display:none}.lm-btn{padding:7px 9px}}'
             '%s</style>') % (CSS_ID, fold - 1, phone)
 
+# Help box: home-page sentences, looked up by their English text in index.html (data-en).
+BOX_EYEBROW = "Overseas social media lead generation for Chinese factories"
+BOX_INTRO = ("Our own AI engine reads your overseas competitors and buyers. Then we run the factory's overseas social media: "
+             "we make the content, publish on plan, reply to enquiries, and hand buyers who ask for a quote to your sales team.")
+BOX_ITEMS = ("AI engine analyses competitors; a strategy report every month", "15 posts and 15 short videos a month",
+             "Publishing on plan, replies to comments and messages", "Monthly data review; topics adjusted from the data",
+             "200 leads committed in three months; refund if not satisfied")
+# Price line (Carl, 2026-12-16: "每月不到 5000 人民币起"); currency written as on each language's home page.
+BOX_PRICE = {
+    "zh-Hans": "按月付，每月不到 5000 人民币起。",
+    "zh-Hant": "按月付，每月不到 5000 人民幣起。",
+    "en": "Paid monthly, from under RMB 5,000 a month.",
+    "ja": "月払いで、月額5,000元未満から。",
+    "ko": "월 단위 결제, 월 5,000위안 미만부터 시작합니다.",
+    "th": "ชำระรายเดือน เริ่มต้นไม่ถึง 5,000 หยวนต่อเดือน",
+    "vi": "Thanh toán theo tháng, chỉ từ dưới 5.000 nhân dân tệ mỗi tháng.",
+    "id": "Dibayar bulanan, mulai dari di bawah RMB 5.000 per bulan.",
+    "ms": "Dibayar bulanan, bermula di bawah RMB 5,000 sebulan.",
+    "hi": "मासिक भुगतान, 5,000 RMB प्रति माह से कम से शुरू।",
+    "fil": "Buwanang bayad, nagsisimula sa mas mababa sa RMB 5,000 bawat buwan.",
+    "es": "Pago mensual, desde menos de 5.000 RMB al mes.",
+    "fr": "Paiement mensuel, à partir de moins de 5\u00a0000 RMB par mois.",
+    "de": "Monatliche Zahlung, ab unter 5.000 RMB pro Monat.",
+    "pt": "Pagamento mensal, a partir de menos de 5.000 RMB por mês.",
+    "ar": "بالدفع الشهري، ابتداءً من أقل من 5,000 يوان صيني شهريًا.",
+    "ru": "Оплата помесячно, от менее чем 5\u00a0000 юаней в месяц.",
+}
+
 _HOME = None
 _TM = {}
 
@@ -93,6 +124,7 @@ def home_parts():
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),
         "cta_h": (_attr(h2, "data-zh-html"), _attr(h2, "data-en-html")),
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
+        "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]*)" data-en="([^"]*)"', s)},
     }
     return _HOME
 
@@ -165,6 +197,21 @@ def cta(hl):
     return h, flat, T(hl, H["cta_p"])
 
 
+def home_pair(en):
+    zh = home_parts()["pairs"].get(en)
+    if zh is None:
+        raise ValueError("blog_chrome: %r is no longer on the home page" % en)
+    return (zh, en)
+
+
+def help_box(hl):
+    """(eyebrow, inner HTML of the box body) in language hl."""
+    items = "".join("<li>%s</li>" % T(hl, home_pair(x)) for x in BOX_ITEMS)
+    sep = "" if hl in CJK else " "
+    body = "<p>%s</p><ul>%s</ul><p>%s%s%s</p>" % (T(hl, home_pair(BOX_INTRO)), items, E(BOX_PRICE[hl], quote=False), sep, cta(hl)[2])
+    return T(hl, home_pair(BOX_EYEBROW)), body
+
+
 def apply(page, hl):
     """Return the page with the home page's nav, call to action and footer (hl = the page's language)."""
     h, flat, p = cta(hl)
@@ -178,6 +225,12 @@ def apply(page, hl):
     page = re.sub(r'(<section class="final"[^>]*>\s*<div class="eyebrow">[^<]*</div>\s*)<h2>.*?</h2>\s*<p>.*?</p>',
                   lambda m: m.group(1) + "<h2>%s</h2>\n  <p>%s</p>" % (h, p), page, count=1, flags=re.S)
     page = re.sub(r'(<div class="side-cta"><h4>ToucHigh</h4>)<p>.*?</p>', lambda m: m.group(1) + "<p>%s</p>" % flat, page, count=1, flags=re.S)
+    if '<section class="prop"' in page:
+        eb, pb = help_box(hl)
+        page, k = re.subn(r'(<section class="prop"[^>]*>\s*<div class="ph"><div class="eyebrow">).*?(</div><h2>.*?</h2></div>\s*<div class="pb prose">).*?(</div>\s*<div class="pa">)',
+                          lambda m: m.group(1) + eb + m.group(2) + pb + m.group(3), page, count=1, flags=re.S)
+        if k != 1:
+            raise ValueError("blog_chrome: help box not found")
     if n != 2:
         raise ValueError("blog_chrome: nav or footer not found")
     page = re.sub(r'<style id="%s">.*?</style>\n?' % CSS_ID, "", page, flags=re.S)

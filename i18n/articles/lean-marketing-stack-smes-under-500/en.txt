@@ -55,7 +55,7 @@ A tower of blocks built from a website window, a map pin, a chat bubble and an e
 <li><strong>Foundations cost little but take a few hours.</strong> Do them yourself in the first month.</li>
 <li><strong>Ads get a small test budget only after month two</strong>, and only behind posts that beat your usual engagement.</li>
 </ul>
-<p>Bundled options exist for exactly this budget. ToucHigh's GEO + Social bundle, for example, starts at under $500 a month, a fraction of a US agency retainer, and covers the answers and social layers in one workflow.</p>
+<p>Bundled options exist for exactly this budget. ToucHigh's GEO + Social bundle, for example, starts at under RMB 5,000 a month, a fraction of a US agency retainer, and covers the answers and social layers in one workflow.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">What should I do first? A 30-day plan</h2>
 <ol>
@@ -89,7 +89,7 @@ Resource dependence theory says whoever controls a scarce resource holds the pow
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh gives a small business one workflow and two growth engines: SEO and GEO plus US social, on autopilot from under $500 a month.
+ToucHigh gives a small business one workflow and two growth engines: SEO and GEO plus US social, on autopilot from under RMB 5,000 a month.
 == prop_items ==
 - <strong>Day one:</strong> an audit of where you're invisible in US AI search and where your social falls short.
 - <strong>Ongoing:</strong> GEO Autopilot writes and ships fixes and articles, and Social Media Manager Autopilot writes and schedules native US-English posts. Each piece is scored for predicted performance before it goes live, an estimate rather than a guarantee.

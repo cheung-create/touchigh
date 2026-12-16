@@ -97,7 +97,7 @@ Una balanza se mantiene equilibrada con un montón de cajas de software, una cá
 <li>¿Qué permisos de cuenta necesita y puedes revocarlos en cualquier momento?</li>
 </ul>
 
-<p>Pasa cada opción por estas cinco preguntas y las diferencias quedarán claras. Toma como ejemplo <a href="/#social">el piloto automático de redes sociales de ToucHigh</a>: reúne la redacción en inglés, las predicciones previas a la publicación y la publicación automática en un solo flujo, y se puede combinar con la optimización para motores generativos (GEO), el trabajo de conseguir que te citen en las respuestas de IA. Un paquete que cubre SEO, GEO y redes sociales en EE. UU. cuesta menos de 500 USD al mes.</p>
+<p>Pasa cada opción por estas cinco preguntas y las diferencias quedarán claras. Toma como ejemplo <a href="/#social">el piloto automático de redes sociales de ToucHigh</a>: reúne la redacción en inglés, las predicciones previas a la publicación y la publicación automática en un solo flujo, y se puede combinar con la optimización para motores generativos (GEO), el trabajo de conseguir que te citen en las respuestas de IA. Un paquete que cubre SEO, GEO y redes sociales en EE. UU. cuesta menos de 5.000 RMB al mes.</p>
 == insight_quote ==
 La desigualdad de recursos ahoga la innovación; los recursos compartidos nos elevan a todos juntos.
 == insight ==

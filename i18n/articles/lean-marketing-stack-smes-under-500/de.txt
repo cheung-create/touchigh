@@ -56,7 +56,7 @@ Ein Turm aus Bausteinen, die ein Website-Fenster, eine Kartenstecknadel, eine Sp
 <li><strong>Die Grundlagen kosten wenig, brauchen aber ein paar Stunden.</strong> Erledigen Sie sie im ersten Monat selbst.</li>
 <li><strong>Anzeigen bekommen erst nach dem zweiten Monat ein kleines Testbudget</strong>, und nur für Posts, die Ihr übliches Engagement übertreffen.</li>
 </ul>
-<p>Für genau dieses Budget gibt es gebündelte Angebote. Das GEO + Social-Paket von ToucHigh beginnt zum Beispiel bei unter 500 $ im Monat, einem Bruchteil eines US-Agenturhonorars, und deckt die Ebenen Antworten und Social Media in einem Workflow ab.</p>
+<p>Für genau dieses Budget gibt es gebündelte Angebote. Das GEO + Social-Paket von ToucHigh beginnt zum Beispiel bei unter 5.000 RMB im Monat, einem Bruchteil eines US-Agenturhonorars, und deckt die Ebenen Antworten und Social Media in einem Workflow ab.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Was sollte ich zuerst tun? Ein 30-Tage-Plan</h2>
 <ol>
@@ -90,7 +90,7 @@ Die Ressourcenabhängigkeitstheorie besagt, dass derjenige die Macht hat, der ei
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh gibt einem kleinen Unternehmen einen Workflow und zwei Wachstumsmotoren: SEO und GEO plus Social Media für die USA, auf Autopilot ab unter 500 $ im Monat.
+ToucHigh gibt einem kleinen Unternehmen einen Workflow und zwei Wachstumsmotoren: SEO und GEO plus Social Media für die USA, auf Autopilot ab unter 5.000 RMB im Monat.
 == prop_items ==
 - <strong>Tag eins:</strong> ein Audit, wo Sie in der US-KI-Suche unsichtbar sind und wo Ihre Social-Media-Präsenz zu kurz kommt.
 - <strong>Laufend:</strong> GEO Autopilot schreibt und veröffentlicht Korrekturen und Artikel, und Social Media Manager Autopilot schreibt und plant Posts in muttersprachlichem US-Englisch. Jedes Stück wird vor dem Livegang auf seine prognostizierte Performance bewertet, eine Schätzung, keine Garantie.

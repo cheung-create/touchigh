@@ -56,7 +56,7 @@ Một tòa tháp xếp từ các khối hình cửa sổ website, ghim bản đ�
 <li><strong>Nền tảng tốn ít tiền nhưng mất vài giờ.</strong> Hãy tự làm trong tháng đầu tiên.</li>
 <li><strong>Quảng cáo chỉ nhận ngân sách thử nghiệm nhỏ sau tháng thứ hai</strong>, và chỉ cho những bài vượt mức tương tác thông thường của bạn.</li>
 </ul>
-<p>Có những lựa chọn trọn gói dành đúng cho mức ngân sách này. Chẳng hạn, gói GEO + Social của ToucHigh bắt đầu từ dưới 500 USD mỗi tháng, chỉ bằng một phần nhỏ phí thuê agency tại Mỹ, và bao trọn lớp câu trả lời lẫn mạng xã hội trong một quy trình.</p>
+<p>Có những lựa chọn trọn gói dành đúng cho mức ngân sách này. Chẳng hạn, gói GEO + Social của ToucHigh bắt đầu từ dưới 5.000 nhân dân tệ mỗi tháng, chỉ bằng một phần nhỏ phí thuê agency tại Mỹ, và bao trọn lớp câu trả lời lẫn mạng xã hội trong một quy trình.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Nên làm gì trước? Kế hoạch 30 ngày</h2>
 <ol>
@@ -90,7 +90,7 @@ Lý thuyết phụ thuộc nguồn lực cho rằng ai kiểm soát nguồn lự
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh mang đến cho doanh nghiệp nhỏ một quy trình và hai động cơ tăng trưởng: SEO và GEO cùng mạng xã hội tại Mỹ, vận hành tự động với giá dưới 500 USD mỗi tháng.
+ToucHigh mang đến cho doanh nghiệp nhỏ một quy trình và hai động cơ tăng trưởng: SEO và GEO cùng mạng xã hội tại Mỹ, vận hành tự động với giá dưới 5.000 nhân dân tệ mỗi tháng.
 == prop_items ==
 - <strong>Ngày đầu tiên:</strong> kiểm tra nơi bạn vô hình trên tìm kiếm AI tại Mỹ và nơi mạng xã hội của bạn còn thiếu sót.
 - <strong>Liên tục:</strong> GEO Autopilot viết và triển khai các bản sửa và bài viết, còn Social Media Manager Autopilot viết và lên lịch bài đăng bằng tiếng Anh Mỹ tự nhiên. Mỗi nội dung được chấm điểm dự đoán hiệu quả trước khi đăng, đây là ước tính chứ không phải cam kết.

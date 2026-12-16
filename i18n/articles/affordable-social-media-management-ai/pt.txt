@@ -97,7 +97,7 @@ Uma balança fica equilibrada com uma pilha de caixas de software, uma câmera, 
 <li>Quais permissões de conta ela exige, e você pode revogá-las a qualquer momento?</li>
 </ul>
 
-<p>Passe cada opção por essas cinco perguntas e as diferenças ficam claras. Veja o <a href="/#social">Social Autopilot da ToucHigh</a>: ele reúne redação em inglês, previsões antes da publicação e publicação automática em um só fluxo, e pode ser combinado com a otimização para motores generativos (GEO), o trabalho de ser citado nas respostas de IA. Um pacote que cobre SEO, GEO e redes sociais nos EUA custa menos de US$ 500 por mês.</p>
+<p>Passe cada opção por essas cinco perguntas e as diferenças ficam claras. Veja o <a href="/#social">Social Autopilot da ToucHigh</a>: ele reúne redação em inglês, previsões antes da publicação e publicação automática em um só fluxo, e pode ser combinado com a otimização para motores generativos (GEO), o trabalho de ser citado nas respostas de IA. Um pacote que cobre SEO, GEO e redes sociais nos EUA custa menos de 5.000 RMB por mês.</p>
 == insight_quote ==
 Recursos desiguais sufocam a inovação; recursos compartilhados elevam todos juntos.
 == insight ==
