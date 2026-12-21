@@ -134,6 +134,8 @@ a:hover{color:#9A4600}
 .th-plat{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.th-plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.th-plat{grid-template-columns:minmax(0,1fr)}}
+.th-plat>.th-pc,.th-plat>.th-pi{grid-row:span 3}
+.th-pc{display:grid;grid-template-rows:subgrid;row-gap:0}
 .th-sticky{position:sticky;top:96px}
 @media (max-width:900px){.th-sticky{position:static}}
 .th h1,.th h2,.th h3,.th h4,.th p,.th ul,.th ol,.th figure{margin:0;padding:0}
@@ -643,7 +645,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <div class="th-plat" style="display: grid; gap: 16px">
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">工廠的海外門面，也是詢盤入口</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -652,7 +654,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>評論和 Messenger 回覆</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/instagram.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Instagram</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">讓買家看到產品和車間</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -661,7 +663,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>回覆評論和私信</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">用真實的車間短影音被更多人看到</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -670,7 +672,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>評論回覆</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">給採購和老闆看的公司主頁</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -679,7 +681,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>只開公司主頁</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/x.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">X</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">新品和行業快訊，被採購和媒體看到</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -688,7 +690,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>回覆提及和私訊</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">產品圖長期被搜到</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -697,7 +699,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>按尺寸單獨出圖</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/snapchat.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Snapchat</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">補充觸達更年輕的買家和採購</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -706,7 +708,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>和其他平台共用一批素材</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
+<div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
 <h3 style="font-size: 21px; font-weight: 700; line-height: 1.35">不確定從哪個平台開始？</h3>
 <p style="margin-top: 14px; font-size: 15px; line-height: 1.65; color: #4D4541">先聊 30 分鐘，我們按您的產品和目標市場，建議從哪個平台做起。</p>
 <p style="margin-top: 10px; font-size: 13px; line-height: 1.6; color: #726965">短影音目前發 Facebook 和 Instagram。</p>

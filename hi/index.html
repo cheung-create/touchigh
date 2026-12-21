@@ -134,6 +134,8 @@ a:hover{color:#9A4600}
 .th-plat{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.th-plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.th-plat{grid-template-columns:minmax(0,1fr)}}
+.th-plat>.th-pc,.th-plat>.th-pi{grid-row:span 3}
+.th-pc{display:grid;grid-template-rows:subgrid;row-gap:0}
 .th-sticky{position:sticky;top:96px}
 @media (max-width:900px){.th-sticky{position:static}}
 .th h1,.th h2,.th h3,.th h4,.th p,.th ul,.th ol,.th figure{margin:0;padding:0}
@@ -224,7 +226,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; justify-content: center">
 <div style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px 7px 12px; border: 1px solid #ECE0DB; border-radius: 999px; font-size: 14px; font-weight: 500; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D; flex: none"></span><span>चीनी फ़ैक्टरियों के लिए विदेशी सोशल मीडिया से ग्राहक</span></div>
-<h1 style="margin-top: 28px; font-size: clamp(40px, 5vw, 72px); font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: #1D1D1D">सोशल मीडिया से विदेशी खरीदारों तक पहुँचें।<br><span style="text-decoration: underline; text-decoration-color: #FF934D; text-decoration-thickness: 0.12em; text-underline-offset: 0.16em; text-decoration-skip-ink: none; white-space: nowrap">ToucHigh के साथ उन्हें जीतें।</span></h1>
+<h1 style="margin-top: 28px; font-size: clamp(40px, 5vw, 72px); font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: #1D1D1D">सोशल मीडिया से ग्लोबल बनें।<br><span style="text-decoration: underline; text-decoration-color: #FF934D; text-decoration-thickness: 0.12em; text-underline-offset: 0.16em; text-decoration-skip-ink: none">ToucHigh के साथ लीड्स पाएँ।</span></h1>
 <p style="margin-top: 32px; max-width: 34em; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.7; color: #4D4541">हमारा अपना AI इंजन आपके विदेशी प्रतिस्पर्धियों और खरीदारों को समझता है। फिर हम फ़ैक्टरी का विदेशी सोशल मीडिया चलाते हैं: कंटेंट बनाते हैं, योजना के अनुसार पोस्ट करते हैं, पूछताछ का जवाब देते हैं, और कोटेशन माँगने वाले खरीदारों को आपकी सेल्स टीम तक पहुँचाते हैं।</p>
 <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px">
 <a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 28px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 16px; font-weight: 700"><span>30 मिनट की कॉल बुक करें</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
@@ -643,7 +645,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <div class="th-plat" style="display: grid; gap: 16px">
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">विदेश में आपकी फ़ैक्टरी की दुकान, और पूछताछ का प्रवेश द्वार</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -652,7 +654,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कमेंट और Messenger पर जवाब</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/instagram.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Instagram</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">खरीदारों को उत्पाद और वर्कशॉप दिखाना</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -661,7 +663,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कमेंट और मैसेज का जवाब</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">वर्कशॉप के असली वीडियो जो ज़्यादा लोगों तक पहुँचते हैं</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -670,7 +672,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कमेंट का जवाब</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">खरीद अधिकारियों और मालिकों के लिए कंपनी पेज</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -679,7 +681,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>सिर्फ़ कंपनी पेज</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/x.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">X</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">उद्योग की खबरें और नए उत्पादों की अपडेट, जिन्हें खरीदार और ट्रेड मीडिया देखते हैं</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -688,7 +690,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>मेंशन और संदेशों के जवाब</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">उत्पाद तस्वीरें जो बार-बार खोजी जाती हैं</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -697,7 +699,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>हर प्लेटफ़ॉर्म के आकार में तस्वीरें</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/snapchat.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Snapchat</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">युवा खरीदारों और खरीद अधिकारियों तक अतिरिक्त पहुँच</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -706,7 +708,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>दूसरे प्लेटफ़ॉर्म के साथ वही फ़ुटेज इस्तेमाल करता है</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
+<div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
 <h3 style="font-size: 21px; font-weight: 700; line-height: 1.35">तय नहीं कर पा रहे कहाँ से शुरू करें?</h3>
 <p style="margin-top: 14px; font-size: 15px; line-height: 1.65; color: #4D4541">30 मिनट की कॉल में हम आपके उत्पाद और लक्षित बाज़ार देखते हैं और सुझाते हैं कि किस प्लेटफ़ॉर्म से शुरुआत करें।</p>
 <p style="margin-top: 10px; font-size: 13px; line-height: 1.6; color: #726965">फ़िलहाल शॉर्ट वीडियो Facebook और Instagram पर पोस्ट होते हैं।</p>

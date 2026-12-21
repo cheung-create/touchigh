@@ -134,6 +134,8 @@ a:hover{color:#9A4600}
 .th-plat{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.th-plat{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.th-plat{grid-template-columns:minmax(0,1fr)}}
+.th-plat>.th-pc,.th-plat>.th-pi{grid-row:span 3}
+.th-pc{display:grid;grid-template-rows:subgrid;row-gap:0}
 .th-sticky{position:sticky;top:96px}
 @media (max-width:900px){.th-sticky{position:static}}
 .th h1,.th h2,.th h3,.th h4,.th p,.th ul,.th ol,.th figure{margin:0;padding:0}
@@ -643,7 +645,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <div class="th-plat" style="display: grid; gap: 16px">
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">공장의 해외 얼굴이자 문의가 들어오는 입구</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -652,7 +654,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>댓글과 Messenger 응대</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/instagram.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Instagram</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">바이어에게 제품과 공장을 보여 줌</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -661,7 +663,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>댓글과 메시지 응대</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">진짜 공장 영상으로 더 많은 사람에게 도달</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -670,7 +672,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>댓글 응대</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">구매 담당자와 경영진이 보는 회사 페이지</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -679,7 +681,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>회사 페이지만 운영</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/x.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">X</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">바이어와 업계 매체가 보는 업계 소식과 신제품 업데이트</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -688,7 +690,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>멘션과 메시지 답변</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">제품 이미지가 오래 검색됨</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -697,7 +699,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>플랫폼에 맞춘 크기로 제작</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
+<div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/snapchat.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Snapchat</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">더 젊은 바이어와 구매 담당자에게도 도달</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
@@ -706,7 +708,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>다른 플랫폼과 촬영 자료 공유</span></li>
 </ul>
 </div>
-<div style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
+<div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
 <h3 style="font-size: 21px; font-weight: 700; line-height: 1.35">어디서 시작할지 모르겠다면</h3>
 <p style="margin-top: 14px; font-size: 15px; line-height: 1.65; color: #4D4541">30분 상담에서 제품과 목표 시장을 살펴보고 어떤 플랫폼부터 시작할지 제안해 드립니다.</p>
 <p style="margin-top: 10px; font-size: 13px; line-height: 1.6; color: #726965">숏폼 영상은 현재 Facebook과 Instagram에 게시합니다.</p>
