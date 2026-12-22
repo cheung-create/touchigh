@@ -5,7 +5,8 @@
  *
  * check_site.py reads the HTML; this script checks what a visitor gets, on every language version of the
  * home page plus one page of each other type:
- *   - every width: no sideways scrolling, a one-row header, no script errors, no text printed over other text
+ *   - every width: no sideways scrolling, a one-row header, no script errors, no text printed over other text,
+ *     no split numbers, no button text outside its button
  *     (long words in German, Russian, Spanish… overflow narrow columns), also with letters 5% wider, because
  *     phones and CI machines use other fonts than this one; if the nav links are folded,
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
@@ -21,7 +22,7 @@ const ROOT = path.resolve(process.argv[2] || path.join(__dirname, '..'));
 const HOMES = ['/', '/?lang=en', ...['zh-hant', 'ja', 'ko', 'th', 'vi', 'id', 'ms', 'hi', 'fil', 'es', 'fr', 'de', 'pt', 'ar', 'ru'].map(c => `/${c}/`)];
 const OTHERS = ['/pro/', '/pro/?lang=en', '/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/blog/', '/blog/en/', '/blog/ja/',
   '/blog/zh/factory-to-brand-seo-aeo-geo-us/', '/blog/factory-to-brand-seo-aeo-geo-us/', '/privacy/', '/zh/privacy/', '/zh-hant/terms/'];
-const WIDTHS = [360, 390, 768, 1024, 1280];
+const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
 const failures = [];
@@ -66,6 +67,25 @@ function textOverlaps() {
   return [...found];
 }
 
+// Runs in the page: numbers split over two lines, button text that leaves its button, header buttons on two lines.
+function brokenText() {
+  const found = new Set(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n; (n = walk.nextNode());) {
+    const e = n.parentElement, t = n.data.trim();
+    if (!t || !e.checkVisibility({ visibilityProperty: true }) || e.closest('script,style,svg,.skip')) continue;
+    const range = document.createRange(), btn = e.closest('.th-btn');
+    range.selectNodeContents(n);
+    const lines = [...range.getClientRects()].filter(b => b.width > 3), tops = new Set(lines.map(b => Math.round(b.top)));
+    if (tops.size > 1 && /^[\d.,\s]+$/.test(t)) found.add(`the number "${t}" is split over ${tops.size} lines`);
+    if (!btn) continue;
+    const box = btn.getBoundingClientRect(), size = parseFloat(getComputedStyle(e).fontSize);
+    if (tops.size > 1 && btn.closest('header')) found.add(`header button "${t}" takes ${tops.size} lines`);
+    if (lines.some(b => { const pad = Math.max(0, (b.height - size) / 2); return b.top + pad < box.top || b.bottom - pad > box.bottom || b.left < box.left || b.right > box.right + 1; }))
+      found.add(`text runs out of the button "${t.slice(0, 30)}"`);
+  }
+  return [...found];
+}
+
 // Runs in the page: every letter takes 5% of its size more room, like a phone whose own font is wider than Inter.
 // Uses an attribute, not inline styles: the page's CSS selects on style="…".
 function widenLetters() {
@@ -101,6 +121,7 @@ async function checkLayout(page, base, url, width) {
   if (r.overlap) fail('header items overlap');
   if (home && (r.wrapped || r.height > 72)) fail('header wraps onto a second line');
   if (home) for (const o of await page.evaluate(textOverlaps)) fail(`text overlaps: ${o}`);
+  if (home) for (const o of await page.evaluate(brokenText)) fail(o);
   if (r.nav < 5) {
     if (!r.menu) fail('nav links are hidden and there is no menu button');
     else {
@@ -118,7 +139,9 @@ async function checkLayout(page, base, url, width) {
     await page.evaluate(widenLetters);
     const w = await look();
     if (w.over > 1) fail(`with a wider font the page scrolls sideways by ${w.over}px`);
+    if (w.out || w.overlap) fail('with a wider font the header does not fit');
     for (const o of await page.evaluate(textOverlaps)) fail(`with a wider font text overlaps: ${o}`);
+    for (const o of await page.evaluate(brokenText)) fail(`with a wider font ${o}`);
   }
   page.off('pageerror', onError);
 }
