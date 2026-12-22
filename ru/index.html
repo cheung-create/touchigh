@@ -92,13 +92,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 
-<!-- Calendly popup widget -->
+<!-- Calendly popup widget: loaded by loadCalendly() at the end of the page, not on Chinese pages -->
 
 
 
 <!-- Google tag (gtag.js) -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script async src="/assets/js/ta.js"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -173,6 +171,43 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 @media (max-width:480px){header .lm-btn .lm-txt,header .lm-btn .lm-car{display:none}header .lm-btn{padding:7px 9px}header a.th-btn{padding:0 12px!important;font-size:14px!important;white-space:nowrap!important}}
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]>span{display:inline-block}
+@media (max-width:480px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{white-space:normal!important;text-align:end}}
+/* Phones fall back to their own fonts, which can be wider than Inter: a word that does not fit its column breaks instead of running over the next one */
+html:not([lang^="zh"]) .th{overflow-wrap:break-word}
+html:not([lang^="zh"]) li[style*="display: flex"]>span:last-child{min-width:0}
+/* Six steps: whole rows of 6, 3, 2 or 1 cards outside Chinese; smaller titles where single words are long */
+html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:18px!important}
+html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 14px 28px 16px!important}
+html:not([lang^="zh"]) ol>li [style*="border-radius: 999px"]>svg{flex:none}
+@media (max-width:1200px){
+  html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"] .th-flow-arrow{display:none}
+}
+@media (max-width:640px){html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:374px){html:not([lang^="zh"]) ol[style*="minmax(min(170px, 100%), 1fr)"]{grid-template-columns:minmax(0,1fr)!important}}
+@media (min-width:1201px){   /* the arrows between the cards need this much room */
+  html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:28px 20px 28px 24px!important}
+  html:is([lang="de"],[lang="fr"],[lang="es"],[lang="pt"],[lang="ru"],[lang="id"],[lang="ms"],[lang="fil"],[lang="hi"]) ol>li>b[style*="font-size: 20px"]{font-size:17px!important}
+}
+/* Engine figures: a number never breaks; where the three cards are narrow, number and label sit side by side */
+#engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{white-space:nowrap!important;overflow-wrap:normal}
+@media (max-width:480px),(min-width:901px) and (max-width:1120px){
+  html:not([lang^="zh"]) #engine [style*="gap: 12px"]:has(>[style*="padding: 18px 16px"]){grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]{display:flex;align-items:center;gap:14px;padding:14px 16px!important}
+  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{flex:none;min-width:84px}
+  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p+p{margin-top:0!important}
+}
+@media (max-width:480px){
+  html[lang^="zh"] #engine [style*="padding: 18px 16px"]{padding:16px 10px!important}
+  html[lang^="zh"] #engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{font-size:clamp(16px,6.2vw,28px)!important}
+}
+/* Buttons: one line in the header, and the tall ones grow with their text */
+header a.th-btn[style][style]{white-space:nowrap!important}
+html:not([lang^="zh"]) .th-btn[style*="height: 60px"]{height:auto!important;min-height:60px;padding-top:12px!important;padding-bottom:12px!important}
+html:not([lang^="zh"]) .th-btn[style*="height: 54px"]{height:auto!important;min-height:54px;padding-top:10px!important;padding-bottom:10px!important;line-height:1.4}
+html:not([lang^="zh"]) .th-btn>svg{flex:none}
+@media (min-width:641px){html:not([lang^="zh"]) #top h1{hyphens:manual}}
+html[dir="rtl"] .th-btn svg:has(path[d="M5 12h14M13 6l6 6-6 6"]){transform:scaleX(-1)}
 /* Phones, longer languages: package rows put the name above the detail, and the monthly loop becomes a numbered list */
 html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{overflow-wrap:anywhere;hyphens:auto}
 @media (max-width:640px){
@@ -180,16 +215,19 @@ html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{over
   html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b+span{grid-area:2/1}
   html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>span:last-child{grid-area:1/2/3/3}
 }
-@media (max-width:399px){
+@media (max-width:480px){
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]{display:flex;flex-direction:column;gap:8px;aspect-ratio:auto!important}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>svg{display:none}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>div{position:static!important;transform:none!important;width:auto!important;margin-bottom:6px}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>span[style*="translate"]{position:static!important;transform:none!important;max-width:none!important;justify-content:flex-start;text-align:start}
 }
 @media (max-width:359px){
-  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p{overflow-wrap:anywhere;hyphens:auto}
-  html[lang^="zh"] #top h1{font-size:36px!important}
+  html:not([lang^="zh"]) .th-btn[style*="padding: 0 34px"]{padding:0 20px!important}
+  html:not([lang^="zh"]) p[style*="align-items: baseline; gap: 6px"]{flex-wrap:wrap}
 }
+@media (max-width:374px){html[lang^="zh"] #top h1{font-size:36px!important}}
+@media (max-width:339px){html[lang^="zh"] #top h1{font-size:32px!important}}
+html[dir="rtl"] p[style*="clamp(44px, 4.6vw, 64px)"]:has(>span[style*="font-size: 0.5em"]){direction:ltr;text-align:right}
 html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:auto!important}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
@@ -212,11 +250,14 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 .th .th-dcap{margin-top:12px;font-size:14px;color:#D0C4BF}
 .th-dcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}.th-dcta a{display:inline-flex;align-items:center;min-height:54px;padding:10px 28px;border-radius:999px;font-size:16px;font-weight:700}.th-dcta1{background:#FF934D;color:#1D1D1D}.th-dcta2{border:1px solid #8A7F7A;color:#fff}.th-dcta2:hover{color:#fff;border-color:#fff}
 #demo,#geo,#social,#products{scroll-margin-top:80px}
-.th-foot nav a{overflow-wrap:anywhere;hyphens:auto}.th-navlinks a{white-space:nowrap}.th-navlinks .th-nav-login{display:none}
+.th-foot nav a{overflow-wrap:anywhere;hyphens:auto}.th-navlinks a{white-space:nowrap}.th-navlinks .th-nav-login,.th-navlinks .th-nav-book{display:none}
 .th-menu{display:none;align-items:center;justify-content:center;width:42px;height:42px;flex:none;border:1px solid #E4D8D2;border-radius:50%;background:#fff;color:#1D1D1D;cursor:pointer;padding:0}
+.th-head.snug>div{gap:20px!important}.th-head.snug .th-navlinks{gap:16px!important;font-size:14px!important}.th-head.snug a.th-btn{padding:0 14px!important;font-size:14px!important}.th-head.roomy>div{max-width:1360px!important}
 .th-head.fold .th-navlinks{display:none}.th-head.fold .th-menu{display:inline-flex}
 .th-head.fold.open .th-navlinks{display:flex;flex-direction:column;align-items:stretch!important;gap:0!important;position:absolute;top:68px;left:0;right:0;padding:6px clamp(20px,4vw,40px) 18px;background:#fff;border-bottom:1px solid #F2E6E0;box-shadow:0 24px 40px -24px rgba(29,29,29,.3);max-height:calc(100vh - 68px);overflow:auto}
-.th-head.fold.open .th-navlinks a{padding:14px 2px;border-bottom:1px solid #F2E6E0;font-size:17px;white-space:normal}.th-head.fold.open .th-nav-login{display:block}
+.th-head.fold.open .th-navlinks a{padding:14px 2px;border-bottom:1px solid #F2E6E0;font-size:17px;white-space:normal}.th-head.fold.open .th-nav-login,.th-head.tight.open .th-nav-book{display:block}
+/* .tight: the folded header is still too wide for the screen, so the booking button moves into the menu */
+.th-head.tight .th-headcta{display:none!important}
 @media (max-width:900px){.th-menu{display:inline-flex}.th-demo{grid-template-columns:minmax(0,1fr)}.th-game{min-height:0}}
 @media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head a[href="#top"] img{height:21px!important}.th-menu{width:38px;height:38px}}
 @media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head a[href="#top"] img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
@@ -263,13 +304,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <a href="https://pro.touchigh.ai/" style="color: #4D4541" onclick="try{gtag('event','pro_click',{location:'nav'})}catch(e){}">ToucHigh PRO</a>
 <a href="/blog/ru/" style="color: #4D4541" onclick="try{gtag('event','blog_click',{location:'nav'})}catch(e){}">Блог</a>
 <a class="th-nav-login" href="https://pro.touchigh.ai" style="color: #4D4541" onclick="try{gtag('event','login_click',{location:'nav_menu'})}catch(e){}">Войти</a>
+<a class="th-nav-book" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #4D4541" onclick="return book(event,'nav_menu')">Записаться на звонок</a>
 </nav>
 <div style="margin-left: auto; display: flex; align-items: center; gap: 10px">
 <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="Язык: Русский"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">RU</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="Язык" hidden><li><a href="/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/?lang=en" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/th/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/id/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/ms/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/hi/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/fil/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/es/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-short="PT">Português</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-short="RU" aria-current="page">Русский</a></li></ul></div><!--/lmenu-->
 <div class="th-hide-sm" style="align-items: center; gap: 10px">
 <a class="th-btn" href="https://pro.touchigh.ai" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #E4D8D2; color: #1D1D1D; font-size: 15px; font-weight: 600" onclick="try{gtag('event','login_click',{location:'nav'})}catch(e){}">Войти</a>
 </div>
-<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap" onclick="return book(event,'nav')">Записаться на звонок</a>
+<a class="th-btn th-headcta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap" onclick="return book(event,'nav')">Записаться на звонок</a>
 <button type="button" class="th-menu" aria-label="Menu" aria-expanded="false" aria-controls="th-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 </div>
 </div>
@@ -615,8 +657,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <p style="font-size: 15px; font-weight: 700; color: #FFFFFF">Исследования, на которых построен движок, прошли рецензирование</p>
 <div style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
-<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700">Анализ коммуникаций конкурентов ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Объяснимый ИИ, который разбирает, что и как конкуренты говорят в соцсетях.</span></a>
-<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700">Рекомендации по контенту ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Сочетает прогнозные модели и большие языковые модели, чтобы давать рекомендации по маркетинговому контенту, которые можно сразу применять.</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700">Анализ коммуникаций конкурентов ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Объяснимый ИИ, который разбирает, что и как конкуренты говорят в соцсетях.</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700">Рекомендации по контенту ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Сочетает прогнозные модели и большие языковые модели, чтобы давать рекомендации по маркетинговому контенту, которые можно сразу применять.</span></a>
 <a class="th-btn" href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM SIGIR 2026</span><b style="font-size: 17px; font-weight: 700">Как не быть как все ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Помогает контенту не походить на контент всех остальных и повышает профессиональную заметность.</span></a>
 </div>
 </div>
@@ -1034,7 +1076,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <p style="font-size: 19px; font-weight: 700">Zhao Kui <span style="font-size: 14px; font-weight: 500; color: #D0C4BF">Чжао Куй</span></p>
 <p style="margin-top: 4px; font-size: 13px; font-weight: 600; color: #FF934D">Генеральный директор (CEO)</p>
 <p style="margin-top: 10px; font-size: 14px; line-height: 1.6; color: #ECE0DB">ИИ-исследователь и серийный предприниматель, сочетающий передовые исследования ИИ с опытом руководства многонациональными командами из более чем тысячи человек. Его работы опубликованы на ведущих международных конференциях, включая ACM SIGIR и ACM MM; приглашённый отраслевой спикер ACM MM 2026.</p>
-<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Статья на ACM MM 2026 ↗</a>
+<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)">Статья на ACM MM 2026 ↗</a>
 </div>
 <div style="min-width: 0">
 <p style="font-size: 19px; font-weight: 700">Kirill Lepikhin</p>
@@ -1060,14 +1102,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p style="font-size: 14px; font-weight: 700; color: #1D1D1D">Рецензированные исследования команды ToucHigh</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Доклад отраслевого эксперта</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Демо</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Доклад отраслевого эксперта</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Демо</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
 <li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM SIGIR 2026</span><a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Agentic AI for Automating Professional Visibility and Countering Content Homogenization</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Personality-Driven Content Generation Platform</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Social Multimedia Influencer Discovery Marketplace</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">Personality-Driven Content Generation Platform</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">Social Multimedia Influencer Discovery Marketplace</a></li>
 </ul>
 </div>
 </div>
@@ -1149,13 +1191,13 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <a href="https://pro.touchigh.ai/" style="color: #D0C4BF" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}">ToucHigh PRO — аутрич и генерация лидов</a>
 <a href="/ru/supplier-ai-visibility/" style="color: #D0C4BF" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">Видимость поставщиков в ИИ-поиске</a>
 <a href="/ru/amazon-ads-autopilot/" style="color: #D0C4BF" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">Реклама Amazon для продавцов</a>
-<a href="/blog/ru/" style="color: #D0C4BF" onclick="try{gtag('event','blog_click',{location:'footer'})}catch(e){}">Блог</a>
+<a href="/blog/ru/" onclick="try{gtag('event','blog_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Блог</a>
 </nav>
 <nav aria-label="Компания" style="flex: 1 1 140px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF">Компания</h4>
 <a href="#leadership" style="color: #D0C4BF">О нас</a>
 <a href="#leadership" style="color: #D0C4BF">Руководство и исследования</a>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #D0C4BF" onclick="try{gtag('event','paper_click',{location:'footer'})}catch(e){}">Статья ACM SIGIR ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Статья ACM SIGIR ↗</a>
 <a href="https://farseev.com" target="_blank" rel="noopener" style="color: #D0C4BF">Проф. Алекс Фарсеев ↗</a>
 <a href="#faq" style="color: #D0C4BF">Вопросы и ответы</a>
 </nav>
@@ -1164,7 +1206,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF" onclick="return book(event,'footer2')">30-минутная стратегическая сессия</a>
 <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF" onclick="return book(event,'footer_contact')">Связаться с нами</a>
 <a href="#faq" style="color: #D0C4BF">Что такое ToucHigh?</a>
-<a href="https://pro.touchigh.ai" style="color: #D0C4BF" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}">Войти</a>
+<a href="https://pro.touchigh.ai" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Войти</a>
 </nav>
 <nav aria-label="Правовая информация" style="flex: 1 1 120px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF">Правовая информация</h4>
@@ -1201,7 +1243,17 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     });
     try{ localStorage.setItem('tl',l); }catch(e){}
     try{ gtag('event','language_switch',{language:l}); }catch(e){}
+    loadCalendly();
   };
+
+  // Calendly popup widget. Chinese pages do not load it: their booking buttons open the WeCom form
+  // (assets/js/lead-form.js), and calendly.com is slow or blocked in mainland China.
+  function loadCalendly(){
+    if(/^zh/i.test(document.documentElement.lang)||document.getElementById('cal-widget')) return;
+    var c=document.createElement('link'); c.rel='stylesheet'; c.href='https://assets.calendly.com/assets/external/widget.css';
+    var j=document.createElement('script'); j.id='cal-widget'; j.async=true; j.src='https://assets.calendly.com/assets/external/widget.js';
+    document.head.appendChild(c); document.head.appendChild(j);
+  }
 
   // Calendly popup, fall back to a new tab if the widget hasn't loaded
   window.book=function(e,loc){
@@ -1218,16 +1270,10 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static ru page: no client-side language switch */
+  loadCalendly();
 
   var y=document.getElementById('yr'); if(y) y.textContent=(new Date()).getFullYear();
 
-  // close the mobile menu after tapping a link
-  document.querySelectorAll('.nav-links a').forEach(function(a){
-    a.addEventListener('click',function(){
-      var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
-      var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');
-    });
-  });
 })();
 </script>
 <script>
@@ -1238,10 +1284,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </script>
 <script>
 (function(){
-  // header: fold the links into the menu button whenever they do not fit
+  // header: the first of these that fits the screen. Tighter links, a wider row, the links in the menu, the booking button in the menu too
+  var steps=['','snug','snug roomy','fold','fold tight'];
   var h=document.querySelector('.th-head'),row=h.firstElementChild,mb=h.querySelector('.th-menu');
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
-  function fit(){var o=h.classList.contains('open');h.classList.remove('fold','open');var f=innerWidth<=900||row.scrollWidth>row.clientWidth+1;if(f)h.classList.add('fold');if(f&&o)h.classList.add('open');else shut();}
+  function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
+  function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});

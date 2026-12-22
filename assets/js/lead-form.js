@@ -12,10 +12,6 @@
  *   WeChat   - the button goes straight to the form.
  * Every other language keeps Calendly.
  *
- * Analytics: each tap sends book_call_click {location}, exactly as book() does on the other pages, then
- * lead_form_open when the popup shows, and lead_form_wechat / lead_form_wecom / lead_form_go when the
- * visitor goes on to the form.
- *
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR

@@ -114,7 +114,7 @@ def home_parts():
     s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
     links = lambda block: [(m.group(1), _attr(m.group(1), "data-zh"), _attr(m.group(1), "data-en"))  # noqa: E731
                            for m in re.finditer(r"(<a\s[^>]*>)", block)]
-    nav = re.sub(r'<a class="th-nav-login".*?</a>', "", re.search(r'<nav class="th-navlinks".*?</nav>', s, re.S).group(0), flags=re.S)
+    nav = re.sub(r'<a class="th-nav-(?:login|book)".*?</a>', "", re.search(r'<nav class="th-navlinks".*?</nav>', s, re.S).group(0), flags=re.S)
     foot = re.search(r'<footer class="th-foot".*?</footer>', s, re.S).group(0)
     cols = []
     for n in re.finditer(r"<nav\b[^>]*>(.*?)</nav>", foot, re.S):
@@ -127,7 +127,7 @@ def home_parts():
     h2 = re.search(r"(<h2\s[^>]*>)", s[ready:]).group(1)
     p = re.search(r"(<p\s[^>]*data-zh=[^>]*>)", s[ready + len(h2):]).group(1)
     _HOME = {
-        "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav) if "th-navonly" not in t],  # th-navonly: shown only inside the home page's phone menu
+        "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav)],
         "cols": cols,
         "tag": (_attr(tag, "data-zh"), _attr(tag, "data-en")),
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),

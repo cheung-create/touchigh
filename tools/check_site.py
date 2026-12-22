@@ -99,8 +99,8 @@ def check_interactions(rel, s):
             booking = True
             if not re.search(r"onclick=\"return book\(event,'[\w-]+'\)\"", a):
                 err("booking link without onclick=\"return book(event,'<location>')\"")
-        elif href.startswith("https://pro.touchigh.ai") and (home or a in head) and "'login_click'" not in a and "'pro_click'" not in a:
-            err("Log in / PRO link without a login_click or pro_click event")
+        elif href.startswith("https://pro.touchigh.ai") and (home or a in head) and not re.search("'(login|pro)_click'", a):
+            err("link to pro.touchigh.ai without a login_click or pro_click event")
         elif home and re.match(r"/blog/", href) and "data-short" not in a and "'blog_click'" not in a:
             err("blog link %s without a blog_click event" % href)
         elif home and re.match(r"https://(dl\.acm|doi)\.org/", href) and "'paper_click'" not in a:
@@ -113,7 +113,7 @@ def check_interactions(rel, s):
         if not zh and "assets.calendly.com/assets/external/widget.js" not in s:
             err("booking links but the Calendly widget is never loaded")
     if re.search(r"<nav\b", head):
-        if 'class="menu-btn"' not in head and 'class="th-menu"' not in head:
+        if not re.search(r'class="(?:th-menu|menu-btn)"', head):
             err("header has a nav but no menu button for phones")
         if "https://pro.touchigh.ai" not in head:
             err("header has no Log in link")
