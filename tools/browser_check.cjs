@@ -5,7 +5,8 @@
  *
  * check_site.py reads the HTML; this script checks what a visitor gets, on every language version of the
  * home page plus one page of each other type:
- *   - every width: no sideways scrolling, a one-row header, no script errors; if the nav links are folded,
+ *   - every width: no sideways scrolling, a one-row header, no script errors, no text printed over other text
+ *     (long words in German, Russian, Spanish… overflow narrow columns); if the nav links are folded,
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the WeCom form popup on Chinese pages and the Calendly popup on all other pages
@@ -40,6 +41,30 @@ async function newPage(browser, base, width) {
   return ctx.newPage();
 }
 
+// Runs in the page: pairs of visible text lines that cover each other.
+function textOverlaps() {
+  const lines = [], found = new Set(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n; (n = walk.nextNode());) {
+    const e = n.parentElement;
+    if (!n.data.trim() || !e.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || e.closest('header,script,style,svg,.skip')
+      || (e.closest('details:not([open])') && !e.closest('summary'))) continue;
+    const range = document.createRange(), size = parseFloat(getComputedStyle(e).fontSize);
+    range.selectNodeContents(n);
+    for (const b of range.getClientRects()) {
+      const pad = Math.max(0, (b.height - size) / 2);   // compare the letters, not the line box
+      if (b.width > 3) lines.push({ e, t: n.data.trim().slice(0, 30), l: b.left, r: b.right, top: b.top + pad, bottom: b.bottom - pad });
+    }
+  }
+  lines.sort((a, b) => a.top - b.top);
+  lines.forEach((a, i) => {
+    for (let j = i + 1; j < lines.length && lines[j].top < a.bottom - 3; j++) {
+      const b = lines[j];
+      if (a.e !== b.e && Math.min(a.r, b.r) - Math.max(a.l, b.l) > 3) found.add(`"${a.t}" and "${b.t}"`);
+    }
+  });
+  return [...found];
+}
+
 async function checkLayout(page, base, url, width) {
   const fail = m => failures.push(`${url} @${width}px: ${m}`);
   const onError = e => fail(`script error: ${e.message}`);
@@ -63,6 +88,7 @@ async function checkLayout(page, base, url, width) {
   if (r.out) fail('header runs off the screen');
   if (r.overlap) fail('header items overlap');
   if (home && (r.wrapped || r.height > 72)) fail('header wraps onto a second line');
+  if (home) for (const o of await page.evaluate(textOverlaps)) fail(`text overlaps: ${o}`);
   if (r.nav < 5) {
     if (!r.menu) fail('nav links are hidden and there is no menu button');
     else {

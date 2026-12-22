@@ -187,6 +187,26 @@ html:not([lang^="zh"]) p[style*="white-space: nowrap"]{white-space:normal!import
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]>span{display:inline-block}
 @media (max-width:480px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{white-space:normal!important;text-align:end}}
 @media (max-width:480px){html[lang="th"] header .th-navcta,html[lang="id"] header .th-navcta,html[lang="ms"] header .th-navcta,html[lang="fil"] header .th-navcta,html[lang="es"] header .th-navcta,html[lang="fr"] header .th-navcta,html[lang="de"] header .th-navcta,html[lang="pt"] header .th-navcta,html[lang="ru"] header .th-navcta{display:none!important}html[lang="th"] .th-navlinks.open .th-navbook,html[lang="id"] .th-navlinks.open .th-navbook,html[lang="ms"] .th-navlinks.open .th-navbook,html[lang="fil"] .th-navlinks.open .th-navbook,html[lang="es"] .th-navlinks.open .th-navbook,html[lang="fr"] .th-navlinks.open .th-navbook,html[lang="de"] .th-navlinks.open .th-navbook,html[lang="pt"] .th-navlinks.open .th-navbook,html[lang="ru"] .th-navlinks.open .th-navbook{display:block}}
+/* Phones, longer languages: package rows put the name above the detail, and the monthly loop becomes a numbered list */
+html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{overflow-wrap:anywhere;hyphens:auto}
+@media (max-width:640px){
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]{grid-template-columns:minmax(0,1fr) 22px!important;gap:4px 16px!important}
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b+span{grid-area:2/1}
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>span:last-child{grid-area:1/2/3/3}
+}
+@media (max-width:399px){
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]{display:flex;flex-direction:column;gap:8px;aspect-ratio:auto!important}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>svg{display:none}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>div{position:static!important;transform:none!important;width:auto!important;margin-bottom:6px}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>span[style*="translate"]{position:static!important;transform:none!important;max-width:none!important;justify-content:flex-start;text-align:start}
+}
+@media (max-width:359px){
+  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p{overflow-wrap:anywhere;hyphens:auto}
+  html[lang^="zh"] #top h1{font-size:36px!important}
+  html[lang="en"] header .th-navcta{display:none!important}
+  html[lang="en"] .th-navlinks.open .th-navbook{display:block}
+}
+html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:auto!important}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
