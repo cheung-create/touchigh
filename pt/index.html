@@ -92,9 +92,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 
-<!-- Calendly popup widget -->
-
-
+<!-- Calendly popup widget: loaded by loadCalendly() at the end of the page, not on Chinese pages -->
 
 <!-- Google tag (gtag.js) -->
 <script async src="/assets/js/ta.js"></script>
@@ -117,13 +115,28 @@ body{margin:0;background:#FFFFFF}
 a{color:#1D1D1D;text-decoration:none}
 a:hover{color:#9A4600}
 .th-navlinks{display:flex}
+.th-navlinks a{white-space:nowrap}
+.th-navlinks .th-navonly{display:none}
 .th-hide-sm{display:flex}
+.menu-btn{display:none;align-items:center;justify-content:center;flex:none;width:40px;height:40px;padding:0;border:1px solid #E4D8D2;border-radius:999px;background:#FFFFFF;color:#1D1D1D;cursor:pointer}
+.menu-btn:focus-visible{outline:2px solid #FF934D;outline-offset:2px}
 .th-btn{transition:transform .15s ease,background-color .15s ease,border-color .15s ease}
 .th-btn:hover{transform:translateY(-1px)}
 .th-flow-arrow,.th-stage-arrow{display:flex}
-@media (max-width:900px){
-  .th-navlinks,.th-hide-sm{display:none}
-  .th-flow-arrow,.th-stage-arrow{display:none}
+@media (max-width:900px){.th-flow-arrow,.th-stage-arrow{display:none}}
+/* Header: below these widths the links and Log in fold into the menu button (.menu-btn).
+   A full row needs 993px in Chinese and up to 1160px in the longest other language. */
+@media (max-width:1000px){.th-navlinks:not(.open),.th-hide-sm{display:none}.menu-btn{display:inline-flex}}
+@media (max-width:1180px){html:not([lang^="zh"]) .th-navlinks:not(.open),html:not([lang^="zh"]) .th-hide-sm{display:none}html:not([lang^="zh"]) .menu-btn{display:inline-flex}}
+.th-navlinks.open{flex-direction:column;align-items:stretch!important;gap:0!important;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 68px);overflow:auto;padding:6px clamp(20px,4vw,40px) 16px;background:#FFFFFF;border-bottom:1px solid #F2E6E0;box-shadow:0 24px 48px -28px rgba(29,29,29,.35)}
+.th-navlinks.open a{padding:13px 0;border-bottom:1px solid #F2E6E0;font-size:16px}
+.th-navlinks.open .th-navonly{display:block}
+.th-navlinks.open .th-navbook{display:none}
+html:not([lang^="zh"]) header>div{gap:28px!important}
+html:not([lang^="zh"]) .th-navlinks:not(.open){gap:20px!important}
+@media (max-width:480px){
+  html header>div,html:not([lang^="zh"]) header>div,header .th-navlinks~div{gap:8px!important}
+  header img[src$="touchigh-lockup.svg"]{height:22px!important}
 }
 .th h1,.th h2,.th h3,.th p,.th ul,.th ol,.th figure,.th figcaption{margin:0;padding:0}
 .th-flow-arrow{display:flex}
@@ -148,6 +161,7 @@ a:hover{color:#9A4600}
 .th-faq .th-plus{background:#FEF1EC;transition:transform .2s ease,background-color .2s ease}
 .th-faq details[open] .th-plus{background:#FF934D;transform:rotate(45deg)}
 .th-foot a:hover{color:#FFFFFF}
+.th-foot nav a{overflow-wrap:anywhere;hyphens:auto}
 .th-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,10,.25) 0%,rgba(18,13,10,0) 30%,rgba(18,13,10,.6) 58%,rgba(18,13,10,.95) 84%,rgba(18,13,10,.99) 100%)}
 .th-fpanel{min-height:600px;display:flex;flex-direction:column;justify-content:flex-end}
 .th-fimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
@@ -169,6 +183,8 @@ html:not([lang^="zh"]) [style*="grid-template-columns: 88px minmax(0, 1fr) 64px"
 html:not([lang^="zh"]) #top h1{font-size:clamp(34px,4vw,56px)!important;letter-spacing:-0.025em}
 html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:clamp(36px,3.6vw,52px)!important}
 @media (max-width:480px){header .lm-btn .lm-txt,header .lm-btn .lm-car{display:none}header .lm-btn{padding:7px 9px}header a.th-btn{padding:0 12px!important;font-size:14px!important;white-space:nowrap!important}}
+@media (max-width:480px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{white-space:normal!important;text-align:end}}
+@media (max-width:480px){html[lang="th"] header .th-navcta,html[lang="id"] header .th-navcta,html[lang="ms"] header .th-navcta,html[lang="fil"] header .th-navcta,html[lang="es"] header .th-navcta,html[lang="fr"] header .th-navcta,html[lang="de"] header .th-navcta,html[lang="pt"] header .th-navcta,html[lang="ru"] header .th-navcta{display:none!important}html[lang="th"] .th-navlinks.open .th-navbook,html[lang="id"] .th-navlinks.open .th-navbook,html[lang="ms"] .th-navlinks.open .th-navbook,html[lang="fil"] .th-navlinks.open .th-navbook,html[lang="es"] .th-navlinks.open .th-navbook,html[lang="fr"] .th-navlinks.open .th-navbook,html[lang="de"] .th-navlinks.open .th-navbook,html[lang="pt"] .th-navlinks.open .th-navbook,html[lang="ru"] .th-navlinks.open .th-navbook{display:block}}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
@@ -201,20 +217,23 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.9); backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px); border-bottom: 1px solid #F2E6E0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); height: 68px; display: flex; align-items: center; gap: 44px">
 <a href="#top" aria-label="Início da ToucHigh" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="/touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
-<nav class="th-navlinks" aria-label="Primary" style="align-items: center; gap: 30px; font-size: 15px; font-weight: 500">
+<nav class="th-navlinks" id="th-nav" aria-label="Primary" style="align-items: center; gap: 30px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #4D4541">Serviços</a>
 <a href="#engine" style="color: #4D4541">Motor de IA</a>
 <a href="#path" style="color: #4D4541">Como trabalhamos</a>
 <a href="#pricing" style="color: #4D4541">Preço</a>
 <a href="#faq" style="color: #4D4541">Perguntas frequentes</a>
-<a href="/blog/pt/" style="color: #4D4541">Blog</a>
+<a href="/blog/pt/" onclick="try{gtag('event','blog_click',{location:'nav'})}catch(e){}" style="color: #4D4541">Blog</a>
+<a class="th-navonly" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'menu'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">Entrar</a>
+<a class="th-navonly th-navbook" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'menu')" style="color: #1D1D1D; font-weight: 600">Agendar conversa</a>
 </nav>
 <div style="margin-left: auto; display: flex; align-items: center; gap: 10px">
 <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="Idioma: Português"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">PT</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="Idioma" hidden><li><a href="/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/?lang=en" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中">繁體中文</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-short="日本語">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-short="한국어">한국어</a></li><li><a href="/th/" hreflang="th" lang="th" data-short="ไทย">ไทย</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-short="VI">Tiếng Việt</a></li><li><a href="/id/" hreflang="id" lang="id" data-short="ID">Bahasa Indonesia</a></li><li><a href="/ms/" hreflang="ms" lang="ms" data-short="MS">Bahasa Melayu</a></li><li><a href="/hi/" hreflang="hi" lang="hi" data-short="हिन्दी">हिन्दी</a></li><li><a href="/fil/" hreflang="fil" lang="fil" data-short="FIL">Filipino</a></li><li><a href="/es/" hreflang="es" lang="es" data-short="ES">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-short="FR">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-short="DE">Deutsch</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-short="PT" aria-current="page">Português</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-short="عربي" dir="rtl">العربية</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-short="RU">Русский</a></li></ul></div><!--/lmenu-->
 <div class="th-hide-sm" style="align-items: center; gap: 10px">
-<a class="th-btn" href="https://pro.touchigh.ai" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #E4D8D2; color: #1D1D1D; font-size: 15px; font-weight: 600">Entrar</a>
+<a class="th-btn" href="https://pro.touchigh.ai" onclick="try{gtag('event','login_click',{location:'nav'})}catch(e){}" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #E4D8D2; color: #1D1D1D; font-size: 15px; font-weight: 600">Entrar</a>
 </div>
-<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap">Agendar conversa</a>
+<a class="th-btn th-navcta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'nav')" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap">Agendar conversa</a>
+<button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="th-nav" onclick="var o=document.getElementById('th-nav').classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
 </header>
@@ -231,13 +250,13 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <h1 style="margin-top: 28px; font-size: clamp(40px, 5vw, 72px); font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: #1D1D1D">Alcance o mundo pelas redes sociais.<br><span style="text-decoration: underline; text-decoration-color: #FF934D; text-decoration-thickness: 0.12em; text-underline-offset: 0.16em; text-decoration-skip-ink: none">Gere leads com a ToucHigh.</span></h1>
 <p style="margin-top: 32px; max-width: 34em; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.7; color: #4D4541">Nosso próprio motor de IA entende seus concorrentes e compradores internacionais. Depois gerenciamos as redes sociais internacionais da fábrica: criamos o conteúdo, publicamos conforme o plano, respondemos às consultas e passamos à sua equipe de vendas os compradores que pedem orçamento.</p>
 <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px">
-<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 28px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 16px; font-weight: 700"><span>Agende uma conversa de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'hero')" style="display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 28px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 16px; font-weight: 700"><span>Agende uma conversa de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a class="th-btn" href="#pricing" style="display: inline-flex; align-items: center; height: 54px; padding: 0 26px; border-radius: 999px; border: 1px solid #D0C4BF; background: #FFFFFF; color: #1D1D1D; font-size: 16px; font-weight: 600">Ver o pacote e o preço</a>
 </div>
 <div style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; color: #726965">
 <a href="#engine" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span>Com nosso próprio motor de IA</span></a>
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px">Reconhecido pela ACM SIGIR, conferência internacional de ponta ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px">Reconhecido pela ACM SIGIR, conferência internacional de ponta ↗</a>
 </div>
 </div>
 
@@ -551,9 +570,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <p style="font-size: 15px; font-weight: 700; color: #FFFFFF">A pesquisa por trás do motor é revisada por pares</p>
 <div style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
-<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700">Análise da comunicação da concorrência ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">IA explicável que destrincha o que os concorrentes dizem nas redes sociais, e como.</span></a>
-<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700">Recomendações de conteúdo ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Combina modelos preditivos e grandes modelos de linguagem em recomendações de conteúdo de marketing prontas para aplicar.</span></a>
-<a class="th-btn" href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM SIGIR 2026</span><b style="font-size: 17px; font-weight: 700">Evitar conteúdo igual ao de todo mundo ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Evita que o conteúdo pareça com o de todos os outros e aumenta a visibilidade profissional.</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700">Análise da comunicação da concorrência ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">IA explicável que destrincha o que os concorrentes dizem nas redes sociais, e como.</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700">Recomendações de conteúdo ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Combina modelos preditivos e grandes modelos de linguagem em recomendações de conteúdo de marketing prontas para aplicar.</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM SIGIR 2026</span><b style="font-size: 17px; font-weight: 700">Evitar conteúdo igual ao de todo mundo ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF">Evita que o conteúdo pareça com o de todos os outros e aumenta a visibilidade profissional.</span></a>
 </div>
 </div>
 
@@ -567,7 +586,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Gartner Cool Vendor em IA para marketing</span></span>
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Programa Google AI First</span></span>
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Mothercare: 80% menos tempo de pesquisa semanal</span></span>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Reconhecido pela ACM SIGIR, conferência internacional de ponta ↗</span></a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Reconhecido pela ACM SIGIR, conferência internacional de ponta ↗</span></a>
 </div>
 </div>
 </div>
@@ -705,7 +724,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <h3 style="font-size: 21px; font-weight: 700; line-height: 1.35">Não sabe por onde começar?</h3>
 <p style="margin-top: 14px; font-size: 15px; line-height: 1.65; color: #4D4541">Em uma conversa de 30 minutos, vemos seus produtos e mercados-alvo e sugerimos por qual plataforma começar.</p>
 <p style="margin-top: 10px; font-size: 13px; line-height: 1.6; color: #726965">Por enquanto, os vídeos curtos são publicados no Facebook e no Instagram.</p>
-<div style="padding-top: 22px"><a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap">Agendar conversa</a></div>
+<div style="padding-top: 22px"><a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'platforms')" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap">Agendar conversa</a></div>
 </div>
 </div>
 
@@ -853,7 +872,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Pagamento mensal, sem pagar um ano adiantado</span></li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Um gerente de conta que fala chinês</span></li>
 </ul>
-<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="margin-top: 32px; display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 16px; font-weight: 700"><span>Agende uma conversa de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'pricing')" style="margin-top: 32px; display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 16px; font-weight: 700"><span>Agende uma conversa de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid #413A36; font-size: 14px; line-height: 1.65; color: #B4A9A4"><b style="display: block; margin-bottom: 4px; font-size: 13px; font-weight: 700; color: #FFFFFF">Orçamento à parte</b>Verba de anúncios, gravação no local e aparição em vídeo, criação de site e monitoramento de mais de 8 concorrentes.</div>
 </aside>
 </div>
@@ -942,7 +961,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <p style="font-size: 19px; font-weight: 700">Zhao Kui <span style="font-size: 14px; font-weight: 500; color: #D0C4BF">Zhao Kui</span></p>
 <p style="margin-top: 4px; font-size: 13px; font-weight: 600; color: #FF934D">Diretor Executivo (CEO)</p>
 <p style="margin-top: 10px; font-size: 14px; line-height: 1.6; color: #ECE0DB">Pesquisador de IA e empreendedor em série, combina pesquisa de ponta em IA com a experiência de liderar equipes multinacionais de mais de mil pessoas. Sua pesquisa é publicada nas principais conferências internacionais, como ACM SIGIR e ACM MM, e ele é palestrante convidado da indústria na ACM MM 2026.</p>
-<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)">Artigo na ACM MM 2026 ↗</a>
+<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)">Artigo na ACM MM 2026 ↗</a>
 </div>
 <div style="min-width: 0">
 <p style="font-size: 19px; font-weight: 700">Kirill Lepikhin</p>
@@ -960,7 +979,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Pesquisa revisada por pares na ACM SIGIR e na AAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600">Ler os artigos de pesquisa da ToucHigh →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600">Ler os artigos de pesquisa da ToucHigh →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">Sobre o Prof. Farseev ↗</a>
 </div>
 </div>
@@ -968,14 +987,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p style="font-size: 14px; font-weight: 700; color: #1D1D1D">Pesquisa revisada por pares da equipe ToucHigh</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Palestra de especialista do setor</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Demo</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM SIGIR 2026</span><a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SOMIN: Agentic AI for Automating Professional Visibility and Countering Content Homogenization</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SoMin.ai: Personality-Driven Content Generation Platform</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SoMin.ai: Social Multimedia Influencer Discovery Marketplace</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Palestra de especialista do setor</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2026 · Demo</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM SIGIR 2026</span><a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SOMIN: Agentic AI for Automating Professional Visibility and Countering Content Homogenization</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SoMin.ai: Personality-Driven Content Generation Platform</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" style="color: #1D1D1D; font-weight: 600">SoMin.ai: Social Multimedia Influencer Discovery Marketplace</a></li>
 </ul>
 </div>
 </div>
@@ -990,14 +1009,14 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <p style="margin-top: 16px; max-width: 40em; font-size: 17px; line-height: 1.7; color: #4D4541">SEO, GEO/AEO, redes sociais e anúncios — para vendedores, fábricas e PMEs chinesas que vão para o exterior. Todos os artigos em inglês e chinês.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
-<a class="th-card" href="/blog/pt/factory-to-brand-seo-aeo-geo-us/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t60.jpg" alt="传送带把工厂里的普通纸箱送过橙色拱门，变成带品牌标记的白色包装盒并送进一家小店，店铺上方漂浮着搜索框、答案卡和AI对话气泡，背景中的灰色大仓库渐渐淡去。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">SEO</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">From Factory to Brand: SEO, AEO and GEO for Chinese Sellers in the US</h3></div></a>
-<a class="th-card" href="/blog/pt/chinese-manufacturers-founder-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t59.jpg" alt="工厂前手持麦克风讲话的老板，把橙色字幕条经由紫色AI翻译器送过水面，对岸城市里的买家在笔记本电脑上清楚地看到他，其他工厂则隐没在薄雾中。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">Thought Leadership for Manufacturers: Why US Buyers Should See Your Founder</h3></div></a>
-<a class="th-card" href="/blog/pt/trade-show-to-search-social-assets/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t58.jpg" alt="一个配有摄像机和麦克风的橙色展位位于蜿蜒小路的起点，路旁的蓝灰色树木越长越高，结满视频、对话和文章图标，小路尽头是一个搜索框。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Cross-border</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">After the Trade Show: Turn Canton Fair Exposure Into Lasting Search Assets</h3></div></a>
-<a class="th-card" href="/blog/pt/us-buyers-ai-research-citable-content/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t57.jpg" alt="一台小吊车把一排六块内容图块（身份卡、规格表、对话气泡、证书、天平和星星）吊向AI答案窗口，窗口里排在第一位的是橙色工厂徽章。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">GEO e busca por IA</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">US Buyers Now Ask AI to Find Suppliers: The Citable Content You Need</h3></div></a>
-<a class="th-card" href="/blog/pt/made-in-china-story-localized-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t56.jpg" alt="一本打开的立体书，一页是工程师在工厂里用卡尺测量精密零件，另一页是美国家庭在厨房里使用这件产品，一条橙色丝带贯穿两页。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">How to Tell Your Made-in-China Story to US Buyers: A Localization Guide</h3></div></a>
-<a class="th-card" href="/blog/pt/overseas-social-algorithms-thought-leadership/" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t55.jpg" alt="一群灰色绵羊都朝着一个千篇一律的趋势气泡，一只橙色绵羊独自站在被照亮的台子上，举着齿轮和产品原型，周围飘着爱心和分享图标。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">What Social Media Algorithms Reward: Thought Leadership for Chinese Brands</h3></div></a>
+<a class="th-card" href="/blog/pt/factory-to-brand-seo-aeo-geo-us/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t60.jpg" alt="传送带把工厂里的普通纸箱送过橙色拱门，变成带品牌标记的白色包装盒并送进一家小店，店铺上方漂浮着搜索框、答案卡和AI对话气泡，背景中的灰色大仓库渐渐淡去。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">SEO</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">From Factory to Brand: SEO, AEO and GEO for Chinese Sellers in the US</h3></div></a>
+<a class="th-card" href="/blog/pt/chinese-manufacturers-founder-thought-leadership/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t59.jpg" alt="工厂前手持麦克风讲话的老板，把橙色字幕条经由紫色AI翻译器送过水面，对岸城市里的买家在笔记本电脑上清楚地看到他，其他工厂则隐没在薄雾中。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">Thought Leadership for Manufacturers: Why US Buyers Should See Your Founder</h3></div></a>
+<a class="th-card" href="/blog/pt/trade-show-to-search-social-assets/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t58.jpg" alt="一个配有摄像机和麦克风的橙色展位位于蜿蜒小路的起点，路旁的蓝灰色树木越长越高，结满视频、对话和文章图标，小路尽头是一个搜索框。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Cross-border</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">After the Trade Show: Turn Canton Fair Exposure Into Lasting Search Assets</h3></div></a>
+<a class="th-card" href="/blog/pt/us-buyers-ai-research-citable-content/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t57.jpg" alt="一台小吊车把一排六块内容图块（身份卡、规格表、对话气泡、证书、天平和星星）吊向AI答案窗口，窗口里排在第一位的是橙色工厂徽章。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">GEO e busca por IA</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">US Buyers Now Ask AI to Find Suppliers: The Citable Content You Need</h3></div></a>
+<a class="th-card" href="/blog/pt/made-in-china-story-localized-thought-leadership/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t56.jpg" alt="一本打开的立体书，一页是工程师在工厂里用卡尺测量精密零件，另一页是美国家庭在厨房里使用这件产品，一条橙色丝带贯穿两页。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">How to Tell Your Made-in-China Story to US Buyers: A Localization Guide</h3></div></a>
+<a class="th-card" href="/blog/pt/overseas-social-algorithms-thought-leadership/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: #FFFFFF; color: #1D1D1D"><img loading="lazy" decoding="async" src="/assets/blog/hero/t55.jpg" alt="一群灰色绵羊都朝着一个千篇一律的趋势气泡，一只橙色绵羊独自站在被照亮的台子上，举着齿轮和产品原型，周围飘着爱心和分享图标。" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div style="padding: 20px 22px 24px"><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid #E4D8D2; font-size: 12px; font-weight: 600; color: #4D4541">Redes sociais</span><h3 style="margin-top: 12px; font-size: 17px; font-weight: 700; line-height: 1.5">What Social Media Algorithms Reward: Thought Leadership for Chinese Brands</h3></div></a>
 </div>
-<div style="margin-top: 32px"><a class="th-btn" href="/blog/pt/" style="display: inline-flex; align-items: center; gap: 8px; height: 50px; padding: 0 24px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600">Ler todos os artigos →</a></div>
+<div style="margin-top: 32px"><a class="th-btn" href="/blog/pt/" onclick="try{gtag('event','blog_click',{location:'home'})}catch(e){}" style="display: inline-flex; align-items: center; gap: 8px; height: 50px; padding: 0 24px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600">Ler todos os artigos →</a></div>
 </div>
 </section>
 
@@ -1034,7 +1053,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <p style="font-size: 14px; font-weight: 700">Quando você quiser</p>
 <h2 style="margin: 18px auto 0; font-size: clamp(32px, 4.2vw, 56px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em">Converse com a gente por 30 minutos<br>sobre conquistar compradores nas redes sociais internacionais</h2>
 <p style="margin: 22px auto 0; max-width: 38em; font-size: 17px; font-weight: 500; line-height: 1.75">Agende uma conversa gratuita de 30 minutos. Primeiro conhecemos seus produtos e mercados-alvo, depois explicamos o serviço, o preço e como trabalhamos juntos.</p>
-<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="margin-top: 36px; display: inline-flex; align-items: center; gap: 10px; height: 60px; padding: 0 34px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 17px; font-weight: 700"><span>Agende sua conversa estratégica de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'final')" style="margin-top: 36px; display: inline-flex; align-items: center; gap: 10px; height: 60px; padding: 0 34px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 17px; font-weight: 700"><span>Agende sua conversa estratégica de 30 min</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </section>
 
@@ -1053,22 +1072,22 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <a href="#platforms" style="color: #D0C4BF">Estratégias por plataforma</a>
 <a href="#path" style="color: #D0C4BF">Como acontece</a>
 <a href="#pricing" style="color: #D0C4BF">Pacote e preço</a>
-<a href="/blog/pt/" style="color: #D0C4BF">Blog</a>
+<a href="/blog/pt/" onclick="try{gtag('event','blog_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Blog</a>
 </nav>
 <nav aria-label="Empresa" style="flex: 1 1 140px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF">Empresa</h4>
 <a href="#leadership" style="color: #D0C4BF">Quem somos</a>
 <a href="#leadership" style="color: #D0C4BF">Liderança e pesquisa</a>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #D0C4BF">Artigo na ACM SIGIR ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Artigo na ACM SIGIR ↗</a>
 <a href="https://farseev.com" target="_blank" rel="noopener" style="color: #D0C4BF">Prof. Aleks Farseev ↗</a>
 <a href="#faq" style="color: #D0C4BF">Perguntas frequentes</a>
 </nav>
 <nav aria-label="Começar" style="flex: 1 1 140px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF">Comece agora</h4>
-<a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF">Conversa estratégica de 30 min</a>
-<a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF">Fale conosco</a>
+<a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer2')" style="color: #D0C4BF">Conversa estratégica de 30 min</a>
+<a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer_contact')" style="color: #D0C4BF">Fale conosco</a>
 <a href="#faq" style="color: #D0C4BF">O que é a ToucHigh?</a>
-<a href="https://pro.touchigh.ai" style="color: #D0C4BF">Entrar</a>
+<a href="https://pro.touchigh.ai" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}" style="color: #D0C4BF">Entrar</a>
 </nav>
 <nav aria-label="Legal" style="flex: 1 1 120px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF">Legal</h4>
@@ -1104,7 +1123,17 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     });
     try{ localStorage.setItem('tl',l); }catch(e){}
     try{ gtag('event','language_switch',{language:l}); }catch(e){}
+    loadCalendly();
   };
+
+  // Calendly popup widget. Chinese pages do not load it: their booking buttons open the WeCom form
+  // (assets/js/lead-form.js), and calendly.com is slow or blocked in mainland China.
+  function loadCalendly(){
+    if(/^zh/i.test(document.documentElement.lang)||document.getElementById('cal-widget')) return;
+    var c=document.createElement('link'); c.rel='stylesheet'; c.href='https://assets.calendly.com/assets/external/widget.css';
+    var j=document.createElement('script'); j.id='cal-widget'; j.async=true; j.src='https://assets.calendly.com/assets/external/widget.js';
+    document.head.appendChild(c); document.head.appendChild(j);
+  }
 
   // Calendly popup, fall back to a new tab if the widget hasn't loaded
   window.book=function(e,loc){
@@ -1121,16 +1150,16 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static pt page: no client-side language switch */
+  loadCalendly();
 
   var y=document.getElementById('yr'); if(y) y.textContent=(new Date()).getFullYear();
 
-  // close the mobile menu after tapping a link
-  document.querySelectorAll('.nav-links a').forEach(function(a){
-    a.addEventListener('click',function(){
-      var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
-      var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');
-    });
-  });
+  // close the phone menu after tapping a link, tapping outside it, or pressing Escape
+  var nav=document.getElementById('th-nav'), mb=document.querySelector('.menu-btn');
+  function closeMenu(){ nav.classList.remove('open'); mb.setAttribute('aria-expanded','false'); }
+  nav.addEventListener('click',function(e){ if(e.target.closest('a')) closeMenu(); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)&&!mb.contains(e.target)) closeMenu(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nav.classList.contains('open')){ closeMenu(); mb.focus(); } });
 })();
 </script>
 <script>

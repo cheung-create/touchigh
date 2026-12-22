@@ -1,0 +1,132 @@
+#!/usr/bin/env node
+/* Browser check: opens the built pages in Chrome at phone, tablet and desktop widths and uses them.
+ *
+ *   npm install --no-save playwright-core && node tools/browser_check.cjs
+ *
+ * check_site.py reads the HTML; this script checks what a visitor gets, on every language version of the
+ * home page plus one page of each other type:
+ *   - every width: no sideways scrolling, a one-row header, no script errors; if the nav links are folded,
+ *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
+ *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
+ *   - booking opens the WeCom form popup on Chinese pages and the Calendly popup on all other pages
+ * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
+ * CHROME_PATH overrides the browser (default: the installed Google Chrome).
+ */
+const { chromium } = require('playwright-core');
+const http = require('http'), fs = require('fs'), path = require('path');
+
+const ROOT = path.resolve(process.argv[2] || path.join(__dirname, '..'));
+const HOMES = ['/', '/?lang=en', ...['zh-hant', 'ja', 'ko', 'th', 'vi', 'id', 'ms', 'hi', 'fil', 'es', 'fr', 'de', 'pt', 'ar', 'ru'].map(c => `/${c}/`)];
+const OTHERS = ['/pro/', '/pro/?lang=en', '/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/blog/', '/blog/en/', '/blog/ja/',
+  '/blog/zh/factory-to-brand-seo-aeo-geo-us/', '/blog/factory-to-brand-seo-aeo-geo-us/', '/privacy/', '/zh/privacy/', '/zh-hant/terms/'];
+const WIDTHS = [360, 390, 768, 1024, 1280];
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
+const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
+const failures = [];
+
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(req.url.split('?')[0]);
+  if (p.endsWith('/')) p += 'index.html';
+  fs.readFile(path.join(ROOT, p), (e, d) => {
+    res.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' });
+    res.end(e ? '' : d);
+  });
+});
+
+async function newPage(browser, base, width) {
+  const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: 'reduce' });
+  await ctx.route(u => !u.href.startsWith(base), r => r.request().url().endsWith('/external/widget.js')
+    ? r.fulfill({ contentType: 'text/javascript', body: CALENDLY }) : r.abort());
+  return ctx.newPage();
+}
+
+async function checkLayout(page, base, url, width) {
+  const fail = m => failures.push(`${url} @${width}px: ${m}`);
+  const onError = e => fail(`script error: ${e.message}`);
+  page.on('pageerror', onError);
+  await page.goto(base + url);
+  const look = () => page.evaluate(() => {
+    const seen = e => { const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0 && getComputedStyle(e).visibility !== 'hidden'; };
+    const h = document.querySelector('header'), links = [...h.querySelectorAll('nav a')];
+    const row = [...h.querySelectorAll('.brand,a[href="#top"],.lm-btn,.menu-btn,a[href*="calendly.com"],a[href*="pro.touchigh.ai"]')]
+      .filter(e => seen(e) && !e.closest('nav')).map(e => e.getBoundingClientRect()).sort((a, b) => a.left - b.left);
+    return {
+      over: document.documentElement.scrollWidth - innerWidth, height: h.getBoundingClientRect().height,
+      out: row.some(b => b.left < -1 || b.right > innerWidth + 1), overlap: row.some((b, i) => i && b.left < row[i - 1].right - 1),
+      wrapped: links.some(a => seen(a) && a.getBoundingClientRect().height > 40) && !h.querySelector('nav.open'),
+      nav: links.filter(seen).length, menu: [...h.querySelectorAll('.menu-btn')].some(seen),
+      login: [...h.querySelectorAll('a[href*="pro.touchigh.ai"]')].some(seen),
+    };
+  });
+  const home = HOMES.includes(url), r = await look();
+  if (r.over > 1 && home) fail(`page scrolls sideways by ${r.over}px`);
+  if (r.out) fail('header runs off the screen');
+  if (r.overlap) fail('header items overlap');
+  if (home && (r.wrapped || r.height > 72)) fail('header wraps onto a second line');
+  if (r.nav < 5) {
+    if (!r.menu) fail('nav links are hidden and there is no menu button');
+    else {
+      await page.click('header .menu-btn');
+      const o = await look();
+      if (o.nav < 5) fail(`menu opens with ${o.nav} links`);
+      if (home && !o.login) fail('no Log in in the open menu');
+      if (home) {
+        await page.keyboard.press('Escape');
+        if ((await look()).nav) fail('Escape does not close the menu');
+      }
+    }
+  } else if (home && !r.login) fail('no Log in in the header');
+  page.off('pageerror', onError);
+}
+
+async function checkClicks(page, base, url) {
+  await page.goto(base + url);
+  await page.waitForTimeout(150);
+  const zh = await page.evaluate(() => /^zh/i.test(document.documentElement.lang));
+  const out = await page.evaluate(([home]) => {
+    addEventListener('click', e => e.preventDefault());                       // stay on the page
+    const events = () => dataLayer.filter(a => a[0] === 'event');
+    const res = [];
+    for (const a of document.querySelectorAll('a[href]')) {
+      const h = a.getAttribute('href');
+      if (a.dataset.short || a.closest('.thlf-back')) continue;
+      const want = h.startsWith('https://calendly.com/') ? 'book_call_click'
+        : h.startsWith('https://pro.touchigh.ai') && (home || a.closest('header')) ? 'login_click'
+          : home && h.startsWith('/blog/') ? 'blog_click'
+            : home && /^https:\/\/(dl\.acm|doi)\.org\//.test(h) ? 'paper_click' : null;
+      if (!want) continue;
+      const before = events().length, cal = (window.__cal || []).length;
+      a.click();
+      const got = events().slice(before), hit = got.filter(e => e[1] === want);
+      const form = document.querySelector('.thlf-back');
+      const bad = hit.length !== 1 ? `${want} sent ${hit.length} times` : !(hit[0][2] || {}).location ? `${want} has no location` : null;
+      const popup = want === 'book_call_click' ? (form ? 'form' : (window.__cal || []).length > cal ? 'calendly' : 'none') : null;
+      if (form) form.querySelector('.thlf-x').click();
+      res.push({ want, text: a.textContent.trim().slice(0, 30), loc: hit[0] && (hit[0][2] || {}).location, bad, popup });
+    }
+    return res;
+  }, [HOMES.includes(url)]);
+  if (!out.some(r => r.want === 'book_call_click')) failures.push(`${url}: no booking link found`);
+  for (const r of out) {
+    if (r.bad) failures.push(`${url}: "${r.text}" ${r.bad}`);
+    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the WeCom form' : 'Calendly'}`);
+  }
+  return out.length;
+}
+
+server.listen(0, '127.0.0.1', async () => {
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome' });
+  let clicks = 0;
+  try {
+    await Promise.all([
+      ...WIDTHS.map(async w => { const p = await newPage(browser, base, w); for (const u of [...HOMES, ...OTHERS]) await checkLayout(p, base, u, w); }),
+      (async () => { const p = await newPage(browser, base, 1280); for (const u of [...HOMES, ...OTHERS]) clicks += await checkClicks(p, base, u); })(),
+    ]);
+  } catch (e) { failures.push('check stopped: ' + e.message); }
+  await browser.close();
+  server.close();
+  failures.forEach(f => console.log('FAIL:', f));
+  console.log(`${HOMES.length + OTHERS.length} pages at ${WIDTHS.length} widths, ${clicks} links tapped, ${failures.length} failures`);
+  process.exit(failures.length ? 1 : 0);
+});

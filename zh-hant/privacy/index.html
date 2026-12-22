@@ -212,12 +212,12 @@ footer a.beian:hover{color:#fff}
       <a href="/zh-hant/#path">合作流程</a>
       <a href="/zh-hant/#pricing">價格</a>
       <a href="/zh-hant/#faq">常見問題</a>
-      <a href="/blog/zh-hant/">部落格</a>
+      <a href="/blog/zh-hant/" onclick="try{gtag('event','blog_click',{location:'nav'})}catch(e){}">部落格</a>
     </nav>
     <div class="nav-right">
       <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">繁中</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="語言" hidden><li><a href="/zh/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/privacy/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中" aria-current="page">繁體中文</a></li></ul></div><!--/lmenu-->
-      <a class="btn btn-ghost nav-login" href="https://pro.touchigh.ai" rel="noopener">登入</a>
-      <a class="btn btn-primary nav-cta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">預約溝通</a>
+      <a class="btn btn-ghost nav-login" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'nav'})}catch(e){}">登入</a>
+      <a class="btn btn-primary nav-cta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'nav')">預約溝通</a>
       <button class="menu-btn" aria-label="菜單" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
     </div>
   </div>
@@ -337,7 +337,7 @@ footer a.beian:hover{color:#fff}
 
       <div class="doc-foot">
         <p><b>帳戶或資料需要幫助？</b>請寫信至 <a href="mailto:privacy@touchigh.ai" style="color:#fff">privacy@touchigh.ai</a></p>
-        <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">預約溝通</a>
+        <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'legal_privacy')">預約溝通</a>
       </div>
     </article>
   </div>
@@ -369,10 +369,10 @@ footer a.beian:hover{color:#fff}
       </div>
       <div>
         <h4>開始</h4>
-        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">30分鐘策略溝通</a>
-        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">聯繫我們</a>
+        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer')">30分鐘策略溝通</a>
+        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer')">聯繫我們</a>
         <a href="/zh-hant/#faq">ToucHigh是什麼？</a>
-        <a href="https://pro.touchigh.ai" rel="noopener">登入</a>
+        <a href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}">登入</a>
       </div>
       <div>
         <h4>法律資訊</h4>

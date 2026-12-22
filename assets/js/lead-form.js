@@ -12,6 +12,10 @@
  *   WeChat   - the button goes straight to the form.
  * Every other language keeps Calendly.
  *
+ * Analytics: each tap sends book_call_click {location}, exactly as book() does on the other pages, then
+ * lead_form_open when the popup shows, and lead_form_wechat / lead_form_wecom / lead_form_go when the
+ * visitor goes on to the form.
+ *
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
@@ -232,7 +236,11 @@
     if (!a || !lang()) return;
     e.preventDefault();
     e.stopPropagation();
-    var where = (a.textContent || '').trim().slice(0, 20);
+    // this handler stops the link's own onclick="return book(event,'<location>')", so it sends the same
+    // book_call_click event with the same location; links without book() report where they sit on the page
+    var m = /book\(event,\s*'([^']+)'\)/.exec(a.getAttribute('onclick') || '');
+    var where = m ? m[1] : a.closest('header') ? 'nav' : a.closest('footer') ? 'footer' : 'page';
+    try { gtag('event', 'book_call_click', { location: where }); } catch (_) {}
     if (/MicroMessenger|wxwork/i.test(navigator.userAgent)) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       location.href = FORM_URL;

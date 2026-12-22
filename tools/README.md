@@ -20,12 +20,18 @@ Run everything from the repo root.
 | `sitemaps.py` | `sitemap-<hl>.xml` per language + the index at `/sitemap.xml`; updates robots.txt. |
 | `build_i18n.py` | Runs everything above in order (static pages, hubs, articles, menus on every page, sitemaps). |
 | `og.py` | 1200×630 OG cards (text left, artwork right). |
-| `check_site.py` | JSON-LD parses, one `<h1>`, self-canonical, hreflang targets exist and are reciprocal, internal links/assets resolve, sitemaps/feeds are valid XML. Exit 1 on errors. |
+| `check_site.py` | Click tracking on booking, Log in, blog and paper links; Calendly / WeCom form loading; phone menu button and Log in in the header; JSON-LD parses, one `<h1>`, self-canonical, hreflang targets exist and are reciprocal, internal links/assets resolve, sitemaps/feeds are valid XML. Exit 1 on errors. |
+| `browser_check.cjs` | Opens every language's home page and one page of each other type in Chrome at 5 widths (360–1280 px), uses the menu, taps every tracked link and checks that exactly one GA event is sent and the right booking popup opens. Needs `npm install --no-save playwright-core` and Chrome. Exit 1 on failures. |
 
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
-`blog_click`, `pro_click` (links to /pro/ from the landing pages and articles), `landing_click`
-(article → landing page), `language_switch`.
+`blog_click`, `paper_click`, `pro_click` (links to /pro/ from the landing pages and articles), `landing_click`
+(article → landing page), `language_switch`. On Chinese pages `lead-form.js` takes over the booking links and sends the same
+`book_call_click` before the WeCom form opens (`lead_form_open`).
+
+Before replacing a page's HTML (a redesign, an export from a design tool), run both checks on the result:
+the `onclick` handlers, the booking code and the phone menu are easy to lose and nothing looks broken on a desktop.
+The Site checks workflow runs them on every pull request and before the preview site is published.
 
 Article translation workflow: `python3 tools/article_i18n.py export` (todo files for translators) → translators fill
 `<code>.out.tsv` → `python3 tools/article_i18n.py merge <code> <code>.out.tsv && python3 tools/article_i18n.py write <code>`
