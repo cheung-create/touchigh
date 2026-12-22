@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Site checker (stdlib only). Run from anywhere:  python3 tools/check_site.py
 
-Checks every HTML page for: JSON-LD that parses, exactly one <h1>, a canonical whose target exists and
+Checks every HTML page for: click tracking, booking and the phone menu (check_interactions), JSON-LD that parses, exactly one <h1>, a canonical whose target exists and
 points back at the page's own file (self-canonical), hreflang targets that exist (and a reciprocal
 cluster), lang/dir attributes, and internal links / assets that resolve to files. Also validates every
 sitemap*.xml as XML and checks that each <loc> resolves. Exit code 1 on any error.
@@ -74,18 +74,69 @@ def page_url_of(f):
     return "/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
 
 
+A_TAG = re.compile(r"<a\s[^>]*>")
+HOMES = {"index.html"} | {c["code"] + "/index.html" for c in L.values()}
+
+
+def check_interactions(rel, s):
+    """Things a redesign can silently drop: click tracking, the booking popup, the phone menu and Log in.
+    (12-15 the home page was rewritten in one go and lost all of them, in all 17 languages.)"""
+    def err(msg):
+        errors.append("%s: %s" % (rel, msg))
+
+    if "/assets/js/ta.js" not in s or "gtag('config','G-XCXZPEFP94'" not in s.replace(", '", ",'"):
+        err("analytics loader (ta.js + gtag config) missing")
+    lang = re.search(r'<html[^>]*\slang="([^"]+)"', s)
+    zh = bool(lang) and lang.group(1).lower().startswith("zh")
+    head = re.search(r"<header\b.*?</header>", s, re.S)
+    head = head.group(0) if head else ""
+    home = rel in HOMES
+    booking = False
+    for a in A_TAG.findall(s):
+        href = re.search(r'\shref="([^"]*)"', a)
+        href = href.group(1) if href else ""
+        if href.startswith("https://calendly.com/"):
+            booking = True
+            if not re.search(r"onclick=\"return book\(event,'[\w-]+'\)\"", a):
+                err("booking link without onclick=\"return book(event,'<location>')\"")
+        elif href.startswith("https://pro.touchigh.ai") and (home or a in head) and "'login_click'" not in a and "'pro_click'" not in a:
+            err("Log in / PRO link without a login_click or pro_click event")
+        elif home and re.match(r"/blog/", href) and "data-short" not in a and "'blog_click'" not in a:
+            err("blog link %s without a blog_click event" % href)
+        elif home and re.match(r"https://(dl\.acm|doi)\.org/", href) and "'paper_click'" not in a:
+            err("paper link %s without a paper_click event" % href)
+    if booking:
+        if "window.book=function" not in s:
+            err("booking links but no window.book()")
+        if (zh or 'data-setlang="zh"' in s) and "/assets/js/lead-form.js" not in s:
+            err("Chinese page with booking links but no lead-form.js")
+        if not zh and "assets.calendly.com/assets/external/widget.js" not in s:
+            err("booking links but the Calendly widget is never loaded")
+    if re.search(r"<nav\b", head):
+        if 'class="menu-btn"' not in head and 'class="th-menu"' not in head:
+            err("header has a nav but no menu button for phones")
+        if "https://pro.touchigh.ai" not in head:
+            err("header has no Log in link")
+
+
 def check_page(f, hreflang_map):
     s = open(f, encoding="utf-8").read()
     rel = os.path.relpath(f, ROOT)
     if REDIRECT.search(rel):
         return
+    check_interactions(rel.replace(os.sep, "/"), s)
     p = P()
     p.feed(s)
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
         try:
-            json.loads(m.group(1))
+            ld = json.loads(m.group(1))
         except Exception as e:  # noqa: BLE001
             errors.append("%s: JSON-LD does not parse (%s)" % (rel, e))
+            continue
+        for sel in (ld.get("speakable") or {}).get("cssSelector", []) if isinstance(ld, dict) else []:
+            t = sel.split()[0]
+            if not re.search(r'\sid="%s"' % re.escape(t[1:]) if t[0] == "#" else r'\sclass="(?:[^"]*\s)?%s[\s"]' % re.escape(t[1:]), s):
+                errors.append("%s: speakable selector %s matches nothing" % (rel, sel))
     if p.h1 != 1:
         errors.append("%s: %d <h1> elements" % (rel, p.h1))
     lang = p.html_attrs.get("lang")

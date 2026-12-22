@@ -221,7 +221,7 @@ def jsonld_for(page, hl, tm, url, src):
     blocks.append({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": P["title"],
                    "description": P["description"], "inLanguage": hl, "isPartOf": {"@id": SITE + "/#website"},
                    "about": {"@id": SITE + "/#org"}, "primaryImageOfPage": SITE + "/og-cover-en.jpg",
-                   "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".hero h1", ".hero .lead"]}})
+                   "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#top h1", "#top h1 + p"] if page == "home" else [".hero h1", ".hero .lead"]}})
     faq = re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>", src, re.S)
     if faq:
         blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": hl, "mainEntity": [
@@ -237,7 +237,11 @@ def jsonld_for(page, hl, tm, url, src):
         blocks.append({"@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": P.get("service_name", "ToucHigh"),
                        "description": P["service"], "provider": {"@id": SITE + "/#org"}, "url": url})
     if "howto_name" in P:
-        steps = re.findall(r'<div class="step[^"]*"[^>]*>.*?<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>', src, re.S)
+        if page == "home":  # the numbered list in the AI engine section
+            ol = re.search(r'<section id="engine".*?<ol\b.*?</ol>', src, re.S)
+            steps = re.findall(r"<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>", ol.group(0), re.S) if ol else []
+        else:
+            steps = re.findall(r'<div class="step[^"]*"[^>]*>.*?<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>', src, re.S)
         if steps:
             blocks.append({"@context": "https://schema.org", "@type": "HowTo", "name": P["howto_name"], "inLanguage": hl, "step": [
                 {"@type": "HowToStep", "position": i + 1, "name": html.unescape(re.sub(r"<[^>]+>", "", n)).strip(),

@@ -416,7 +416,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <div>
         <h4>Commencer</h4>
         <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_footer')">Appel stratégique de 30 min</a>
-        <a href="https://pro.touchigh.ai" rel="noopener">Se connecter</a>
+        <a href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'amazon_footer'})}catch(e){}">Se connecter</a>
         <a href="/llms.txt">Pour les moteurs d'IA (llms.txt)</a>
       </div>
     </div>

@@ -3,6 +3,7 @@
 static language pages, language hubs, articles, language menus + hreflang on every page, sitemaps.
   python3 tools/build_i18n.py            # all languages with >= 97% coverage
 """
+import subprocess
 import os
 import re
 import sys
@@ -54,6 +55,7 @@ def main():
         if localize.coverage(c)[0] >= localize.MIN_COVERAGE and "cats" in hub_i18n.UI.get(hl, {}):
             hub_i18n.render(hl)
     sitemaps.main()
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "track_links.py")], check=True)
 
 
 if __name__ == "__main__":

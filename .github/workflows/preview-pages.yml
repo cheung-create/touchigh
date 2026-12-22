@@ -19,7 +19,11 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  checks:
+    uses: ./.github/workflows/site-checks.yml
+
   deploy:
+    needs: checks   # nothing is published when a check fails
     if: github.repository == 'cheung-create/touchigh'
     runs-on: ubuntu-latest
     environment:

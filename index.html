@@ -188,6 +188,26 @@ html:not([lang^="zh"]) [style*="grid-template-columns: 88px minmax(0, 1fr) 64px"
 html:not([lang^="zh"]) #top h1{font-size:clamp(34px,4vw,56px)!important;letter-spacing:-0.025em}
 html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:clamp(36px,3.6vw,52px)!important}
 @media (max-width:480px){header .lm-btn .lm-txt,header .lm-btn .lm-car{display:none}header .lm-btn{padding:7px 9px}header a.th-btn{padding:0 12px!important;font-size:14px!important;white-space:nowrap!important}}
+html:not([lang^="zh"]) p[style*="white-space: nowrap"]{white-space:normal!important}
+html:not([lang^="zh"]) p[style*="white-space: nowrap"]>span{display:inline-block}
+/* Phones, longer languages: package rows put the name above the detail, and the monthly loop becomes a numbered list */
+html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{overflow-wrap:anywhere;hyphens:auto}
+@media (max-width:640px){
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]{grid-template-columns:minmax(0,1fr) 22px!important;gap:4px 16px!important}
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b+span{grid-area:2/1}
+  html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>span:last-child{grid-area:1/2/3/3}
+}
+@media (max-width:399px){
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]{display:flex;flex-direction:column;gap:8px;aspect-ratio:auto!important}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>svg{display:none}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>div{position:static!important;transform:none!important;width:auto!important;margin-bottom:6px}
+  html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>span[style*="translate"]{position:static!important;transform:none!important;max-width:none!important;justify-content:flex-start;text-align:start}
+}
+@media (max-width:359px){
+  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p{overflow-wrap:anywhere;hyphens:auto}
+  html[lang^="zh"] #top h1{font-size:36px!important}
+}
+html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:auto!important}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
 <style id="th-campaign">
@@ -593,8 +613,8 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <p style="font-size: 15px; font-weight: 700; color: #FFFFFF" data-zh="引擎背后的研究，都经过同行评审" data-en="The research behind the engine is peer-reviewed">引擎背后的研究，都经过同行评审</p>
 <div style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
-<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700" data-zh="同行传播分析 ↗" data-en="Competitor communications analytics ↗">同行传播分析 ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF" data-zh="用可解释的 AI 拆解同行在社媒上讲了什么、怎么讲。" data-en="Explainable AI that breaks down what competitors say on social media, and how.">用可解释的 AI 拆解同行在社媒上讲了什么、怎么讲。</span></a>
-<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700" data-zh="内容建议 ↗" data-en="Content recommendations ↗">内容建议 ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF" data-zh="把预测模型和大模型结合，给出能直接执行的营销内容建议。" data-en="Combines predictive models and large language models into marketing content advice you can act on.">把预测模型和大模型结合，给出能直接执行的营销内容建议。</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">The Web Conference (WWW) 2025</span><b style="font-size: 17px; font-weight: 700" data-zh="同行传播分析 ↗" data-en="Competitor communications analytics ↗">同行传播分析 ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF" data-zh="用可解释的 AI 拆解同行在社媒上讲了什么、怎么讲。" data-en="Explainable AI that breaks down what competitors say on social media, and how.">用可解释的 AI 拆解同行在社媒上讲了什么、怎么讲。</span></a>
+<a class="th-btn" href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM TOIS 2025</span><b style="font-size: 17px; font-weight: 700" data-zh="内容建议 ↗" data-en="Content recommendations ↗">内容建议 ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF" data-zh="把预测模型和大模型结合，给出能直接执行的营销内容建议。" data-en="Combines predictive models and large language models into marketing content advice you can act on.">把预测模型和大模型结合，给出能直接执行的营销内容建议。</span></a>
 <a class="th-btn" href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border-radius: 20px; border: 1px solid #413A36; color: #FFFFFF; min-width: 0" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span style="font-size: 12px; font-weight: 700; color: #FF934D">ACM SIGIR 2026</span><b style="font-size: 17px; font-weight: 700" data-zh="避开内容同质化 ↗" data-en="Avoiding look-alike content ↗">避开内容同质化 ↗</b><span style="font-size: 14px; line-height: 1.6; color: #D0C4BF" data-zh="让内容不和同行千篇一律，提升专业可见度。" data-en="Keeps content from looking like everyone else&#x27;s and raises professional visibility.">让内容不和同行千篇一律，提升专业可见度。</span></a>
 </div>
 </div>
@@ -1012,7 +1032,7 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 <p style="font-size: 19px; font-weight: 700">Zhao Kui <span style="font-size: 14px; font-weight: 500; color: #D0C4BF" data-zh="赵奎" data-en="Zhao Kui">赵奎</span></p>
 <p style="margin-top: 4px; font-size: 13px; font-weight: 600; color: #FF934D" data-zh="首席执行官（CEO）" data-en="Chief Executive Officer (CEO)">首席执行官（CEO）</p>
 <p style="margin-top: 10px; font-size: 14px; line-height: 1.6; color: #ECE0DB" data-zh="AI研究者与连续创业者，兼具前沿AI研究实力与千人以上跨国团队领导经验。研究成果发表于ACM SIGIR、ACM MM等国际权威会议，并受邀担任ACM MM 2026产业专家演讲嘉宾。" data-en="AI researcher and serial entrepreneur, combining frontier AI research with experience leading multinational teams of more than a thousand people. His research is published at top international conferences including ACM SIGIR and ACM MM, and he is an invited industry speaker at ACM MM 2026.">AI研究者与连续创业者，兼具前沿AI研究实力与千人以上跨国团队领导经验。研究成果发表于ACM SIGIR、ACM MM等国际权威会议，并受邀担任ACM MM 2026产业专家演讲嘉宾。</p>
-<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)" data-zh="ACM MM 2026 论文 ↗" data-en="ACM MM 2026 paper ↗">ACM MM 2026 论文 ↗</a>
+<a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="margin-top: 10px; display: inline-block; font-size: 13px; font-weight: 600; color: #FFFFFF; border-bottom: 1px solid rgba(255, 255, 255, 0.4)" data-zh="ACM MM 2026 论文 ↗" data-en="ACM MM 2026 paper ↗" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ACM MM 2026 论文 ↗</a>
 </div>
 <div style="min-width: 0">
 <p style="font-size: 19px; font-weight: 700">Kirill Lepikhin</p>
@@ -1038,14 +1058,14 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 <div style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p style="font-size: 14px; font-weight: 700; color: #1D1D1D" data-zh="ToucHigh团队经同行评审的研究成果" data-en="Peer-reviewed research by the ToucHigh team">ToucHigh团队经同行评审的研究成果</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965" data-zh="ACM Multimedia 2026 · 产业专家报告" data-en="ACM Multimedia 2026 · Industry Expert Talk">ACM Multimedia 2026 · 产业专家报告</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965" data-zh="ACM Multimedia 2026 · 现场演示" data-en="ACM Multimedia 2026 · Demo">ACM Multimedia 2026 · 现场演示</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965" data-zh="ACM Multimedia 2026 · 产业专家报告" data-en="ACM Multimedia 2026 · Industry Expert Talk">ACM Multimedia 2026 · 产业专家报告</span><a href="https://doi.org/10.1145/3767308.3839056" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh.ai: Agentic Architectures for AI Influencer Marketing — A Multimedia Retrieval-Centric Approach</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965" data-zh="ACM Multimedia 2026 · 现场演示" data-en="ACM Multimedia 2026 · Demo">ACM Multimedia 2026 · 现场演示</span><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh.ai: From Crushed Parcels to Root Causes: Agentic Multimodal Diagnosis that Experts Can Audit</a></li>
 <li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM SIGIR 2026</span><a href="https://doi.org/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Agentic AI for Automating Professional Visibility and Countering Content Homogenization</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">Personality-Driven Content Generation Platform</a></li>
-<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600">Social Multimedia Influencer Discovery Marketplace</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM TOIS (journal) 2025</span><a href="https://doi.org/10.1145/3725885" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">The Web Conference (WWW) 2025</span><a href="https://doi.org/10.1145/3701716.3715198" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">SOEX: Explainable AI for Competitor Communications Analytics</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2023</span><a href="https://doi.org/10.1145/3539597.3573032" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM WSDM 2021</span><a href="https://doi.org/10.1145/3437963.3441714" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Personality-Driven Content Generation Platform</a></li>
+<li style="padding: 14px 0; border-top: 1px solid #E4D8D2; font-size: 14px; line-height: 1.55"><span style="display: block; font-size: 12px; font-weight: 700; color: #726965">ACM Multimedia 2018</span><a href="https://doi.org/10.1145/3240508.3241387" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Social Multimedia Influencer Discovery Marketplace</a></li>
 </ul>
 </div>
 </div>
@@ -1127,13 +1147,13 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 <a href="https://pro.touchigh.ai/" style="color: #D0C4BF" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}" data-zh="ToucHigh PRO——外拓与获客" data-en="ToucHigh PRO — outbound &amp; lead gen">ToucHigh PRO——外拓与获客</a>
 <a href="/supplier-ai-visibility/" style="color: #D0C4BF" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}" data-zh="供应商AI搜索可见度" data-en="Supplier visibility in AI search">供应商AI搜索可见度</a>
 <a href="/amazon-ads-autopilot/" style="color: #D0C4BF" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}" data-zh="亚马逊卖家广告" data-en="Amazon ads for sellers">亚马逊卖家广告</a>
-<a href="/blog/" data-href-zh="/blog/" data-href-en="/blog/en/" style="color: #D0C4BF" data-zh="博客" data-en="Blog">博客</a>
+<a href="/blog/" data-href-zh="/blog/" data-href-en="/blog/en/" style="color: #D0C4BF" data-zh="博客" data-en="Blog" onclick="try{gtag('event','blog_click',{location:'footer'})}catch(e){}">博客</a>
 </nav>
 <nav aria-label="Company" style="flex: 1 1 140px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF" data-zh="公司" data-en="Company">公司</h4>
 <a href="#leadership" style="color: #D0C4BF" data-zh="关于我们" data-en="About us">关于我们</a>
 <a href="#leadership" style="color: #D0C4BF" data-zh="领导层与研究" data-en="Leadership &amp; research">领导层与研究</a>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #D0C4BF" data-zh="ACM SIGIR论文 ↗" data-en="ACM SIGIR paper ↗">ACM SIGIR论文 ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #D0C4BF" data-zh="ACM SIGIR论文 ↗" data-en="ACM SIGIR paper ↗" onclick="try{gtag('event','paper_click',{location:'footer'})}catch(e){}">ACM SIGIR论文 ↗</a>
 <a href="https://farseev.com" target="_blank" rel="noopener" style="color: #D0C4BF" data-zh="Aleks Farseev教授 ↗" data-en="Prof. Aleks Farseev ↗">Aleks Farseev教授 ↗</a>
 <a href="#faq" style="color: #D0C4BF" data-zh="常见问题" data-en="FAQ">常见问题</a>
 </nav>
@@ -1142,7 +1162,7 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF" data-zh="30分钟策略沟通" data-en="30-min strategy call" onclick="return book(event,'footer2')">30分钟策略沟通</a>
 <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="color: #D0C4BF" data-zh="联系我们" data-en="Contact us" onclick="return book(event,'footer_contact')">联系我们</a>
 <a href="#faq" style="color: #D0C4BF" data-zh="ToucHigh是什么？" data-en="What is ToucHigh?">ToucHigh是什么？</a>
-<a href="https://pro.touchigh.ai" style="color: #D0C4BF" data-zh="登录" data-en="Log in">登录</a>
+<a href="https://pro.touchigh.ai" style="color: #D0C4BF" data-zh="登录" data-en="Log in" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}">登录</a>
 </nav>
 <nav aria-label="Legal" style="flex: 1 1 120px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF" data-zh="法律信息" data-en="Legal">法律信息</h4>
@@ -1167,6 +1187,7 @@ html:not([lang^="zh"]) #top aside p[style*="font-size: clamp(44px"]{font-size:cl
 
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
+    document.title=l==='zh'?'ToucHigh-专注于中国工厂海外社媒获客':'ToucHigh — Overseas social media lead generation for Chinese factories';
     document.querySelectorAll('[data-en]').forEach(function(el){
       var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;
     });

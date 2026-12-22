@@ -127,7 +127,7 @@ def home_parts():
     h2 = re.search(r"(<h2\s[^>]*>)", s[ready:]).group(1)
     p = re.search(r"(<p\s[^>]*data-zh=[^>]*>)", s[ready + len(h2):]).group(1)
     _HOME = {
-        "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav)],
+        "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav) if "th-navonly" not in t],  # th-navonly: shown only inside the home page's phone menu
         "cols": cols,
         "tag": (_attr(tag, "data-zh"), _attr(tag, "data-en")),
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),

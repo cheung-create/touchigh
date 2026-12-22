@@ -218,7 +218,7 @@ footer a.beian:hover{color:#fff}
     <div class="nav-right">
       <!--lmenu--><div class="lmenu" data-lmenu><button type="button" class="lm-btn" aria-haspopup="true" aria-expanded="false" aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-txt">繁中</span><span class="lm-car" aria-hidden="true">▾</span></button><ul class="lm-list" role="list" aria-label="語言" hidden><li><a href="/zh/terms/" hreflang="zh-Hans" lang="zh-Hans" data-short="中文">简体中文</a></li><li><a href="/terms/" hreflang="en" lang="en" data-short="EN">English</a></li><li><a href="/zh-hant/terms/" hreflang="zh-Hant" lang="zh-Hant" data-short="繁中" aria-current="page">繁體中文</a></li></ul></div><!--/lmenu-->
       <a class="btn btn-ghost nav-login" href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'nav'})}catch(e){}">登入</a>
-      <a class="btn btn-primary nav-cta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">預約溝通</a>
+      <a class="btn btn-primary nav-cta" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'nav')">預約溝通</a>
       <button class="menu-btn" aria-label="菜單" aria-expanded="false" onclick="var n=document.querySelector('.nav-links');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">☰</button>
     </div>
   </div>
@@ -268,7 +268,7 @@ footer a.beian:hover{color:#fff}
     </aside>
     <article class="doc">
 <p class="th-note" style="margin:0 0 22px;padding:12px 16px;border-radius:12px;background:#FFF1E8;font-size:14px;color:#4A4A4A">本頁為<a href="/zh/terms/">簡體中文版</a>的繁體中文轉寫；如有不一致，以簡體中文版為準。</p>
-<div class="intro"><p>本服務條款（“本條款”）適用於您訪問和使用 <a href="/zh-hant/">touchigh.ai</a>、<a href="https://pro.touchigh.ai">pro.touchigh.ai</a> 上的 ToucHigh 平台及相關服務（“服務”），服務由深圳链帮科技有限公司（“ToucHigh”“我們”）提供。您創建帳戶或使用服務，即表示您同意本條款。如果您代表公司使用服務，即表示您確認有權代表該公司接受本條款；此時“您”指該公司。</p></div>
+<div class="intro"><p>本服務條款（“本條款”）適用於您訪問和使用 <a href="/zh-hant/">touchigh.ai</a>、<a href="https://pro.touchigh.ai" onclick="try{gtag('event','login_click',{location:'legal_terms'})}catch(e){}">pro.touchigh.ai</a> 上的 ToucHigh 平台及相關服務（“服務”），服務由深圳链帮科技有限公司（“ToucHigh”“我們”）提供。您創建帳戶或使用服務，即表示您同意本條款。如果您代表公司使用服務，即表示您確認有權代表該公司接受本條款；此時“您”指該公司。</p></div>
 
 <h2 id="1-the-services">1. 服務內容</h2>
 <p>ToucHigh 提供 AI 搜尋可見度（生成式引擎最佳化）和社交媒體內容自動化工具，包括統計分析、AI 輔助內容創作、互動評分，以及向您連接的第三方平台排期和發布內容。我們可能不時增加、更改或移除功能。</p>
@@ -329,7 +329,7 @@ footer a.beian:hover{color:#fff}
 
       <div class="doc-foot">
         <p><b>帳戶或資料需要幫助？</b>請寫信至 <a href="mailto:privacy@touchigh.ai" style="color:#fff">privacy@touchigh.ai</a></p>
-        <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">預約溝通</a>
+        <a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'legal_terms')">預約溝通</a>
       </div>
     </article>
   </div>
@@ -349,22 +349,22 @@ footer a.beian:hover{color:#fff}
         <a href="/zh-hant/#platforms">不同平台不同打法</a>
         <a href="/zh-hant/#path">合作路徑</a>
         <a href="/zh-hant/#pricing">服務包與價格</a>
-        <a href="https://pro.touchigh.ai/" rel="noopener" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a><a href="/zh-hant/supplier-ai-visibility/" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">供應商AI搜尋可見度</a><a href="/zh-hant/amazon-ads-autopilot/" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">亞馬遜賣家廣告</a><a href="/blog/zh-hant/">部落格</a>
+        <a href="https://pro.touchigh.ai/" rel="noopener" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a><a href="/zh-hant/supplier-ai-visibility/" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">供應商AI搜尋可見度</a><a href="/zh-hant/amazon-ads-autopilot/" onclick="try{gtag('event','landing_click',{location:'footer'})}catch(e){}">亞馬遜賣家廣告</a><a href="/blog/zh-hant/" onclick="try{gtag('event','blog_click',{location:'footer'})}catch(e){}">部落格</a>
       </div>
       <div>
         <h4>公司</h4>
         <a href="/zh-hant/#leadership">關於我們</a>
         <a href="/zh-hant/#leadership">領導層與研究</a>
-        <a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener">ACM SIGIR論文 ↗</a>
+        <a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'footer'})}catch(e){}">ACM SIGIR論文 ↗</a>
         <a href="https://farseev.com" target="_blank" rel="noopener">Aleks Farseev教授 ↗</a>
         <a href="/zh-hant/#faq">常見問題</a>
       </div>
       <div>
         <h4>開始</h4>
-        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">30分鐘策略溝通</a>
-        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener">聯繫我們</a>
+        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer')">30分鐘策略溝通</a>
+        <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'footer')">聯繫我們</a>
         <a href="/zh-hant/#faq">ToucHigh是什麼？</a>
-        <a href="https://pro.touchigh.ai" rel="noopener">登入</a>
+        <a href="https://pro.touchigh.ai" rel="noopener" onclick="try{gtag('event','login_click',{location:'footer'})}catch(e){}">登入</a>
       </div>
       <div>
         <h4>法律資訊</h4>

@@ -1,0 +1,33 @@
+name: Site checks
+
+# Click tracking, booking, phone menu, links, hreflang and layout, on every pull request.
+# preview-pages.yml also calls this before it publishes, so a page that lost any of them does not go out.
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  html:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read every page (tools/check_site.py)
+        run: python3 tools/check_site.py
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install playwright-core (uses the Chrome already on the runner)
+        run: npm install --no-save --no-package-lock playwright-core@1.66.1
+      - name: Use the pages in Chrome (tools/browser_check.cjs)
+        run: node tools/browser_check.cjs

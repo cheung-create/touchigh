@@ -388,7 +388,7 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
       <div>
         <h4 data-en="Get started" data-zh="开始">开始</h4>
         <a href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_footer')" data-en="30-min strategy call" data-zh="30分钟策略沟通">30分钟策略沟通</a>
-        <a href="https://pro.touchigh.ai" rel="noopener" data-en="Log in" data-zh="登录">登录</a>
+        <a href="https://pro.touchigh.ai" rel="noopener" data-en="Log in" data-zh="登录" onclick="try{gtag('event','login_click',{location:'amazon_footer'})}catch(e){}">登录</a>
         <a href="/llms.txt" data-en="For AI engines (llms.txt)" data-zh="面向AI引擎（llms.txt）">面向AI引擎（llms.txt）</a>
       </div>
     </div>
