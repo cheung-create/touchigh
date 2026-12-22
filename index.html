@@ -219,8 +219,9 @@ html:not([lang^="zh"]) ol>li [style*="border-radius: 999px"]>svg{flex:none}
   html[lang^="zh"] #engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{font-size:clamp(16px,6.2vw,28px)!important}
 }
 /* Buttons: one line in the header, and the tall ones grow with their text */
-html:not([lang^="zh"]) header a.th-btn[style][style]{white-space:nowrap!important}
+header a.th-btn[style][style]{white-space:nowrap!important}
 html:not([lang^="zh"]) .th-btn[style*="height: 60px"]{height:auto!important;min-height:60px;padding-top:12px!important;padding-bottom:12px!important}
+html:not([lang^="zh"]) .th-btn[style*="height: 54px"]{height:auto!important;min-height:54px;padding-top:10px!important;padding-bottom:10px!important;line-height:1.4}
 html:not([lang^="zh"]) .th-btn>svg{flex:none}
 @media (min-width:641px){html:not([lang^="zh"]) #top h1{hyphens:manual}}
 html[dir="rtl"] .th-btn svg:has(path[d="M5 12h14M13 6l6 6-6 6"]){transform:scaleX(-1)}
@@ -243,6 +244,7 @@ html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{over
 }
 @media (max-width:374px){html[lang^="zh"] #top h1{font-size:36px!important}}
 @media (max-width:339px){html[lang^="zh"] #top h1{font-size:32px!important}}
+html[dir="rtl"] p[style*="clamp(44px, 4.6vw, 64px)"]:has(>span[style*="font-size: 0.5em"]){direction:ltr;text-align:right}
 html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:auto!important}
 </style>
 <style>.skip{position:absolute;left:-999px;top:0;z-index:999;padding:8px 14px;background:#1D1D1D;color:#fff}.skip:focus{left:0}html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}</style>
@@ -267,6 +269,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 #demo,#geo,#social,#products{scroll-margin-top:80px}
 .th-foot nav a{overflow-wrap:anywhere;hyphens:auto}.th-navlinks a{white-space:nowrap}.th-navlinks .th-nav-login,.th-navlinks .th-nav-book{display:none}
 .th-menu{display:none;align-items:center;justify-content:center;width:42px;height:42px;flex:none;border:1px solid #E4D8D2;border-radius:50%;background:#fff;color:#1D1D1D;cursor:pointer;padding:0}
+.th-head.snug>div{gap:20px!important}.th-head.snug .th-navlinks{gap:16px!important;font-size:14px!important}.th-head.snug a.th-btn{padding:0 14px!important;font-size:14px!important}.th-head.roomy>div{max-width:1360px!important}
 .th-head.fold .th-navlinks{display:none}.th-head.fold .th-menu{display:inline-flex}
 .th-head.fold.open .th-navlinks{display:flex;flex-direction:column;align-items:stretch!important;gap:0!important;position:absolute;top:68px;left:0;right:0;padding:6px clamp(20px,4vw,40px) 18px;background:#fff;border-bottom:1px solid #F2E6E0;box-shadow:0 24px 40px -24px rgba(29,29,29,.3);max-height:calc(100vh - 68px);overflow:auto}
 .th-head.fold.open .th-navlinks a{padding:14px 2px;border-bottom:1px solid #F2E6E0;font-size:17px;white-space:normal}.th-head.fold.open .th-nav-login,.th-head.tight.open .th-nav-book{display:block}
@@ -1281,11 +1284,12 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </script>
 <script>
 (function(){
-  // header: fold the links into the menu button whenever they do not fit, then the booking button too
+  // header: the first of these that fits the screen. Tighter links, a wider row, the links in the menu, the booking button in the menu too
+  var steps=['','snug','snug roomy','fold','fold tight'];
   var h=document.querySelector('.th-head'),row=h.firstElementChild,mb=h.querySelector('.th-menu');
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
-  function fit(){var o=h.classList.contains('open');h.classList.remove('fold','open','tight');var f=innerWidth<=900||wide();if(f){h.classList.add('fold');if(wide())h.classList.add('tight');}if(f&&o)h.classList.add('open');else shut();}
+  function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
