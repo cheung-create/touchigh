@@ -97,7 +97,7 @@ Isang timbangan na nananatiling pantay, na may tambak ng software boxes, camera,
 <li>Aling account permissions ang kailangan nito, at kaya mo bang bawiin ang mga ito anumang oras?</li>
 </ul>
 
-<p>Ipadaan ang bawat opsyon sa limang tanong na ito at lilinaw ang mga pagkakaiba. Halimbawa ang <a href="/#social">social media autopilot ng ToucHigh</a>: pinagsasama nito sa iisang daloy ang English writing, pre-publish predictions at auto-publishing, at puwede itong i-bundle sa generative engine optimization (GEO), ang trabaho ng pagpapa-cite sa AI answers. Wala pang USD 500 kada buwan ang bundle na sumasaklaw sa SEO, GEO at US social.</p>
+<p>Ipadaan ang bawat opsyon sa limang tanong na ito at lilinaw ang mga pagkakaiba. Halimbawa ang <a href="/#social">social media autopilot ng ToucHigh</a>: pinagsasama nito sa iisang daloy ang English writing, pre-publish predictions at auto-publishing, at puwede itong i-bundle sa generative engine optimization (GEO), ang trabaho ng pagpapa-cite sa AI answers. Wala pang US$800 kada buwan ang bundle na sumasaklaw sa SEO, GEO at US social.</p>
 == insight_quote ==
 Pinipigil ng hindi pantay na resources ang inobasyon; sabay-sabay na iniaangat ng shared resources ang lahat.
 == insight ==

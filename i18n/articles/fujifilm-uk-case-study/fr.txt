@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyse Fujifilm UK : 3 publics, 3 problèmes, 3 idées de campagne
+== seo_title ==
+ToucHigh analyse Fujifilm UK : 3 publics, 3 problèmes, 3 idées de campagne | ToucHigh
+== desc ==
+Sur une année de publications de cinq marques d'appareils photo auprès des photographes britanniques, les posts de promotion produit dépassent les posts…
+== dek ==
+Sur une année de publications de cinq marques d'appareils photo auprès des photographes britanniques, les posts de promotion produit dépassent les posts humains et communautaires d'environ 3,7 contre 1 : la catégorie parle de l'appareil, pas du photographe.
+== section ==
+Études de cas
+== tags ==
+Fujifilm UK | Photo et imagerie | Études de cas
+== keywords ==
+Fujifilm UK, Études de cas, Photo et imagerie, Persona, Point de douleur
+== read ==
+5
+== q ==
+Qu’a révélé l’analyse de Fujifilm UK par ToucHigh ?
+== a ==
+Sur une année de publications de cinq marques d'appareils photo auprès des photographes britanniques, les posts de promotion produit dépassent les posts humains et communautaires d'environ 3,7 contre 1 : la catégorie parle de l'appareil, pas du photographe.
+== takeaways ==
+- The Creative Connector: Les femmes et les photographes émergents sont les voix les moins représentées dans les contenus de la catégorie, et une nouvelle angoisse, celle d'une IA qui aplatit la créativité humaine, monte en dessous.
+- The Nature-Inspired Visionary: Les photographes craignent de rater l'instant fugace
+- The Creative Explorer: L'angoisse du matériel se fait passer pour un problème de fiche technique.
+== alt ==
+ToucHigh analyse Fujifilm UK : 3 publics, 3 problèmes, 3 idées de campagne
+== body ==
+<h2>L’espace libre sur le marché</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Point de douleur</th><th>Angle</th></tr></thead><tbody><tr><td>The Creative Connector</td><td>Les femmes et les photographes émergents sont les voix les moins représentées dans les contenus de la catégorie, et une nouvelle angoisse, celle d'une IA qui aplatit la créativité humaine, monte en dessous.</td><td>ASSUMEZ-LE : passez de la mécanique à l'émotion</td></tr><tr><td>The Nature-Inspired Visionary</td><td>Les photographes craignent de rater l'instant fugace</td><td>SURFEZ SUR LA SAISON : concentrez printemps et automne</td></tr><tr><td>The Creative Explorer</td><td>L'angoisse du matériel se fait passer pour un problème de fiche technique.</td><td>RECADREZ : refusez la guerre des specs</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Créez votre première campagne</h3><p>Jouez ce cas en 60 secondes : choisissez l’acheteur, associez le problème, trouvez l’angle et lancez.</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">Jouer</button></div>
+<h2>Campagne 1 · Appartenance &amp; reconnaissance</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-creative-connector.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Connector</strong><br>Les femmes et les photographes émergents sont les voix les moins représentées dans les contenus de la catégorie, et une nouvelle angoisse, celle d'une IA qui aplatit la créativité humaine, monte en dessous.</p></div>
+<p>Les femmes et les photographes émergents sont les voix les moins représentées de la catégorie, et la crainte que l'IA aplatisse la créativité humaine monte. Les rivaux traitent l'appartenance en UGC et republications : le sentiment d'être vu reste à prendre.</p>
+<p><strong>Insight</strong><br>Toute la catégorie parle de l'appareil photo. Presque personne ne fait sentir au photographe qu'il est vu, et être vu est la conversation que Fujifilm mène déjà.</p><p>« Seen by Fujifilm » sonne juste parce que Fujifilm est la seule marque d'appareils photo dont l'histoire fondatrice est déjà humaine. Placer le photographe, et non le produit, dans le cadre prolonge une voix que vous avez déjà au lieu d'en inventer une.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec « la sensation de l'instant capturé, pas la fiche technique ». Le TOFU met de vrais photographes dans le cadre, le MOFU montre comment fonctionne la mise en lumière, le BOFU les invite à taguer #SeenByFujifilm, puis répondez et remettez leur travail en avant chaque semaine.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-1t1.webp" alt="Le photographe que personne n&#x27;avait remarqué, jusqu&#x27;à aujourd&#x27;hui." width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> Le photographe que personne n'avait remarqué, jusqu'à aujourd'hui.</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-1m1.webp" alt="Dans les coulisses de « Seen by Fujifilm » : comment nous vous mettons en lumière" width="217" height="325" loading="lazy"><figcaption><b>Considération</b> Dans les coulisses de « Seen by Fujifilm » : comment nous vous mettons en lumière</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-1b1.webp" alt="Envoyez votre cliché : faites-vous voir." width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Envoyez votre cliché : faites-vous voir.</figcaption></figure></div>
+<h2>Campagne 2 · La nature et l'instant fugace</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-nature-visionary.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Nature-Inspired Visionary</strong><br>Les photographes craignent de rater l'instant fugace</p></div>
+<p>Les photographes craignent de rater l'instant fugace, et les rivaux parlent plus de nature que Fujifilm : 33,1 % des contenus du secteur contre 20,2 % pour Fuji. Le terrain est DISPUTÉ, votre timing doit donc faire ce que le volume ne peut pas.</p>
+<p><strong>Insight</strong><br>La nature n'attend jamais les réglages parfaits. Les photographes craignent de rater l'instant fugace, et la marque qui les aide à le saisir, plutôt qu'à le spécifier, possède la saison.</p><p>« Catch the Season » est crédible car Fujifilm s'appuie sur plus de 90 ans de science de la couleur photographique. Une histoire sur ce que l'on ressent d'un instant, plutôt que sur les specs de l'appareil, est une histoire que vous pouvez défendre.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec les modes de simulation de film inspirés de vraies pellicules Fujifilm. Le TOFU saisit la photo qui disparaît en une seconde, le MOFU montre une scène à travers chaque rendu pellicule, le BOFU propose le kit de terrain X Series, calé sur la Journée mondiale de la photographie et l'équinoxe d'automne.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-2t1.webp" alt="La nature n&#x27;attendra pas vos réglages" width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> La nature n'attendra pas vos réglages</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-2m1.webp" alt="Une scène, toutes les simulations de film." width="217" height="325" loading="lazy"><figcaption><b>Considération</b> Une scène, toutes les simulations de film.</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-2b1.webp" alt="Essayez la simulation de film à Fujifilm House" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Essayez la simulation de film à Fujifilm House</figcaption></figure></div>
+<h2>Campagne 3 · La confiance pour créer</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-creative-explorer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Explorer</strong><br>L'angoisse du matériel se fait passer pour un problème de fiche technique.</p></div>
+<p>L'angoisse du matériel se fait passer pour un problème de specs, et vos rivaux l'alimentent : Sony s'est tu de juillet à octobre, puis a bondi dès novembre jusqu'à devenir la voix la plus agressive du panel. La guerre des specs se réchauffe, elle ne se calme pas.</p>
+<p><strong>Insight</strong><br>L'angoisse du matériel se fait passer pour un problème de fiche technique. Ce qui manque vraiment aux photographes, c'est la confiance que eux, et leur appareil, ne rateront pas la photo.</p><p>« Won't Miss the Shot » tient parce que Fujifilm peut rejoindre un photographe à tous les niveaux, avec une échelle complète de l'instax au GFX : la confiance que vous promettez a un appareil derrière elle, quel que soit le point de départ.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec des boîtiers tactiles et soignés qui mettent fin à l'intimidation du matériel. Le TOFU nomme la paralysie du choix, le MOFU déroule « un objectif, un jour » et un guide d'objectifs en langage clair, le BOFU offre un parcours « commencez ici » simple avec essai avant achat.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-3t1.webp" alt="Trop d&#x27;objectifs, pas assez de photos." width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> Trop d'objectifs, pas assez de photos.</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-3m1.webp" alt="Quel objectif, honnêtement ?" width="217" height="325" loading="lazy"><figcaption><b>Considération</b> Quel objectif, honnêtement ?</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-3b1.webp" alt="Essayez avant d&#x27;acheter : réservez une démo" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Essayez avant d'acheter : réservez une démo</figcaption></figure></div>
+<h2>Ce que couvre l’analyse</h2><dl class="case-figs"><div><dd>12</dd><dt>mois de contenus analysés</dt></div><div><dd>5</dd><dt>marques comparées</dt></div><div><dd>21</dd><dt>propositions</dt></div><div><dd>39</dd><dt>posts sur un calendrier de 13 semaines</dt></div><div><dd>72</dd><dt>concepts créatifs</dt></div></dl>
+<h2>Ce qu’une usine peut reprendre</h2><ol><li>Partez d’un acheteur réel et d’une inquiétude réelle, pas de votre catalogue.</li><li>Cherchez la question que posent les acheteurs et que vos concurrents laissent sans réponse.</li><li>Prévoyez un contenu par étape : découverte, comparaison, demande.</li></ol>
+== insight_quote ==
+Toute la catégorie parle de l'appareil photo. Presque personne ne fait sentir au photographe qu'il est vu, et être vu est la conversation que Fujifilm mène déjà.
+== insight ==
+« Seen by Fujifilm » : une plateforme de reconnaissance toute l'année qui place le photographe, et non le produit, dans le cadre.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Qui a réalisé cette étude ?
+A: L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh.
+Q: S’agit-il de vraies publicités ?
+A: Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.
+Q: Une usine peut-elle utiliser la même méthode ?
+A: Oui. La méthode part des concurrents et des acheteurs ; elle convient donc aux machines et aux pièces comme aux marques grand public. Réservez un appel de 30 minutes pour la voir appliquée à vos produits.
+== note ==
+L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh. Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.

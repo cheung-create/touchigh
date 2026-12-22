@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -286,7 +293,7 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/ja/supplier-ai-visibility/#webpage","url":"https://touchigh.ai/ja/supplier-ai-visibility/","name":"中国工場のためのChatGPT・AI検索でのサプライヤー可視性 | ToucHigh","description":"バイヤーは今、ChatGPT、Perplexity、Google AIにサプライヤーの候補リストを尋ねます。ToucHighは工場が抜けている箇所を診断し、引用されるページを公開し、AI引用シェアを追跡します。","inLanguage":"ja","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":[".hero h1",".hero .lead"]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ja/supplier-ai-visibility/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"AI検索でのサプライヤー可視性とは？","acceptedAnswer":{"@type":"Answer","text":"バイヤーがChatGPT、Perplexity、Gemini、Copilot、またはGoogleのAI OverviewsやAIモードにサプライヤー探しや比較を頼んだとき、御社の工場の名前が挙がり、正しく説明されるかどうかです。B2BサイトのGEO（生成エンジン最適化）の側面であり、青いリンクで上位に出るだけでなく、回答の中で引用されることを指します。"}},{"@type":"Question","name":"ToucHighはChatGPTが私たちの工場を推薦すると保証できますか？","acceptedAnswer":{"@type":"Answer","text":"AIアシスタントの発言は誰にも保証できません。ToucHighが行うのは測定可能なことです。ChatGPT、Perplexity、Google AI、Geminiで見えていない箇所を診断し、修正（ページ、回答、エンティティデータ）とGEO記事を作成・公開し、AI引用シェアを継続的に追跡して変化を確認できるようにします。予測スコアは公開前の指標であり、保証ではありません。"}},{"@type":"Question","name":"すでにAlibaba.comで販売しています。それでも必要ですか？","acceptedAnswer":{"@type":"Answer","text":"通常は必要です。マーケットプレイスの店舗は重要な問い合わせ経路ですが、形式はプラットフォームが決めます。自社の英語サイトは御社が完全に管理できる一次情報源であり、AI回答は生産能力、認証、連絡先の確認にそれを参照することがよくあります。両者の情報をそろえるのが最善です。"}},{"@type":"Question","name":"どのAIエンジンに対応していますか？","acceptedAnswer":{"@type":"Answer","text":"GEOオートパイロットは、ChatGPT、Perplexity、Google AI Overviews、Gemini、Copilotなど主要なAI回答エンジンに対応しています。"}},{"@type":"Question","name":"どう始めればよく、費用はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"30分の戦略相談を予約してください。その場でAI可視性の診断も行います。ToucHighはGEO＋SNSのセットで月額500米ドル未満から。マネージド型アウトバウンドサービスのToucHigh PROは、相談の中で内容をお見積もりします。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ja/supplier-ai-visibility/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"AI検索でのサプライヤー可視性とは？","acceptedAnswer":{"@type":"Answer","text":"バイヤーがChatGPT、Perplexity、Gemini、Copilot、またはGoogleのAI OverviewsやAIモードにサプライヤー探しや比較を頼んだとき、御社の工場の名前が挙がり、正しく説明されるかどうかです。B2BサイトのGEO（生成エンジン最適化）の側面であり、青いリンクで上位に出るだけでなく、回答の中で引用されることを指します。"}},{"@type":"Question","name":"ToucHighはChatGPTが私たちの工場を推薦すると保証できますか？","acceptedAnswer":{"@type":"Answer","text":"AIアシスタントの発言は誰にも保証できません。ToucHighが行うのは測定可能なことです。ChatGPT、Perplexity、Google AI、Geminiで見えていない箇所を診断し、修正（ページ、回答、エンティティデータ）とGEO記事を作成・公開し、AI引用シェアを継続的に追跡して変化を確認できるようにします。予測スコアは公開前の指標であり、保証ではありません。"}},{"@type":"Question","name":"すでにAlibaba.comで販売しています。それでも必要ですか？","acceptedAnswer":{"@type":"Answer","text":"通常は必要です。マーケットプレイスの店舗は重要な問い合わせ経路ですが、形式はプラットフォームが決めます。自社の英語サイトは御社が完全に管理できる一次情報源であり、AI回答は生産能力、認証、連絡先の確認にそれを参照することがよくあります。両者の情報をそろえるのが最善です。"}},{"@type":"Question","name":"どのAIエンジンに対応していますか？","acceptedAnswer":{"@type":"Answer","text":"GEOオートパイロットは、ChatGPT、Perplexity、Google AI Overviews、Gemini、Copilotなど主要なAI回答エンジンに対応しています。"}},{"@type":"Question","name":"どう始めればよく、費用はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"30分の戦略相談を予約してください。その場でAI可視性の診断も行います。ToucHighはGEO＋SNSのセットで月額US$800未満から。マネージド型アウトバウンドサービスのToucHigh PROは、相談の中で内容をお見積もりします。"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/ja/"},{"@type":"ListItem","position":2,"name":"AI検索でのサプライヤー可視性","item":"https://touchigh.ai/ja/supplier-ai-visibility/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://touchigh.ai/ja/supplier-ai-visibility/#service","name":"ToucHigh AI検索でのサプライヤー可視性","description":"ToucHighのGEOオートパイロットは、ChatGPT、Perplexity、Google AI Overviews、Gemini、Copilotで工場が見えていない箇所を診断し、修正（ページ、回答、エンティティデータ）とプログラマティックGEO記事を作成・公開し、すべてのコンセプトを公開前にクリック率予測でスコアリングし、AI引用シェアを追跡します。マネージド型アウトバウンドサービスのToucHigh PROが、その可視性を質の高い商談につなげます。","provider":{"@id":"https://touchigh.ai/#org"},"url":"https://touchigh.ai/ja/supplier-ai-visibility/"}</script>
 <style id="i18n-css">
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">課題</a>
       <a href="#how">仕組み</a>
       <a href="#faq">よくある質問</a>
-      <a href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/ja/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'supplier_nav'})}catch(e){}">ブログ</a>
     </nav>
     <div class="nav-right">
@@ -333,8 +340,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">中国の工場とB2Bサプライヤー向け · GEOオートパイロット＋ToucHigh PRO</div>
         <h1><span>バイヤーは今、AIにサプライヤー候補を尋ねています。</span> <span class="accent">そのリストに御社の工場を。</span></h1>
         <p class="lead">海外のバイヤーは、どの工場に連絡すべきかをChatGPT、Perplexity、GoogleのAI回答に尋ねることから調達を始めることが増えています。ToucHighはそれらの回答に御社の工場が欠けている箇所を示し、それを補う引用可能なページを作成・公開し、AI引用シェアを追跡します。その後ToucHigh PROが、その可視性を質の高い商談につなげます。</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_hero')"><span>AI可視性の診断を受ける</span> →</a> <a class="btn btn-ghost" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_hero'})}catch(e){}">ToucHigh PROを見る</a></div>
-        <div class="trust"><b>ToucHighエンジンで計測</b><span class="sep">·</span><span>GEO＋SNSは月額500ドル未満から</span><span class="sep">·</span><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color:var(--o-d);font-weight:600">ACM SIGIRで査読済み ↗</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_hero')"><span>AI可視性の診断を受ける</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_hero'})}catch(e){}">ToucHigh PROを見る</a></div>
+        <div class="trust"><b>ToucHighエンジンで計測</b><span class="sep">·</span><span>GEO＋SNSは月額US$800未満から</span><span class="sep">·</span><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color:var(--o-d);font-weight:600">ACM SIGIRで査読済み ↗</a></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/seo</span></div><video poster="/media/article.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHighがトレンドのクエリをGEO記事にしている様子。実際の製品から録画。"><source src="/media/article.webm" type="video/webm"><source src="/media/article.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>実際の製品から録画：トレンドのクエリ1つを完成したGEO記事に。</span></p></div>
     </div>
@@ -363,7 +370,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">ToucHigh PRO · アウトバウンドとリード獲得</div><h2>AIでの可視性をパイプラインに。</h2><p>引用されれば候補リストに載ります。次に、マネージド型アウトバウンドサービスのToucHigh PROが、エンジンがまず貴社ブランドと競合アカウントから計算した戦略に基づき、メール、電話営業、LinkedIn、ビジネスメッセンジャーを運用します。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_pro_band'})}catch(e){}">ToucHigh PROを詳しく見る →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>標準ケイデンス：21日間、約14回の接触、4チャネル、3つの組織階層</span></li><li><span class="chk">✓</span><span>1セットアップあたりAIが7,000以上の戦略バリエーションを下書き。送信は100%人が承認</span></li><li><span class="chk">✓</span><span>あらゆる返信を5分以内に人が引き継ぎ。キルスイッチで60秒以内にすべて停止</span></li><li><span class="chk">✓</span><span>4チャネルすべてでPDPA・GDPR・CAN-SPAMに準拠</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">ToucHigh PRO · アウトバウンドとリード獲得</div><h2>AIでの可視性をパイプラインに。</h2><p>引用されれば候補リストに載ります。次に、マネージド型アウトバウンドサービスのToucHigh PROが、エンジンがまず貴社ブランドと競合アカウントから計算した戦略に基づき、メール、電話営業、LinkedIn、ビジネスメッセンジャーを運用します。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_pro_band'})}catch(e){}">ToucHigh PROを詳しく見る →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>標準ケイデンス：21日間、約14回の接触、4チャネル、3つの組織階層</span></li><li><span class="chk">✓</span><span>1セットアップあたりAIが7,000以上の戦略バリエーションを下書き。送信は100%人が承認</span></li><li><span class="chk">✓</span><span>あらゆる返信を5分以内に人が引き継ぎ。キルスイッチで60秒以内にすべて停止</span></li><li><span class="chk">✓</span><span>4チャネルすべてでPDPA・GDPR・CAN-SPAMに準拠</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="関連記事" style="padding-top:30px">
@@ -373,7 +380,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="faq" aria-label="よくある質問" style="padding-top:20px">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">サプライヤー可視性 · よくある質問</div><h2>よくいただく質問</h2></div><div class="faq"><details open><summary>AI検索でのサプライヤー可視性とは？</summary><p>バイヤーがChatGPT、Perplexity、Gemini、Copilot、またはGoogleのAI OverviewsやAIモードにサプライヤー探しや比較を頼んだとき、御社の工場の名前が挙がり、正しく説明されるかどうかです。B2BサイトのGEO（生成エンジン最適化）の側面であり、青いリンクで上位に出るだけでなく、回答の中で引用されることを指します。</p></details><details><summary>ToucHighはChatGPTが私たちの工場を推薦すると保証できますか？</summary><p>AIアシスタントの発言は誰にも保証できません。ToucHighが行うのは測定可能なことです。ChatGPT、Perplexity、Google AI、Geminiで見えていない箇所を診断し、修正（ページ、回答、エンティティデータ）とGEO記事を作成・公開し、AI引用シェアを継続的に追跡して変化を確認できるようにします。予測スコアは公開前の指標であり、保証ではありません。</p></details><details><summary>すでにAlibaba.comで販売しています。それでも必要ですか？</summary><p>通常は必要です。マーケットプレイスの店舗は重要な問い合わせ経路ですが、形式はプラットフォームが決めます。自社の英語サイトは御社が完全に管理できる一次情報源であり、AI回答は生産能力、認証、連絡先の確認にそれを参照することがよくあります。両者の情報をそろえるのが最善です。</p></details><details><summary>どのAIエンジンに対応していますか？</summary><p>GEOオートパイロットは、ChatGPT、Perplexity、Google AI Overviews、Gemini、Copilotなど主要なAI回答エンジンに対応しています。</p></details><details><summary>どう始めればよく、費用はいくらですか？</summary><p>30分の戦略相談を予約してください。その場でAI可視性の診断も行います。ToucHighはGEO＋SNSのセットで月額500米ドル未満から。マネージド型アウトバウンドサービスのToucHigh PROは、相談の中で内容をお見積もりします。</p></details></div>
+<div class="sec-head"><div class="eyebrow">サプライヤー可視性 · よくある質問</div><h2>よくいただく質問</h2></div><div class="faq"><details open><summary>AI検索でのサプライヤー可視性とは？</summary><p>バイヤーがChatGPT、Perplexity、Gemini、Copilot、またはGoogleのAI OverviewsやAIモードにサプライヤー探しや比較を頼んだとき、御社の工場の名前が挙がり、正しく説明されるかどうかです。B2BサイトのGEO（生成エンジン最適化）の側面であり、青いリンクで上位に出るだけでなく、回答の中で引用されることを指します。</p></details><details><summary>ToucHighはChatGPTが私たちの工場を推薦すると保証できますか？</summary><p>AIアシスタントの発言は誰にも保証できません。ToucHighが行うのは測定可能なことです。ChatGPT、Perplexity、Google AI、Geminiで見えていない箇所を診断し、修正（ページ、回答、エンティティデータ）とGEO記事を作成・公開し、AI引用シェアを継続的に追跡して変化を確認できるようにします。予測スコアは公開前の指標であり、保証ではありません。</p></details><details><summary>すでにAlibaba.comで販売しています。それでも必要ですか？</summary><p>通常は必要です。マーケットプレイスの店舗は重要な問い合わせ経路ですが、形式はプラットフォームが決めます。自社の英語サイトは御社が完全に管理できる一次情報源であり、AI回答は生産能力、認証、連絡先の確認にそれを参照することがよくあります。両者の情報をそろえるのが最善です。</p></details><details><summary>どのAIエンジンに対応していますか？</summary><p>GEOオートパイロットは、ChatGPT、Perplexity、Google AI Overviews、Gemini、Copilotなど主要なAI回答エンジンに対応しています。</p></details><details><summary>どう始めればよく、費用はいくらですか？</summary><p>30分の戦略相談を予約してください。その場でAI可視性の診断も行います。ToucHighはGEO＋SNSのセットで月額US$800未満から。マネージド型アウトバウンドサービスのToucHigh PROは、相談の中で内容をお見積もりします。</p></details></div>
   </div>
 </section>
 <section class="final" aria-label="はじめる">
@@ -381,7 +388,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">準備ができたら、いつでも</div>
     <h2>AIが御社の工場を候補リストに入れるか、確かめましょう。</h2>
     <p class="lead">30分の無料相談を予約してください。英語サイトと主要カテゴリーをいくつかお持ちいただければ、その場でAI可視性を診断し、まずどのページを直すべきかをお示しします。</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_final')"><span>戦略相談を予約</span> →</a> <a class="btn btn-ghost on-dark" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_final')"><span>戦略相談を予約</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -397,7 +404,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/ja/">ホーム</a>
         <a href="/ja/#geo">GEO Autopilot</a>
         <a href="/ja/#social">Social Autopilot</a>
-        <a href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_footer'})}catch(e){}">ToucHigh PRO — アウトバウンドとリード獲得</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_footer'})}catch(e){}">ToucHigh PRO — アウトバウンドとリード獲得</a>
       </div>
       <div>
         <h4>活用例</h4>
@@ -442,5 +449,6 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
+<script src="/assets/js/lead-form.js" defer></script>
 </body>
 </html>

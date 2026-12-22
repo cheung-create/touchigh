@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 inDrive Philippines：3 類人群、3 個痛點、3 個行銷思路
+== seo_title ==
+ToucHigh 分析 inDrive Philippines：3 類人群、3 個痛點、3 個行銷思路 | ToucHigh
+== desc ==
+菲律賓的叫車與外送品類，幾乎只用 Google Ads 投放自動化的 App 安裝廣告。沒有人投放量身打造、以品牌為主的展示型創意——這是 inDrive…
+== dek ==
+菲律賓的叫車與外送品類，幾乎只用 Google Ads 投放自動化的 App 安裝廣告。
+== section ==
+案例
+== tags ==
+inDrive Philippines | 叫車服務 | 案例
+== keywords ==
+inDrive Philippines, 案例, 叫車服務, 人物樣貌, 痛點
+== read ==
+5
+== q ==
+ToucHigh 分析 inDrive Philippines 發現了什麼？
+== a ==
+菲律賓的叫車與外送品類，幾乎只用 Google Ads 投放自動化的 App 安裝廣告。沒有人投放量身打造、以品牌為主的展示型創意——這是 inDrive 的橫幅可以佔據的賽道。
+== takeaways ==
+- Isaiah Corpuz：應對共乘煩惱：價格、安全與掌控
+- Karla Limon：提升共乘服務的安全與信任
+- Alonzo V. Cruz：應對都市塞車：對高效交通方案的需求
+== alt ==
+ToucHigh 分析 inDrive Philippines：3 類人群、3 個痛點、3 個行銷思路
+== body ==
+<h2>市場上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>應對共乘煩惱：價格、安全與掌控</td><td>消費者主權</td></tr><tr><td>Karla Limon</td><td>提升共乘服務的安全與信任</td><td>感知控制</td></tr><tr><td>Alonzo V. Cruz</td><td>應對都市塞車：對高效交通方案的需求</td><td>損失趨避</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<h2>方案 1 · 公平車資掌控</h2>
+<div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>應對共乘煩惱：價格、安全與掌控</p></div>
+<p>在這項矛盾上，inDrive 已經是主導聲音——最新一季 21 則中占 18 則，即 86%。結論為「可主張／已獨佔」，所以你是在守護已握有的領域，而非追逐。</p>
+<p><strong>洞察</strong><br>信任的價格</p><p>你不是在借用公平——它本來就是 inDrive 在 Google Ads 上被標註最多次的品牌特質，偵測 91 次，對比實惠的 75 次，與其全球標語相符。這正是「信任的價格」可信的原因。</p>
+<h3>怎麼上線</h3><p>讓每一則橫幅都靠向「車資由你們共同決定」。TOFU 問誰才應該決定價格，MOFU 展示在接送前談妥車資，BOFU 消除風險——對出價不滿意，直接拒絕就好。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-1t1.webp" alt="你的車資，究竟該由誰定？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 你的車資，究竟該由誰定？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1m1.webp" alt="接送前就設定並談妥你的車資。" width="297" height="198" loading="lazy"><figcaption><b>考慮</b> 接送前就設定並談妥你的車資。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1b1.webp" alt="提出你的車資，今天就上車。" width="297" height="198" loading="lazy"><figcaption><b>轉換</b> 提出你的車資，今天就上車。</figcaption></figure></div>
+<h2>方案 2 · 安全與信任</h2>
+<div class="case-who"><img src="/assets/game/img/p/karla-limon.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Karla Limon</strong><br>提升共乘服務的安全與信任</p></div>
+<p>安全與信任在 8 季中至少有 4 季重現，而 Angkas 每一次都占 85–100% 的份額。對你而言這是「空白地帶」——一個 inDrive 從未主張的持續性領域，而非你憑空捏造的缺口。</p>
+<p><strong>洞察</strong><br>信任之旅</p><p>「信任之旅」建立在 inDrive 廣告本來就傳達的訊號上——在其自身 Google Ads 的品牌特質中，可靠被標註了 69 次。讓乘客看見誰在開車，就把這項特質化為看得見的證明。</p>
+<h3>怎麼上線</h3><p>以證明為主軸，而不是承諾。TOFU 問什麼讓一趟車程感覺安全，MOFU 展示預約前司機的評分，BOFU 讓乘客在評分感覺不對時取消——每個階段 12 個概念，以橫幅廣告形式呈現。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-2t1.webp" alt="究竟是什麼讓一趟車程感覺安全？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 究竟是什麼讓一趟車程感覺安全？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2m1.webp" alt="預約前先查看司機的評分。" width="297" height="198" loading="lazy"><figcaption><b>考慮</b> 預約前先查看司機的評分。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2b1.webp" alt="下一趟就預約有評分的司機。" width="297" height="198" loading="lazy"><figcaption><b>轉換</b> 下一趟就預約有評分的司機。</figcaption></figure></div>
+<h2>方案 3 · 時間與交通</h2>
+<div class="case-who"><img src="/assets/game/img/p/alonzo-cruz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Alonzo V. Cruz</strong><br>應對都市塞車：對高效交通方案的需求</p></div>
+<p>交通與浪費的時間每一季都會回來，但 Maxim 與 Angkas 只把它說成籠統的壅塞成本抱怨。結論為「競爭激烈（可差異化）」——這是一個擁擠的矛盾，只是不在你的角度上。</p>
+<p><strong>洞察</strong><br>穿越損失的蜿蜒街道</p><p>你在這裡並非新手——inDrive 在交通話題中已有實際的份額，儘管是少數。而且由於乘客會比較司機出價並選擇其一，「穿越損失的蜿蜒街道」背後有產品支撐。</p>
+<h3>怎麼上線</h3><p>以你保住的時間為主軸。TOFU 問塞車真的無法避免嗎，MOFU 展示搭車前的即時路線選項，BOFU 邀請嘗試一趟計時的尖峰搭乘——每則標題與行動呼籲都在九個字以內。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-3t1.webp" alt="塞在車陣裡，真的無法避免嗎？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 塞在車陣裡，真的無法避免嗎？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3m1.webp" alt="選一位知道捷徑的司機。" width="297" height="198" loading="lazy"><figcaption><b>考慮</b> 選一位知道捷徑的司機。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3b1.webp" alt="預約今天通勤最快的出價。" width="297" height="198" loading="lazy"><figcaption><b>轉換</b> 預約今天通勤最快的出價。</figcaption></figure></div>
+<h2>分析涵蓋了什麼</h2><dl class="case-figs"><div><dd>24</dd><dt>個月的內容已分析</dt></div><div><dd>7</dd><dt>個品牌比較</dt></div><div><dd>3</dd><dt>個策略支柱</dt></div><div><dd>108</dd><dt>個創意概念</dt></div></dl>
+<h2>工廠可以照著做的三件事</h2><ol><li>從一位真實的買家和一個真實的顧慮出發，而不是從產品目錄出發。</li><li>找到買家在問、同行卻沒有回答的問題。</li><li>每個階段準備一則內容：先被看見，再被比較，最後來詢價。</li></ol>
+== insight_quote ==
+信任的價格
+== insight ==
+缺乏信任時，舒適也可能是牢籠。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 這項研究是誰做的？
+A: 由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。
+Q: 這些是真實投放的廣告嗎？
+A: 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。
+Q: 工廠也能用這套方法嗎？
+A: 可以。這套方法從同行和買家出發，消費品牌適用，機械和零組件也適用。預約 30 分鐘溝通，看看您的產品怎麼做。
+== note ==
+由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。

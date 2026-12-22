@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analiza Tim Hortons Singapore: 3 públicos, 3 problemas, 3 ideas de campaña
+== seo_title ==
+ToucHigh analiza Tim Hortons Singapore: 3 públicos, 3 problemas, 3 ideas de campaña | ToucHigh
+== desc ==
+En 12 meses de contenido Foodie en Singapur, los creadores hicieron del descubrimiento la historia más grande, y ninguna cadena de cafeterías, incluidas…
+== dek ==
+En 12 meses de contenido Foodie en Singapur, los creadores hicieron del descubrimiento la historia más grande, y ninguna cadena de cafeterías, incluidas Tim Hortons y sus seis competidores rastreados, la está contando.
+== section ==
+Casos de estudio
+== tags ==
+Tim Hortons Singapore | Cadenas de café | Casos de estudio
+== keywords ==
+Tim Hortons Singapore, Casos de estudio, Cadenas de café, Persona, Punto de dolor
+== read ==
+5
+== q ==
+¿Qué descubrió el análisis de ToucHigh sobre Tim Hortons Singapore?
+== a ==
+En 12 meses de contenido Foodie en Singapur, los creadores hicieron del descubrimiento la historia más grande, y ninguna cadena de cafeterías, incluidas Tim Hortons y sus seis competidores rastreados, la está contando.
+== takeaways ==
+- Theo Savory: Navegar las decisiones culinarias: explorar los desafíos de comer fuera en la zona
+- Janice Tan: Elevar los momentos cotidianos: atender las necesidades del consumidor de conexión e indulgencia
+- Ayla Chen: Atender la comodidad y el bienestar en los estilos de vida urbanos
+== alt ==
+ToucHigh analiza Tim Hortons Singapore: 3 públicos, 3 problemas, 3 ideas de campaña
+== body ==
+<h2>El hueco en el mercado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Punto de dolor</th><th>Ángulo</th></tr></thead><tbody><tr><td>Theo Savory</td><td>Navegar las decisiones culinarias: explorar los desafíos de comer fuera en la zona</td><td>Expectativas estéticas y experienciales</td></tr><tr><td>Janice Tan</td><td>Elevar los momentos cotidianos: atender las necesidades del consumidor de conexión e indulgencia</td><td>Conexión social</td></tr><tr><td>Ayla Chen</td><td>Atender la comodidad y el bienestar en los estilos de vida urbanos</td><td>Prueba social</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Cree su primera campaña</h3><p>Juegue este caso en 60 segundos: elija el comprador, relacione el problema, escoja el enfoque y lance.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">Jugar ahora</button></div>
+<h2>Campaña 1 · El destino del descubrimiento</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · El Explorador de Sabores</strong><br>Navegar las decisiones culinarias: explorar los desafíos de comer fuera en la zona</p></div>
+<p>El descubrimiento representa el 63 % de lo que publican los creadores para Foodies, mientras que Tim Hortons y los seis competidores están en 0 %. Eso es TERRENO LIBRE en sentido estricto: creadores altos, todas las marcas ausentes.</p>
+<p><strong>Insight</strong><br>El plato de la percepción</p><p>Tim Hortons puede contar esta historia porque hay algo real que descubrir: una red de locales con localizador, un menú distintivo de herencia canadiense y una colaboración activa con Matchaya. Amplía lo que la marca ya publica.</p>
+<h3>Cómo lanzarla</h3><p>Lidera con la línea de características del producto sobre locales que vale la pena descubrir. Ninguna marca aquí tiene publicidad de pago visible, así que puedes reclamar este pilar de forma orgánica: TOFU vende la búsqueda, MOFU muestra el vertido y BOFU nombra el Tims más cercano.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="Mucho café. Pocos lugares que valga la pena encontrar." width="133" height="198" loading="lazy"><figcaption><b>Reconocimiento</b> Mucho café. Pocos lugares que valga la pena encontrar.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="El vertido del Matcha Cloud se describe solo" width="133" height="198" loading="lazy"><figcaption><b>Consideración</b> El vertido del Matcha Cloud se describe solo</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="Tu Tims más cercano está en el localizador" width="133" height="198" loading="lazy"><figcaption><b>Conversión</b> Tu Tims más cercano está en el localizador</figcaption></figure></div>
+<h2>Campaña 2 · Pequeñas alegrías, compartidas</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · La Conectora Comunitaria</strong><br>Elevar los momentos cotidianos: atender las necesidades del consumidor de conexión e indulgencia</p></div>
+<p>La conexión cotidiana es el hilo más fuerte de Tim Hortons: el 27 % de su contenido frente al 14 % de los competidores. El veredicto es PARCIAL, así que la tarea es profundizar un terreno que ya tienes, no reclamar uno nuevo.</p>
+<p><strong>Insight</strong><br>El sabor de pertenecer</p><p>La historia de pertenencia ya tiene hogar: el eslogan 'Now Brewing Smiles in Singapore' de Tim Hortons y sus publicaciones comunitarias existentes significan que amplías una voz, no tomas una prestada.</p>
+<h3>Cómo lanzarla</h3><p>Lidera con la promoción: los sets Deli de $5/$8/$10 y el 30 % de descuento en cajas de donas hacen fácil actuar sobre compartir. La ventana festiva del Q4 amplifica el estar juntos, así que programa BOFU en torno a cajas para la oficina y la mesa familiar.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="Lo mejor del día es pequeño" width="133" height="198" loading="lazy"><figcaption><b>Reconocimiento</b> Lo mejor del día es pequeño</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="Doce donas. Una sala muy ruidosa." width="133" height="198" loading="lazy"><figcaption><b>Consideración</b> Doce donas. Una sala muy ruidosa.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="Reserva la caja de la oficina para el viernes" width="133" height="198" loading="lazy"><figcaption><b>Conversión</b> Reserva la caja de la oficina para el viernes</figcaption></figure></div>
+<h2>Campaña 3 · Combustible para la ciudad activa</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · Entusiasta del Bienestar Empoderado</strong><br>Atender la comodidad y el bienestar en los estilos de vida urbanos</p></div>
+<p>El contenido de estilo de vida activo es el 14 % de la mezcla propia de Tim Hortons, los competidores están ausentes y las personas de bienestar crecen en el panel de creadores. El informe lo califica de EMERGENTE: un hilo por construir, no una pelea por ganar.</p>
+<p><strong>Insight</strong><br>La onda del bienestar</p><p>La historia es creíble porque Tim Hortons ya está presente aquí: la serie Vibe x Tim Hortons Music Run es real y la nueva línea Iced Protein Latte da a los corredores algo con qué recargar.</p>
+<h3>Cómo lanzarla</h3><p>Este pilar tiene la menor interacción de los tres: el terreno menos saturado y más barato de reclamar. Constrúyelo con constancia: TOFU nombra el hambre tras el entrenamiento, MOFU enfrenta un vertido de barista al bote de polvo y BOFU lidera con Tims Rewards.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="Singapur corre a las 6 a. m. ¿Qué la recarga?" width="133" height="198" loading="lazy"><figcaption><b>Reconocimiento</b> Singapur corre a las 6 a. m. ¿Qué la recarga?</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="Primero el espresso, con la proteína incluida" width="133" height="198" loading="lazy"><figcaption><b>Consideración</b> Primero el espresso, con la proteína incluida</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Reserva tu lugar en la línea de salida del Music Run" width="133" height="198" loading="lazy"><figcaption><b>Conversión</b> Reserva tu lugar en la línea de salida del Music Run</figcaption></figure></div>
+<h2>Qué abarcó el análisis</h2><dl class="case-figs"><div><dd>12</dd><dt>meses de contenido analizados</dt></div><div><dd>7</dd><dt>marcas comparadas</dt></div><div><dd>3</dd><dt>pilares estratégicos</dt></div><div><dd>9</dd><dt>propuestas</dt></div><div><dd>108</dd><dt>conceptos creativos</dt></div></dl>
+<h2>Qué puede copiar una fábrica</h2><ol><li>Parta de un comprador real y una preocupación real, no de su catálogo.</li><li>Busque la pregunta que hacen los compradores y que la competencia no responde.</li><li>Prepare un contenido para cada etapa: primer contacto, comparación y consulta.</li></ol>
+== insight_quote ==
+El plato de la percepción
+== insight ==
+Cuando los entornos activan nuestros sentidos, elevan nuestras interacciones y convierten simples comidas en momentos memorables.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: ¿Quién hizo este estudio?
+A: El equipo que está detrás de ToucHigh. Analizamos el mercado y el contenido público de la marca con el mismo motor de IA que impulsa ToucHigh.
+Q: ¿Son anuncios reales?
+A: Son conceptos creativos del estudio, no anuncios publicados ni resultados medidos.
+Q: ¿Puede una fábrica usar el mismo método?
+A: Sí. El método parte de la competencia y de los compradores, así que sirve tanto para maquinaria y piezas como para marcas de consumo. Reserve una llamada de 30 minutos para verlo con sus productos.
+== note ==
+El equipo que está detrás de ToucHigh. Analizamos el mercado y el contenido público de la marca con el mismo motor de IA que impulsa ToucHigh. Son conceptos creativos del estudio, no anuncios publicados ni resultados medidos.

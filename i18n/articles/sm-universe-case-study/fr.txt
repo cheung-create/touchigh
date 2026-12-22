@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyse SM Universe : 3 publics, 3 problèmes, 3 idées de campagne
+== seo_title ==
+ToucHigh analyse SM Universe : 3 publics, 3 problèmes, 3 idées de campagne | ToucHigh
+== desc ==
+Les contenus sur le chant à Singapour ont presque triplé d'une année sur l'autre et le parcours K-pop est désormais disputé, mais la technique vocale…
+== dek ==
+Les contenus sur le chant à Singapour ont presque triplé d'une année sur l'autre et le parcours K-pop est désormais disputé, mais la technique vocale, terrain que les créateurs ont rendu dominant, n'a aucune académie propriétaire.
+== section ==
+Études de cas
+== tags ==
+SM Universe | Formation K-pop | Études de cas
+== keywords ==
+SM Universe, Études de cas, Formation K-pop, Persona, Point de douleur
+== read ==
+5
+== q ==
+Qu’a révélé l’analyse de SM Universe par ToucHigh ?
+== a ==
+Les contenus sur le chant à Singapour ont presque triplé d'une année sur l'autre et le parcours K-pop est désormais disputé, mais la technique vocale, terrain que les créateurs ont rendu dominant, n'a aucune académie propriétaire. C'est l'ouverture de SM Universe.
+== takeaways ==
+- Jin Min-ji: Naviguer dans le parcours de développement vocal
+- Aria Lim: Des formations structurées pour les aspirants artistes K-Pop
+- Jasmine Tan: Nourrir des voix authentiques : surmonter les difficultés vocales
+== alt ==
+ToucHigh analyse SM Universe : 3 publics, 3 problèmes, 3 idées de campagne
+== body ==
+<h2>L’espace libre sur le marché</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Point de douleur</th><th>Angle</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>Naviguer dans le parcours de développement vocal</td><td>Peur de l'échec</td></tr><tr><td>Aria Lim</td><td>Des formations structurées pour les aspirants artistes K-Pop</td><td>Asymétrie d'information</td></tr><tr><td>Jasmine Tan</td><td>Nourrir des voix authentiques : surmonter les difficultés vocales</td><td>Manque de communautés bienveillantes</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Créez votre première campagne</h3><p>Jouez ce cas en 60 secondes : choisissez l’acheteur, associez le problème, trouvez l’angle et lancez.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">Jouer</button></div>
+<h2>Campagne 1 · Maîtrisez votre art</h2>
+<div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · Le Visionnaire vocal</strong><br>Naviguer dans le parcours de développement vocal</p></div>
+<p>Les créateurs ont fait de la technique vocale 79 % de leurs contenus Chant, alors que SM Universe y consacre 4 % et les concurrents 14 %. Le verdict est PUBLIC LAISSÉ → À RECONQUÉRIR : le siège d'autorité sur la voix est libre pour vous.</p>
+<p><strong>Insight</strong><br>Les échos du doute</p><p>Les échos du doute est crédible car la technique est littéralement ce que vend SM Universe : elle forme les voix pour le système le plus exigeant de la pop, via le cours de chant Kpop et le cours particulier 1:1.</p>
+<h3>Comment la lancer</h3><p>C'est le pilier phare, la moitié du plan. Ouvrez avec la proposition de cursus structuré : le TOFU enseigne souffle, tessiture, vocalises et santé vocale, le MOFU ouvre la classe et ses formateurs, et le BOFU oriente les chanteurs vers WhatsApp.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-1t1.webp" alt="Le souffle est le moteur : l&#x27;exercice de soutien de 60 secondes par lequel les coachs vocaux SM ouvrent chaque cours." width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> Le souffle est le moteur : l'exercice de soutien de 60 secondes par lequel les coachs vocaux SM ouvrent chaque cours.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1m1.webp" alt="Dans le cours de chant K-pop :" width="217" height="325" loading="lazy"><figcaption><b>Considération</b> Dans le cours de chant K-pop :</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1b1.webp" alt="Les inscriptions sont ouvertes" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Les inscriptions sont ouvertes</figcaption></figure></div>
+<h2>Campagne 2 · Le vrai parcours</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-lim.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Lim · L'Artiste en devenir</strong><br>Des formations structurées pour les aspirants artistes K-Pop</p></div>
+<p>Les contenus de parcours sont passés de 0 % à 48 % des contenus Chant depuis août 2025. SM Universe y consacre 96 % de ses propres contenus contre 24 % pour les concurrents : DISPUTÉ, porté par la marque : vous tenez la tête, pas tout le terrain.</p>
+<p><strong>Insight</strong><br>La scène silencieuse</p><p>La scène silencieuse tient car SM Universe est la seule académie de Singapour à faire fonctionner le véritable système de formation de SM Entertainment. Révéler le vrai standard est crédible quand on est celui qui le détient.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec la proposition des formateurs : des professionnels qui enseignent le vrai système SM. Le TOFU met à la retraite les mythes d'audition, le MOFU parcourt les standards et le cursus, et le BOFU conclut sur la Préparation aux auditions ou le Programme de formation professionnelle.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-2t1.webp" alt="Ce que les auditions SM recherchent vraiment :" width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> Ce que les auditions SM recherchent vraiment :</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2m1.webp" alt="La check-list d&#x27;audition au standard SM : choix du morceau, vidéo, présentation" width="217" height="325" loading="lazy"><figcaption><b>Considération</b> La check-list d'audition au standard SM : choix du morceau, vidéo, présentation</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2b1.webp" alt="Inscriptions ouvertes pour la préparation aux auditions" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Inscriptions ouvertes pour la préparation aux auditions</figcaption></figure></div>
+<h2>Campagne 3 · Chaque voix entendue</h2>
+<div class="case-who"><img src="/assets/game/img/p/jasmine-tan-smu.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jasmine Tan · L'Interprète inspiré</strong><br>Nourrir des voix authentiques : surmonter les difficultés vocales</p></div>
+<p>Les chanteurs retiennent leur voix par peur du jugement et par isolement. Les créateurs ont ouvert ce registre en 2026 à 21-26 % et aucune académie n'y est entrée : ÉMERGENT, avec SM Universe et les concurrents tous deux à 0 %.</p>
+<p><strong>Insight</strong><br>L'écho des notes</p><p>L'écho des notes est crédible car les showcases et camps de SM Universe mettent littéralement des voix débutantes sur scène. Gardez le registre de la confiance, jamais du deuil : c'est le soin que demande cet espace.</p>
+<h3>Comment la lancer</h3><p>Voyez-y un test à 20 % du plan, mené par les cours particuliers 1:1 du cursus. Le TOFU raconte des premières performances, le MOFU montre une culture de cours collectif sans moquerie, et le BOFU invite les chanteurs à réserver un premier cours.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-3t1.webp" alt="La première note devant du monde est la plus difficile, et celle qui change tout." width="217" height="325" loading="lazy"><figcaption><b>Notoriété</b> La première note devant du monde est la plus difficile, et celle qui change tout.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3m1.webp" alt="Soirées showcase chez SM Universe : une scène conçue pour les débutants comme pour les habitués." width="217" height="325" loading="lazy"><figcaption><b>Considération</b> Soirées showcase chez SM Universe : une scène conçue pour les débutants comme pour les habitués.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3b1.webp" alt="Rejoignez le prochain showcase" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Rejoignez le prochain showcase</figcaption></figure></div>
+<h2>Ce que couvre l’analyse</h2><dl class="case-figs"><div><dd>1306</dd><dt>contenus payants + organiques analysés</dt></div><div><dd>24</dd><dt>mois de contenus analysés</dt></div><div><dd>12</dd><dt>marques comparées</dt></div><div><dd>39</dd><dt>posts sur un calendrier de 13 semaines</dt></div><div><dd>72</dd><dt>concepts créatifs</dt></div></dl>
+<h2>Ce qu’une usine peut reprendre</h2><ol><li>Partez d’un acheteur réel et d’une inquiétude réelle, pas de votre catalogue.</li><li>Cherchez la question que posent les acheteurs et que vos concurrents laissent sans réponse.</li><li>Prévoyez un contenu par étape : découverte, comparaison, demande.</li></ol>
+== insight_quote ==
+Les échos du doute
+== insight ==
+Le succès n'est pas la perfection des résultats mais le courage d'affronter la peur et de suivre sa voix : un art structuré bâtit la confiance.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Qui a réalisé cette étude ?
+A: L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh.
+Q: S’agit-il de vraies publicités ?
+A: Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.
+Q: Une usine peut-elle utiliser la même méthode ?
+A: Oui. La méthode part des concurrents et des acheteurs ; elle convient donc aux machines et aux pièces comme aux marques grand public. Réservez un appel de 30 minutes pour la voir appliquée à vos produits.
+== note ==
+L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh. Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.

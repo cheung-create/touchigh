@@ -1,0 +1,69 @@
+== title ==
+ToucHighがFujifilm UKの市場を分析：3つの顧客層と3つの悩み
+== seo_title ==
+ToucHighがFujifilm UKの市場を分析：3つの顧客層と3つの悩み | ToucHigh
+== desc ==
+カメラブランド5社が英国の写真家向けに1年間で発信した内容では、商品の押し売り投稿が人間味のあるコミュニティ投稿の約3.7倍。このカテゴリが語るのは写真家…
+== dek ==
+カメラブランド5社が英国の写真家向けに1年間で発信した内容では、商品の押し売り投稿が人間味のあるコミュニティ投稿の約3.7倍。
+== section ==
+導入事例
+== tags ==
+Fujifilm UK | カメラ・イメージング | 導入事例
+== keywords ==
+Fujifilm UK, 導入事例, カメラ・イメージング, ペルソナ, 課題
+== read ==
+5
+== q ==
+ToucHighによるFujifilm UKの分析で何がわかりましたか？
+== a ==
+カメラブランド5社が英国の写真家向けに1年間で発信した内容では、商品の押し売り投稿が人間味のあるコミュニティ投稿の約3.7倍。このカテゴリが語るのは写真家ではなく、カメラです。
+== takeaways ==
+- The Creative Connector: 女性と新進写真家は、このカテゴリのコンテンツで最も代弁されていない声であり、その底流には「AIが人間の創造性を平板にしている」という新たな不安が高まっている。
+- The Nature-Inspired Visionary: 写真家は、一瞬を逃すことを恐れている
+- The Creative Explorer: 機材への不安は、スペックの問題のふりをしている。
+== alt ==
+ToucHighがFujifilm UKの市場を分析：3つの顧客層と3つの悩み
+== body ==
+<h2>市場に残された空白</h2>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Creative Connector</td><td>女性と新進写真家は、このカテゴリのコンテンツで最も代弁されていない声であり、その底流には「AIが人間の創造性を平板にしている」という新たな不安が高まっている。</td><td>OWN IT――メカニズムから感情へ</td></tr><tr><td>The Nature-Inspired Visionary</td><td>写真家は、一瞬を逃すことを恐れている</td><td>RIDE THE SEASON――春と秋に集中</td></tr><tr><td>The Creative Explorer</td><td>機材への不安は、スペックの問題のふりをしている。</td><td>REFRAME――スペック競争を拒む</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_fujifilm" data-game-case="fujifilm" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<h2>キャンペーン1 · 帰属と承認</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-creative-connector.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Connector</strong><br>女性と新進写真家は、このカテゴリのコンテンツで最も代弁されていない声であり、その底流には「AIが人間の創造性を平板にしている」という新たな不安が高まっている。</p></div>
+<p>女性と新進写真家は、このカテゴリで最も代弁されていない声であり、AIが人間の創造性を平板にしているという恐れが高まっています。競合は帰属意識をUGCやリポストで発信していますが、「見てもらえる」という感覚は、まだあなたが取れる領域です。</p>
+<p><strong>インサイト</strong><br>カテゴリ全体がカメラについて語っている。写真家に「見てもらえている」と感じさせる人はほとんどいない。そして「見てもらうこと」は、Fujifilmがすでに牽引している会話だ。</p><p>「Seen by Fujifilm」に説得力があるのは、Fujifilmが、マスターストーリーがすでに人間的な唯一のカメラブランドだからです。商品ではなく写真家をフレームに据えることは、新たに声を作るのではなく、すでに持つ声の延長です。</p>
+<h3>公開の進め方</h3><p>「スペック表ではなく、捉えた瞬間の感覚」を軸にします。TOFUで本物の写真家をフレームに収め、MOFUでスポットライトの仕組みを見せ、BOFUで#SeenByFujifilmのタグ付けを促し、毎週その作品に返信して改めて紹介します。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-1t1.webp" alt="誰にも気づかれなかった写真家――今日までは。" width="217" height="325" loading="lazy"><figcaption><b>認知</b> 誰にも気づかれなかった写真家――今日までは。</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-1m1.webp" alt="「Seen by Fujifilm」の舞台裏：あなたにスポットライトを当てる方法" width="217" height="325" loading="lazy"><figcaption><b>検討</b> 「Seen by Fujifilm」の舞台裏：あなたにスポットライトを当てる方法</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-1b1.webp" alt="あなたの1枚を投稿して、見てもらおう。" width="217" height="325" loading="lazy"><figcaption><b>コンバージョン</b> あなたの1枚を投稿して、見てもらおう。</figcaption></figure></div>
+<h2>キャンペーン2 · 自然と、儚い瞬間</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-nature-visionary.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Nature-Inspired Visionary</strong><br>写真家は、一瞬を逃すことを恐れている</p></div>
+<p>写真家は儚い瞬間を逃すことを恐れており、競合はFujifilmよりも自然について多く語っています（業界のコンテンツの33.1%に対しFujifilmは20.2%）。この領域は「CONTESTED」なので、量ではできないことを、タイミングで実現する必要があります。</p>
+<p><strong>インサイト</strong><br>自然は、完璧な設定を待ってはくれない。写真家は儚い瞬間を逃すことを恐れる。そして、スペックではなく、その瞬間を捉える手助けをするブランドが、その季節を制する。</p><p>「Catch the Season」に説得力があるのは、Fujifilmが90年以上にわたる写真の色彩科学の伝統を背景に持つからです。カメラのスペックではなく、瞬間がどう感じられるかというストーリーは、自信を持って支えられます。</p>
+<h3>公開の進め方</h3><p>実在のFujifilmフィルムをベースにしたフィルムシミュレーションモードを軸にします。TOFUで一瞬で消える1枚を捉え、MOFUで1つのシーンをあらゆるフィルムルックで見せ、BOFUでXシリーズ フィールドキットを案内します。世界写真の日と秋分の日に合わせます。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-2t1.webp" alt="自然は、あなたの設定を待ってくれない" width="217" height="325" loading="lazy"><figcaption><b>認知</b> 自然は、あなたの設定を待ってくれない</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-2m1.webp" alt="1つのシーン、すべてのフィルムシミュレーション。" width="217" height="325" loading="lazy"><figcaption><b>検討</b> 1つのシーン、すべてのフィルムシミュレーション。</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-2b1.webp" alt="Fujifilm Houseでフィルムシミュレーションを試そう" width="217" height="325" loading="lazy"><figcaption><b>コンバージョン</b> Fujifilm Houseでフィルムシミュレーションを試そう</figcaption></figure></div>
+<h2>キャンペーン3 · 創造する自信</h2>
+<div class="case-who"><img src="/assets/game/img/p/fuji-creative-explorer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Creative Explorer</strong><br>機材への不安は、スペックの問題のふりをしている。</p></div>
+<p>機材不安はスペックの問題のふりをしており、競合はそれを煽り続けています。Sonyは7月から10月に沈黙したあと、11月から急増し、このセットで最も攻撃的な声になりました。スペック競争は冷めるどころか過熱しています。</p>
+<p><strong>インサイト</strong><br>機材への不安は、スペックの問題のふりをしている。写真家に本当に足りないのは、自分もカメラも決定的瞬間を逃さないという自信だ。</p><p>「Won't Miss the Shot」が成り立つのは、Fujifilmがinstaxからでもあらゆるレベルの写真家に寄り添えるから。instaxからGFXまでの、クリエイターのための完全なラダーがあり、どこから始めても、約束する自信を支えるカメラがあります。</p>
+<h3>公開の進め方</h3><p>機材への気後れをなくす、手触りとデザインにこだわったボディを軸にします。TOFUで選択麻痺を名指しし、MOFUで「1本のレンズ、1日」と平易なレンズガイドを展開し、BOFUでお試し付きのシンプルな「はじめの一歩」ルートを案内します。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/fujifilm-3t1.webp" alt="レンズは多いのに、撮る写真は少ない。" width="217" height="325" loading="lazy"><figcaption><b>認知</b> レンズは多いのに、撮る写真は少ない。</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-3m1.webp" alt="正直、どのレンズ？" width="217" height="325" loading="lazy"><figcaption><b>検討</b> 正直、どのレンズ？</figcaption></figure><figure><img src="/assets/game/img/c/fujifilm-3b1.webp" alt="買う前に試そう――デモを予約" width="217" height="325" loading="lazy"><figcaption><b>コンバージョン</b> 買う前に試そう――デモを予約</figcaption></figure></div>
+<h2>分析の対象</h2><dl class="case-figs"><div><dd>12</dd><dt>か月分のコンテンツを分析</dt></div><div><dd>5</dd><dt>ブランドを比較</dt></div><div><dd>21</dd><dt>件のプロポジション</dt></div><div><dd>39</dd><dt>本の投稿、13 週間のカレンダー</dt></div><div><dd>72</dd><dt>件のクリエイティブ案</dt></div></dl>
+<h2>工場がまねできること</h2><ol><li>製品カタログからではなく、実在する一人のバイヤーと一つの悩みから始めます。</li><li>バイヤーが尋ねているのに競合が答えていない質問を探します。</li><li>認知、比較、問い合わせの各段階に、コンテンツを1本ずつ用意します。</li></ol>
+== insight_quote ==
+カテゴリ全体がカメラについて語っている。写真家に「見てもらえている」と感じさせる人はほとんどいない。そして「見てもらうこと」は、Fujifilmがすでに牽引している会話だ。
+== insight ==
+「Seen by Fujifilm」――商品ではなく写真家をフレームの中心に据える、通年の承認プラットフォーム。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: この調査は誰が行いましたか？
+A: ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。
+Q: 実際に配信された広告ですか？
+A: 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。
+Q: 工場でも同じ方法を使えますか？
+A: はい。競合とバイヤーから始める方法なので、消費者向けブランドにも、機械や部品にも使えます。30分の相談で、貴社製品の場合をご覧ください。
+== note ==
+ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。

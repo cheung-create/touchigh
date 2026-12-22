@@ -15,6 +15,8 @@ Run everything from the repo root.
 | `traction_links.py` | Adds the use-case line (landing page + ToucHigh PRO) to the six traction articles. |
 | `localize.py` | Renders home, /pro/ and both landing pages into the 15 further languages from `i18n/<code>.json` (segments = the page's `data-en` values, alt/aria-label, demo captions, head metadata from `i18n/pages.json`). `todo <code>` lists untranslated segments, `merge <code> file.tsv` imports `id<TAB>translation` lines. Pages are only built at ≥ 97 % coverage. |
 | `hub_i18n.py` | Renders `/blog/<code>/` from the English hub; cards use the article in that language when it exists, otherwise the English version. |
+| `blog_chrome.py` | Keeps the blog's nav, closing call to action, footer and each article's help box ("How ToucHigh helps") in step with the home page (wording read from `index.html` and the home page's translation memory); Chinese blog pages load `assets/js/lead-form.js`. Applied by `articles.py` and `hub_i18n.py`; `python3 tools/blog_chrome.py` rewrites every blog page. The per-article `prop_*` fields are no longer shown. |
+| `case_articles.py` | Writes the case-study article sources (`i18n/articles/*-case-study/`) from the campaign game's data in `assets/game/<lang>/` and the wording in `i18n/cases.json`. The game itself is `assets/js/campaign-game.js` + `assets/css/campaign-game.css`; `[data-game]` buttons or `#play=<case>` open it. NB: `assets/` is in .gitignore, so add new files there with `git add -f`. |
 | `langmenu.py` | The shared accessible language menu (`assets/css/lang-menu.css`, `assets/js/lang-menu.js`) and the hreflang cluster. |
 | `sitemaps.py` | `sitemap-<hl>.xml` per language + the index at `/sitemap.xml`; updates robots.txt. |
 | `build_i18n.py` | Runs everything above in order (static pages, hubs, articles, menus on every page, sitemaps). |
@@ -24,7 +26,8 @@ Run everything from the repo root.
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
 `blog_click`, `pro_click` (links to /pro/ from the landing pages and articles), `landing_click`
-(article → landing page), `language_switch`.
+(article → landing page), `language_switch`. Campaign game: `play_game_click` (button, with location), `game_start`,
+`game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
 
 Article translation workflow: `python3 tools/article_i18n.py export` (todo files for translators) → translators fill
 `<code>.out.tsv` → `python3 tools/article_i18n.py merge <code> <code>.out.tsv && python3 tools/article_i18n.py write <code>`

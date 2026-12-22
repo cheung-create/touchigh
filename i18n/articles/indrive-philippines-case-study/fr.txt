@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyse inDrive Philippines : 3 publics, 3 problèmes, 3 idées de campagne
+== seo_title ==
+ToucHigh analyse inDrive Philippines : 3 publics, 3 problèmes, 3 idées de campagne | ToucHigh
+== desc ==
+La catégorie VTC et livraison aux Philippines n'utilise Google Ads presque que pour des campagnes automatisées d'installation d'appli. Personne ne…
+== dek ==
+La catégorie VTC et livraison aux Philippines n'utilise Google Ads presque que pour des campagnes automatisées d'installation d'appli.
+== section ==
+Études de cas
+== tags ==
+inDrive Philippines | VTC | Études de cas
+== keywords ==
+inDrive Philippines, Études de cas, VTC, Persona, Point de douleur
+== read ==
+5
+== q ==
+Qu’a révélé l’analyse de inDrive Philippines par ToucHigh ?
+== a ==
+La catégorie VTC et livraison aux Philippines n'utilise Google Ads presque que pour des campagnes automatisées d'installation d'appli. Personne ne diffuse de créations Display sur mesure portées par la marque : un créneau que les bannières d'inDrive peuvent occuper.
+== takeaways ==
+- Isaiah Corpuz: Les tracas du covoiturage : prix, sécurité et contrôle
+- Karla Limon: Renforcer la sécurité et la confiance dans les services de covoiturage
+- Alonzo V. Cruz: Affronter les embouteillages urbains : le besoin de solutions de transport efficaces
+== alt ==
+ToucHigh analyse inDrive Philippines : 3 publics, 3 problèmes, 3 idées de campagne
+== body ==
+<h2>L’espace libre sur le marché</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Point de douleur</th><th>Angle</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>Les tracas du covoiturage : prix, sécurité et contrôle</td><td>Souveraineté du consommateur</td></tr><tr><td>Karla Limon</td><td>Renforcer la sécurité et la confiance dans les services de covoiturage</td><td>Contrôle perçu</td></tr><tr><td>Alonzo V. Cruz</td><td>Affronter les embouteillages urbains : le besoin de solutions de transport efficaces</td><td>Aversion à la perte</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Créez votre première campagne</h3><p>Jouez ce cas en 60 secondes : choisissez l’acheteur, associez le problème, trouvez l’angle et lancez.</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">Jouer</button></div>
+<h2>Campagne 1 · Le contrôle d'un tarif équitable</h2>
+<div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>Les tracas du covoiturage : prix, sécurité et contrôle</p></div>
+<p>Sur cette tension précise, inDrive est déjà la voix dominante : 18 sur 21 au dernier trimestre, soit 86 %. Le verdict est REVENDICABLE / ACQUIS : vous défendez un terrain que vous tenez déjà, vous ne le poursuivez pas.</p>
+<p><strong>Insight</strong><br>Le prix de la confiance</p><p>Vous n'empruntez pas l'équité : c'est déjà le trait de marque le plus tagué d'inDrive sur Google Ads, avec 91 détections contre 75 pour l'abordabilité, en phase avec son slogan mondial. C'est ce qui rend « Le prix de la confiance » crédible.</p>
+<h3>Comment la lancer</h3><p>Appuyez chaque bannière sur « vous fixez le tarif ensemble ». Le TOFU demande qui devrait vraiment fixer le prix, le MOFU montre un tarif convenu avant la prise en charge, et le BOFU lève le risque : une offre ne vous convient pas, refusez simplement.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-1t1.webp" alt="Qui devrait vraiment fixer le prix de votre course ?" width="297" height="198" loading="lazy"><figcaption><b>Notoriété</b> Qui devrait vraiment fixer le prix de votre course ?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1m1.webp" alt="Fixez et convenez de votre tarif avant la prise en charge." width="297" height="198" loading="lazy"><figcaption><b>Considération</b> Fixez et convenez de votre tarif avant la prise en charge.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1b1.webp" alt="Proposez votre tarif et roulez dès aujourd&#x27;hui." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Proposez votre tarif et roulez dès aujourd'hui.</figcaption></figure></div>
+<h2>Campagne 2 · Sécurité et confiance</h2>
+<div class="case-who"><img src="/assets/game/img/p/karla-limon.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Karla Limon</strong><br>Renforcer la sécurité et la confiance dans les services de covoiturage</p></div>
+<p>Sécurité et confiance revient sur au moins 4 trimestres sur 8, et Angkas la détient à 85-100 % de part à chaque fois. Pour vous, c'est TERRAIN LIBRE : un territoire persistant qu'inDrive n'a jamais revendiqué, pas un vide que vous inventez.</p>
+<p><strong>Insight</strong><br>La course de confiance</p><p>« La course de confiance » s'appuie sur ce que les pubs d'inDrive signalent déjà : la fiabilité est taguée 69 fois parmi les traits de marque dans ses propres Google Ads. Montrer aux passagers qui conduit fait de ce trait une preuve visible.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec des preuves, pas des promesses. Le TOFU demande ce qui rend une course sûre, le MOFU montre la note du chauffeur avant la réservation, et le BOFU laisse les passagers annuler si une note leur déplaît : 12 concepts par étape, en bannières Display paysage.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-2t1.webp" alt="Qu&#x27;est-ce qui rend vraiment une course sûre ?" width="297" height="198" loading="lazy"><figcaption><b>Notoriété</b> Qu'est-ce qui rend vraiment une course sûre ?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2m1.webp" alt="Voyez la note de votre chauffeur avant de réserver." width="297" height="198" loading="lazy"><figcaption><b>Considération</b> Voyez la note de votre chauffeur avant de réserver.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2b1.webp" alt="Réservez un chauffeur noté à votre prochaine course." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez un chauffeur noté à votre prochaine course.</figcaption></figure></div>
+<h2>Campagne 3 · Temps et circulation</h2>
+<div class="case-who"><img src="/assets/game/img/p/alonzo-cruz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Alonzo V. Cruz</strong><br>Affronter les embouteillages urbains : le besoin de solutions de transport efficaces</p></div>
+<p>La circulation et le temps perdu reviennent chaque trimestre, mais Maxim et Angkas les expriment comme une plainte générique sur le coût de la congestion. Le verdict est DISPUTÉ (différenciable) : une tension encombrée, mais pas sur votre angle.</p>
+<p><strong>Insight</strong><br>Naviguer dans les rues sinueuses de la perte</p><p>Vous n'êtes pas un nouveau venu ici : inDrive détient déjà une part réelle, quoique minoritaire, de la conversation sur la circulation. Et comme les passagers comparent les offres de chauffeurs et en choisissent une, « Naviguer dans les rues sinueuses de la perte » s'appuie sur un produit.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec le temps que vous gardez. Le TOFU demande si rester dans les bouchons est vraiment inévitable, le MOFU montre les options d'itinéraire en direct avant la course, et le BOFU invite à une course chronométrée à l'heure de pointe : chaque titre et CTA en neuf mots ou moins.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-3t1.webp" alt="Rester coincé dans les embouteillages est-il vraiment inévitable aujourd&#x27;hui ?" width="297" height="198" loading="lazy"><figcaption><b>Notoriété</b> Rester coincé dans les embouteillages est-il vraiment inévitable aujourd'hui ?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3m1.webp" alt="Choisissez un chauffeur qui connaît le raccourci." width="297" height="198" loading="lazy"><figcaption><b>Considération</b> Choisissez un chauffeur qui connaît le raccourci.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3b1.webp" alt="Réservez l&#x27;offre la plus rapide pour le trajet d&#x27;aujourd&#x27;hui." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez l'offre la plus rapide pour le trajet d'aujourd'hui.</figcaption></figure></div>
+<h2>Ce que couvre l’analyse</h2><dl class="case-figs"><div><dd>24</dd><dt>mois de contenus analysés</dt></div><div><dd>7</dd><dt>marques comparées</dt></div><div><dd>3</dd><dt>piliers stratégiques</dt></div><div><dd>108</dd><dt>concepts créatifs</dt></div></dl>
+<h2>Ce qu’une usine peut reprendre</h2><ol><li>Partez d’un acheteur réel et d’une inquiétude réelle, pas de votre catalogue.</li><li>Cherchez la question que posent les acheteurs et que vos concurrents laissent sans réponse.</li><li>Prévoyez un contenu par étape : découverte, comparaison, demande.</li></ol>
+== insight_quote ==
+Le prix de la confiance
+== insight ==
+Le confort peut être une cage quand la confiance manque.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Qui a réalisé cette étude ?
+A: L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh.
+Q: S’agit-il de vraies publicités ?
+A: Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.
+Q: Une usine peut-elle utiliser la même méthode ?
+A: Oui. La méthode part des concurrents et des acheteurs ; elle convient donc aux machines et aux pièces comme aux marques grand public. Réservez un appel de 30 minutes pour la voir appliquée à vos produits.
+== note ==
+L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh. Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.

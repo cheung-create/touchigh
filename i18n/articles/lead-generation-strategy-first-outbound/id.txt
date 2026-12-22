@@ -87,7 +87,7 @@ Seorang pendiri memandang peta kota di atas meja ke arah sebuah gedung bertanda 
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Kapan masuk akal untuk menyerahkan outbound kepada pihak lain?</h2>
 <p>Mengerjakannya sendiri berhasil sampai suatu saat tidak lagi. Titik patah yang biasa terjadi adalah riset yang terlewat saat minggu sedang padat, telepon yang tidak sempat dilakukan siapa pun, dan rangkaian tindak lanjut yang macet di hari keenam. Jika itu terdengar familier, Anda punya tiga pilihan: merekrut tenaga penjual, memakai agensi, atau memakai layanan yang menggabungkan perangkat lunak dengan tenaga manusia.</p>
-<p>Apa pun pilihan Anda, tuntut hal yang juga akan Anda tuntut dari diri sendiri: pandangan tertulis tentang pasar Anda sebelum siapa pun mengirim pesan, penjangkauan di lebih dari satu kanal, dan KPI (indikator kinerja utama) yang disepakati beserta patokannya. Itulah model di balik <a href="/pro/">outbound ToucHigh PRO yang mengutamakan strategi</a>, tempat analisis pasar dilakukan sebelum email pertama.</p>
+<p>Apa pun pilihan Anda, tuntut hal yang juga akan Anda tuntut dari diri sendiri: pandangan tertulis tentang pasar Anda sebelum siapa pun mengirim pesan, penjangkauan di lebih dari satu kanal, dan KPI (indikator kinerja utama) yang disepakati beserta patokannya. Itulah model di balik <a href="https://pro.touchigh.ai/">outbound ToucHigh PRO yang mengutamakan strategi</a>, tempat analisis pasar dilakukan sebelum email pertama.</p>
 == insight_quote ==
 Networking adalah soal koneksi yang tulus, bukan sekadar mengumpulkan kartu nama.
 == insight ==

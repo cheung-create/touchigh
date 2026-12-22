@@ -56,7 +56,7 @@ Isang tore ng mga block na binuo mula sa website window, map pin, chat bubble at
 <li><strong>Mura ang mga pundasyon pero ilang oras ang kailangan.</strong> Ikaw na ang gumawa nito sa unang buwan.</li>
 <li><strong>Makakakuha lang ng maliit na test budget ang ads pagkatapos ng ikalawang buwan</strong>, at sa likod lang ng mga post na tumalo sa karaniwan mong engagement.</li>
 </ul>
-<p>May mga bundled option na eksaktong para sa budget na ito. Halimbawa, nagsisimula sa ilalim ng $500 kada buwan ang GEO + Social bundle ng ToucHigh, maliit na bahagi ng retainer ng isang US agency, at sinasaklaw nito ang answers at social layers sa iisang workflow.</p>
+<p>May mga bundled option na eksaktong para sa budget na ito. Halimbawa, nagsisimula sa ilalim ng US$800 kada buwan ang GEO + Social bundle ng ToucHigh, maliit na bahagi ng retainer ng isang US agency, at sinasaklaw nito ang answers at social layers sa iisang workflow.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Ano ang dapat kong unang gawin? Isang 30-araw na plan</h2>
 <ol>
@@ -90,7 +90,7 @@ Sabi ng resource dependence theory, kung sino ang may kontrol sa kakaunting reso
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-Binibigyan ng ToucHigh ang small business ng iisang workflow at dalawang growth engine: SEO at GEO kasama ang US social, naka-autopilot mula sa ilalim ng $500 kada buwan.
+Binibigyan ng ToucHigh ang small business ng iisang workflow at dalawang growth engine: SEO at GEO kasama ang US social, naka-autopilot mula sa ilalim ng US$800 kada buwan.
 == prop_items ==
 - <strong>Unang araw:</strong> audit kung saan ka hindi nakikita sa US AI search at saan kulang ang social mo.
 - <strong>Tuloy-tuloy:</strong> isinusulat at inilalabas ng GEO Autopilot ang mga ayos at articles, at isinusulat at sine-schedule ng Social Media Manager Autopilot ang mga post sa native na US English. Nai-score ang bawat piraso para sa predicted performance bago ilabas, tantya at hindi garantiya.

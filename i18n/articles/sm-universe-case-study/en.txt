@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses SM Universe: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses SM Universe: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+Singing content in Singapore nearly tripled year on year and the K-pop pathway is now contested — yet vocal technique, the ground creators made dominant…
+== dek ==
+Singing content in Singapore nearly tripled year on year and the K-pop pathway is now contested — yet vocal technique, the ground creators made dominant, has no academy owner.
+== section ==
+Case studies
+== tags ==
+SM Universe | K-pop training | Case studies
+== keywords ==
+SM Universe, Case studies, K-pop training, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of SM Universe find?
+== a ==
+Singing content in Singapore nearly tripled year on year and the K-pop pathway is now contested — yet vocal technique, the ground creators made dominant, has no academy owner. That is SM Universe's opening.
+== takeaways ==
+- Jin Min-ji: Navigating the Vocal Development Journey
+- Aria Lim: Structured Training Opportunities for Aspiring K-Pop Artists
+- Jasmine Tan: Nurturing Authentic Voices: Overcoming Vocal Challenges
+== alt ==
+ToucHigh analyses SM Universe: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>Navigating the Vocal Development Journey</td><td>Fear of Failure</td></tr><tr><td>Aria Lim</td><td>Structured Training Opportunities for Aspiring K-Pop Artists</td><td>Information Asymmetry</td></tr><tr><td>Jasmine Tan</td><td>Nurturing Authentic Voices: Overcoming Vocal Challenges</td><td>Lack of Supportive Communities</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · Own the Craft</h2>
+<div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · The Vocal Visionary</strong><br>Navigating the Vocal Development Journey</p></div>
+<p>Creators made vocal technique 79% of their Singing content, while SM Universe gives it 4% and competitors 14%. The verdict is AUDIENCE LEFT → RECOVER — the authority seat on the voice is open for you to take.</p>
+<p><strong>Insight</strong><br>The Echoes of Doubt</p><p>The Echoes of Doubt is credible because technique is literally what SM Universe sells — it trains voices for the most demanding system in pop, through the Kpop Vocal Class and the 1:1 Private Class.</p>
+<h3>How to launch it</h3><p>This is the lead pillar and half the plan. Lead with the structured-curriculum proposition: TOFU teaches breath, range, runs and vocal health, MOFU opens up the class and its trainers, and BOFU moves singers to WhatsApp.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-1t1.webp" alt="Breath is the engine: the 60-second support drill SM vocal trainers start every class with." width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> Breath is the engine: the 60-second support drill SM vocal trainers start every class with.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1m1.webp" alt="Inside the Kpop vocal class:" width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> Inside the Kpop vocal class:</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1b1.webp" alt="Intake is open" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Intake is open</figcaption></figure></div>
+<h2>Campaign 2 · The Real Pathway</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-lim.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Lim · The Aspiring Star Performer</strong><br>Structured Training Opportunities for Aspiring K-Pop Artists</p></div>
+<p>Pathway content went from 0% to 48% of Singing content since August 2025. SM Universe puts 96% of its own content here against competitors' 24% — contested, brand-led: you hold the lead, not the whole field.</p>
+<p><strong>Insight</strong><br>The Silent Stage</p><p>The Silent Stage holds because SM Universe is the only academy in Singapore operating the actual SM Entertainment training system. Revealing the real standard is credible when you are the one who holds it.</p>
+<h3>How to launch it</h3><p>Lead with the trainers proposition — professionals teaching the actual SM system. TOFU retires audition myths, MOFU walks through the standards and curriculum, and BOFU closes on Audition Preparation or the Professional Training Programme.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-2t1.webp" alt="What SM auditions actually look for—" width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> What SM auditions actually look for—</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2m1.webp" alt="The sm-standard audition checklist: song choice, video, presentation" width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> The sm-standard audition checklist: song choice, video, presentation</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2b1.webp" alt="Audition preparation enrolment open" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Audition preparation enrolment open</figcaption></figure></div>
+<h2>Campaign 3 · Every Voice Heard</h2>
+<div class="case-who"><img src="/assets/game/img/p/jasmine-tan-smu.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jasmine Tan · The Inspired Performer</strong><br>Nurturing Authentic Voices: Overcoming Vocal Challenges</p></div>
+<p>Singers hold their voice back out of fear of judgment and isolation. Creators opened this register in 2026 at 21–26% and no academy has entered — emerging, with SM Universe and competitors both at 0%.</p>
+<p><strong>Insight</strong><br>The Echo of Notes</p><p>The Echo of Notes is credible because SM Universe's showcases and camps literally put first-time voices on stage. Keep it in the confidence register, never grief — that is the care this space asks of you.</p>
+<h3>How to launch it</h3><p>Treat this as a test at 20% of the plan, led by the curriculum's 1:1 private classes. TOFU tells first-performance stories, MOFU shows a group class culture with zero ridicule, and BOFU invites singers to book a first class.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-3t1.webp" alt="The first note in front of people is the hardest— and the one that changes everything." width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> The first note in front of people is the hardest— and the one that changes everything.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3m1.webp" alt="Showcase nights at SM Universe: a stage built for first-timers and regulars alike." width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> Showcase nights at SM Universe: a stage built for first-timers and regulars alike.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3b1.webp" alt="Join the next showcase" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Join the next showcase</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>1306</dd><dt>paid + organic items analysed</dt></div><div><dd>24</dd><dt>months of content analysed</dt></div><div><dd>12</dd><dt>brands compared</dt></div><div><dd>39</dd><dt>posts in a 13-week calendar</dt></div><div><dd>72</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+The Echoes of Doubt
+== insight ==
+Success is not the perfection of outcomes but the bravery to confront fear and follow the voice — structured craft builds the belief.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">課題</a>
       <a href="#how">仕組み</a>
       <a href="#faq">よくある質問</a>
-      <a href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/ja/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'amazon_nav'})}catch(e){}">ブログ</a>
     </nav>
     <div class="nav-right">
@@ -333,7 +340,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">Amazon出品者向け · 広告オートパイロット</div>
         <h1><span>専任の広告チームなしでAmazon広告を。</span> <span class="accent">先にスコアリング、それから出稿。</span></h1>
         <p class="lead">Amazonは広告運用をAIエージェントに移しつつあり、プラットフォームのツールはAmazonの中で最適化します。ToucHighの広告オートパイロットは1つの戦略でAmazon、Meta、Googleの予算を運用し、ROASに合わせて自動調整、クリエイティブ疲労と予算の判断を代行し、すべてのコンセプトを公開前にスコアリングします。</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>30分の戦略相談を予約</span> →</a> <a class="btn btn-ghost" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">ToucHigh PROを見る</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>30分の戦略相談を予約</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">ToucHigh PROを見る</a></div>
         <div class="trust"><b>ToucHighエンジンで計測</b><span class="sep">·</span><span>Amazon · Meta · Google</span><span class="sep">·</span><span>実際の製品から録画</span></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/ads</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh広告オートパイロットがAmazon、Meta、Googleの予算を調整している様子。実際の製品から録画。"><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>実際の製品から録画：Amazon、Meta、Googleの予算をROASに合わせて自動調整。</span></p></div>
@@ -364,7 +371,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">B2Bや卸売もしていますか？</div><h2>広告では作れないパイプラインを、ToucHigh PROが作ります。</h2><p>代理店、小売バイヤー、卸売の商談向けに、ToucHigh PROは戦略ファーストのアウトバウンドを実行します。AIエージェントと人の専門家が、メール、電話営業、LinkedIn、ビジネスメッセンジャーを担当します。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">ToucHigh PROを詳しく見る →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>まず貴社ブランドと競合アカウントから戦略を計算</span></li><li><span class="chk">✓</span><span>4チャネル・3つの組織階層にわたる21日間のケイデンス</span></li><li><span class="chk">✓</span><span>送信は100%人が承認し、電話はすべて人がかける</span></li><li><span class="chk">✓</span><span>KPIの基準値を契約に明記</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">B2Bや卸売もしていますか？</div><h2>広告では作れないパイプラインを、ToucHigh PROが作ります。</h2><p>代理店、小売バイヤー、卸売の商談向けに、ToucHigh PROは戦略ファーストのアウトバウンドを実行します。AIエージェントと人の専門家が、メール、電話営業、LinkedIn、ビジネスメッセンジャーを担当します。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">ToucHigh PROを詳しく見る →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>まず貴社ブランドと競合アカウントから戦略を計算</span></li><li><span class="chk">✓</span><span>4チャネル・3つの組織階層にわたる21日間のケイデンス</span></li><li><span class="chk">✓</span><span>送信は100%人が承認し、電話はすべて人がかける</span></li><li><span class="chk">✓</span><span>KPIの基準値を契約に明記</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="関連記事" style="padding-top:30px">
@@ -382,7 +389,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">準備ができたら、いつでも</div>
     <h2>お金を使う前に、何を自動化に任せるかを決めましょう。</h2>
     <p class="lead">30分の無料相談を予約してください。ストアのURLと競合1社をお持ちいただければ、ToucHighがその広告とオーガニックコンテンツを読み込み、プランをご説明します。</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>戦略相談を予約</span> →</a> <a class="btn btn-ghost on-dark" href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>戦略相談を予約</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -398,7 +405,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/ja/">ホーム</a>
         <a href="/ja/#geo">GEO Autopilot</a>
         <a href="/ja/#social">Social Autopilot</a>
-        <a href="/ja/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — アウトバウンドとリード獲得</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — アウトバウンドとリード獲得</a>
       </div>
       <div>
         <h4>活用例</h4>
@@ -443,5 +450,6 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
+<script src="/assets/js/lead-form.js" defer></script>
 </body>
 </html>

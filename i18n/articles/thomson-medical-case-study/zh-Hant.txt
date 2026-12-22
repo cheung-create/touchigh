@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 Thomson Medical：3 類人群、3 個痛點、3 個行銷思路
+== seo_title ==
+ToucHigh 分析 Thomson Medical：3 類人群、3 個痛點、3 個行銷思路 | ToucHigh
+== desc ==
+Thomson Medical 與 6 家新加坡競爭對手，就一年來面向父母與家庭的內容進行對照——有些優勢已有回報，也有品類尚未發布的開放領域。
+== dek ==
+Thomson Medical 與 6 家新加坡競爭對手，就一年來面向父母與家庭的內容進行對照——有些優勢已有回報，也有品類尚未發布的開放領域。
+== section ==
+案例
+== tags ==
+Thomson Medical | 私立醫療 | 案例
+== keywords ==
+Thomson Medical, 案例, 私立醫療, 人物樣貌, 痛點
+== read ==
+5
+== q ==
+ToucHigh 分析 Thomson Medical 發現了什麼？
+== a ==
+Thomson Medical 與 6 家新加坡競爭對手，就一年來面向父母與家庭的內容進行對照——有些優勢已有回報，也有品類尚未發布的開放領域。
+== takeaways ==
+- Lina Tan：珍惜稍縱即逝的童年時光：現代育兒的掙扎
+- Lian Tan：應對現代關係與個人幸福的複雜性
+- Mei Lin Tan：走過為人父母的情感旅程
+== alt ==
+ToucHigh 分析 Thomson Medical：3 類人群、3 個痛點、3 個行銷思路
+== body ==
+<h2>市場上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Lina Tan</td><td>珍惜稍縱即逝的童年時光：現代育兒的掙扎</td><td>依附理論（渴望連結）</td></tr><tr><td>Lian Tan</td><td>應對現代關係與個人幸福的複雜性</td><td>認知失調理論</td></tr><tr><td>Mei Lin Tan</td><td>走過為人父母的情感旅程</td><td>社會比較理論</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<h2>方案 1 · 家庭團聚與里程碑時刻</h2>
+<div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · 家庭生活的快樂建築師</strong><br>珍惜稍縱即逝的童年時光：現代育兒的掙扎</p></div>
+<p>這個矛盾占受眾內容的 26.5%，Thomson Medical 的內容則為 0%，且全年 12 個月都維持高位。這是簡報中唯一的「空白地帶」結論——開放領域，也是第一個該投入的地方。</p>
+<p><strong>洞察</strong><br>真正的連結不在完美中綻放，而在共同的不完美中。</p><p>Thomson Medical 有資格講這個故事，因為它陪伴整個歷程——一個集團陪著家庭從懷孕、童年一路走下去。它所談的里程碑，都是它悉心照護的。</p>
+<h3>怎麼上線</h3><p>這是計畫中比重最大的支柱，占 26%。以兒科與兒童健康為主軸：TOFU 慶祝計畫之外的時刻，MOFU 展示認識你家庭的照護團隊，BOFU 預約下一次里程碑檢查。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-1t1.webp" alt="完美的照片不是重點。陪伴才是。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 完美的照片不是重點。陪伴才是。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1m1.webp" alt="我們的兒科團隊，為那些事與願違的日子而在。" width="133" height="198" loading="lazy"><figcaption><b>考慮</b> 我們的兒科團隊，為那些事與願違的日子而在。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1b1.webp" alt="預約孩子的下一次里程碑檢查。" width="133" height="198" loading="lazy"><figcaption><b>轉換</b> 預約孩子的下一次里程碑檢查。</figcaption></figure></div>
+<h2>方案 2 · 父母的心理負荷與現代家庭壓力</h2>
+<div class="case-who"><img src="/assets/game/img/p/lian-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lian Tan · 呵護型多工者</strong><br>應對現代關係與個人幸福的複雜性</p></div>
+<p>心理負荷占 Thomson Medical 內容的 15.2%，競爭對手為 17.1%——「部分」，所以你很接近，只是聲量略輸。它在受眾間全年 12 個月都維持高位：守住並深化它。</p>
+<p><strong>洞察</strong><br>完美是海市蜃樓；擁抱現實的混亂。</p><p>叫父母放下完美，從一個在家庭照護領域有悠久紀錄的品牌口中說出來更有說服力。Thomson Medical 的婦女、兒童與家庭健康傳承超過 45 年，自 1979 年起。</p>
+<h3>怎麼上線</h3><p>以集團旗下 1K+ 位醫護人員為主軸——支持需要面孔。TOFU 把負荷說出口，MOFU 展示一位會問你近況的全科醫師或諮商師，BOFU 提供一場零承諾的對話。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-2t1.webp" alt="育兒不是一場績效考核。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 育兒不是一場績效考核。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2m1.webp" alt="我們的團隊幫你扛起負荷，而不只是診斷。" width="133" height="198" loading="lazy"><figcaption><b>考慮</b> 我們的團隊幫你扛起負荷，而不只是診斷。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2b1.webp" alt="預約家庭健康報到。" width="133" height="198" loading="lazy"><figcaption><b>轉換</b> 預約家庭健康報到。</figcaption></figure></div>
+<h2>方案 3 · 新手父母焦慮與產後孤立／支持</h2>
+<div class="case-who"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Mei Lin Tan · 情感紐帶的呵護者</strong><br>走過為人父母的情感旅程</p></div>
+<p>這個主題在前一年完全缺席之後，從 0 升到每個時段 26.5 則。Thomson Medical 已將 39.4% 的內容投入其中，競爭對手為 14.6%——「受眾流失」，所以請領頭奪回。</p>
+<p><strong>洞察</strong><br>比較滋生不滿，連結促進成長。</p><p>Thomson Medical 是新加坡第一家設有院內試管嬰兒診所的私立醫院，所以它的照護在寶寶出生之前就能開始。「連結勝過比較」是它從一開始就能講的故事。</p>
+<h3>怎麼上線</h3><p>以產後／產後護理為主軸，給予這個支柱 24% 的比重。TOFU 展示生產後孤立真正的樣子，MOFU 讓第一天就開口問成為常態，BOFU 預約產後檢查。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-3t1.webp" alt="新手媽媽不是一場與任何人的競賽。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 新手媽媽不是一場與任何人的競賽。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3m1.webp" alt="我們的婦產科團隊，陪伴情感旅程的每個階段。" width="133" height="198" loading="lazy"><figcaption><b>考慮</b> 我們的婦產科團隊，陪伴情感旅程的每個階段。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3b1.webp" alt="預約產後情緒健康檢查。" width="133" height="198" loading="lazy"><figcaption><b>轉換</b> 預約產後情緒健康檢查。</figcaption></figure></div>
+<h2>分析涵蓋了什麼</h2><dl class="case-figs"><div><dd>12</dd><dt>個月的內容已分析</dt></div><div><dd>7</dd><dt>個品牌比較</dt></div><div><dd>6</dd><dt>個策略支柱</dt></div><div><dd>44</dd><dt>則價值主張</dt></div><div><dd>216</dd><dt>個創意概念</dt></div></dl>
+<h2>工廠可以照著做的三件事</h2><ol><li>從一位真實的買家和一個真實的顧慮出發，而不是從產品目錄出發。</li><li>找到買家在問、同行卻沒有回答的問題。</li><li>每個階段準備一則內容：先被看見，再被比較，最後來詢價。</li></ol>
+== insight_quote ==
+真正的連結不在完美中綻放，而在共同的不完美中。
+== insight ==
+在追求無瑕體驗的過程中，我們常忽略生活中那些孕育深厚情感紐帶的凌亂現實。珍惜不完美，能揭示連結之美。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 這項研究是誰做的？
+A: 由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。
+Q: 這些是真實投放的廣告嗎？
+A: 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。
+Q: 工廠也能用這套方法嗎？
+A: 可以。這套方法從同行和買家出發，消費品牌適用，機械和零組件也適用。預約 30 分鐘溝通，看看您的產品怎麼做。
+== note ==
+由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。

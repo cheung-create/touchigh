@@ -17,3 +17,12 @@ html[dir="rtl"] .srcs ol{padding-left:0;padding-right:20px}
 html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0}
 html[lang="th"] body,html[lang="hi"] body{line-height:1.8}
 html[lang="th"] .eyebrow,html[lang="hi"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="ko"] .eyebrow{letter-spacing:.04em}
+/* case studies: play band, persona line, concept creatives, figures */
+.case-play{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;margin:28px 0;padding:24px 28px;border-radius:20px;background:#FF934D;color:#1D1D1D}
+.case-play>div{flex:1 1 300px}.prose .case-play h3{margin:0;font-size:22px;color:#1D1D1D}.prose .case-play p{margin:6px 0 0;color:#1D1D1D}
+.case-play .btn{background:#1D1D1D;color:#fff;border:0;font-family:inherit;cursor:pointer}.case-play .btn:hover{background:#3a3330}
+.case-who{display:flex;align-items:center;gap:18px;margin:16px 0}.case-who img{flex:none;width:84px;height:84px;border-radius:50%;object-fit:cover}.prose .case-who p{margin:0}
+.case-ads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;margin:14px 0 8px}.case-ads figure{margin:0}.case-ads img{display:block;width:100%;height:auto;border:1px solid #ECE0DB;border-radius:14px}
+.case-ads figcaption{margin-top:8px;font-size:14px;line-height:1.5;color:#4D4541}.case-ads figcaption b{display:block;color:#1D1D1D}
+.case-figs{display:flex;flex-wrap:wrap;gap:20px 44px;margin:14px 0 24px}.case-figs dd{margin:0;font-size:36px;font-weight:700;line-height:1.1}.case-figs dt{max-width:18ch;font-size:14px;color:#4D4541}
+@media(max-width:600px){.case-ads{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}

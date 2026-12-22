@@ -1,0 +1,69 @@
+== title ==
+ToucHigh menganalisis Tim Hortons Singapore: 3 audiens, 3 masalah, 3 idea kempen
+== seo_title ==
+ToucHigh menganalisis Tim Hortons Singapore: 3 audiens, 3 masalah, 3 idea kempen | ToucHigh
+== desc ==
+Merentas 12 bulan kandungan Foodie di Singapura, pencipta menjadikan penemuan cerita terbesar — dan tiada rangkaian kafe, termasuk Tim Hortons dan enam…
+== dek ==
+Merentas 12 bulan kandungan Foodie di Singapura, pencipta menjadikan penemuan cerita terbesar — dan tiada rangkaian kafe, termasuk Tim Hortons dan enam pesaing yang dijejaki, menceritakannya.
+== section ==
+Kajian kes
+== tags ==
+Tim Hortons Singapore | Rangkaian kedai kopi | Kajian kes
+== keywords ==
+Tim Hortons Singapore, Kajian kes, Rangkaian kedai kopi, Persona, Pain point
+== read ==
+5
+== q ==
+Apakah penemuan analisis ToucHigh tentang Tim Hortons Singapore?
+== a ==
+Merentas 12 bulan kandungan Foodie di Singapura, pencipta menjadikan penemuan cerita terbesar — dan tiada rangkaian kafe, termasuk Tim Hortons dan enam pesaing yang dijejaki, menceritakannya.
+== takeaways ==
+- Theo Savory: Mengharungi Pilihan Kulinari: Meneroka Cabaran Makan di Luar Tempatan
+- Janice Tan: Mengangkat Detik Harian: Menangani Keperluan Pengguna untuk Hubungan dan Kemanjaan
+- Ayla Chen: Menangani Kemudahan dan Kesejahteraan dalam Gaya Hidup Bandar
+== alt ==
+ToucHigh menganalisis Tim Hortons Singapore: 3 audiens, 3 masalah, 3 idea kempen
+== body ==
+<h2>Ruang kosong dalam pasaran</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Theo Savory</td><td>Mengharungi Pilihan Kulinari: Meneroka Cabaran Makan di Luar Tempatan</td><td>Jangkaan Estetik dan Pengalaman</td></tr><tr><td>Janice Tan</td><td>Mengangkat Detik Harian: Menangani Keperluan Pengguna untuk Hubungan dan Kemanjaan</td><td>Hubungan Sosial</td></tr><tr><td>Ayla Chen</td><td>Menangani Kemudahan dan Kesejahteraan dalam Gaya Hidup Bandar</td><td>Bukti Sosial</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Bina kempen pertama anda</h3><p>Main kes ini dalam 60 saat: pilih pembeli, padankan masalah, tentukan sudut dan lancarkan.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">Main sekarang</button></div>
+<h2>Kempen 1 · Destinasi Penemuan</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · Penjelajah Rasa</strong><br>Mengharungi Pilihan Kulinari: Meneroka Cabaran Makan di Luar Tempatan</p></div>
+<p>Penemuan membentuk 63% daripada apa yang diterbitkan pencipta untuk Foodie, sementara Tim Hortons dan keenam-enam pesaing berada pada 0%. Itulah RUANG KOSONG dalam erti kata ketat — pencipta tinggi, setiap jenama tiada.</p>
+<p><strong>Insight</strong><br>Pinggan Persepsi</p><p>Tim Hortons boleh menceritakan kisah ini kerana ada sesuatu yang sebenar untuk diterokai — rangkaian kedai dengan pencari lokasi, menu warisan Kanada yang tersendiri dan kolaborasi Matchaya yang aktif. Ia memanjangkan apa yang sudah disiarkan jenama.</p>
+<h3>Cara melancarkannya</h3><p>Mulakan dengan baris ciri produk tentang kedai yang berbaloi diterokai. Tiada jenama di sini menjalankan berbayar yang kelihatan, jadi anda boleh menuntut tonggak ini secara organik — TOFU menjual pemburuan, MOFU menunjukkan tuangan, BOFU menamakan Tims terdekat.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="Banyak kopi. Tidak cukup tempat yang berbaloi dicari." width="133" height="198" loading="lazy"><figcaption><b>Kesedaran</b> Banyak kopi. Tidak cukup tempat yang berbaloi dicari.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Tuangan Matcha Cloud menulis kapsyennya sendiri" width="133" height="198" loading="lazy"><figcaption><b>Pertimbangan</b> Tuangan Matcha Cloud menulis kapsyennya sendiri</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="Tims terdekat anda ada pada pencari lokasi" width="133" height="198" loading="lazy"><figcaption><b>Penukaran</b> Tims terdekat anda ada pada pencari lokasi</figcaption></figure></div>
+<h2>Kempen 2 · Kegembiraan Kecil, Dikongsi</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · Penghubung Komuniti</strong><br>Mengangkat Detik Harian: Menangani Keperluan Pengguna untuk Hubungan dan Kemanjaan</p></div>
+<p>Hubungan harian ialah helaian terkuat Tim Hortons — 27% kandungannya berbanding 14% bagi pesaing. Keputusannya ialah SEBAHAGIAN, jadi tugasnya memperdalam ruang yang sudah anda pegang, bukan menuntut yang baharu.</p>
+<p><strong>Insight</strong><br>Rasa Kekitaan</p><p>Cerita rasa kekitaan sudah ada rumahnya — tagline 'Now Brewing Smiles in Singapore' Tim Hortons dan siaran mengutamakan komuniti sedia ada bermakna anda memanjangkan suara, bukan meminjam suara.</p>
+<h3>Cara melancarkannya</h3><p>Mulakan dengan promosi — set Deli $5/$8/$10 dan 30% diskaun kotak donat menjadikan perkongsian mudah dilakukan. Tetingkap perayaan S4 menguatkan kebersamaan, jadi atur masa BOFU sekitar kotak untuk pejabat dan meja keluarga.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="Bahagian terbaik hari itu kecil" width="133" height="198" loading="lazy"><figcaption><b>Kesedaran</b> Bahagian terbaik hari itu kecil</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="Dua belas donat. Satu bilik yang sangat riuh." width="133" height="198" loading="lazy"><figcaption><b>Pertimbangan</b> Dua belas donat. Satu bilik yang sangat riuh.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="Tempah kotak pejabat untuk Jumaat" width="133" height="198" loading="lazy"><figcaption><b>Penukaran</b> Tempah kotak pejabat untuk Jumaat</figcaption></figure></div>
+<h2>Kempen 3 · Bahan Api untuk Bandar yang Aktif</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · Peminat Kesejahteraan Berdaya</strong><br>Menangani Kemudahan dan Kesejahteraan dalam Gaya Hidup Bandar</p></div>
+<p>Kandungan gaya hidup aktif ialah 14% campuran Tim Hortons sendiri, pesaing tiada dan persona kesejahteraan meningkat dalam panel pencipta. Dek menilainya MUNCUL — helaian untuk dibina, bukan pertarungan untuk dimenangi.</p>
+<p><strong>Insight</strong><br>Riak Kesejahteraan</p><p>Cerita ini boleh dipercayai kerana Tim Hortons sudah hadir di sini — siri Vibe x Tim Hortons Music Run itu nyata, dan barisan Iced Protein Latte baharu memberi pelari sesuatu untuk mengisi semula tenaga.</p>
+<h3>Cara melancarkannya</h3><p>Tonggak ini mempunyai penglibatan terendah daripada ketiga-tiganya — ruang paling kurang sesak dan paling murah untuk dituntut. Binalah dengan mantap: TOFU menamakan lapar selepas senaman, MOFU meletakkan tuangan barista berbanding tab serbuk, BOFU mengetuai dengan Tims Rewards.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="Singapura berlari pada pukul 6 pagi. Apa yang mengisi semula tenaganya?" width="133" height="198" loading="lazy"><figcaption><b>Kesedaran</b> Singapura berlari pada pukul 6 pagi. Apa yang mengisi semula tenaganya?</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="Espresso dahulu, protein terbina dalam" width="133" height="198" loading="lazy"><figcaption><b>Pertimbangan</b> Espresso dahulu, protein terbina dalam</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Tempah tempat garisan permulaan Music Run anda" width="133" height="198" loading="lazy"><figcaption><b>Penukaran</b> Tempah tempat garisan permulaan Music Run anda</figcaption></figure></div>
+<h2>Skop analisis</h2><dl class="case-figs"><div><dd>12</dd><dt>bulan kandungan dianalisis</dt></div><div><dd>7</dd><dt>jenama dibandingkan</dt></div><div><dd>3</dd><dt>tonggak strategi</dt></div><div><dd>9</dd><dt>proposisi</dt></div><div><dd>108</dd><dt>konsep kreatif</dt></div></dl>
+<h2>Apa yang boleh ditiru oleh kilang</h2><ol><li>Mulakan dengan seorang pembeli sebenar dan satu kebimbangan sebenar, bukan senarai produk.</li><li>Cari soalan pembeli yang belum dijawab oleh pesaing anda.</li><li>Sediakan satu kandungan bagi setiap peringkat: mengenali, membandingkan, bertanya.</li></ol>
+== insight_quote ==
+Pinggan Persepsi
+== insight ==
+Apabila persekitaran melibatkan deria kita, ia mengangkat interaksi kita, menukar sekadar hidangan menjadi detik yang dikenang.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Siapakah yang membuat kajian ini?
+A: Pasukan di sebalik ToucHigh. Kami menganalisis pasaran dan kandungan awam jenama ini menggunakan enjin AI yang sama yang menggerakkan ToucHigh.
+Q: Adakah ini iklan sebenar?
+A: Ini konsep kreatif daripada kajian, bukan iklan yang telah disiarkan atau hasil yang diukur.
+Q: Bolehkah kilang menggunakan kaedah yang sama?
+A: Boleh. Kaedah ini bermula dengan pesaing dan pembeli, jadi ia sesuai untuk mesin dan alat ganti serta jenama pengguna. Tempah panggilan 30 minit untuk melihatnya bagi produk anda.
+== note ==
+Pasukan di sebalik ToucHigh. Kami menganalisis pasaran dan kandungan awam jenama ini menggunakan enjin AI yang sama yang menggerakkan ToucHigh. Ini konsep kreatif daripada kajian, bukan iklan yang telah disiarkan atau hasil yang diukur.

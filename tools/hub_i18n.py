@@ -16,6 +16,7 @@ from site_config import L, ORDER, SITE, page_url, CODE2HL, NEW_LANGS  # noqa: E4
 from registry import registry  # noqa: E402
 from localize import load_tm, sid, PAGES, coverage, MIN_COVERAGE  # noqa: E402
 import langmenu  # noqa: E402
+import blog_chrome  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UI = json.load(open(os.path.join(ROOT, "i18n", "ui.json"), encoding="utf-8"))
@@ -151,6 +152,7 @@ def render(hl):
     vers = hub_versions()
     vers[hl] = path
     out = langmenu.apply(out, hl, vers)
+    out = blog_chrome.apply(out, hl)  # nav, call to action and footer as on the home page
     f = os.path.join(ROOT, "blog", code, "index.html")
     os.makedirs(os.path.dirname(f), exist_ok=True)
     open(f, "w", encoding="utf-8").write(out)

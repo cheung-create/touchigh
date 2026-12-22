@@ -56,7 +56,7 @@
 <li><strong>基礎花費少，但需要幾個小時。</strong>第一個月自己動手完成。</li>
 <li><strong>廣告只在第二個月之後才給小額測試預算</strong>，而且只投在互動表現超出平常的貼文上。</li>
 </ul>
-<p>市面上正有針對這個預算的套裝選項。例如 ToucHigh 的 GEO + 社群套裝方案每月不到 500 美元起，只是美國代理商月費的一小部分，並在同一套工作流程中涵蓋答案和社群兩層。</p>
+<p>市面上正有針對這個預算的套裝選項。例如 ToucHigh 的 GEO + 社群套裝方案每月不到 US$800起，只是美國代理商月費的一小部分，並在同一套工作流程中涵蓋答案和社群兩層。</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">我應該先做什麼？30 天計畫</h2>
 <ol>
@@ -90,7 +90,7 @@
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh 給小企業一套工作流程和兩個成長引擎：SEO 與 GEO，加上美國社群，全自動駕駛，每月不到 500 美元起。
+ToucHigh 給小企業一套工作流程和兩個成長引擎：SEO 與 GEO，加上美國社群，全自動駕駛，每月不到 US$800起。
 == prop_items ==
 - <strong>第一天：</strong>檢測您在美國 AI 搜尋中看不見的地方，以及社群的不足之處。
 - <strong>持續進行：</strong>GEO Autopilot 撰寫並上線修正內容和文章，Social Media Manager Autopilot 撰寫並排程道地的美式英語貼文。每一篇上線前都會針對預測成效評分，這是估計而不是保證。

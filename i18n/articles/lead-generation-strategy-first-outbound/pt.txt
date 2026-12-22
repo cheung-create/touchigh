@@ -87,7 +87,7 @@ Um fundador observa, sobre o mapa de uma cidade em cima de uma mesa, um prédio 
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Quando faz sentido passar a prospecção ativa para outra pessoa?</h2>
 <p>Fazer isso sozinho funciona até deixar de funcionar. Os pontos de ruptura mais comuns são a pesquisa que fica para trás quando a semana enche, ligações que ninguém tem tempo de fazer e sequências que travam no sexto dia. Se isso soa familiar, você tem três opções: contratar um vendedor, usar uma agência ou usar um serviço que combine software com pessoas.</p>
-<p>Seja qual for a escolha, exija o que você exigiria de si mesmo: uma visão escrita do seu mercado antes de qualquer mensagem ser enviada, prospecção em mais de um canal e KPIs (indicadores-chave de desempenho) acordados com uma linha de base. Esse é o modelo por trás da <a href="/pro/">prospecção ativa guiada por estratégia do ToucHigh PRO</a>, em que a análise de mercado vem antes do primeiro e-mail.</p>
+<p>Seja qual for a escolha, exija o que você exigiria de si mesmo: uma visão escrita do seu mercado antes de qualquer mensagem ser enviada, prospecção em mais de um canal e KPIs (indicadores-chave de desempenho) acordados com uma linha de base. Esse é o modelo por trás da <a href="https://pro.touchigh.ai/">prospecção ativa guiada por estratégia do ToucHigh PRO</a>, em que a análise de mercado vem antes do primeiro e-mail.</p>
 == insight_quote ==
 Networking é sobre conexões genuínas, não só sobre juntar cartões de visita.
 == insight ==

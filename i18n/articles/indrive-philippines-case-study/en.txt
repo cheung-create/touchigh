@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses inDrive Philippines: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses inDrive Philippines: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+The Philippine ride-hailing and delivery category uses Google Ads almost exclusively for automated app-install campaigns. Nobody runs bespoke, brand-led…
+== dek ==
+The Philippine ride-hailing and delivery category uses Google Ads almost exclusively for automated app-install campaigns.
+== section ==
+Case studies
+== tags ==
+inDrive Philippines | Ride-hailing | Case studies
+== keywords ==
+inDrive Philippines, Case studies, Ride-hailing, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of inDrive Philippines find?
+== a ==
+The Philippine ride-hailing and delivery category uses Google Ads almost exclusively for automated app-install campaigns. Nobody runs bespoke, brand-led Display creative — a lane inDrive's banners can take.
+== takeaways ==
+- Isaiah Corpuz: Navigating Ride-Sharing Woes: Pricing, Safety, and Control
+- Karla Limon: Enhancing Safety and Trust in Ride-Sharing Services
+- Alonzo V. Cruz: Navigating Urban Gridlock: The Need for Efficient Transportation Solutions
+== alt ==
+ToucHigh analyses inDrive Philippines: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Isaiah Corpuz</td><td>Navigating Ride-Sharing Woes: Pricing, Safety, and Control</td><td>Consumer Sovereignty</td></tr><tr><td>Karla Limon</td><td>Enhancing Safety and Trust in Ride-Sharing Services</td><td>Perceived Control</td></tr><tr><td>Alonzo V. Cruz</td><td>Navigating Urban Gridlock: The Need for Efficient Transportation Solutions</td><td>Loss Aversion</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · Fair Fare Control</h2>
+<div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>Navigating Ride-Sharing Woes: Pricing, Safety, and Control</p></div>
+<p>On this exact tension inDrive is already the dominant voice — 18 of 21 in the latest quarter, or 86%. The verdict is theirs to keep, so you are defending ground you already hold, not chasing it.</p>
+<p><strong>Insight</strong><br>The Price of Trust</p><p>You are not borrowing fairness — it is already inDrive's most-tagged brand trait on Google Ads, 91 detections against 75 for affordability, matching its global tagline. That is what makes “The Price of Trust” credible.</p>
+<h3>How to launch it</h3><p>Lean every banner into “you set the fare together”. TOFU asks who should really set the price, MOFU shows agreeing a fare before pickup, and BOFU takes the risk away — not happy with an offer, simply decline.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-1t1.webp" alt="Who really should set your ride’s price?" width="297" height="198" loading="lazy"><figcaption><b>Awareness</b> Who really should set your ride’s price?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1m1.webp" alt="Set and agree your fare before pickup." width="297" height="198" loading="lazy"><figcaption><b>Consideration</b> Set and agree your fare before pickup.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1b1.webp" alt="Post your fare and ride today." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Post your fare and ride today.</figcaption></figure></div>
+<h2>Campaign 2 · Safety &amp; Trust</h2>
+<div class="case-who"><img src="/assets/game/img/p/karla-limon.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Karla Limon</strong><br>Enhancing Safety and Trust in Ride-Sharing Services</p></div>
+<p>Safety and trust returns in at least 4 of 8 quarters, and Angkas owns it at 85–100% share every single time. For you it is open ground — a persistent territory inDrive has never claimed, not a gap you are inventing.</p>
+<p><strong>Insight</strong><br>The Ride of Trust</p><p>“The Ride of Trust” builds on what inDrive's ads already signal — reliability is tagged 69 times among the brand traits in its own Google Ads. Showing riders who is driving turns that trait into proof you can see.</p>
+<h3>How to launch it</h3><p>Lead with proof, not promises. TOFU asks what makes a ride feel safe, MOFU shows the driver's rating before booking, and BOFU lets riders cancel if a rating feels wrong — 12 concepts a stage, as landscape Display banners.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-2t1.webp" alt="What actually makes a ride feel safe?" width="297" height="198" loading="lazy"><figcaption><b>Awareness</b> What actually makes a ride feel safe?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2m1.webp" alt="See your driver&#x27;s rating before you book." width="297" height="198" loading="lazy"><figcaption><b>Consideration</b> See your driver's rating before you book.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2b1.webp" alt="Book a rated driver on your next ride." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Book a rated driver on your next ride.</figcaption></figure></div>
+<h2>Campaign 3 · Time &amp; Traffic</h2>
+<div class="case-who"><img src="/assets/game/img/p/alonzo-cruz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Alonzo V. Cruz</strong><br>Navigating Urban Gridlock: The Need for Efficient Transportation Solutions</p></div>
+<p>Traffic and wasted time come back in every quarter, but Maxim and Angkas voice it as a generic cost-of-congestion complaint. The verdict is contested (differentiable) — a crowded tension, just not on your angle.</p>
+<p><strong>Insight</strong><br>Navigating the Winding Streets of Loss</p><p>You are not a newcomer here — inDrive already holds a real, if minority, share of the traffic conversation. And because riders compare driver offers and pick one, “Navigating the Winding Streets of Loss” has a product behind it.</p>
+<h3>How to launch it</h3><p>Lead with the time you keep. TOFU asks if sitting in traffic is really unavoidable, MOFU shows live route options before the ride, and BOFU invites one timed peak-hour ride — every headline and CTA in nine words or fewer.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-3t1.webp" alt="Is sitting in traffic really unavoidable now?" width="297" height="198" loading="lazy"><figcaption><b>Awareness</b> Is sitting in traffic really unavoidable now?</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3m1.webp" alt="Choose a driver who knows the shortcut." width="297" height="198" loading="lazy"><figcaption><b>Consideration</b> Choose a driver who knows the shortcut.</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3b1.webp" alt="Book the fastest offer for today’s commute." width="297" height="198" loading="lazy"><figcaption><b>Conversion</b> Book the fastest offer for today’s commute.</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>24</dd><dt>months of content analysed</dt></div><div><dd>7</dd><dt>brands compared</dt></div><div><dd>3</dd><dt>strategy pillars</dt></div><div><dd>108</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+The Price of Trust
+== insight ==
+Comfort can be a cage when trust is absent.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

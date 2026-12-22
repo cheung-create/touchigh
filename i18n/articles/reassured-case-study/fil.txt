@@ -1,0 +1,69 @@
+== title ==
+Sinuri ng ToucHigh ang Reassured: 3 audience, 3 problema, 3 ideya ng kampanya
+== seo_title ==
+Sinuri ng ToucHigh ang Reassured: 3 audience, 3 problema, 3 ideya ng kampanya | ToucHigh
+== desc ==
+Nagpatakbo ang Reassured ng 15 ad at zero organic post sa loob ng 60 araw, habang 107 organic post ang ginamit ng limang karibal para bumuo ng tiwala.
+== dek ==
+Nagpatakbo ang Reassured ng 15 ad at zero organic post sa loob ng 60 araw, habang 107 organic post ang ginamit ng limang karibal para bumuo ng tiwala.
+== section ==
+Mga case study
+== tags ==
+Reassured | Life insurance | Mga case study
+== keywords ==
+Reassured, Mga case study, Life insurance, Persona, Pain point
+== read ==
+5
+== q ==
+Ano ang natuklasan ng pagsusuri ng ToucHigh sa Reassured?
+== a ==
+Nagpatakbo ang Reassured ng 15 ad at zero organic post sa loob ng 60 araw, habang 107 organic post ang ginamit ng limang karibal para bumuo ng tiwala.
+== takeaways ==
+- Clara Wren: Seguridad at proteksyong pinansyal ng pamilya
+- Jordan Ellis: Mga nasa working age na kulang ang insurance, ipinanganak 1956–96
+- Liam Foster: Financial literacy, kalusugang pangkaisipan at inclusivity
+== alt ==
+Sinuri ng ToucHigh ang Reassured: 3 audience, 3 problema, 3 ideya ng kampanya
+== body ==
+<h2>Ang bakanteng puwang sa merkado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Seguridad at proteksyong pinansyal ng pamilya</td><td>Present Bias</td></tr><tr><td>Jordan Ellis</td><td>Mga nasa working age na kulang ang insurance, ipinanganak 1956–96</td><td>Pinaghihinalaang Pasanin sa Pananalapi</td></tr><tr><td>Liam Foster</td><td>Financial literacy, kalusugang pangkaisipan at inclusivity</td><td>Puwang sa Financial Literacy</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Buuin ang una ninyong kampanya</h3><p>Laruin ang case na ito sa 60 segundo: piliin ang buyer, itugma ang problema, piliin ang anggulo, at ilunsad.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Maglaro na</button></div>
+<h2>Kampanya 1 · Abot-kayang katiyakan</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · Ang Nurturing Guardian</strong><br>Seguridad at proteksyong pinansyal ng pamilya</p></div>
+<p>Pinupuno ng proteksyon ng pamilya ang 47% ng mga ad ng Reassured, at naglalathala rin dito ang mga karibal — CONTESTED ang hatol. Hindi ka mananalo sa presensya lang, kaya ihiwalay ang Reassured sa pamamagitan ng pagiging simple at presyo.</p>
+<p><strong>Insight</strong><br>Pahalagahan ang ngayon, ngunit huwag iwanan ang bukas.</p><p>Hinihiling ng kuwento sa mga pamilyang pahalagahan ang ngayon nang hindi iniiwan ang bukas. Magagawa itong madali ng Reassured dahil inihahambing nito ang nangungunang mga insurer sa UK para sa pinakamagandang presyo — isang paghahambing lang ang layo ng seguridad sa bukas.</p>
+<h3>Paano ito ilulunsad</h3><p>Manguna sa promosyon: sa halagang £10 lang kada buwan, pinoprotektahan ng pagmamahal ngayon ang bukas ng iyong pamilya. Pagaanin ng TOFU ang puso, ipakita ng MOFU kung gaano kabilis dumating ang mga quote, at tapusin ng BOFU sa dalawang minuto para sa mga dekada ng saklaw.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="Ang Isang Araw ay Ngayon" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Ang Isang Araw ay Ngayon</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="Walang Medical. Walang Jargon." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> Walang Medical. Walang Jargon.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="Mula £10 Kada Buwan" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Mula £10 Kada Buwan</figcaption></figure></div>
+<h2>Kampanya 2 · Cover na hindi mo akalaing kaya mo</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · Ang Secure Provider</strong><br>Mga nasa working age na kulang ang insurance, ipinanganak 1956–96</p></div>
+<p>Pag-aari ng Reassured ang puwang sa coverage ng 'ipinanganak 1956–96': 53% ng mga ad nito laban sa halos 0% mula sa mga karibal, hatol na REASSURED-OWNED. Walang ibang lumalaban dito, kaya patuloy kang mamuhunan dito.</p>
+<p><strong>Insight</strong><br>Madalas na lumilitaw bilang oportunidad na natatakpan ng takot ang pinakamabibigat na pasanin.</p><p>Ang takot sa gastos ang pasanin sa kuwentong ito, at may tunay na patunay ang Reassured para pagaanin ito — rated Excellent sa Trustpilot na may 90,000+ review. Ang karanasan ng ibang tao ang nagpapaging pamilyar sa nakakatakot na desisyon.</p>
+<h3>Paano ito ilulunsad</h3><p>Manguna sa linya ng promosyon — gawing lakas ng loob ang takot — at panatilihin ito sa paid, kung saan dapat protektahan at i-optimise ng Reassured. Nilalaro ng TOFU ang 'hulaan ang presyo', ipinapakita ng MOFU ang nagtatakda nito, at nagsasara ang BOFU sa paghatid sa paaralan.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Mas Mura Kaysa Akala Mo" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Mas Mura Kaysa Akala Mo</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="Kami ang Naghahambing. Ikaw ang Nakakatipid." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> Kami ang Naghahambing. Ikaw ang Nakakatipid.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="I-tap ang Taon ng Iyong Kapanganakan" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> I-tap ang Taon ng Iyong Kapanganakan</figcaption></figure></div>
+<h2>Kampanya 3 · Alisin ang hiwaga sa jargon</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · Ang Financial Guardian</strong><br>Financial literacy, kalusugang pangkaisipan at inclusivity</p></div>
+<p>Ang financial literacy, kalusugang pangkaisipan at inclusivity ay 55% ng organic content ng mga karibal, at wala ang Reassured. Tinatawag ito ng deck na puwang sa owned channel, hindi napatunayang whitespace — may pahintulot ka, kaya subukan ang demand habang tumatakbo.</p>
+<p><strong>Insight</strong><br>Mag-usap para manaig; ang katahimikan ay nagpapalago ng kawalang-katiyakan.</p><p>Sinasabi ng kuwento na ang katahimikan ay nagpapalago ng kawalang-katiyakan, at sinasagot ito ng sariling pangako ng Reassured: gabay na walang jargon, parang pakikipagkuwentuhan sa kaibigan. Ang pagsasalita sa payak na wika ay ang brand na mismong sarili nito.</p>
+<h3>Paano ito ilulunsad</h3><p>Ituring ito bilang susunod na hakbang ng deck — isang 13-linggong organic pilot. Hayaang basagin ng TOFU ang jargon, ituro ng MOFU ang tanging limang termino na kailangan mo, at mag-alok ang BOFU ng tunay na taong matatanong, na may cover mula £10 kada buwan bilang pagsasara.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Insurance vs Cover?" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Insurance vs Cover?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 Mito Tungkol sa Pera" width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> 3 Mito Tungkol sa Pera</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="Chat na Walang Pressure" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Chat na Walang Pressure</figcaption></figure></div>
+<h2>Saklaw ng pagsusuri</h2><dl class="case-figs"><div><dd>157</dd><dt>paid + organic na item ang sinuri</dt></div><div><dd>6</dd><dt>brand ang pinaghambing</dt></div><div><dd>3</dd><dt>strategy pillar</dt></div><div><dd>12</dd><dt>proposition</dt></div><div><dd>72</dd><dt>creative concept</dt></div></dl>
+<h2>Ang puwedeng gayahin ng pabrika</h2><ol><li>Magsimula sa isang totoong buyer at isang totoong alalahanin, hindi sa listahan ng produkto.</li><li>Hanapin ang tanong ng mga buyer na hindi sinasagot ng mga kakumpitensya.</li><li>Maghanda ng isang content sa bawat yugto: unang pagkilala, paghahambing, pag-inquire.</li></ol>
+== insight_quote ==
+Pahalagahan ang ngayon, ngunit huwag iwanan ang bukas.
+== insight ==
+Ang pagbabalanse ng kasiyahan ngayon at pagpaplano para sa hinaharap ang nagpapalago ng tunay na seguridad at saya sa buhay pamilya.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Sino ang gumawa ng pag-aaral na ito?
+A: Ang team sa likod ng ToucHigh. Sinuri namin ang merkado at pampublikong content ng brand gamit ang parehong AI engine na nagpapatakbo sa ToucHigh.
+Q: Totoong ads ba ang mga ito?
+A: Mga creative concept ito mula sa pag-aaral, hindi nailathalang ads o nasukat na resulta.
+Q: Magagamit ba ng pabrika ang parehong paraan?
+A: Oo. Nagsisimula ito sa mga kakumpitensya at buyer, kaya gumagana ito sa makinarya at piyesa gaya ng sa mga consumer brand. Mag-book ng 30 minutong tawag para makita ito sa inyong produkto.
+== note ==
+Ang team sa likod ng ToucHigh. Sinuri namin ang merkado at pampublikong content ng brand gamit ang parehong AI engine na nagpapatakbo sa ToucHigh. Mga creative concept ito mula sa pag-aaral, hindi nailathalang ads o nasukat na resulta.

@@ -1,0 +1,69 @@
+== title ==
+ToucHighがPepsi Indiaの市場を分析：3つの顧客層と3つの悩み
+== seo_title ==
+ToucHighがPepsi Indiaの市場を分析：3つの顧客層と3つの悩み | ToucHigh
+== desc ==
+インドのフードクリエイターは、伝統、家庭料理、祝祭の食べ物で食卓を満たしており、そこにコーラブランドは座っていません。Pepsiには、最初にその席に着くだ…
+== dek ==
+インドのフードクリエイターは、伝統、家庭料理、祝祭の食べ物で食卓を満たしており、そこにコーラブランドは座っていません。
+== section ==
+導入事例
+== tags ==
+Pepsi India | 清涼飲料 | 導入事例
+== keywords ==
+Pepsi India, 導入事例, 清涼飲料, ペルソナ, 課題
+== read ==
+5
+== q ==
+ToucHighによるPepsi Indiaの分析で何がわかりましたか？
+== a ==
+インドのフードクリエイターは、伝統、家庭料理、祝祭の食べ物で食卓を満たしており、そこにコーラブランドは座っていません。Pepsiには、最初にその席に着くだけのペアリングの伝統があります。
+== takeaways ==
+- Aria Santosh: インドの食文化を探る：認知とアクセスのギャップを埋める
+- Vikram Joshi: ぜいたくと健康のバランス：競争の中で楽しむために
+- Reva Desai: 料理文化を渡り歩く：祝祭、選択、そして課題
+== alt ==
+ToucHighがPepsi Indiaの市場を分析：3つの顧客層と3つの悩み
+== body ==
+<h2>市場に残された空白</h2>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>インドの食文化を探る：認知とアクセスのギャップを埋める</td><td>世代間の知識ギャップ</td></tr><tr><td>Vikram Joshi</td><td>ぜいたくと健康のバランス：競争の中で楽しむために</td><td>健康 vs ぜいたくのジレンマ</td></tr><tr><td>Reva Desai</td><td>料理文化を渡り歩く：祝祭、選択、そして課題</td><td>料理の選択におけるノスタルジア要因</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<h2>キャンペーン1 · インドの本物の食の瞬間を彩るドリンク</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · 料理の冒険家</strong><br>インドの食文化を探る：認知とアクセスのギャップを埋める</p></div>
+<p>クリエイターはフーディー系コンテンツの47%をインドの食の伝統に充てていますが、コーラはどのブランドも不在で、カテゴリ自体のペアリングコンテンツも34%から0%へ衰退（検証済み）。これが「WHITESPACE」：自分のものにしましょう。</p>
+<p><strong>インサイト</strong><br>伝統は、語るだけでなく分かち合うことで栄える。</p><p>Pepsiはこの物語を借りるわけではありません。数十年にわたる食事とのペアリングの資産、インドでの125年、そして食事の場で冷えた状態で手に入ることがあります。食卓で伝統を分かち合うのは、かつて担っていて、再び参入できるレーンです。</p>
+<h3>公開の進め方</h3><p>この柱はカレンダーの50%を占め、四半期をリードします。TOFUで食卓の物語を語り、MOFUでスパイスを切り裂くために作られたキレのある炭酸を証明し、BOFUで今夜の注文に冷えたPepsiを加えてもらいます。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="インドの最高の食の物語は書き残されたことはない。供されてきた。食卓こそがアーカイブだ。" width="480" height="720" loading="lazy"><figcaption><b>認知</b> インドの最高の食の物語は書き残されたことはない。供されてきた。食卓こそがアーカイブだ。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="スパイスを切り裂く力強いコーラ――Pepsiはインドの皿のために設計されている。" width="480" height="720" loading="lazy"><figcaption><b>検討</b> スパイスを切り裂く力強いコーラ――Pepsiはインドの皿のために設計されている。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="今夜の予定：あなたの街の名物料理を注文して――冷えたPepsiもカートに。" width="480" height="720" loading="lazy"><figcaption><b>コンバージョン</b> 今夜の予定：あなたの街の名物料理を注文して――冷えたPepsiもカートに。</figcaption></figure></div>
+<h2>キャンペーン2 · 退屈のないバランス（ゼロシュガー）</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · 料理の探求者</strong><br>ぜいたくと健康のバランス：競争の中で楽しむために</p></div>
+<p>Pepsiはすでにコンテンツの32%をこのバランスのテーマに充てており、競合の存在はゼロ。クリエイターのヘルスシグナルも芽吹いています。小さなベースの上での「PARTIAL」なので、ゼロから作るのではなく、深めます。</p>
+<p><strong>インサイト</strong><br>健康はぜいたくの敵ではない。選択の食卓で、ともに踊れる。</p><p>バランスの物語に説得力があるのは、Pepsiが証明できるからです。Pepsi Black／Zero Sugarは全国の棚に並び、マインドフルな選択への製品に裏付けられた答えです。ぜいたくと健康は、本当に同じ食卓を囲めます。</p>
+<h3>公開の進め方</h3><p>この柱はカレンダーの30%を占め、Instagramリールが先導します。TOFUでバランスを「選択」として捉え直し、MOFUで味はすべて、糖はゼロを着地させ、BOFUでZero Sugarを今週の注文に気軽に加えられるようにします。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="バランスはダイエットではない――何も禁じられず、すべてを自分で選ぶ食卓のこと。" width="480" height="720" loading="lazy"><figcaption><b>認知</b> バランスはダイエットではない――何も禁じられず、すべてを自分で選ぶ食卓のこと。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi Zero Sugar：Pepsiの味はそのまま、糖はなし。それがすべてのコツ。" width="480" height="720" loading="lazy"><figcaption><b>検討</b> Pepsi Zero Sugar：Pepsiの味はそのまま、糖はなし。それがすべてのコツ。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="今週の注文にPepsi Zero Sugarを加えよう――リストの中で最も簡単なバランスの一手。" width="480" height="720" loading="lazy"><figcaption><b>コンバージョン</b> 今週の注文にPepsi Zero Sugarを加えよう――リストの中で最も簡単なバランスの一手。</figcaption></figure></div>
+<h2>キャンペーン3 · 祝祭の食卓、満たされる心</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · つながるクリエイター</strong><br>料理文化を渡り歩く：祝祭、選択、そして課題</p></div>
+<p>祝祭コンテンツは9月〜1月に38〜39%でピークを迎え、2サイクルにわたり検証済み。クリエイターの祝祭フードもそれに合わせて急増します。判定は「EMERGING」。準備は8月に始まり、あなたのウィンドウ内にあります。</p>
+<p><strong>インサイト</strong><br>ノスタルジアは、ひと口ごとに、つながりの味を堪能する。</p><p>Pepsiにはすでに祝祭の声があります。既存の祝祭の挨拶と、Yeh Dil Maange Moreのお祝いのトーン。このストーリーは、その声を、記憶が息づく祝祭の食べ物に根ざすことを求めます。</p>
+<h3>公開の進め方</h3><p>この柱はカレンダーの20%を占め、10月20日のダシェラのリードリールなど、実際の日付に従います。TOFUで祭りを記憶として捉え、MOFUで濃厚な一口の間にPepsiを置き、BOFUで冷蔵庫に備えます。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="祭りは、記憶のあるメニュー――料理がゲストリスト。" width="480" height="720" loading="lazy"><figcaption><b>認知</b> 祭りは、記憶のあるメニュー――料理がゲストリスト。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="祝祭の食卓のPepsi：祝いの濃厚な一口一口の間に走る、冷たい火花。" width="480" height="720" loading="lazy"><figcaption><b>検討</b> 祝祭の食卓のPepsi：祝いの濃厚な一口一口の間に走る、冷たい火花。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="祝祭の食卓に備えよう：ゲストが来る前に、シェアパックを冷蔵庫に。" width="480" height="720" loading="lazy"><figcaption><b>コンバージョン</b> 祝祭の食卓に備えよう：ゲストが来る前に、シェアパックを冷蔵庫に。</figcaption></figure></div>
+<h2>分析の対象</h2><dl class="case-figs"><div><dd>12</dd><dt>か月分のコンテンツを分析</dt></div><div><dd>3</dd><dt>本の戦略の柱</dt></div><div><dd>21</dd><dt>件のプロポジション</dt></div><div><dd>39</dd><dt>本の投稿、13 週間のカレンダー</dt></div><div><dd>108</dd><dt>件のクリエイティブ案</dt></div></dl>
+<h2>工場がまねできること</h2><ol><li>製品カタログからではなく、実在する一人のバイヤーと一つの悩みから始めます。</li><li>バイヤーが尋ねているのに競合が答えていない質問を探します。</li><li>認知、比較、問い合わせの各段階に、コンテンツを1本ずつ用意します。</li></ol>
+== insight_quote ==
+伝統は、語るだけでなく分かち合うことで栄える。
+== insight ==
+文化的な慣習や知識は、説明されるだけでなく、能動的に参加し分かち合うことで花開く。伝統に触れることで理解が深まり、世代をこえたつながりが育まれる。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: この調査は誰が行いましたか？
+A: ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。
+Q: 実際に配信された広告ですか？
+A: 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。
+Q: 工場でも同じ方法を使えますか？
+A: はい。競合とバイヤーから始める方法なので、消費者向けブランドにも、機械や部品にも使えます。30分の相談で、貴社製品の場合をご覧ください。
+== note ==
+ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。

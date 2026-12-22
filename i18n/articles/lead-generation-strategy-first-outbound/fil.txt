@@ -87,7 +87,7 @@ Tumitingin ang isang founder sa ibabaw ng mapa ng lungsod sa mesa sa isang gusal
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Kailan makatwirang ipasa sa iba ang outbound?</h2>
 <p>Gumagana ang paggawa nito nang mag-isa hanggang sa hindi na. Ang karaniwang breaking points ay research na nilalaktawan kapag napuno ang linggo, mga tawag na walang may oras gawin, at sequences na natitigil sa araw 6. Kung pamilyar iyan, may tatlo kang opsyon: mag-hire ng salesperson, gumamit ng agency, o gumamit ng serbisyong pinagsasama ang software at mga tao.</p>
-<p>Alinman ang piliin mo, igiit ang hihingin mo sa sarili mo: nakasulat na pagtingin sa market mo bago may magpadala ng mensahe, outreach sa higit sa isang channel, at napagkasunduang KPI (key performance indicators) na may baseline. Iyan ang modelo sa likod ng <a href="/pro/">strategy-first outbound ng ToucHigh PRO</a>, kung saan nauuna ang market analysis bago ang unang email.</p>
+<p>Alinman ang piliin mo, igiit ang hihingin mo sa sarili mo: nakasulat na pagtingin sa market mo bago may magpadala ng mensahe, outreach sa higit sa isang channel, at napagkasunduang KPI (key performance indicators) na may baseline. Iyan ang modelo sa likod ng <a href="https://pro.touchigh.ai/">strategy-first outbound ng ToucHigh PRO</a>, kung saan nauuna ang market analysis bago ang unang email.</p>
 == insight_quote ==
 Ang networking ay tungkol sa tunay na koneksyon, hindi lang pangongolekta ng business cards.
 == insight ==

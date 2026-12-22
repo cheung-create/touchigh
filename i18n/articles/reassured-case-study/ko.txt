@@ -1,0 +1,69 @@
+== title ==
+ToucHigh가 분석한 Reassured: 고객층 3개, 고민 3개, 캠페인 아이디어 3개
+== seo_title ==
+ToucHigh가 분석한 Reassured: 고객층 3개, 고민 3개, 캠페인 아이디어 3개 | ToucHigh
+== desc ==
+Reassured는 60일 동안 광고 15건을 집행하고 오가닉 게시물은 0건이었던 반면, 경쟁사 5곳은 오가닉 게시물 107건으로 신뢰를…
+== dek ==
+Reassured는 60일 동안 광고 15건을 집행하고 오가닉 게시물은 0건이었던 반면, 경쟁사 5곳은 오가닉 게시물 107건으로 신뢰를 쌓았습니다.
+== section ==
+사례 연구
+== tags ==
+Reassured | 생명보험 | 사례 연구
+== keywords ==
+Reassured, 사례 연구, 생명보험, 페르소나, 페인 포인트
+== read ==
+5
+== q ==
+ToucHigh의 Reassured 분석에서 무엇을 발견했나요?
+== a ==
+Reassured는 60일 동안 광고 15건을 집행하고 오가닉 게시물은 0건이었던 반면, 경쟁사 5곳은 오가닉 게시물 107건으로 신뢰를 쌓았습니다.
+== takeaways ==
+- Clara Wren: 가족의 재정적 안정과 보호
+- Jordan Ellis: 보험 보장이 부족한 근로 연령 성인, 1956~96년생
+- Liam Foster: 금융 문해력, 정신 건강, 포용성
+== alt ==
+ToucHigh가 분석한 Reassured: 고객층 3개, 고민 3개, 캠페인 아이디어 3개
+== body ==
+<h2>시장에 비어 있는 자리</h2>
+<div class="tw"><table><thead><tr><th>페르소나</th><th>페인 포인트</th><th>앵글</th></tr></thead><tbody><tr><td>Clara Wren</td><td>가족의 재정적 안정과 보호</td><td>현재 편향</td></tr><tr><td>Jordan Ellis</td><td>보험 보장이 부족한 근로 연령 성인, 1956~96년생</td><td>인지된 재정 부담</td></tr><tr><td>Liam Foster</td><td>금융 문해력, 정신 건강, 포용성</td><td>금융 문해력 격차</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>첫 캠페인을 만들어 보세요</h3><p>이 사례를 60초 만에 플레이해 보세요. 바이어를 고르고, 고민을 맞추고, 관점을 정해 출시하면 됩니다.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">플레이하기</button></div>
+<h2>캠페인 1 · 합리적인 확실성</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · 돌보는 수호자</strong><br>가족의 재정적 안정과 보호</p></div>
+<p>가족 보호는 Reassured 광고의 47%를 차지하며 경쟁사도 여기에 게시하므로 판정은 CONTESTED입니다. 존재감만으로는 이길 수 없으니 단순함과 가격으로 Reassured를 차별화하세요.</p>
+<p><strong>인사이트</strong><br>오늘을 소중히 하되, 내일을 저버리지 마세요.</p><p>이 이야기는 가족에게 내일을 저버리지 말고 오늘을 소중히 하라고 말합니다. Reassured는 영국 주요 보험사를 비교해 최저가를 찾아 주기에 이를 쉽게 만들 수 있습니다. 내일의 안정은 비교 한 번이면 됩니다.</p>
+<h3>실행 방법</h3><p>프로모션으로 시작하세요. 월 단 £10으로 오늘의 사랑이 가족의 내일을 지킵니다. TOFU는 마음을 데우고, MOFU는 견적이 얼마나 빨리 나오는지 보여주며, BOFU는 2분이면 수십 년의 보장이라는 말로 마무리합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="하루는 바로 오늘" width="400" height="600" loading="lazy"><figcaption><b>인지</b> 하루는 바로 오늘</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="건강 검진 없이. 어려운 용어 없이." width="400" height="600" loading="lazy"><figcaption><b>고려</b> 건강 검진 없이. 어려운 용어 없이.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="월 £10부터" width="400" height="600" loading="lazy"><figcaption><b>전환</b> 월 £10부터</figcaption></figure></div>
+<h2>캠페인 2 · 감당할 수 있는 줄 몰랐던 보장</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · 든든한 가장</strong><br>보험 보장이 부족한 근로 연령 성인, 1956~96년생</p></div>
+<p>‘1956~96년생’ 보장 공백은 Reassured 자신의 영역입니다. 광고의 53%인 반면 경쟁사는 거의 0%로 판정은 REASSURED-OWNED입니다. 누구도 다투지 않으므로 계속 투자하세요.</p>
+<p><strong>인사이트</strong><br>가장 큰 짐은 흔히 두려움에 가려진 기회로 모습을 드러냅니다.</p><p>이 이야기에서 부담은 비용에 대한 두려움이고, Reassured에는 이를 덜어 줄 실제 증거가 있습니다. Trustpilot에서 90,000건이 넘는 리뷰로 Excellent 평가를 받았습니다. 다른 사람들의 경험이 부담스러운 결정을 익숙하게 만듭니다.</p>
+<h3>실행 방법</h3><p>프로모션 문구, 즉 두려움을 강인함으로 바꾸세요로 시작하고, Reassured가 지키고 최적화해야 할 유료 영역에 유지하세요. TOFU는 ‘가격 맞히기’, MOFU는 가격을 결정하는 요인, BOFU는 등하굣길로 마무리합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="생각보다 저렴합니다" width="400" height="600" loading="lazy"><figcaption><b>인지</b> 생각보다 저렴합니다</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="저희가 비교하고, 여러분은 아낍니다." width="400" height="600" loading="lazy"><figcaption><b>고려</b> 저희가 비교하고, 여러분은 아낍니다.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="출생 연도를 탭하세요" width="400" height="600" loading="lazy"><figcaption><b>전환</b> 출생 연도를 탭하세요</figcaption></figure></div>
+<h2>캠페인 3 · 어려운 용어 풀어 주기</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · 재정 수호자</strong><br>금융 문해력, 정신 건강, 포용성</p></div>
+<p>금융 문해력, 정신 건강, 포용성은 경쟁사 오가닉 콘텐츠의 55%인데 Reassured는 없습니다. 덱은 이를 입증된 화이트스페이스가 아니라 자사 채널의 공백이라고 보며, 발언권은 있으니 진행하면서 수요를 테스트하세요.</p>
+<p><strong>인사이트</strong><br>대화로 이겨내세요. 침묵은 불확실성을 키웁니다.</p><p>이 이야기는 침묵이 불확실성을 키운다고 말하고, Reassured의 약속이 이에 답합니다. 친구와 수다를 떨듯 어려운 용어 없는 안내입니다. 쉬운 말로 이야기하는 것은 브랜드가 그저 자기다워지는 일입니다.</p>
+<h3>실행 방법</h3><p>이를 덱의 다음 단계, 즉 13주 오가닉 파일럿으로 보세요. TOFU는 전문 용어를 깨뜨리고, MOFU는 꼭 알아야 할 5가지 용어를 알려 주며, BOFU는 물어볼 수 있는 실제 사람을 제안하고, 월 £10부터 시작하는 보장으로 마무리합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="보험 vs 보장?" width="400" height="600" loading="lazy"><figcaption><b>인지</b> 보험 vs 보장?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="돈에 관한 통념 3가지" width="400" height="600" loading="lazy"><figcaption><b>고려</b> 돈에 관한 통념 3가지</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="부담 없는 상담" width="400" height="600" loading="lazy"><figcaption><b>전환</b> 부담 없는 상담</figcaption></figure></div>
+<h2>분석 범위</h2><dl class="case-figs"><div><dd>157</dd><dt>개의 유료 + 오가닉 콘텐츠 분석</dt></div><div><dd>6</dd><dt>개 브랜드 비교</dt></div><div><dd>3</dd><dt>개의 전략 축</dt></div><div><dd>12</dd><dt>개의 프로포지션</dt></div><div><dd>72</dd><dt>개의 크리에이티브 콘셉트</dt></div></dl>
+<h2>공장이 따라 할 수 있는 것</h2><ol><li>제품 목록이 아니라 실제 바이어 한 명과 실제 고민 하나에서 시작하세요.</li><li>바이어가 묻지만 경쟁사가 답하지 않는 질문을 찾으세요.</li><li>인지, 비교, 문의 단계마다 콘텐츠를 하나씩 준비하세요.</li></ol>
+== insight_quote ==
+오늘을 소중히 하되, 내일을 저버리지 마세요.
+== insight ==
+현재의 즐거움과 미래 계획의 균형이 가정에서 진정한 안정과 기쁨을 키웁니다.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 누가 진행한 연구인가요?
+A: ToucHigh를 만든 팀입니다. ToucHigh와 같은 AI 엔진으로 브랜드의 시장과 공개 콘텐츠를 분석했습니다.
+Q: 실제 집행된 광고인가요?
+A: 연구에서 만든 콘셉트이며, 게시된 광고나 측정된 성과가 아닙니다.
+Q: 공장도 같은 방법을 쓸 수 있나요?
+A: 네. 경쟁사와 바이어에서 출발하는 방법이라 소비재 브랜드는 물론 기계와 부품에도 쓸 수 있습니다. 30분 상담에서 귀사 제품에 맞춰 보여 드립니다.
+== note ==
+ToucHigh를 만든 팀입니다. ToucHigh와 같은 AI 엔진으로 브랜드의 시장과 공개 콘텐츠를 분석했습니다. 연구에서 만든 콘셉트이며, 게시된 광고나 측정된 성과가 아닙니다.

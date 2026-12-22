@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyse Thomson Medical : 3 publics, 3 problèmes, 3 idées de campagne
+== seo_title ==
+ToucHigh analyse Thomson Medical : 3 publics, 3 problèmes, 3 idées de campagne | ToucHigh
+== desc ==
+Thomson Medical est comparé à 6 concurrents de Singapour sur une année de contenus destinés aux parents et aux familles : certains atouts rapportent…
+== dek ==
+Thomson Medical est comparé à 6 concurrents de Singapour sur une année de contenus destinés aux parents et aux familles : certains atouts rapportent déjà, et il existe un terrain libre que la catégorie ne publie toujours pas.
+== section ==
+Études de cas
+== tags ==
+Thomson Medical | Santé privée | Études de cas
+== keywords ==
+Thomson Medical, Études de cas, Santé privée, Persona, Point de douleur
+== read ==
+5
+== q ==
+Qu’a révélé l’analyse de Thomson Medical par ToucHigh ?
+== a ==
+Thomson Medical est comparé à 6 concurrents de Singapour sur une année de contenus destinés aux parents et aux familles : certains atouts rapportent déjà, et il existe un terrain libre que la catégorie ne publie toujours pas.
+== takeaways ==
+- Lina Tan: Chérir les instants fugaces de l'enfance : les difficultés de la parentalité moderne
+- Lian Tan: Naviguer dans la complexité des relations modernes et du bien-être personnel
+- Mei Lin Tan: Naviguer dans le parcours émotionnel de la parentalité
+== alt ==
+ToucHigh analyse Thomson Medical : 3 publics, 3 problèmes, 3 idées de campagne
+== body ==
+<h2>L’espace libre sur le marché</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Point de douleur</th><th>Angle</th></tr></thead><tbody><tr><td>Lina Tan</td><td>Chérir les instants fugaces de l'enfance : les difficultés de la parentalité moderne</td><td>Théorie de l'attachement (désir de connexion)</td></tr><tr><td>Lian Tan</td><td>Naviguer dans la complexité des relations modernes et du bien-être personnel</td><td>Théorie de la dissonance cognitive</td></tr><tr><td>Mei Lin Tan</td><td>Naviguer dans le parcours émotionnel de la parentalité</td><td>Théorie de la comparaison sociale</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Créez votre première campagne</h3><p>Jouez ce cas en 60 secondes : choisissez l’acheteur, associez le problème, trouvez l’angle et lancez.</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">Jouer</button></div>
+<h2>Campagne 1 · Être en famille et marquer les étapes</h2>
+<div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · L'Architecte joyeux de la vie de famille</strong><br>Chérir les instants fugaces de l'enfance : les difficultés de la parentalité moderne</p></div>
+<p>Cette tension détient 26,5 % des contenus de l'audience et 0 % de ceux de Thomson Medical, et elle est restée élevée pendant les 12 mois. C'est le seul verdict TERRAIN LIBRE du dossier : un territoire ouvert, et le premier endroit où investir.</p>
+<p><strong>Insight</strong><br>La vraie connexion s'épanouit non dans la perfection, mais dans les imperfections partagées.</p><p>Thomson Medical peut raconter cette histoire car l'établissement est présent sur tout l'arc : un seul groupe qui suit une famille de la grossesse à l'enfance et au-delà. Les étapes dont il parle sont celles qu'il accompagne.</p>
+<h3>Comment la lancer</h3><p>C'est le pilier le plus lourd du plan, à 26 %. Ouvrez avec Pédiatrie et Santé de l'enfant : le TOFU célèbre les moments imprévus, le MOFU montre une équipe soignante qui connaît votre famille, et le BOFU réserve le prochain bilan d'étape.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-1t1.webp" alt="Les photos parfaites ne sont pas l&#x27;essentiel. La présence, si." width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> Les photos parfaites ne sont pas l'essentiel. La présence, si.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1m1.webp" alt="Notre équipe de pédiatrie, pour les jours qui ne se passent pas comme prévu." width="133" height="198" loading="lazy"><figcaption><b>Considération</b> Notre équipe de pédiatrie, pour les jours qui ne se passent pas comme prévu.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1b1.webp" alt="Réservez le prochain bilan d&#x27;étape de votre enfant." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez le prochain bilan d'étape de votre enfant.</figcaption></figure></div>
+<h2>Campagne 2 · Charge mentale parentale et pression de la famille moderne</h2>
+<div class="case-who"><img src="/assets/game/img/p/lian-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lian Tan · La Jongleuse attentionnée</strong><br>Naviguer dans la complexité des relations modernes et du bien-être personnel</p></div>
+<p>La charge mentale représente 15,2 % des contenus de Thomson Medical contre 17,1 % pour les concurrents : PARTIEL, vous êtes proche mais un peu couvert. Elle est restée élevée auprès de l'audience pendant les 12 mois : défendez-la et approfondissez-la.</p>
+<p><strong>Insight</strong><br>La perfection est un mirage ; embrassez le chaos du réel.</p><p>Dire à un parent de lâcher la perfection passe mieux venant d'une marque au long passé dans les soins familiaux. L'héritage de Thomson Medical dans la santé de la femme, de l'enfant et de la famille dépasse 45 ans, depuis 1979.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec les plus de 1 000 praticiens du groupe : le soutien a besoin de visages. Le TOFU nomme la charge à voix haute, le MOFU montre un médecin ou un conseiller qui demande comment vous allez, et le BOFU propose une conversation sans engagement.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-2t1.webp" alt="Être parent n&#x27;est pas un entretien d&#x27;évaluation." width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> Être parent n'est pas un entretien d'évaluation.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2m1.webp" alt="Notre équipe vous aide à porter la charge, pas seulement le diagnostic." width="133" height="198" loading="lazy"><figcaption><b>Considération</b> Notre équipe vous aide à porter la charge, pas seulement le diagnostic.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2b1.webp" alt="Réservez un point bien-être familial." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez un point bien-être familial.</figcaption></figure></div>
+<h2>Campagne 3 · Anxiété des nouveaux parents et isolement/soutien post-partum</h2>
+<div class="case-who"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Mei Lin Tan · Gardienne des liens</strong><br>Naviguer dans le parcours émotionnel de la parentalité</p></div>
+<p>Ce thème est passé de 0 à 26,5 éléments par fenêtre après une année précédente d'absence. Thomson Medical lui consacre déjà 39,4 % de ses contenus contre 14,6 % pour les concurrents : PUBLIC LAISSÉ, menez donc la reconquête.</p>
+<p><strong>Insight</strong><br>La comparaison engendre le mécontentement, mais le lien favorise la croissance.</p><p>Thomson Medical a été le premier hôpital privé de Singapour avec une clinique de FIV intégrée : ses soins peuvent donc commencer avant même l'arrivée d'un bébé. Le lien plutôt que la comparaison est une histoire qu'il peut raconter dès le début.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec les Soins après l'accouchement / postnatals et donnez au pilier son poids de 24 %. Le TOFU montre à quoi ressemble vraiment l'isolement après la naissance, le MOFU rend normal le fait de demander dès le premier jour, et le BOFU réserve un bilan postnatal.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-3t1.webp" alt="La maternité débutante n&#x27;est pas une course contre qui que ce soit." width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> La maternité débutante n'est pas une course contre qui que ce soit.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3m1.webp" alt="Notre équipe de gynéco-obstétrique, à chaque étape du parcours émotionnel." width="133" height="198" loading="lazy"><figcaption><b>Considération</b> Notre équipe de gynéco-obstétrique, à chaque étape du parcours émotionnel.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3b1.webp" alt="Réservez un bilan de bien-être émotionnel postnatal." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez un bilan de bien-être émotionnel postnatal.</figcaption></figure></div>
+<h2>Ce que couvre l’analyse</h2><dl class="case-figs"><div><dd>12</dd><dt>mois de contenus analysés</dt></div><div><dd>7</dd><dt>marques comparées</dt></div><div><dd>6</dd><dt>piliers stratégiques</dt></div><div><dd>44</dd><dt>propositions</dt></div><div><dd>216</dd><dt>concepts créatifs</dt></div></dl>
+<h2>Ce qu’une usine peut reprendre</h2><ol><li>Partez d’un acheteur réel et d’une inquiétude réelle, pas de votre catalogue.</li><li>Cherchez la question que posent les acheteurs et que vos concurrents laissent sans réponse.</li><li>Prévoyez un contenu par étape : découverte, comparaison, demande.</li></ol>
+== insight_quote ==
+La vraie connexion s'épanouit non dans la perfection, mais dans les imperfections partagées.
+== insight ==
+Dans notre quête d'expériences sans défaut, nous négligeons souvent la réalité désordonnée de la vie qui forge de profonds liens émotifs. Chérir les imperfections peut révéler la beauté du lien.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Qui a réalisé cette étude ?
+A: L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh.
+Q: S’agit-il de vraies publicités ?
+A: Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.
+Q: Une usine peut-elle utiliser la même méthode ?
+A: Oui. La méthode part des concurrents et des acheteurs ; elle convient donc aux machines et aux pièces comme aux marques grand public. Réservez un appel de 30 minutes pour la voir appliquée à vos produits.
+== note ==
+L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh. Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.

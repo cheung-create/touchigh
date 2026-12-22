@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Render the bilingual pages (home, /pro/, the two landing pages) into every other site language.
+"""Render the bilingual pages (home and the two landing pages) into every other site language.
 
 Source of truth = the zh-Hans/English page itself: every element with data-en / data-en-html is one
 segment (its English value), plus img alt / aria-label / the demo captions, plus the head metadata in
 i18n/pages.json. Translations live in i18n/<code>.json keyed by segment id (sha1 of the English text).
-Output: /<code>/, /<code>/pro/, /<code>/supplier-ai-visibility/, /<code>/amazon-ads-autopilot/.
+Output: /<code>/, /<code>/supplier-ai-visibility/, /<code>/amazon-ads-autopilot/.
 
   python3 tools/localize.py todo <code>      # print "id<TAB>English" for untranslated segments
   python3 tools/localize.py merge <code> f   # merge a "id<TAB>translation" file into i18n/<code>.json
@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, "i18n")
 MIN_COVERAGE = 0.97
 PAGES = json.load(open(os.path.join(I18N, "pages.json"), encoding="utf-8"))
-SRC_FILE = {"home": "index.html", "pro": "pro/index.html", "supplier": "supplier-ai-visibility/index.html", "amazon": "amazon-ads-autopilot/index.html"}
+SRC_FILE = {"home": "index.html", "supplier": "supplier-ai-visibility/index.html", "amazon": "amazon-ads-autopilot/index.html"}
 FONTS = {"zh-Hant": "Noto+Sans+TC", "ja": "Noto+Sans+JP", "ko": "Noto+Sans+KR", "th": "Noto+Sans+Thai", "hi": "Noto+Sans+Devanagari", "ar": "Noto+Sans+Arabic"}
 FONT_CSS = {"zh-Hant": "'Noto Sans TC'", "ja": "'Noto Sans JP'", "ko": "'Noto Sans KR'", "th": "'Noto Sans Thai'", "hi": "'Noto Sans Devanagari'", "ar": "'Noto Sans Arabic'"}
 
@@ -134,6 +134,13 @@ def map_path(path, hl):
     for page, p in STATIC_PAGES.items():
         if base == p:
             return page_url(page, hl) + frag
+    for lp in ("privacy", "terms", "data-deletion"):
+        if base in ("/%s/" % lp, "/zh/%s/" % lp, "/zh-hant/%s/" % lp):
+            if hl == "zh-Hans":
+                return "/zh/%s/" % lp + frag
+            if os.path.exists(os.path.join(ROOT, L[hl]["code"], lp, "index.html")):
+                return "/%s/%s/" % (L[hl]["code"], lp) + frag
+            return "/%s/" % lp + frag
     if base in ("/blog/", "/blog/en/"):
         return page_url("hub", hl) + frag
     if base.startswith("/blog/"):
@@ -301,6 +308,10 @@ def render(page, hl, tm):
     global seg_set
     seg_set = set(page_segments(page))
     body = localize_body(body, hl, tm, missing)
+    # screenshots with a per-language interface: Chinese pages keep the Chinese one, the rest use the English one
+    def _src(m):
+        return m.group(1) + ' src="%s"' % (m.group(2) if hl.startswith("zh") else m.group(3))
+    body = re.sub(r'(<img\b[^>]*?)\ssrc="[^"]*" data-src-zh="([^"]*)" data-src-en="([^"]*)"', _src, body)
     # Chinese-only names
     body = body.replace(">赵奎<", ">%s<" % ("趙奎" if hl == "zh-Hant" else ("趙奎" if hl == "ja" else "Zhao Kui")))
     # demo captions: use the translated caption for this language

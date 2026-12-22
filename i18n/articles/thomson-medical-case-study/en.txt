@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses Thomson Medical: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses Thomson Medical: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+Thomson Medical is read against 6 Singapore competitors on a year of content made for parents and families — some strengths already pay off, and there is…
+== dek ==
+Thomson Medical is read against 6 Singapore competitors on a year of content made for parents and families — some strengths already pay off, and there is open ground the category still isn't publishing.
+== section ==
+Case studies
+== tags ==
+Thomson Medical | Private healthcare | Case studies
+== keywords ==
+Thomson Medical, Case studies, Private healthcare, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of Thomson Medical find?
+== a ==
+Thomson Medical is read against 6 Singapore competitors on a year of content made for parents and families — some strengths already pay off, and there is open ground the category still isn't publishing.
+== takeaways ==
+- Lina Tan: Cherishing Fleeting Childhood Moments: The Struggles of Modern Parenting
+- Lian Tan: Navigating the Complexities of Modern Relationships and Personal Well-Being
+- Mei Lin Tan: Navigating the Emotional Journey of Parenthood
+== alt ==
+ToucHigh analyses Thomson Medical: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Lina Tan</td><td>Cherishing Fleeting Childhood Moments: The Struggles of Modern Parenting</td><td>Attachment Theory (Desire for Connection)</td></tr><tr><td>Lian Tan</td><td>Navigating the Complexities of Modern Relationships and Personal Well-Being</td><td>Cognitive Dissonance Theory</td></tr><tr><td>Mei Lin Tan</td><td>Navigating the Emotional Journey of Parenthood</td><td>Social Comparison Theory</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · Family Togetherness &amp; Milestone-Making</h2>
+<div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · The Joyful Architect of Family Life</strong><br>Cherishing Fleeting Childhood Moments: The Struggles of Modern Parenting</p></div>
+<p>This tension holds 26.5% of audience content and 0% of Thomson Medical's, and it stayed high all 12 months. It is the study's only open ground verdict — open territory, and the first place to invest.</p>
+<p><strong>Insight</strong><br>True connection blooms not in perfection, but in shared imperfections.</p><p>Thomson Medical can tell this story because it is there for the whole arc — a single group that follows a family from pregnancy through childhood and beyond. The milestones it talks about are ones it cares for.</p>
+<h3>How to launch it</h3><p>This is the heaviest pillar in the plan at 26%. Lead with Paediatrics &amp; Children's Health: TOFU celebrates the unplanned moments, MOFU shows a care team that knows your family, and BOFU books the next milestone check-up.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-1t1.webp" alt="Perfect photos aren&#x27;t the point. Presence is." width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Perfect photos aren't the point. Presence is.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1m1.webp" alt="Our paediatric team, for the days that don&#x27;t go to plan." width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Our paediatric team, for the days that don't go to plan.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1b1.webp" alt="Book your child&#x27;s next milestone check-up." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Book your child's next milestone check-up.</figcaption></figure></div>
+<h2>Campaign 2 · Parental Mental Load &amp; Modern-Family Pressure</h2>
+<div class="case-who"><img src="/assets/game/img/p/lian-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lian Tan · The Nurturing Juggler</strong><br>Navigating the Complexities of Modern Relationships and Personal Well-Being</p></div>
+<p>Mental load is 15.2% of Thomson Medical's content against 17.1% for competitors — partly covered, so you are close but slightly out-shouted. It stayed high with the audience all 12 months: defend it and deepen it.</p>
+<p><strong>Insight</strong><br>Perfection is a mirage; embrace the chaos of reality.</p><p>Telling a parent to let go of perfection lands better from a brand with a long record in family care. Thomson Medical's women's, children's and family health legacy runs 45+ years, since 1979.</p>
+<h3>How to launch it</h3><p>Lead with the 1K+ practitioners across the group — support needs faces. TOFU names the load out loud, MOFU shows a GP or counsellor who asks how you are doing, and BOFU offers one no-commitment conversation.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-2t1.webp" alt="Parenting isn&#x27;t a performance review." width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Parenting isn't a performance review.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2m1.webp" alt="Our team helps you carry the load, not just the diagnosis." width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Our team helps you carry the load, not just the diagnosis.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2b1.webp" alt="Book a family wellness check-in." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Book a family wellness check-in.</figcaption></figure></div>
+<h2>Campaign 3 · New-Parenthood Anxiety &amp; Postpartum Isolation/Support</h2>
+<div class="case-who"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Mei Lin Tan · Nurturer of Bonds</strong><br>Navigating the Emotional Journey of Parenthood</p></div>
+<p>This theme rose from 0 to 26.5 items a window after being absent all prior year. Thomson Medical already gives it 39.4% of its content against 14.6% for competitors — AUDIENCE LEFT, so lead the recovery.</p>
+<p><strong>Insight</strong><br>Comparison breeds discontent, but connection fosters growth.</p><p>Thomson Medical was the first private hospital in Singapore with an in-house IVF clinic, so its care can begin before a baby even arrives. Connection over comparison is a story it can tell from the very start.</p>
+<h3>How to launch it</h3><p>Lead with After-Delivery / Postnatal Care and give the pillar its 24% weight. TOFU shows what isolation after birth really looks like, MOFU makes asking on day one feel normal, and BOFU books a postnatal check.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-3t1.webp" alt="New motherhood isn&#x27;t a race against anyone else." width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> New motherhood isn't a race against anyone else.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3m1.webp" alt="Our o&amp;g team, for every stage of the emotional journey." width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Our o&amp;g team, for every stage of the emotional journey.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3b1.webp" alt="Book a postnatal emotional wellbeing check." width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Book a postnatal emotional wellbeing check.</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>12</dd><dt>months of content analysed</dt></div><div><dd>7</dd><dt>brands compared</dt></div><div><dd>6</dd><dt>strategy pillars</dt></div><div><dd>44</dd><dt>propositions</dt></div><div><dd>216</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+True connection blooms not in perfection, but in shared imperfections.
+== insight ==
+In our quest for flawless experiences, we often overlook the messy reality of life that fosters deep emotional bonds. Cherishing imperfections can reveal the beauty of connection.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

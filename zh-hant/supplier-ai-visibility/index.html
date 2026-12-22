@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -286,7 +293,7 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/zh-hant/supplier-ai-visibility/#webpage","url":"https://touchigh.ai/zh-hant/supplier-ai-visibility/","name":"供應商 AI 搜尋能見度：讓 ChatGPT 把您的工廠列進短名單 | ToucHigh","description":"海外採購商開始用 ChatGPT、Perplexity 與 Google AI 找供應商。ToucHigh 診斷工廠在 AI 答案中的曝光盲區，撰寫並上線可被引用的頁面，追蹤 AI 引用份額。","inLanguage":"zh-Hant","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":[".hero h1",".hero .lead"]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/zh-hant/supplier-ai-visibility/#faq","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"什麼是“供應商的AI搜尋可見度”？","acceptedAnswer":{"@type":"Answer","text":"指的是：當採購商讓ChatGPT、Perplexity、Gemini、Copilot或Google的AI概覽、AI模式幫忙找供應商、比較供應商時，答案裡有沒有您的工廠，描述是否準確。這就是B2B官網的GEO（生成式引擎最佳化）：不只是排進藍色連結，而是被寫進AI的答案裡。"}},{"@type":"Question","name":"ToucHigh能保證ChatGPT一定推薦我們的工廠嗎？","acceptedAnswer":{"@type":"Answer","text":"沒有人能保證AI助手會說什麼。ToucHigh做的是可衡量的事：審計您在ChatGPT、Perplexity、Google AI和Gemini中的曝光盲區，撰寫並上線修復內容（頁面、問答、實體資料）和GEO文章，並持續追蹤AI引用份額，讓您看清它有沒有提升。預測評分是上線前的參考指標，不是保證。"}},{"@type":"Question","name":"我們已經在阿里國際站開店了，還需要做這個嗎？","acceptedAnswer":{"@type":"Answer","text":"通常需要。平台店鋪是重要的詢盤渠道，但頁面格式由平台決定。自己的英文官網是您完全掌控的一手資訊源，AI在核實產能、認證和聯絡方式時常常會參考它。兩者保持一致效果最好。"}},{"@type":"Question","name":"覆蓋哪些AI引擎？","acceptedAnswer":{"@type":"Answer","text":"GEO自動執行覆蓋主流AI答案引擎，包括ChatGPT、Perplexity、Google AI概覽、Gemini和Copilot。"}},{"@type":"Question","name":"怎麼開始？費用是多少？","acceptedAnswer":{"@type":"Answer","text":"預約一次30分鐘策略溝通，其中包括一次線上AI可見度檢測。ToucHigh的GEO+社群套餐每月不到500美元起；託管式外拓服務ToucHigh PRO會在溝通中按需求定製方案。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/zh-hant/supplier-ai-visibility/#faq","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"什麼是“供應商的AI搜尋可見度”？","acceptedAnswer":{"@type":"Answer","text":"指的是：當採購商讓ChatGPT、Perplexity、Gemini、Copilot或Google的AI概覽、AI模式幫忙找供應商、比較供應商時，答案裡有沒有您的工廠，描述是否準確。這就是B2B官網的GEO（生成式引擎最佳化）：不只是排進藍色連結，而是被寫進AI的答案裡。"}},{"@type":"Question","name":"ToucHigh能保證ChatGPT一定推薦我們的工廠嗎？","acceptedAnswer":{"@type":"Answer","text":"沒有人能保證AI助手會說什麼。ToucHigh做的是可衡量的事：審計您在ChatGPT、Perplexity、Google AI和Gemini中的曝光盲區，撰寫並上線修復內容（頁面、問答、實體資料）和GEO文章，並持續追蹤AI引用份額，讓您看清它有沒有提升。預測評分是上線前的參考指標，不是保證。"}},{"@type":"Question","name":"我們已經在阿里國際站開店了，還需要做這個嗎？","acceptedAnswer":{"@type":"Answer","text":"通常需要。平台店鋪是重要的詢盤渠道，但頁面格式由平台決定。自己的英文官網是您完全掌控的一手資訊源，AI在核實產能、認證和聯絡方式時常常會參考它。兩者保持一致效果最好。"}},{"@type":"Question","name":"覆蓋哪些AI引擎？","acceptedAnswer":{"@type":"Answer","text":"GEO自動執行覆蓋主流AI答案引擎，包括ChatGPT、Perplexity、Google AI概覽、Gemini和Copilot。"}},{"@type":"Question","name":"怎麼開始？費用是多少？","acceptedAnswer":{"@type":"Answer","text":"預約一次30分鐘策略溝通，其中包括一次線上AI可見度檢測。ToucHigh的GEO+社群套餐每月不到US$800起；託管式外拓服務ToucHigh PRO會在溝通中按需求定製方案。"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/zh-hant/"},{"@type":"ListItem","position":2,"name":"供應商AI搜尋可見度","item":"https://touchigh.ai/zh-hant/supplier-ai-visibility/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://touchigh.ai/zh-hant/supplier-ai-visibility/#service","name":"ToucHigh 供應商 AI 搜尋能見度","description":"ToucHigh 的 GEO 自動執行會稽核工廠在 ChatGPT、Perplexity、Google AI 摘要、Gemini 與 Copilot 中的曝光盲區，撰寫並上線修正內容（頁面、問答、實體資料）與程式化 GEO 文章，發布前預測每個內容的點擊率，並追蹤 AI 引用份額。託管式外撥服務 ToucHigh PRO 可把曝光轉化為有效的商務溝通。","provider":{"@id":"https://touchigh.ai/#org"},"url":"https://touchigh.ai/zh-hant/supplier-ai-visibility/"}</script>
 <style id="i18n-css">
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">問題</a>
       <a href="#how">執行機制</a>
       <a href="#faq">常見問題</a>
-      <a href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/zh-hant/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'supplier_nav'})}catch(e){}">部落格</a>
     </nav>
     <div class="nav-right">
@@ -333,8 +340,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">專為中國工廠與B2B供應商 · GEO自動執行 + ToucHigh PRO</div>
         <h1><span>海外採購商開始讓AI列供應商短名單</span> <span class="accent">讓您的工廠出現在名單上</span></h1>
         <p class="lead">越來越多海外買家尋源的第一步，是問ChatGPT、Perplexity和Google的AI答案該聯絡哪些工廠。ToucHigh幫您查清工廠在這些答案裡缺席的地方，撰寫並上線可被引用的頁面來補上，並持續追蹤AI引用份額；再由ToucHigh PRO把曝光轉化為有效的商務溝通。</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_hero')"><span>免費體驗AI可見性診斷</span> →</a> <a class="btn btn-ghost" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_hero'})}catch(e){}">瞭解ToucHigh PRO</a></div>
-        <div class="trust"><b>經ToucHigh引擎實測驗證</b><span class="sep">·</span><span>GEO+社群套餐每月不到$500</span><span class="sep">·</span><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color:var(--o-d);font-weight:600">經ACM SIGIR同行評審 ↗</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_hero')"><span>免費體驗AI可見性診斷</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_hero'})}catch(e){}">瞭解ToucHigh PRO</a></div>
+        <div class="trust"><b>經ToucHigh引擎實測驗證</b><span class="sep">·</span><span>GEO+社群套餐每月不到US$800</span><span class="sep">·</span><a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color:var(--o-d);font-weight:600">經ACM SIGIR同行評審 ↗</a></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/seo</span></div><video poster="/media/article.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh 把熱門搜尋問題寫成 GEO 文章，錄製自真實產品。"><source src="/media/article.webm" type="video/webm"><source src="/media/article.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>錄製自真實產品：一個熱門搜尋問題被寫成一篇完整的GEO文章。</span></p></div>
     </div>
@@ -363,7 +370,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">ToucHigh PRO · 外拓獲客</div><h2>把AI曝光變成商機管道。</h2><p>被引用讓您進入短名單。接下來，託管式外拓服務ToucHigh PRO會先由引擎根據您的品牌和競品賬號算出策略，再在郵件、電話開發、LinkedIn和商務即時通訊上執行。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_pro_band'})}catch(e){}">瞭解ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>標準節奏：21天、約14次觸達、4個渠道、3個組織層級</span></li><li><span class="chk">✓</span><span>每次搭建由AI起草7,000+份策略變體；100%的傳送經人工稽核</span></li><li><span class="chk">✓</span><span>任何回覆5分鐘內轉人工接管；60秒內可一鍵暫停全部渠道</span></li><li><span class="chk">✓</span><span>四個渠道均遵循PDPA、GDPR和CAN-SPAM合規要求</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">ToucHigh PRO · 外拓獲客</div><h2>把AI曝光變成商機管道。</h2><p>被引用讓您進入短名單。接下來，託管式外拓服務ToucHigh PRO會先由引擎根據您的品牌和競品賬號算出策略，再在郵件、電話開發、LinkedIn和商務即時通訊上執行。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_pro_band'})}catch(e){}">瞭解ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>標準節奏：21天、約14次觸達、4個渠道、3個組織層級</span></li><li><span class="chk">✓</span><span>每次搭建由AI起草7,000+份策略變體；100%的傳送經人工稽核</span></li><li><span class="chk">✓</span><span>任何回覆5分鐘內轉人工接管；60秒內可一鍵暫停全部渠道</span></li><li><span class="chk">✓</span><span>四個渠道均遵循PDPA、GDPR和CAN-SPAM合規要求</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="延伸閱讀" style="padding-top:30px">
@@ -373,7 +380,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="faq" aria-label="常見問題" style="padding-top:20px">
   <div class="wrap">
-<div class="sec-head"><div class="eyebrow">供應商AI可見度 · 常見問題</div><h2>大家的常見問題</h2></div><div class="faq"><details open><summary>什麼是“供應商的AI搜尋可見度”？</summary><p>指的是：當採購商讓ChatGPT、Perplexity、Gemini、Copilot或Google的AI概覽、AI模式幫忙找供應商、比較供應商時，答案裡有沒有您的工廠，描述是否準確。這就是B2B官網的GEO（生成式引擎最佳化）：不只是排進藍色連結，而是被寫進AI的答案裡。</p></details><details><summary>ToucHigh能保證ChatGPT一定推薦我們的工廠嗎？</summary><p>沒有人能保證AI助手會說什麼。ToucHigh做的是可衡量的事：審計您在ChatGPT、Perplexity、Google AI和Gemini中的曝光盲區，撰寫並上線修復內容（頁面、問答、實體資料）和GEO文章，並持續追蹤AI引用份額，讓您看清它有沒有提升。預測評分是上線前的參考指標，不是保證。</p></details><details><summary>我們已經在阿里國際站開店了，還需要做這個嗎？</summary><p>通常需要。平台店鋪是重要的詢盤渠道，但頁面格式由平台決定。自己的英文官網是您完全掌控的一手資訊源，AI在核實產能、認證和聯絡方式時常常會參考它。兩者保持一致效果最好。</p></details><details><summary>覆蓋哪些AI引擎？</summary><p>GEO自動執行覆蓋主流AI答案引擎，包括ChatGPT、Perplexity、Google AI概覽、Gemini和Copilot。</p></details><details><summary>怎麼開始？費用是多少？</summary><p>預約一次30分鐘策略溝通，其中包括一次線上AI可見度檢測。ToucHigh的GEO+社群套餐每月不到500美元起；託管式外拓服務ToucHigh PRO會在溝通中按需求定製方案。</p></details></div>
+<div class="sec-head"><div class="eyebrow">供應商AI可見度 · 常見問題</div><h2>大家的常見問題</h2></div><div class="faq"><details open><summary>什麼是“供應商的AI搜尋可見度”？</summary><p>指的是：當採購商讓ChatGPT、Perplexity、Gemini、Copilot或Google的AI概覽、AI模式幫忙找供應商、比較供應商時，答案裡有沒有您的工廠，描述是否準確。這就是B2B官網的GEO（生成式引擎最佳化）：不只是排進藍色連結，而是被寫進AI的答案裡。</p></details><details><summary>ToucHigh能保證ChatGPT一定推薦我們的工廠嗎？</summary><p>沒有人能保證AI助手會說什麼。ToucHigh做的是可衡量的事：審計您在ChatGPT、Perplexity、Google AI和Gemini中的曝光盲區，撰寫並上線修復內容（頁面、問答、實體資料）和GEO文章，並持續追蹤AI引用份額，讓您看清它有沒有提升。預測評分是上線前的參考指標，不是保證。</p></details><details><summary>我們已經在阿里國際站開店了，還需要做這個嗎？</summary><p>通常需要。平台店鋪是重要的詢盤渠道，但頁面格式由平台決定。自己的英文官網是您完全掌控的一手資訊源，AI在核實產能、認證和聯絡方式時常常會參考它。兩者保持一致效果最好。</p></details><details><summary>覆蓋哪些AI引擎？</summary><p>GEO自動執行覆蓋主流AI答案引擎，包括ChatGPT、Perplexity、Google AI概覽、Gemini和Copilot。</p></details><details><summary>怎麼開始？費用是多少？</summary><p>預約一次30分鐘策略溝通，其中包括一次線上AI可見度檢測。ToucHigh的GEO+社群套餐每月不到US$800起；託管式外拓服務ToucHigh PRO會在溝通中按需求定製方案。</p></details></div>
   </div>
 </section>
 <section class="final" aria-label="開始">
@@ -381,7 +388,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">準備好就開始吧</div>
     <h2>看看AI會不會把您的工廠放進短名單。</h2>
     <p class="lead">預約一次30分鐘免費溝通。帶上您的英文官網和幾個核心品類，我們線上做一次AI可見度檢測，告訴您先改哪一頁。</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_final')"><span>預約策略溝通</span> →</a> <a class="btn btn-ghost on-dark" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'supplier_final')"><span>預約策略溝通</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -397,7 +404,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/zh-hant/">主頁</a>
         <a href="/zh-hant/#geo">GEO自執行</a>
         <a href="/zh-hant/#social">社交媒體自動化營運</a>
-        <a href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'supplier_footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'supplier_footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a>
       </div>
       <div>
         <h4>應用場景</h4>
@@ -442,5 +449,6 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});
 })();
 </script>
+<script src="/assets/js/lead-form.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,20 @@
+{
+ "num": "c01",
+ "original": "en",
+ "cat": "case-studies",
+ "hero": "case-reassured",
+ "published": "2026-12-22T18:00:00+08:00",
+ "related": [
+  "pepsi-india-case-study",
+  "ballroom-dance-academy-case-study",
+  "fujifilm-uk-case-study"
+ ],
+ "sources": [
+  {
+   "name": "Agentic AI for Automating Professional Visibility and Countering Content Homogenization",
+   "url": "https://dl.acm.org/doi/10.1145/3805712.3808371",
+   "publisher": "ACM SIGIR",
+   "date": "2026"
+  }
+ ]
+}

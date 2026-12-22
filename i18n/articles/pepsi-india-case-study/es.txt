@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analiza Pepsi India: 3 públicos, 3 problemas, 3 ideas de campaña
+== seo_title ==
+ToucHigh analiza Pepsi India: 3 públicos, 3 problemas, 3 ideas de campaña | ToucHigh
+== desc ==
+Los creadores gastronómicos de la India llenan la mesa de herencia, cocina casera y comida festiva, y ninguna marca de cola está sentada ahí. Pepsi tiene…
+== dek ==
+Los creadores gastronómicos de la India llenan la mesa de herencia, cocina casera y comida festiva, y ninguna marca de cola está sentada ahí.
+== section ==
+Casos de estudio
+== tags ==
+Pepsi India | Refrescos | Casos de estudio
+== keywords ==
+Pepsi India, Casos de estudio, Refrescos, Persona, Punto de dolor
+== read ==
+5
+== q ==
+¿Qué descubrió el análisis de ToucHigh sobre Pepsi India?
+== a ==
+Los creadores gastronómicos de la India llenan la mesa de herencia, cocina casera y comida festiva, y ninguna marca de cola está sentada ahí. Pepsi tiene la herencia de maridaje para acercar una silla primero.
+== takeaways ==
+- Aria Santosh: Explorar el patrimonio culinario de la India: cerrar brechas de conocimiento y acceso
+- Vikram Joshi: Equilibrar placer y salud en un disfrute competitivo
+- Reva Desai: Navegar las culturas culinarias: celebraciones, decisiones y retos
+== alt ==
+ToucHigh analiza Pepsi India: 3 públicos, 3 problemas, 3 ideas de campaña
+== body ==
+<h2>El hueco en el mercado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Punto de dolor</th><th>Ángulo</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>Explorar el patrimonio culinario de la India: cerrar brechas de conocimiento y acceso</td><td>Brecha de conocimiento entre generaciones</td></tr><tr><td>Vikram Joshi</td><td>Equilibrar placer y salud en un disfrute competitivo</td><td>El dilema salud frente a placer</td></tr><tr><td>Reva Desai</td><td>Navegar las culturas culinarias: celebraciones, decisiones y retos</td><td>El factor nostalgia en las decisiones culinarias</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Cree su primera campaña</h3><p>Juegue este caso en 60 segundos: elija el comprador, relacione el problema, escoja el enfoque y lance.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">Jugar ahora</button></div>
+<h2>Campaña 1 · La bebida de los verdaderos momentos de comida de la India</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · La Viajera Culinaria</strong><br>Explorar el patrimonio culinario de la India: cerrar brechas de conocimiento y acceso</p></div>
+<p>Los creadores dedican el 47 % de su contenido Foodie al patrimonio gastronómico de la India mientras todas las colas están ausentes, y el contenido de maridajes de la categoría cayó del 34 % al 0 %, verificado. Eso es TERRENO LIBRE: reclámalo.</p>
+<p><strong>Insight</strong><br>La tradición florece cuando se comparte, no solo cuando se cuenta.</p><p>Pepsi no toma prestada esta historia: tiene décadas de equity en maridaje con las comidas, 125 años en la India y disponibilidad en frío en la comida. Compartir la tradición en la mesa es un carril que ya recorrió y al que puede volver.</p>
+<h3>Cómo lanzarla</h3><p>Este pilar se lleva el 50 % del calendario y encabeza el trimestre. Que TOFU cuente la historia de la mesa, MOFU demuestre la carbonatación crujiente hecha para cortar el picante y BOFU añada una Pepsi fría al pedido de esta noche.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="Las mejores historias gastronómicas de la India nunca se escribieron: se sirvieron. La mesa es el archivo." width="480" height="720" loading="lazy"><figcaption><b>Reconocimiento</b> Las mejores historias gastronómicas de la India nunca se escribieron: se sirvieron. La mesa es el archivo.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="Cola intensa, hecha para cortar el picante: Pepsi está diseñada para el plato indio." width="480" height="720" loading="lazy"><figcaption><b>Consideración</b> Cola intensa, hecha para cortar el picante: Pepsi está diseñada para el plato indio.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="Plan de esta noche: pide el plato por el que tu ciudad es famosa y añade una Pepsi fría al carrito." width="480" height="720" loading="lazy"><figcaption><b>Conversión</b> Plan de esta noche: pide el plato por el que tu ciudad es famosa y añade una Pepsi fría al carrito.</figcaption></figure></div>
+<h2>Campaña 2 · Equilibrio sin aburrimiento (Zero Sugar)</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · El Explorador Culinario</strong><br>Equilibrar placer y salud en un disfrute competitivo</p></div>
+<p>Pepsi ya dedica el 32 % de su contenido a este terreno del equilibrio, sin presencia de competidores, y la señal de salud de los creadores es emergente. Es PARCIAL sobre una base pequeña, así que se profundiza en lugar de inventarse.</p>
+<p><strong>Insight</strong><br>La salud no es enemiga del placer; pueden bailar juntos en la mesa de la elección.</p><p>La historia del equilibrio se sostiene porque Pepsi puede demostrarla: Pepsi Black / Zero Sugar está en los anaqueles de todo el país, la respuesta fiel al producto para las decisiones conscientes. El placer y la salud sí pueden compartir la mesa.</p>
+<h3>Cómo lanzarla</h3><p>Este pilar lleva el 30 % del calendario, encabezado por un Reel de Instagram. TOFU replantea el equilibrio como elección, MOFU entrega todo el sabor sin nada de azúcar y BOFU convierte Zero Sugar en el complemento fácil del pedido de esta semana.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="El equilibrio no es una dieta: es una mesa donde nada está prohibido y todo se elige." width="480" height="720" loading="lazy"><figcaption><b>Reconocimiento</b> El equilibrio no es una dieta: es una mesa donde nada está prohibido y todo se elige.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi Zero Sugar: todo el sabor de Pepsi, nada de azúcar; ese es todo el truco." width="480" height="720" loading="lazy"><figcaption><b>Consideración</b> Pepsi Zero Sugar: todo el sabor de Pepsi, nada de azúcar; ese es todo el truco.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="Añade Pepsi Zero Sugar al pedido de esta semana: el cambio de equilibrio más fácil de la lista." width="480" height="720" loading="lazy"><figcaption><b>Conversión</b> Añade Pepsi Zero Sugar al pedido de esta semana: el cambio de equilibrio más fácil de la lista.</figcaption></figure></div>
+<h2>Campaña 3 · Mesas de fiesta, corazones llenos</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · La Creadora Conectada</strong><br>Navegar las culturas culinarias: celebraciones, decisiones y retos</p></div>
+<p>El contenido festivo alcanza el 38–39 % de septiembre a enero, verificado en dos ciclos, y la comida festiva de los creadores se dispara con él. El veredicto es EMERGENTE, y la preparación empieza en agosto, dentro de tu ventana.</p>
+<p><strong>Insight</strong><br>La nostalgia saborea la conexión en cada bocado.</p><p>Pepsi ya tiene una voz festiva: saludos festivos existentes y el registro de celebración de Yeh Dil Maange More. La historia le pide anclar esa voz en la comida de las festividades, donde viven los recuerdos.</p>
+<h3>Cómo lanzarla</h3><p>Este pilar lleva el 20 % del calendario y sigue fechas reales, como el Reel principal de Dussehra del 20 de octubre. TOFU presenta la festividad como memoria, MOFU pone a Pepsi entre bocados ricos y BOFU abastece el refrigerador.</p>
+<h3>Conceptos creativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="Una festividad es un menú con memoria: los platos son la lista de invitados." width="480" height="720" loading="lazy"><figcaption><b>Reconocimiento</b> Una festividad es un menú con memoria: los platos son la lista de invitados.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="Pepsi en la mesa festiva: la chispa fría entre bocados ricos de celebración." width="480" height="720" loading="lazy"><figcaption><b>Consideración</b> Pepsi en la mesa festiva: la chispa fría entre bocados ricos de celebración.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="Abastece la mesa festiva: paquetes para compartir en el refrigerador antes de que lleguen los invitados." width="480" height="720" loading="lazy"><figcaption><b>Conversión</b> Abastece la mesa festiva: paquetes para compartir en el refrigerador antes de que lleguen los invitados.</figcaption></figure></div>
+<h2>Qué abarcó el análisis</h2><dl class="case-figs"><div><dd>12</dd><dt>meses de contenido analizados</dt></div><div><dd>3</dd><dt>pilares estratégicos</dt></div><div><dd>21</dd><dt>propuestas</dt></div><div><dd>39</dd><dt>posts en un calendario de 13 semanas</dt></div><div><dd>108</dd><dt>conceptos creativos</dt></div></dl>
+<h2>Qué puede copiar una fábrica</h2><ol><li>Parta de un comprador real y una preocupación real, no de su catálogo.</li><li>Busque la pregunta que hacen los compradores y que la competencia no responde.</li><li>Prepare un contenido para cada etapa: primer contacto, comparación y consulta.</li></ol>
+== insight_quote ==
+La tradición florece cuando se comparte, no solo cuando se cuenta.
+== insight ==
+Las prácticas y los conocimientos culturales florecen mediante la participación activa y el compartir, y no por la mera exposición. Involucrarse con la tradición crea una apreciación más profunda y fomenta conexiones entre generaciones.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: ¿Quién hizo este estudio?
+A: El equipo que está detrás de ToucHigh. Analizamos el mercado y el contenido público de la marca con el mismo motor de IA que impulsa ToucHigh.
+Q: ¿Son anuncios reales?
+A: Son conceptos creativos del estudio, no anuncios publicados ni resultados medidos.
+Q: ¿Puede una fábrica usar el mismo método?
+A: Sí. El método parte de la competencia y de los compradores, así que sirve tanto para maquinaria y piezas como para marcas de consumo. Reserve una llamada de 30 minutos para verlo con sus productos.
+== note ==
+El equipo que está detrás de ToucHigh. Analizamos el mercado y el contenido público de la marca con el mismo motor de IA que impulsa ToucHigh. Son conceptos creativos del estudio, no anuncios publicados ni resultados medidos.

@@ -4,7 +4,7 @@ New page: **https://touchigh.ai/pro/** — "ToucHigh PRO · 外呼获客 / strat
 Built to match the main site 1:1: same tokens, nav, `data-en`/`data-zh` language system (中文 default, `?lang=en`, shared `localStorage` key `tl`), same Calendly popup + `book()` GA events, same GA tag `G-XCXZPEFP94` (with `page_path:'/pro/'`).
 
 ## Added
-- `pro/index.html` — the full bilingual PRO page. Sections: hero (with engine-written cold-email mock), channel band, delivery stats, 5-layer strategy engine, real output (Tonik/inDrive briefs reimagined as outreach), 21-day × 4-channel × 3-level cadence matrix, AI×human proof band (7,000+ variants · 100% human-reviewed · <5 min takeover · <60 s kill switch), sales clients (EcoFlow · 中国联通 · OrionStar · Ant International · Aurora · Tungee · MAXHUB), metrics + Mothercare quote, compliance checks, PRO FAQ, final CTA with contracting entities (SG SOMIN PTE. LTD. · HK SOMIN Limited · UK MARKETING AI LIMITED).
+- `pro/index.html` — the full bilingual PRO page. Sections: hero (with engine-written cold-email mock), channel band, delivery stats, 5-layer strategy engine, real output (Tonik/inDrive briefs reimagined as outreach), 21-day × 4-channel × 3-level cadence matrix, AI×human proof band (7,000+ variants · 100% human-reviewed · <5 min takeover · <60 s kill switch), sales clients (EcoFlow · 中国联通 · OrionStar · Ant International · Aurora · Tungee · MAXHUB), metrics + quote, compliance checks, PRO FAQ, final CTA with contracting entities (SG ToucHigh team · HK ToucHigh team · UK MARKETING AI LIMITED).
 - SEO/AEO/GEO on the page itself: canonical + hreflang (`/pro/`, `/pro/?lang=en`), OG/Twitter, JSON-LD (`Service`, `HowTo`, `FAQPage`, `BreadcrumbList`, `WebPage` with speakable).
 
 ## Replaced (small, surgical edits)

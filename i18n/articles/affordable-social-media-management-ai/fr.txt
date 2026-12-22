@@ -97,7 +97,7 @@ Une balance reste à l'équilibre avec, sur un plateau, une pile de boîtes de l
 <li>De quelles autorisations de compte a-t-il besoin, et pouvez-vous les révoquer à tout moment ?</li>
 </ul>
 
-<p>Passez chaque option au crible de ces cinq questions et les différences deviennent claires. Prenez <a href="/#social">Social Autopilot de ToucHigh</a> : il réunit la rédaction en anglais, les prévisions avant publication et la publication automatique dans un même flux, et peut être associé au generative engine optimization (GEO), le travail qui consiste à être cité dans les réponses IA. Un pack couvrant SEO, GEO et réseaux sociaux américains coûte moins de 500 USD par mois.</p>
+<p>Passez chaque option au crible de ces cinq questions et les différences deviennent claires. Prenez <a href="/#social">Social Autopilot de ToucHigh</a> : il réunit la rédaction en anglais, les prévisions avant publication et la publication automatique dans un même flux, et peut être associé au generative engine optimization (GEO), le travail qui consiste à être cité dans les réponses IA. Un pack couvrant SEO, GEO et réseaux sociaux américains coûte moins de US$800 par mois.</p>
 == insight_quote ==
 L'inégalité des ressources étouffe l'innovation ; le partage des ressources fait progresser tout le monde ensemble.
 == insight ==

@@ -87,7 +87,7 @@ Một nhà sáng lập nhìn qua tấm bản đồ thành phố trên mặt bàn
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Khi nào nên giao outbound cho người khác?</h2>
 <p>Tự làm hiệu quả cho đến khi không còn hiệu quả. Những điểm gãy thường gặp là việc tìm hiểu bị bỏ qua khi tuần kín lịch, những cuộc gọi không ai có thời gian thực hiện, và chuỗi liên hệ bị đình trệ ở ngày thứ sáu. Nếu nghe quen thuộc, bạn có ba lựa chọn: thuê nhân viên bán hàng, dùng agency, hoặc dùng dịch vụ kết hợp phần mềm với con người.</p>
-<p>Dù chọn cách nào, hãy đòi hỏi những gì bạn sẽ đòi hỏi ở chính mình: một bản đánh giá thị trường bằng văn bản trước khi ai đó gửi tin nhắn, tiếp cận qua nhiều hơn một kênh, và KPI (chỉ số hiệu suất chính) được thống nhất kèm mốc tham chiếu. Đó là mô hình đằng sau <a href="/pro/">outbound ưu tiên chiến lược của ToucHigh PRO</a>, nơi phân tích thị trường đi trước email đầu tiên.</p>
+<p>Dù chọn cách nào, hãy đòi hỏi những gì bạn sẽ đòi hỏi ở chính mình: một bản đánh giá thị trường bằng văn bản trước khi ai đó gửi tin nhắn, tiếp cận qua nhiều hơn một kênh, và KPI (chỉ số hiệu suất chính) được thống nhất kèm mốc tham chiếu. Đó là mô hình đằng sau <a href="https://pro.touchigh.ai/">outbound ưu tiên chiến lược của ToucHigh PRO</a>, nơi phân tích thị trường đi trước email đầu tiên.</p>
 == insight_quote ==
 Kết nối là về những mối quan hệ chân thành, không chỉ là thu thập danh thiếp.
 == insight ==

@@ -87,7 +87,7 @@ Una fundadora observa sobre un mapa de ciudad en una mesa un edificio marcado co
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">¿Cuándo tiene sentido delegar la prospección?</h2>
 <p>Hacerlo tú mismo funciona hasta que deja de funcionar. Los puntos de ruptura habituales son la investigación que se salta cuando la semana se llena, las llamadas que nadie tiene tiempo de hacer y las secuencias que se atascan el sexto día. Si te suena, tienes tres opciones: contratar a un comercial, recurrir a una agencia o usar un servicio que combine software y personas.</p>
-<p>Elijas lo que elijas, exige lo que te exigirías a ti mismo: una visión por escrito de tu mercado antes de que nadie envíe un mensaje, contactos por más de un canal y KPI (indicadores clave de rendimiento) acordados con una referencia. Ese es el modelo de <a href="/pro/">la prospección basada en la estrategia de ToucHigh PRO</a>, donde el análisis de mercado va antes del primer correo.</p>
+<p>Elijas lo que elijas, exige lo que te exigirías a ti mismo: una visión por escrito de tu mercado antes de que nadie envíe un mensaje, contactos por más de un canal y KPI (indicadores clave de rendimiento) acordados con una referencia. Ese es el modelo de <a href="https://pro.touchigh.ai/">la prospección basada en la estrategia de ToucHigh PRO</a>, donde el análisis de mercado va antes del primer correo.</p>
 == insight_quote ==
 El networking consiste en conexiones auténticas, no solo en coleccionar tarjetas de visita.
 == insight ==

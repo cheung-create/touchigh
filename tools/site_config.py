@@ -2,7 +2,7 @@
 
 URL scheme
   home        zh-Hans "/"            en "/?lang=en"            other "/<code>/"
-  PRO         zh-Hans "/pro/"        en "/pro/?lang=en"        other "/<code>/pro/"
+  PRO         https://pro.touchigh.ai/ (the /pro/ pages redirect there)
   landing X   zh-Hans "/X/"          en "/X/?lang=en"          other "/<code>/X/"
   blog hub    zh-Hans "/blog/"       en "/blog/en/"            other "/blog/<code>/"
   article     existing URLs kept (/blog/<slug>/, /blog/zh/<slug>/, /blog/en/<slug>/);
@@ -41,9 +41,11 @@ NEW_LANGS = ORDER[2:]          # languages rendered as separate static pages
 CODE2HL = {v["code"]: k for k, v in L.items()}
 
 # Bilingual (client-side zh/en) pages and their path
+# ToucHigh PRO lives on its own site; /pro/ and /<code>/pro/ here are redirects to it.
+PRO_URL = "https://pro.touchigh.ai/"
+
 STATIC_PAGES = {
     "home": "/",
-    "pro": "/pro/",
     "supplier": "/supplier-ai-visibility/",
     "amazon": "/amazon-ads-autopilot/",
 }
@@ -51,6 +53,8 @@ STATIC_PAGES = {
 
 def page_url(page, hl):
     """Path for a static page (home/pro/landing) or blog hub in language hl."""
+    if page == "pro":
+        return PRO_URL
     if page == "hub":
         if hl == "zh-Hans":
             return "/blog/"

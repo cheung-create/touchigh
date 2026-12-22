@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analisa Reassured: 3 públicos, 3 problemas, 3 ideias de campanha
+== seo_title ==
+ToucHigh analisa Reassured: 3 públicos, 3 problemas, 3 ideias de campanha | ToucHigh
+== desc ==
+A Reassured rodou 15 anúncios e zero posts orgânicos em 60 dias, enquanto cinco rivais usaram 107 posts orgânicos para construir confiança.
+== dek ==
+A Reassured rodou 15 anúncios e zero posts orgânicos em 60 dias, enquanto cinco rivais usaram 107 posts orgânicos para construir confiança.
+== section ==
+Estudos de caso
+== tags ==
+Reassured | Seguro de vida | Estudos de caso
+== keywords ==
+Reassured, Estudos de caso, Seguro de vida, Persona, Ponto de dor
+== read ==
+5
+== q ==
+O que a análise da ToucHigh sobre Reassured descobriu?
+== a ==
+A Reassured rodou 15 anúncios e zero posts orgânicos em 60 dias, enquanto cinco rivais usaram 107 posts orgânicos para construir confiança.
+== takeaways ==
+- Clara Wren: Segurança e proteção financeira da família
+- Jordan Ellis: Adultos em idade ativa sem seguro suficiente, nascidos entre 1956 e 1996
+- Liam Foster: Educação financeira, saúde mental e inclusão
+== alt ==
+ToucHigh analisa Reassured: 3 públicos, 3 problemas, 3 ideias de campanha
+== body ==
+<h2>O espaço aberto no mercado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Ponto de dor</th><th>Ângulo</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Segurança e proteção financeira da família</td><td>Viés do Presente</td></tr><tr><td>Jordan Ellis</td><td>Adultos em idade ativa sem seguro suficiente, nascidos entre 1956 e 1996</td><td>Peso Financeiro Percebido</td></tr><tr><td>Liam Foster</td><td>Educação financeira, saúde mental e inclusão</td><td>Lacuna de Educação Financeira</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Crie sua primeira campanha</h3><p>Jogue este caso em 60 segundos: escolha o comprador, combine o problema, defina o ângulo e lance.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Jogar agora</button></div>
+<h2>Campanha 1 · Certeza a preço acessível</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · O Guardião Acolhedor</strong><br>Segurança e proteção financeira da família</p></div>
+<p>A proteção da família ocupa 47% dos anúncios da Reassured, e os rivais também publicam aqui — o veredito é DISPUTADO. Você não vai vencer só por presença, então diferencie a Reassured pela simplicidade e pelo preço.</p>
+<p><strong>Insight</strong><br>Valorize o agora, mas não abandone o amanhã.</p><p>A história pede às famílias que valorizem o agora sem abandonar o amanhã. A Reassured pode facilitar isso porque compara as principais seguradoras do Reino Unido pelo melhor preço — a segurança de amanhã está a uma comparação de distância.</p>
+<h3>Como lançar</h3><p>Comece pela promoção: por apenas £10 por mês, o amor de hoje protege o amanhã da sua família. Deixe o TOFU aquecer o coração, o MOFU mostrar a rapidez das cotações e o BOFU fechar em dois minutos para décadas de cobertura.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="Um Dia É Hoje" width="400" height="600" loading="lazy"><figcaption><b>Reconhecimento</b> Um Dia É Hoje</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="Sem Exame Médico. Sem Jargão." width="400" height="600" loading="lazy"><figcaption><b>Consideração</b> Sem Exame Médico. Sem Jargão.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="A partir de £10 por Mês" width="400" height="600" loading="lazy"><figcaption><b>Conversão</b> A partir de £10 por Mês</figcaption></figure></div>
+<h2>Campanha 2 · Cobertura que você não sabia que podia pagar</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · O Provedor Seguro</strong><br>Adultos em idade ativa sem seguro suficiente, nascidos entre 1956 e 1996</p></div>
+<p>A lacuna de cobertura dos 'nascidos entre 1956 e 96' é território da própria Reassured: 53% dos seus anúncios contra cerca de 0% dos rivais, veredito DOMINADO PELA REASSURED. Ninguém mais a disputa, então continue investindo aqui.</p>
+<p><strong>Insight</strong><br>Os maiores fardos muitas vezes se revelam oportunidades disfarçadas de medo.</p><p>O medo do custo é o fardo desta história, e a Reassured tem prova real para aliviá-lo — avaliada como Excelente no Trustpilot, com mais de 90.000 avaliações. A experiência de outras pessoas faz uma decisão intimidadora parecer familiar.</p>
+<h3>Como lançar</h3><p>Comece pela linha da promoção — transforme o medo em força — e mantenha-a na mídia paga, onde a Reassured deve proteger e otimizar. O TOFU joga 'adivinhe o preço', o MOFU mostra o que o define e o BOFU fecha na ida à escola.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Mais Barato do Que Você Pensa" width="400" height="600" loading="lazy"><figcaption><b>Reconhecimento</b> Mais Barato do Que Você Pensa</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="Nós Comparamos. Você Economiza." width="400" height="600" loading="lazy"><figcaption><b>Consideração</b> Nós Comparamos. Você Economiza.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="Toque no Seu Ano de Nascimento" width="400" height="600" loading="lazy"><figcaption><b>Conversão</b> Toque no Seu Ano de Nascimento</figcaption></figure></div>
+<h2>Campanha 3 · Desmistifique o jargão</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · O Guardião Financeiro</strong><br>Educação financeira, saúde mental e inclusão</p></div>
+<p>Educação financeira, saúde mental e inclusão são 55% do conteúdo orgânico dos rivais, e a Reassured está ausente. O material chama isso de lacuna de canal próprio, não de espaço livre comprovado — você tem permissão, então teste a demanda ao longo do caminho.</p>
+<p><strong>Insight</strong><br>Converse para vencer; o silêncio gera incerteza.</p><p>A história diz que o silêncio gera incerteza, e a promessa da própria Reassured responde a isso: orientação sem jargão, como uma conversa com um amigo. Falar em palavras simples é apenas a marca sendo ela mesma.</p>
+<h3>Como lançar</h3><p>Trate isto como o próximo passo do material — um piloto orgânico de 13 semanas. Deixe o TOFU desmontar o jargão, o MOFU ensinar os únicos cinco termos de que você precisa e o BOFU oferecer uma pessoa de verdade para perguntar, com cobertura a partir de £10 por mês no fechamento.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Seguro vs Cobertura?" width="400" height="600" loading="lazy"><figcaption><b>Reconhecimento</b> Seguro vs Cobertura?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 Mitos do Dinheiro" width="400" height="600" loading="lazy"><figcaption><b>Consideração</b> 3 Mitos do Dinheiro</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="Conversa Sem Pressão" width="400" height="600" loading="lazy"><figcaption><b>Conversão</b> Conversa Sem Pressão</figcaption></figure></div>
+<h2>O que a análise cobriu</h2><dl class="case-figs"><div><dd>157</dd><dt>peças pagas + orgânicas analisadas</dt></div><div><dd>6</dd><dt>marcas comparadas</dt></div><div><dd>3</dd><dt>pilares estratégicos</dt></div><div><dd>12</dd><dt>propostas</dt></div><div><dd>72</dd><dt>conceitos criativos</dt></div></dl>
+<h2>O que uma fábrica pode copiar</h2><ol><li>Comece por um comprador real e uma preocupação real, não pela lista de produtos.</li><li>Procure a pergunta que os compradores fazem e os concorrentes não respondem.</li><li>Planeje um conteúdo para cada etapa: primeiro contato, comparação e consulta.</li></ol>
+== insight_quote ==
+Valorize o agora, mas não abandone o amanhã.
+== insight ==
+Equilibrar o prazer do presente com o planejamento do futuro nutre a verdadeira segurança e a alegria na vida em família.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Quem fez este estudo?
+A: A equipe por trás da ToucHigh. Analisamos o mercado e o conteúdo público da marca com o mesmo motor de IA que move a ToucHigh.
+Q: São anúncios reais?
+A: São conceitos criativos do estudo, não anúncios publicados nem resultados medidos.
+Q: Uma fábrica pode usar o mesmo método?
+A: Sim. O método parte dos concorrentes e dos compradores, por isso funciona para máquinas e peças assim como para marcas de consumo. Agende uma conversa de 30 minutos para ver com os seus produtos.
+== note ==
+A equipe por trás da ToucHigh. Analisamos o mercado e o conteúdo público da marca com o mesmo motor de IA que move a ToucHigh. São conceitos criativos do estudo, não anúncios publicados nem resultados medidos.

@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from site_config import L  # noqa: E402
 
 errors, warns = [], []
+REDIRECT = re.compile(r"(?:^|/)(?:login|pro)/index\.html$")  # redirect stubs to pro.touchigh.ai
 
 
 def target_file(path):
@@ -76,7 +77,7 @@ def page_url_of(f):
 def check_page(f, hreflang_map):
     s = open(f, encoding="utf-8").read()
     rel = os.path.relpath(f, ROOT)
-    if rel.startswith("login/"):
+    if REDIRECT.search(rel):
         return
     p = P()
     p.feed(s)

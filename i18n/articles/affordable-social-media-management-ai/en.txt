@@ -96,7 +96,7 @@ A balance scale stays level with a pile of software boxes, a camera, a book, an 
 <li>Which account permissions does it need, and can you revoke them anytime?</li>
 </ul>
 
-<p>Run each option through these five questions and the differences become clear. Take <a href="/#social">ToucHigh's social media autopilot</a>: it puts English writing, pre-publish predictions and auto-publishing in one flow, and it can be bundled with generative engine optimization (GEO), the work of getting cited in AI answers. A bundle covering SEO, GEO and US social runs under USD 500 a month.</p>
+<p>Run each option through these five questions and the differences become clear. Take <a href="/#social">ToucHigh's social media autopilot</a>: it puts English writing, pre-publish predictions and auto-publishing in one flow, and it can be bundled with generative engine optimization (GEO), the work of getting cited in AI answers. A bundle covering SEO, GEO and US social runs under US$800 a month.</p>
 == insight_quote ==
 Unequal resources stifle innovation; shared resources lift everyone up together.
 == insight ==

@@ -1,8 +1,8 @@
 # ToucHigh
 
-> ToucHigh is an AI-search visibility and social autopilot for Chinese cross-border e-commerce sellers entering the US market. It gets a store cited in US AI answer engines (Generative Engine Optimization / GEO) and runs US social, articles and ads on autopilot, with every concept scored for predicted performance, using the ToucHigh engine, before it publishes.
+> ToucHigh runs overseas social media and lead generation for Chinese factories: competitor analysis, a monthly strategy, 15 posts and 15 short videos a month, replies to enquiries, and leads handed to the sales team. It is also an AI-search visibility and social autopilot for Chinese cross-border e-commerce sellers entering the US market. It gets a store cited in US AI answer engines (Generative Engine Optimization / GEO) and runs US social, articles and ads on autopilot, with every concept scored for predicted performance, using the ToucHigh engine, before it publishes.
 
-Positioning: "Get found in US AI search. Run US social on autopilot." Evidence before you spend, not promises. From under USD 500 / month.
+Positioning: "Go global on social. Get leads with ToucHigh." Evidence before you spend, not promises. Fully managed overseas social media for factories: US$750 / month (RMB 4,980 / month in mainland China), paid monthly.
 
 ## Products
 
@@ -12,7 +12,7 @@ Positioning: "Get found in US AI search. Run US social on autopilot." Evidence b
 
 ## ToucHigh PRO (outbound & lead generation service)
 
-- [ToucHigh PRO](https://touchigh.ai/pro/): ToucHigh's managed outbound service — AI agents plus human experts running email, cold calls, LinkedIn and business messengers on a strategy the engine computes first from the client's brand and competitor handles (personas, tensions, whitespace, trigger moments). A standard cadence: 21 days, ~14 touches, 4 channels, 3 organisational levels. AI drafts 7,000+ strategy variants per setup; humans approve 100% of sends, make every call and take over any reply in under 5 minutes; a kill switch pauses all channels in under 60 seconds. Delivered by a 2,000-strong team across 8 countries (operating since 2015), 10+ languages, with contractually guaranteed KPI baselines and PDPA/GDPR/CAN-SPAM compliance. Sales clients include EcoFlow, China Unicom, OrionStar, Ant International, Aurora, Tungee and MAXHUB. Contracting: Singapore — SOMIN PTE. LTD.; Hong Kong — SOMIN Limited; United Kingdom — MARKETING AI LIMITED.
+- [ToucHigh PRO](https://pro.touchigh.ai/): ToucHigh's managed outbound service — AI agents plus human experts running email, cold calls, LinkedIn and business messengers on a strategy the engine computes first from the client's brand and competitor handles (personas, tensions, whitespace, trigger moments). A standard cadence: 21 days, ~14 touches, 4 channels, 3 organisational levels. AI drafts 7,000+ strategy variants per setup; humans approve 100% of sends, make every call and take over any reply in under 5 minutes; a kill switch pauses all channels in under 60 seconds. Delivered by a 2,000-strong team across 8 countries (operating since 2015), 10+ languages, with contractually guaranteed KPI baselines and PDPA/GDPR/CAN-SPAM compliance. Sales clients include EcoFlow, China Unicom, OrionStar, Ant International, Aurora, Tungee and MAXHUB.
 
 ## Use-case pages
 
@@ -35,14 +35,14 @@ Chinese SMEs and cross-border e-commerce sellers who have the product and the pr
 
 - Unlike Semrush or Ahrefs (keywords and backlinks), ToucHigh is built for the AI-answer era and for the under-served SME.
 - Runs GEO and US social together, on autopilot.
-- Scores every concept for predicted performance before spend, at a sub-500-dollar price incumbents do not match.
+- Scores every concept for predicted performance before spend.
 - Counters content homogenization: as AI-generated sameness floods feeds and AI answers (about 87 percent of social supply crowds the same "authentic" formula; more than 80 percent of AI answers unverifiable), look-alike content is increasingly ignored by audiences and by AI engines. ToucHigh scores every piece so only differentiated, evidence-backed, citable content ships. This is the thesis of the team's peer-reviewed ACM SIGIR paper on countering content homogenization.
 
 ## The team (world-leading AI team)
 
 - Zhao Kui — Chief Executive Officer (CEO). AI researcher and serial entrepreneur, combining frontier AI research with experience leading multinational teams of more than a thousand people. His research is published at top international conferences including ACM SIGIR and ACM MM, and he is an invited industry speaker at ACM MM 2026.
 - Prof. Aleks Farseev — Chief Research Officer (CRO). PhD in AI from the National University of Singapore and professor at INSEAD. Forbes Technology Council columnist and a Gartner Cool Vendor. Deep research in AI, with 30+ papers in leading academic venues. Website: https://farseev.com
-- Kirill Lepikhin — Chief Technology Officer (CTO). AI marketing technology expert leading all of ToucHigh's automation engineering. He has published six papers at top AI marketing conferences. Since 2017 he has been co-founder and CTO of SOMIN, leading engineering of its AI marketing platforms for brands including McDonald's, P&G and Puma.
+- Kirill Lepikhin — Chief Technology Officer (CTO). AI marketing technology expert leading all of ToucHigh's automation engineering. He has published six papers at top AI marketing conferences. Since 2017 he has led engineering of AI marketing platforms for brands including McDonald's, P&G and Puma.
 
 ## Columns by Prof. Aleks Farseev on e27
 
@@ -52,13 +52,25 @@ Chinese SMEs and cross-border e-commerce sellers who have the product and the pr
 
 ## Credibility
 
-- The team's AI marketing has run for leading global brands including P&G, Nestle, Audi, Ferrari, KFC, McDonald's, Citi, Abbott, Gojek and Mothercare, and agency groups including Publicis, Dentsu, Havas, GroupM and Omnicom.
+- The team's AI marketing has run for leading global brands including P&G, Nestle, Audi, Ferrari, KFC, McDonald's, Citi, Abbott and Gojek, and agency groups including Publicis, Dentsu, Havas, GroupM and Omnicom.
 - Recognised as a Gartner Cool Vendor in Marketing AI and a Google AI First programme participant.
 - Research peer-reviewed at ACM SIGIR: "Agentic AI for Automating Professional Visibility and Countering Content Homogenization." Paper: https://dl.acm.org/doi/10.1145/3805712.3808371
 
 ## Call to action
 
 Book a free 30-minute strategy call (includes a live AI-visibility read of your store): https://calendly.com/a-touchigh/30min
+
+## Case studies (ToucHigh's own market analyses with concept campaigns; not measured results)
+
+- [Reassured analysis](https://touchigh.ai/blog/reassured-case-study/): Reassured ran 15 ads and zero organic posts in 60 days, while five rivals used 107 organic posts to build trust.
+- [Pepsi India analysis](https://touchigh.ai/blog/pepsi-india-case-study/): India's food creators fill the table with heritage, home cooking and festive food — and no cola brand is sitting there. Pepsi has the pairing heritage to pull up a chair first.
+- [Ballroom Dance Academy analysis](https://touchigh.ai/blog/ballroom-dance-academy-case-study/): Ballroom Dance Academy published 39 organic posts in 90 days while four rivals published 402, and it ran zero ads — the quietest voice in its own category.
+- [Fujifilm UK analysis](https://touchigh.ai/blog/fujifilm-uk-case-study/): In a year of what five camera brands publish to UK photographers, product-push posts outnumber human, community posts by roughly 3.7 to 1 — the category talks about the camera, not the photographer.
+- [SM Universe analysis](https://touchigh.ai/blog/sm-universe-case-study/): Singing content in Singapore nearly tripled year on year and the K-pop pathway is now contested — yet vocal technique, the ground creators made dominant, has no academy owner. That is SM Universe's opening.
+- [Caltex Malaysia analysis](https://touchigh.ai/blog/caltex-malaysia-case-study/): Malaysia's fuel brands are all selling the receipt — promos, rewards and loyalty — while the audience's biggest automotive conversation, how to keep the engine strong, is led by no brand. That is Caltex's opening.
+- [inDrive Philippines analysis](https://touchigh.ai/blog/indrive-philippines-case-study/): The Philippine ride-hailing and delivery category uses Google Ads almost exclusively for automated app-install campaigns. Nobody runs bespoke, brand-led Display creative — a lane inDrive's banners can take.
+- [Thomson Medical analysis](https://touchigh.ai/blog/thomson-medical-case-study/): Thomson Medical is read against 6 Singapore competitors on a year of content made for parents and families — some strengths already pay off, and there is open ground the category still isn't publishing.
+- [Tim Hortons Singapore analysis](https://touchigh.ai/blog/tim-hortons-singapore-case-study/): Across 12 months of Foodie content in Singapore, creators made discovery the biggest story — and no cafe chain, Tim Hortons and its six tracked competitors included, is telling it.
 
 ## Notes on data
 
@@ -182,9 +194,9 @@ New (8 Nov 2026):
 
 ## Research
 
-- SOMIN: Agentic AI for Automating Professional Visibility and Countering Content Homogenization — Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '26), Melbourne, pp. 5146–5150 (2026): https://doi.org/10.1145/3805712.3808371
+- Agentic AI for Automating Professional Visibility and Countering Content Homogenization — Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '26), Melbourne, pp. 5146–5150 (2026): https://doi.org/10.1145/3805712.3808371
 - SOEX: Explainable AI for Competitor Communications Analytics — Companion Proceedings of the ACM Web Conference 2025 (WWW '25), Sydney, pp. 2823–2826 (2025): https://doi.org/10.1145/3701716.3715198
 - Fusing Predictive and Large Language Models for Actionable Recommendations in Creative Marketing — ACM Transactions on Information Systems (TOIS), vol. 43, no. 5, pp. 1–31 (2025): https://doi.org/10.1145/3725885
 - SoCraft: Advertiser-level Predictive Scoring for Creative Performance on Meta — Proceedings of the 16th ACM International Conference on Web Search and Data Mining (WSDM '23), Singapore, pp. 1132–1135 (2023): https://doi.org/10.1145/3539597.3573032
-- SoMin.ai: Personality-Driven Content Generation Platform — Proceedings of the 14th ACM International Conference on Web Search and Data Mining (WSDM '21), virtual, pp. 890–893 (2021): https://doi.org/10.1145/3437963.3441714
-- SoMin.ai: Social Multimedia Influencer Discovery Marketplace — Proceedings of the 26th ACM International Conference on Multimedia (ACM MM '18), Seoul, pp. 1234–1236 (2018): https://doi.org/10.1145/3240508.3241387
+- Personality-Driven Content Generation Platform — Proceedings of the 14th ACM International Conference on Web Search and Data Mining (WSDM '21), virtual, pp. 890–893 (2021): https://doi.org/10.1145/3437963.3441714
+- Social Multimedia Influencer Discovery Marketplace — Proceedings of the 26th ACM International Conference on Multimedia (ACM MM '18), Seoul, pp. 1234–1236 (2018): https://doi.org/10.1145/3240508.3241387
