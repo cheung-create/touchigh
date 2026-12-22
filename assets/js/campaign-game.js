@@ -153,6 +153,15 @@
 
     function step(n) { track('game_step', { 'case': sc().id, step: n }); }
 
+    /* follow one press on the whole window until it ends: a fast mouse can leave the list or the board in a single move */
+    function follow(id, move, up, cancel) {
+      function mv(e) { if (e.pointerId !== id) return; if (e.pointerType === 'mouse' && !e.buttons) { off(); cancel(e); return; } move(e); }
+      function en(e) { if (e.pointerId !== id) return; off(); up(e); }
+      function ca(e) { if (e.pointerId !== id) return; off(); cancel(e); }
+      function off() { window.removeEventListener('pointermove', mv, true); window.removeEventListener('pointerup', en, true); window.removeEventListener('pointercancel', ca, true); }
+      window.addEventListener('pointermove', mv, true); window.addEventListener('pointerup', en, true); window.addEventListener('pointercancel', ca, true);
+    }
+
     var toastTimer = 0;
     function toast(msg, kind) {
       var t = layer.querySelector('.ic-toast');
@@ -639,8 +648,10 @@
         if (e.pointerType !== 'mouse' && !onPort) return;
         if (onPort) e.preventDefault();
         drag = { from: pc ? 'p' : 't', id: pc ? pc.getAttribute('data-p') : null, node: src, x0: e.clientX, y0: e.clientY, moved: false, pid: e.pointerId };
+        follow(e.pointerId, moveWire, endDrag, dropWire);
       });
-      board.addEventListener('pointermove', function (e) {
+      board.addEventListener('dragstart', function (e) { e.preventDefault(); });
+      function moveWire(e) {
         if (!drag) return;
         if (!drag.moved) {
           if (Math.abs(e.clientX - drag.x0) + Math.abs(e.clientY - drag.y0) < 7) return;
@@ -659,7 +670,7 @@
         if (over) over.classList.add('is-hover');
         drag.over = over;
         draw({ a: xy(drag.node, true), b: over ? xy(over) : { x: e.clientX - box.left, y: e.clientY - box.top } });
-      });
+      }
       function endDrag(e) {
         if (!drag) return;
         var d = drag; drag = null; dragOff();
@@ -670,8 +681,7 @@
         if (d.over) { if (d.from === 'p') choosePain(d.over.getAttribute('data-t'), d.over); else chooseAngle(d.over.getAttribute('data-a'), d.over); }
         draw();
       }
-      board.addEventListener('pointerup', endDrag);
-      board.addEventListener('pointercancel', function () { drag = null; dragOff(); board.classList.remove('is-dragging'); draw(); });
+      function dropWire() { drag = null; dragOff(); board.classList.remove('is-dragging'); draw(); }
       board.addEventListener('click', function (e) {
         if (justDragged) return;
         var p = e.target.closest('.ic-persona');
@@ -872,8 +882,10 @@
         if (e.pointerType !== 'mouse' && !onGrip) return;
         if (onGrip) e.preventDefault();
         xdrag = { i: +card.getAttribute('data-x'), x0: e.clientX, y0: e.clientY, moved: false, card: card, pid: e.pointerId };
+        follow(e.pointerId, moveAd, end, dropAd);
       });
-      exprsEl.addEventListener('pointermove', function (e) {
+      exprsEl.addEventListener('dragstart', function (e) { e.preventDefault(); });
+      function moveAd(e) {
         if (!xdrag) return;
         if (!xdrag.moved) {
           if (Math.abs(e.clientX - xdrag.x0) + Math.abs(e.clientY - xdrag.y0) < 7) return;
@@ -893,7 +905,7 @@
         var px = e.clientX, py = e.clientY;
         function aim() { var over = slotAt(px, py); dock.querySelectorAll('.ic-slot').forEach(function (n) { n.classList.toggle('is-target', n === over); }); }
         aim(); dragOn(py, aim);
-      });
+      }
       function end(e) {
         if (!xdrag) return;
         var d = xdrag; xdrag = null; dragOff();
@@ -906,12 +918,11 @@
         dock.querySelectorAll('.ic-slot').forEach(function (n) { n.classList.remove('is-target'); });
         if (over) place(d.i, over.getAttribute('data-ch'), over);
       }
-      exprsEl.addEventListener('pointerup', end);
-      exprsEl.addEventListener('pointercancel', function () {
+      function dropAd() {
         dragOff();
         if (xdrag) { xdrag.ghost && xdrag.ghost.remove(); xdrag.card.classList.remove('is-lifted'); xdrag = null; }
         dock.parentNode.parentNode.classList.remove('ic-ready');
-      });
+      }
       exprsEl.addEventListener('click', function (e) {
         if (justDragged) return;
         var card = e.target.closest('.ic-expr');
