@@ -144,7 +144,7 @@ a:hover{color:#9A4600}
 /* Header: below these widths the links and Log in fold into the menu button (.menu-btn).
    A full row needs 993px in Chinese and up to 1160px in the longest other language. */
 @media (max-width:1000px){.th-navlinks:not(.open),.th-hide-sm{display:none}.menu-btn{display:inline-flex}}
-@media (max-width:1180px){html:not([lang^="zh"]) .th-navlinks:not(.open),html:not([lang^="zh"]) .th-hide-sm{display:none}html:not([lang^="zh"]) .menu-btn{display:inline-flex}}
+@media (max-width:1240px){html:not([lang^="zh"]) .th-navlinks:not(.open),html:not([lang^="zh"]) .th-hide-sm{display:none}html:not([lang^="zh"]) .menu-btn{display:inline-flex}}
 .th-navlinks.open{flex-direction:column;align-items:stretch!important;gap:0!important;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 68px);overflow:auto;padding:6px clamp(20px,4vw,40px) 16px;background:#FFFFFF;border-bottom:1px solid #F2E6E0;box-shadow:0 24px 48px -28px rgba(29,29,29,.35)}
 .th-navlinks.open a{padding:13px 0;border-bottom:1px solid #F2E6E0;font-size:16px}
 .th-navlinks.open .th-navonly{display:block}
@@ -204,6 +204,10 @@ html:not([lang^="zh"]) p[style*="white-space: nowrap"]{white-space:normal!import
 html:not([lang^="zh"]) p[style*="white-space: nowrap"]>span{display:inline-block}
 @media (max-width:480px){html:not([lang^="zh"]) b[style*="white-space: nowrap"]{white-space:normal!important;text-align:end}}
 @media (max-width:480px){html[lang="th"] header .th-navcta,html[lang="id"] header .th-navcta,html[lang="ms"] header .th-navcta,html[lang="fil"] header .th-navcta,html[lang="es"] header .th-navcta,html[lang="fr"] header .th-navcta,html[lang="de"] header .th-navcta,html[lang="pt"] header .th-navcta,html[lang="ru"] header .th-navcta{display:none!important}html[lang="th"] .th-navlinks.open .th-navbook,html[lang="id"] .th-navlinks.open .th-navbook,html[lang="ms"] .th-navlinks.open .th-navbook,html[lang="fil"] .th-navlinks.open .th-navbook,html[lang="es"] .th-navlinks.open .th-navbook,html[lang="fr"] .th-navlinks.open .th-navbook,html[lang="de"] .th-navlinks.open .th-navbook,html[lang="pt"] .th-navlinks.open .th-navbook,html[lang="ru"] .th-navlinks.open .th-navbook{display:block}}
+/* Phones fall back to their own fonts, which can be wider than Inter: a word that does not fit its column breaks instead of running over the next one */
+html:not([lang^="zh"]) .th{overflow-wrap:break-word}
+html:not([lang^="zh"]) ol>li>b[style*="font-size: 20px"]{font-size:18px!important;hyphens:auto}
+html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p{overflow-wrap:anywhere;hyphens:auto}
 /* Phones, longer languages: package rows put the name above the detail, and the monthly loop becomes a numbered list */
 html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{overflow-wrap:anywhere;hyphens:auto}
 @media (max-width:640px){
@@ -211,15 +215,18 @@ html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b{over
   html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>b+span{grid-area:2/1}
   html:not([lang^="zh"]) [style*="minmax(0, 0.75fr) minmax(0, 1.6fr) 44px"]>span:last-child{grid-area:1/2/3/3}
 }
-@media (max-width:399px){
+@media (max-width:480px){
+  html:not([lang^="zh"]) ol>li[style*="padding: 28px 22px 30px 26px"]{padding:24px 14px 26px 16px!important}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]{display:flex;flex-direction:column;gap:8px;aspect-ratio:auto!important}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>svg{display:none}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>div{position:static!important;transform:none!important;width:auto!important;margin-bottom:6px}
   html:not([lang^="zh"]) [style*="min(100%, 420px); aspect-ratio"]>span[style*="translate"]{position:static!important;transform:none!important;max-width:none!important;justify-content:flex-start;text-align:start}
 }
 @media (max-width:359px){
-  html:not([lang^="zh"]) #engine [style*="padding: 18px 16px"]>p{overflow-wrap:anywhere;hyphens:auto}
+  html[lang^="zh"] #engine [style*="padding: 18px 16px"]>p[style*="clamp(28px"]{font-size:22px!important}
   html[lang^="zh"] #top h1{font-size:36px!important}
+  html:not([lang^="zh"]) .th-btn[style*="padding: 0 34px"]{padding:0 20px!important}
+  html:not([lang^="zh"]) p[style*="align-items: baseline; gap: 6px"]{flex-wrap:wrap}
   html[lang="en"] header .th-navcta{display:none!important}
   html[lang="en"] .th-navlinks.open .th-navbook{display:block}
 }

@@ -21,7 +21,7 @@ Run everything from the repo root.
 | `build_i18n.py` | Runs everything above in order (static pages, hubs, articles, menus on every page, sitemaps). |
 | `og.py` | 1200×630 OG cards (text left, artwork right). |
 | `check_site.py` | Click tracking on booking, Log in, blog and paper links; Calendly / WeCom form loading; phone menu button and Log in in the header; JSON-LD parses, one `<h1>`, self-canonical, hreflang targets exist and are reciprocal, internal links/assets resolve, sitemaps/feeds are valid XML. Exit 1 on errors. |
-| `browser_check.cjs` | Opens every language's home page and one page of each other type in Chrome at 5 widths (360–1280 px), looks for text printed over other text on the home pages, uses the menu, taps every tracked link and checks that exactly one GA event is sent and the right booking popup opens. Needs `npm install --no-save playwright-core` and Chrome. Exit 1 on failures. |
+| `browser_check.cjs` | Opens every language's home page and one page of each other type in Chrome at 5 widths (360–1280 px), looks for text printed over other text on the home pages (also with letters 5% wider, as phones use other fonts), uses the menu, taps every tracked link and checks that exactly one GA event is sent and the right booking popup opens. Needs `npm install --no-save playwright-core` and Chrome. Exit 1 on failures. |
 
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,

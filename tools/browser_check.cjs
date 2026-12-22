@@ -6,7 +6,8 @@
  * check_site.py reads the HTML; this script checks what a visitor gets, on every language version of the
  * home page plus one page of each other type:
  *   - every width: no sideways scrolling, a one-row header, no script errors, no text printed over other text
- *     (long words in German, Russian, Spanish… overflow narrow columns); if the nav links are folded,
+ *     (long words in German, Russian, Spanish… overflow narrow columns), also with letters 5% wider, because
+ *     phones and CI machines use other fonts than this one; if the nav links are folded,
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the WeCom form popup on Chinese pages and the Calendly popup on all other pages
@@ -65,6 +66,17 @@ function textOverlaps() {
   return [...found];
 }
 
+// Runs in the page: every letter takes 5% of its size more room, like a phone whose own font is wider than Inter.
+// Uses an attribute, not inline styles: the page's CSS selects on style="…".
+function widenLetters() {
+  const all = [...document.querySelectorAll('body *')].filter(e => !e.closest('svg,script,style'));
+  const px = all.map(e => { const c = getComputedStyle(e); return ((parseFloat(c.letterSpacing) || 0) + 0.05 * parseFloat(c.fontSize)).toFixed(2); });
+  all.forEach((e, i) => e.setAttribute('data-wide', px[i]));
+  const css = document.createElement('style');
+  css.textContent = [...new Set(px)].map(v => `[data-wide="${v}"]{letter-spacing:${v}px!important}`).join('');
+  document.head.append(css);
+}
+
 async function checkLayout(page, base, url, width) {
   const fail = m => failures.push(`${url} @${width}px: ${m}`);
   const onError = e => fail(`script error: ${e.message}`);
@@ -102,6 +114,12 @@ async function checkLayout(page, base, url, width) {
       }
     }
   } else if (home && !r.login) fail('no Log in in the header');
+  if (home) {
+    await page.evaluate(widenLetters);
+    const w = await look();
+    if (w.over > 1) fail(`with a wider font the page scrolls sideways by ${w.over}px`);
+    for (const o of await page.evaluate(textOverlaps)) fail(`with a wider font text overlaps: ${o}`);
+  }
   page.off('pageerror', onError);
 }
 
