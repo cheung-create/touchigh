@@ -128,9 +128,14 @@ def check_page(f, hreflang_map):
     p.feed(s)
     for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
         try:
-            json.loads(m.group(1))
+            ld = json.loads(m.group(1))
         except Exception as e:  # noqa: BLE001
             errors.append("%s: JSON-LD does not parse (%s)" % (rel, e))
+            continue
+        for sel in (ld.get("speakable") or {}).get("cssSelector", []) if isinstance(ld, dict) else []:
+            t = sel.split()[0]
+            if not re.search(r'\sid="%s"' % re.escape(t[1:]) if t[0] == "#" else r'\sclass="(?:[^"]*\s)?%s[\s"]' % re.escape(t[1:]), s):
+                errors.append("%s: speakable selector %s matches nothing" % (rel, sel))
     if p.h1 != 1:
         errors.append("%s: %d <h1> elements" % (rel, p.h1))
     lang = p.html_attrs.get("lang")
