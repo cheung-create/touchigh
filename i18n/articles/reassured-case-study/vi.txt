@@ -1,0 +1,69 @@
+== title ==
+ToucHigh phân tích Reassured: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch
+== seo_title ==
+ToucHigh phân tích Reassured: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch | ToucHigh
+== desc ==
+Reassured chạy 15 quảng cáo và không bài organic nào trong 60 ngày, trong khi năm đối thủ dùng 107 bài organic để xây niềm tin.
+== dek ==
+Reassured chạy 15 quảng cáo và không bài organic nào trong 60 ngày, trong khi năm đối thủ dùng 107 bài organic để xây niềm tin.
+== section ==
+Nghiên cứu điển hình
+== tags ==
+Reassured | Bảo hiểm nhân thọ | Nghiên cứu điển hình
+== keywords ==
+Reassured, Nghiên cứu điển hình, Bảo hiểm nhân thọ, Persona, Pain point
+== read ==
+5
+== q ==
+Phân tích Reassured của ToucHigh đã phát hiện điều gì?
+== a ==
+Reassured chạy 15 quảng cáo và không bài organic nào trong 60 ngày, trong khi năm đối thủ dùng 107 bài organic để xây niềm tin.
+== takeaways ==
+- Clara Wren: An ninh &amp; bảo vệ tài chính gia đình
+- Jordan Ellis: Người trưởng thành trong độ tuổi lao động chưa đủ bảo hiểm, sinh 1956–96
+- Liam Foster: Hiểu biết tài chính, sức khỏe tinh thần &amp; hòa nhập
+== alt ==
+ToucHigh phân tích Reassured: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch
+== body ==
+<h2>Khoảng trống trên thị trường</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>An ninh &amp; bảo vệ tài chính gia đình</td><td>Thiên kiến hiện tại</td></tr><tr><td>Jordan Ellis</td><td>Người trưởng thành trong độ tuổi lao động chưa đủ bảo hiểm, sinh 1956–96</td><td>Gánh nặng tài chính cảm nhận</td></tr><tr><td>Liam Foster</td><td>Hiểu biết tài chính, sức khỏe tinh thần &amp; hòa nhập</td><td>Khoảng cách hiểu biết tài chính</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Tạo chiến dịch đầu tiên của bạn</h3><p>Chơi trường hợp này trong 60 giây: chọn người mua, ghép nỗi lo, chọn góc tiếp cận rồi khởi chạy.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Chơi ngay</button></div>
+<h2>Chiến dịch 1 · Sự chắc chắn trong tầm tay</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · Người giám hộ ân cần</strong><br>An ninh &amp; bảo vệ tài chính gia đình</p></div>
+<p>Bảo vệ gia đình chiếm 47% quảng cáo của Reassured, và đối thủ cũng đăng ở đây — kết luận là TRANH CHẤP. Bạn sẽ không thắng chỉ nhờ hiện diện, nên hãy làm Reassured khác biệt ở sự đơn giản và giá cả.</p>
+<p><strong>Insight</strong><br>Trân trọng hiện tại, nhưng đừng bỏ rơi ngày mai.</p><p>Câu chuyện mời các gia đình trân trọng hiện tại mà không bỏ rơi ngày mai. Reassured làm điều đó dễ dàng vì họ so sánh các hãng bảo hiểm hàng đầu Anh để có giá tốt nhất — sự an toàn của ngày mai chỉ cách một lần so sánh.</p>
+<h3>Cách triển khai</h3><p>Dẫn dắt bằng khuyến mãi: chỉ £10 mỗi tháng, tình yêu hôm nay che chở ngày mai của gia đình bạn. Để TOFU sưởi ấm trái tim, MOFU cho thấy báo giá đến nhanh thế nào, và BOFU khép lại bằng hai phút cho hàng thập kỷ bảo vệ.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="Một ngày là hôm nay" width="400" height="600" loading="lazy"><figcaption><b>Nhận biết</b> Một ngày là hôm nay</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="Không khám sức khỏe. Không thuật ngữ." width="400" height="600" loading="lazy"><figcaption><b>Cân nhắc</b> Không khám sức khỏe. Không thuật ngữ.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="Từ £10 mỗi tháng" width="400" height="600" loading="lazy"><figcaption><b>Chuyển đổi</b> Từ £10 mỗi tháng</figcaption></figure></div>
+<h2>Chiến dịch 2 · Bảo hiểm bạn không biết mình có thể chi trả</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · Người cung cấp vững vàng</strong><br>Người trưởng thành trong độ tuổi lao động chưa đủ bảo hiểm, sinh 1956–96</p></div>
+<p>Khoảng trống bảo hiểm ‘sinh 1956–96’ là địa hạt riêng của Reassured: 53% quảng cáo của họ so với khoảng 0% của đối thủ, kết luận ĐÃ THUỘC VỀ REASSURED. Không ai khác tranh nó, nên bạn tiếp tục đầu tư ở đây.</p>
+<p><strong>Insight</strong><br>Gánh nặng lớn nhất thường lộ ra là cơ hội khoác áo nỗi sợ.</p><p>Nỗi sợ chi phí là gánh nặng trong câu chuyện này, và Reassured có bằng chứng thật để xoa dịu — được đánh giá Xuất sắc trên Trustpilot với hơn 90.000 đánh giá. Trải nghiệm của người khác khiến một quyết định đáng ngại trở nên quen thuộc.</p>
+<h3>Cách triển khai</h3><p>Dẫn dắt bằng dòng khuyến mãi — biến nỗi sợ thành sức mạnh — và giữ nó ở quảng cáo trả phí, nơi Reassured nên bảo vệ và tối ưu. TOFU chơi ‘đoán giá’, MOFU cho thấy điều gì quyết định giá, BOFU khép lại bằng giờ đưa đón con.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Rẻ hơn bạn nghĩ" width="400" height="600" loading="lazy"><figcaption><b>Nhận biết</b> Rẻ hơn bạn nghĩ</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="Chúng tôi so sánh. Bạn tiết kiệm." width="400" height="600" loading="lazy"><figcaption><b>Cân nhắc</b> Chúng tôi so sánh. Bạn tiết kiệm.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="Chạm vào năm sinh của bạn" width="400" height="600" loading="lazy"><figcaption><b>Chuyển đổi</b> Chạm vào năm sinh của bạn</figcaption></figure></div>
+<h2>Chiến dịch 3 · Giải mã thuật ngữ</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · Người bảo vệ tài chính</strong><br>Hiểu biết tài chính, sức khỏe tinh thần &amp; hòa nhập</p></div>
+<p>Hiểu biết tài chính, sức khỏe tinh thần và hòa nhập chiếm 55% nội dung organic của đối thủ, còn Reassured vắng mặt. Bộ tài liệu gọi đó là khoảng trống kênh sở hữu, chưa phải khoảng trống đã chứng minh — bạn có quyền, nên hãy kiểm tra nhu cầu trong quá trình làm.</p>
+<p><strong>Insight</strong><br>Trò chuyện để chinh phục; im lặng sinh ra bất định.</p><p>Câu chuyện nói rằng im lặng sinh ra bất định, và lời hứa của chính Reassured trả lời nó: tư vấn không thuật ngữ, như trò chuyện với một người bạn. Lên tiếng bằng lời giản dị đơn giản là thương hiệu là chính mình.</p>
+<h3>Cách triển khai</h3><p>Hãy coi đây là bước tiếp theo của bộ tài liệu — một chương trình thử nghiệm organic 13 tuần. Để TOFU giải mã thuật ngữ, MOFU dạy năm thuật ngữ duy nhất bạn cần, và BOFU đưa ra một con người thật để hỏi, với bảo hiểm từ £10 mỗi tháng làm lời chốt.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Insurance và Cover khác nhau?" width="400" height="600" loading="lazy"><figcaption><b>Nhận biết</b> Insurance và Cover khác nhau?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 lầm tưởng về tiền bạc" width="400" height="600" loading="lazy"><figcaption><b>Cân nhắc</b> 3 lầm tưởng về tiền bạc</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="Trò chuyện không áp lực" width="400" height="600" loading="lazy"><figcaption><b>Chuyển đổi</b> Trò chuyện không áp lực</figcaption></figure></div>
+<h2>Phạm vi phân tích</h2><dl class="case-figs"><div><dd>157</dd><dt>nội dung trả phí + tự nhiên đã phân tích</dt></div><div><dd>6</dd><dt>thương hiệu được so sánh</dt></div><div><dd>3</dd><dt>trụ cột chiến lược</dt></div><div><dd>12</dd><dt>đề xuất giá trị</dt></div><div><dd>72</dd><dt>ý tưởng sáng tạo</dt></div></dl>
+<h2>Điều nhà máy có thể áp dụng</h2><ol><li>Bắt đầu từ một người mua thật và một nỗi lo thật, không phải từ danh mục sản phẩm.</li><li>Tìm câu hỏi người mua đang hỏi mà đối thủ chưa trả lời.</li><li>Chuẩn bị một nội dung cho mỗi giai đoạn: nhận biết, so sánh, hỏi hàng.</li></ol>
+== insight_quote ==
+Trân trọng hiện tại, nhưng đừng bỏ rơi ngày mai.
+== insight ==
+Cân bằng giữa tận hưởng hiện tại và lập kế hoạch tương lai nuôi dưỡng sự an tâm và niềm vui thực sự trong đời sống gia đình.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Ai thực hiện nghiên cứu này?
+A: Đội ngũ đứng sau ToucHigh. Chúng tôi phân tích thị trường và nội dung công khai của thương hiệu bằng chính công cụ AI vận hành ToucHigh.
+Q: Đây có phải quảng cáo thật không?
+A: Đây là ý tưởng sáng tạo từ nghiên cứu, không phải quảng cáo đã đăng hay kết quả đo được.
+Q: Nhà máy có dùng được cách này không?
+A: Có. Cách làm bắt đầu từ đối thủ và người mua nên dùng được cho máy móc, linh kiện lẫn thương hiệu tiêu dùng. Đặt cuộc gọi 30 phút để xem cách áp dụng cho sản phẩm của bạn.
+== note ==
+Đội ngũ đứng sau ToucHigh. Chúng tôi phân tích thị trường và nội dung công khai của thương hiệu bằng chính công cụ AI vận hành ToucHigh. Đây là ý tưởng sáng tạo từ nghiên cứu, không phải quảng cáo đã đăng hay kết quả đo được.

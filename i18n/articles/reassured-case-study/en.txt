@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+Reassured ran 15 ads and zero organic posts in 60 days, while five rivals used 107 organic posts to build trust.
+== dek ==
+Reassured ran 15 ads and zero organic posts in 60 days, while five rivals used 107 organic posts to build trust.
+== section ==
+Case studies
+== tags ==
+Reassured | Life insurance | Case studies
+== keywords ==
+Reassured, Case studies, Life insurance, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of Reassured find?
+== a ==
+Reassured ran 15 ads and zero organic posts in 60 days, while five rivals used 107 organic posts to build trust.
+== takeaways ==
+- Clara Wren: Family financial security &amp; protection
+- Jordan Ellis: Under-insured working-age adults, born 1956–96
+- Liam Foster: Financial literacy, mental health &amp; inclusivity
+== alt ==
+ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Family financial security &amp; protection</td><td>Present Bias</td></tr><tr><td>Jordan Ellis</td><td>Under-insured working-age adults, born 1956–96</td><td>Perceived Financial Burden</td></tr><tr><td>Liam Foster</td><td>Financial literacy, mental health &amp; inclusivity</td><td>Financial Literacy Gap</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · Affordable certainty</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · The Nurturing Guardian</strong><br>Family financial security &amp; protection</p></div>
+<p>Family protection fills 47% of Reassured's ads, and rivals publish here too — the verdict is contested. You will not win on presence alone, so set Reassured apart on simplicity and price.</p>
+<p><strong>Insight</strong><br>Cherish the now, but do not forsake tomorrow.</p><p>The story asks families to cherish the now without forsaking tomorrow. Reassured can make that easy because it compares leading UK insurers for the best price — tomorrow's security is a comparison away.</p>
+<h3>How to launch it</h3><p>Lead with the promotion: for just £10 a month, love today shields your family's tomorrow. Let TOFU warm the heart, MOFU show how quickly quotes come, and BOFU close on two minutes for decades of cover.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="One Day Is Today" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> One Day Is Today</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="No Medical. No Jargon." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> No Medical. No Jargon.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="From £10 a Month" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> From £10 a Month</figcaption></figure></div>
+<h2>Campaign 2 · Cover you didn't know you could afford</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · The Secure Provider</strong><br>Under-insured working-age adults, born 1956–96</p></div>
+<p>The 'born 1956–96' coverage gap is Reassured's own ground: 53% of its ads against roughly 0% from rivals, a REASSURED-OWNED verdict. Nobody else contests it, so you keep investing here.</p>
+<p><strong>Insight</strong><br>The greatest burdens often reveal themselves as opportunities cloaked in fear.</p><p>Fear of the cost is the burden in this story, and Reassured has real proof to ease it — rated Excellent on Trustpilot with 90,000+ reviews. Other people's experience makes a daunting decision feel familiar.</p>
+<h3>How to launch it</h3><p>Lead with the promotion line — turn fear into fortitude — and keep it in paid, where Reassured should protect and optimise. TOFU plays 'guess the price', MOFU shows what sets it, BOFU closes on the school run.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Cheaper Than You Think" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Cheaper Than You Think</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="We Compare. You Save." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> We Compare. You Save.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="Tap Your Year of Birth" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Tap Your Year of Birth</figcaption></figure></div>
+<h2>Campaign 3 · Demystify the jargon</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · The Financial Guardian</strong><br>Financial literacy, mental health &amp; inclusivity</p></div>
+<p>Financial literacy, mental health and inclusivity is 55% of rivals' organic content, and Reassured is absent. The study calls it an owned-channel gap, not proven whitespace — you have permission, so test demand as you go.</p>
+<p><strong>Insight</strong><br>Converse to conquer; silence breeds uncertainty.</p><p>The story says silence breeds uncertainty, and Reassured's own promise answers it: guidance that is jargon-free, like chatting with a friend. Speaking up in plain words is simply the brand being itself.</p>
+<h3>How to launch it</h3><p>Treat this as the next step — a 13-week organic pilot. Let TOFU bust the jargon, MOFU teach the only five terms you need, and BOFU offer a real human to ask, with cover from £10 a month as the close.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Insurance vs Cover?" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Insurance vs Cover?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 Money Myths" width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> 3 Money Myths</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="No-pressure Chat" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> No-pressure Chat</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>157</dd><dt>paid + organic items analysed</dt></div><div><dd>6</dd><dt>brands compared</dt></div><div><dd>3</dd><dt>strategy pillars</dt></div><div><dd>12</dd><dt>propositions</dt></div><div><dd>72</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+Cherish the now, but do not forsake tomorrow.
+== insight ==
+Balancing present enjoyment with future planning nurtures true security and joy in family life.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

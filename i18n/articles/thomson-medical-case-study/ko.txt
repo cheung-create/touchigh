@@ -1,0 +1,69 @@
+== title ==
+ToucHigh가 분석한 Thomson Medical: 고객층 3개, 고민 3개, 캠페인 아이디어 3개
+== seo_title ==
+ToucHigh가 분석한 Thomson Medical: 고객층 3개, 고민 3개, 캠페인 아이디어 3개 | ToucHigh
+== desc ==
+Thomson Medical은 부모와 가족을 위해 만든 1년치 콘텐츠를 기준으로 싱가포르 경쟁사 6곳과 비교해 읽었습니다. 이미 성과를…
+== dek ==
+Thomson Medical은 부모와 가족을 위해 만든 1년치 콘텐츠를 기준으로 싱가포르 경쟁사 6곳과 비교해 읽었습니다.
+== section ==
+사례 연구
+== tags ==
+Thomson Medical | 민간 의료 | 사례 연구
+== keywords ==
+Thomson Medical, 사례 연구, 민간 의료, 페르소나, 페인 포인트
+== read ==
+5
+== q ==
+ToucHigh의 Thomson Medical 분석에서 무엇을 발견했나요?
+== a ==
+Thomson Medical은 부모와 가족을 위해 만든 1년치 콘텐츠를 기준으로 싱가포르 경쟁사 6곳과 비교해 읽었습니다. 이미 성과를 내는 강점이 있고, 카테고리가 아직 게시하지 않는 열린 영역도 있습니다.
+== takeaways ==
+- Lina Tan: 스쳐 지나가는 어린 시절의 순간을 소중히: 현대 육아의 고충
+- Lian Tan: 현대 관계와 개인 웰빙의 복잡성 헤쳐 나가기
+- Mei Lin Tan: 부모가 되는 감정의 여정 헤쳐 나가기
+== alt ==
+ToucHigh가 분석한 Thomson Medical: 고객층 3개, 고민 3개, 캠페인 아이디어 3개
+== body ==
+<h2>시장에 비어 있는 자리</h2>
+<div class="tw"><table><thead><tr><th>페르소나</th><th>페인 포인트</th><th>앵글</th></tr></thead><tbody><tr><td>Lina Tan</td><td>스쳐 지나가는 어린 시절의 순간을 소중히: 현대 육아의 고충</td><td>애착 이론 (연결에 대한 욕구)</td></tr><tr><td>Lian Tan</td><td>현대 관계와 개인 웰빙의 복잡성 헤쳐 나가기</td><td>인지 부조화 이론</td></tr><tr><td>Mei Lin Tan</td><td>부모가 되는 감정의 여정 헤쳐 나가기</td><td>사회 비교 이론</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>첫 캠페인을 만들어 보세요</h3><p>이 사례를 60초 만에 플레이해 보세요. 바이어를 고르고, 고민을 맞추고, 관점을 정해 출시하면 됩니다.</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">플레이하기</button></div>
+<h2>캠페인 1 · 가족의 함께함 &amp; 이정표 만들기</h2>
+<div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · 가족의 일상을 짓는 즐거운 설계자</strong><br>스쳐 지나가는 어린 시절의 순간을 소중히: 현대 육아의 고충</p></div>
+<p>이 긴장은 오디언스 콘텐츠의 26.5%를 차지하지만 Thomson Medical은 0%이고, 12개월 내내 높게 유지되었습니다. 덱에서 유일한 WHITESPACE 판정으로, 열린 영역이자 가장 먼저 투자할 곳입니다.</p>
+<p><strong>인사이트</strong><br>진정한 연결은 완벽함이 아니라 함께 나누는 불완전함 속에서 피어납니다.</p><p>Thomson Medical은 임신부터 어린 시절, 그 이후까지 가족을 따라가는 하나의 그룹으로서 전체 여정에 함께하므로 이 이야기를 할 수 있습니다. 이야기하는 이정표는 직접 돌보는 이정표입니다.</p>
+<h3>실행 방법</h3><p>플랜에서 26%로 가장 비중이 큰 필러입니다. 소아 &amp; 어린이 건강으로 시작하세요. TOFU는 계획에 없던 순간을 축하하고, MOFU는 우리 가족을 아는 케어 팀을 보여주며, BOFU는 다음 이정표 검진을 예약하게 합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-1t1.webp" alt="완벽한 사진이 중요한 게 아닙니다. 함께 있어 주는 것이 중요합니다." width="133" height="198" loading="lazy"><figcaption><b>인지</b> 완벽한 사진이 중요한 게 아닙니다. 함께 있어 주는 것이 중요합니다.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1m1.webp" alt="계획대로 되지 않는 날을 위한 우리 소아과 팀." width="133" height="198" loading="lazy"><figcaption><b>고려</b> 계획대로 되지 않는 날을 위한 우리 소아과 팀.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1b1.webp" alt="아이의 다음 이정표 검진을 예약하세요." width="133" height="198" loading="lazy"><figcaption><b>전환</b> 아이의 다음 이정표 검진을 예약하세요.</figcaption></figure></div>
+<h2>캠페인 2 · 부모의 정신적 부담 &amp; 현대 가족의 압박</h2>
+<div class="case-who"><img src="/assets/game/img/p/lian-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lian Tan · 육아를 저글링하는 돌봄형</strong><br>현대 관계와 개인 웰빙의 복잡성 헤쳐 나가기</p></div>
+<p>정신적 부담은 Thomson Medical 콘텐츠의 15.2%, 경쟁사는 17.1%로 PARTIAL입니다. 근접해 있지만 목소리에서 살짝 밀립니다. 오디언스 사이에서 12개월 내내 높았으므로 지키고 깊이를 더하세요.</p>
+<p><strong>인사이트</strong><br>완벽함은 신기루입니다. 현실의 혼돈을 받아들이세요.</p><p>부모에게 완벽함을 내려놓으라고 말하는 것은 가족 케어에서 오랜 이력을 가진 브랜드가 말할 때 더 와닿습니다. Thomson Medical의 여성, 어린이, 가족 건강 역사는 1979년부터 45년이 넘습니다.</p>
+<h3>실행 방법</h3><p>그룹 전체의 1,000명 이상 의료진으로 시작하세요. 지원에는 얼굴이 필요합니다. TOFU는 부담을 소리 내어 말하고, MOFU는 당신은 어떠세요라고 묻는 가정의나 상담사를 보여주며, BOFU는 약속 없는 대화 한 번을 제안합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-2t1.webp" alt="육아는 성과 평가가 아닙니다." width="133" height="198" loading="lazy"><figcaption><b>인지</b> 육아는 성과 평가가 아닙니다.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2m1.webp" alt="저희 팀은 진단만이 아니라 부담을 함께 나눕니다." width="133" height="198" loading="lazy"><figcaption><b>고려</b> 저희 팀은 진단만이 아니라 부담을 함께 나눕니다.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2b1.webp" alt="가족 웰니스 체크인 예약하기." width="133" height="198" loading="lazy"><figcaption><b>전환</b> 가족 웰니스 체크인 예약하기.</figcaption></figure></div>
+<h2>캠페인 3 · 초보 부모의 불안 &amp; 산후 고립/지원</h2>
+<div class="case-who"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Mei Lin Tan · 유대를 키우는 양육자</strong><br>부모가 되는 감정의 여정 헤쳐 나가기</p></div>
+<p>이 테마는 지난 1년간 없다가 윈도우당 0에서 26.5개로 올랐습니다. Thomson Medical은 이미 콘텐츠의 39.4%를 여기에 쓰고 있으며 경쟁사는 14.6%입니다. AUDIENCE LEFT이므로 회복을 이끄세요.</p>
+<p><strong>인사이트</strong><br>비교는 불만을 낳지만, 연결은 성장을 키웁니다.</p><p>Thomson Medical은 싱가포르 최초로 체외수정 클리닉을 병원 내에 갖춘 민간 병원이므로, 아기가 오기도 전부터 케어를 시작할 수 있습니다. 비교보다 연결이라는 이야기는 처음부터 말할 수 있는 이야기입니다.</p>
+<h3>실행 방법</h3><p>출산 후 / 산후 케어로 시작하고 이 필러에 24% 비중을 주세요. TOFU는 출산 후 고립이 실제로 어떤 모습인지 보여주고, MOFU는 첫날부터 묻는 일을 자연스럽게 만들며, BOFU는 산후 검진을 예약하게 합니다.</p>
+<h3>크리에이티브 콘셉트</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-3t1.webp" alt="초보 엄마가 되는 일은 다른 누구와의 경주가 아닙니다." width="133" height="198" loading="lazy"><figcaption><b>인지</b> 초보 엄마가 되는 일은 다른 누구와의 경주가 아닙니다.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3m1.webp" alt="감정 여정의 모든 단계를 함께하는 산부인과 팀." width="133" height="198" loading="lazy"><figcaption><b>고려</b> 감정 여정의 모든 단계를 함께하는 산부인과 팀.</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3b1.webp" alt="산후 정서 웰빙 체크 예약하기." width="133" height="198" loading="lazy"><figcaption><b>전환</b> 산후 정서 웰빙 체크 예약하기.</figcaption></figure></div>
+<h2>분석 범위</h2><dl class="case-figs"><div><dd>12</dd><dt>개월 치 콘텐츠 분석</dt></div><div><dd>7</dd><dt>개 브랜드 비교</dt></div><div><dd>6</dd><dt>개의 전략 축</dt></div><div><dd>44</dd><dt>개의 프로포지션</dt></div><div><dd>216</dd><dt>개의 크리에이티브 콘셉트</dt></div></dl>
+<h2>공장이 따라 할 수 있는 것</h2><ol><li>제품 목록이 아니라 실제 바이어 한 명과 실제 고민 하나에서 시작하세요.</li><li>바이어가 묻지만 경쟁사가 답하지 않는 질문을 찾으세요.</li><li>인지, 비교, 문의 단계마다 콘텐츠를 하나씩 준비하세요.</li></ol>
+== insight_quote ==
+진정한 연결은 완벽함이 아니라 함께 나누는 불완전함 속에서 피어납니다.
+== insight ==
+완벽한 경험을 좇다 보면 깊은 정서적 유대를 키우는 삶의 어수선한 현실을 놓치기 쉽습니다. 불완전함을 소중히 하면 연결의 아름다움이 드러납니다.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 누가 진행한 연구인가요?
+A: ToucHigh를 만든 팀입니다. ToucHigh와 같은 AI 엔진으로 브랜드의 시장과 공개 콘텐츠를 분석했습니다.
+Q: 실제 집행된 광고인가요?
+A: 연구에서 만든 콘셉트이며, 게시된 광고나 측정된 성과가 아닙니다.
+Q: 공장도 같은 방법을 쓸 수 있나요?
+A: 네. 경쟁사와 바이어에서 출발하는 방법이라 소비재 브랜드는 물론 기계와 부품에도 쓸 수 있습니다. 30분 상담에서 귀사 제품에 맞춰 보여 드립니다.
+== note ==
+ToucHigh를 만든 팀입니다. ToucHigh와 같은 AI 엔진으로 브랜드의 시장과 공개 콘텐츠를 분석했습니다. 연구에서 만든 콘셉트이며, 게시된 광고나 측정된 성과가 아닙니다.

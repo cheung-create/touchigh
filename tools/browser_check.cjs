@@ -20,8 +20,8 @@ const http = require('http'), fs = require('fs'), path = require('path');
 
 const ROOT = path.resolve(process.argv[2] || path.join(__dirname, '..'));
 const HOMES = ['/', '/?lang=en', ...['zh-hant', 'ja', 'ko', 'th', 'vi', 'id', 'ms', 'hi', 'fil', 'es', 'fr', 'de', 'pt', 'ar', 'ru'].map(c => `/${c}/`)];
-const OTHERS = ['/pro/', '/pro/?lang=en', '/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/blog/', '/blog/en/', '/blog/ja/',
-  '/blog/zh/factory-to-brand-seo-aeo-geo-us/', '/blog/factory-to-brand-seo-aeo-geo-us/', '/privacy/', '/zh/privacy/', '/zh-hant/terms/'];
+const OTHERS = ['/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/blog/', '/blog/en/', '/blog/ja/',
+  '/blog/zh/factory-to-brand-seo-aeo-geo-us/', '/blog/factory-to-brand-seo-aeo-geo-us/', '/blog/de/pepsi-india-case-study/', '/privacy/', '/zh/privacy/', '/zh-hant/terms/'];
 const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
@@ -95,6 +95,7 @@ function widenLetters() {
   const css = document.createElement('style');
   css.textContent = [...new Set(px)].map(v => `[data-wide="${v}"]{letter-spacing:${v}px!important}`).join('');
   document.head.append(css);
+  dispatchEvent(new Event('resize'));   // the header measures itself again, as it does once the fonts are in
 }
 
 async function checkLayout(page, base, url, width) {
@@ -105,13 +106,13 @@ async function checkLayout(page, base, url, width) {
   const look = () => page.evaluate(() => {
     const seen = e => { const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0 && getComputedStyle(e).visibility !== 'hidden'; };
     const h = document.querySelector('header'), links = [...h.querySelectorAll('nav a')];
-    const row = [...h.querySelectorAll('.brand,a[href="#top"],.lm-btn,.menu-btn,a[href*="calendly.com"],a[href*="pro.touchigh.ai"]')]
+    const row = [...h.querySelectorAll('.brand,a[href="#top"],.lm-btn,.menu-btn,.th-menu,a[href*="calendly.com"],a[href*="pro.touchigh.ai"]')]
       .filter(e => seen(e) && !e.closest('nav')).map(e => e.getBoundingClientRect()).sort((a, b) => a.left - b.left);
     return {
       over: document.documentElement.scrollWidth - innerWidth, height: h.getBoundingClientRect().height,
       out: row.some(b => b.left < -1 || b.right > innerWidth + 1), overlap: row.some((b, i) => i && b.left < row[i - 1].right - 1),
-      wrapped: links.some(a => seen(a) && a.getBoundingClientRect().height > 40) && !h.querySelector('nav.open'),
-      nav: links.filter(seen).length, menu: [...h.querySelectorAll('.menu-btn')].some(seen),
+      wrapped: links.some(a => seen(a) && a.getBoundingClientRect().height > 40) && !h.matches('.open') && !h.querySelector('nav.open'),
+      nav: links.filter(seen).length, menu: [...h.querySelectorAll('.menu-btn,.th-menu')].some(seen),
       login: [...h.querySelectorAll('a[href*="pro.touchigh.ai"]')].some(seen),
     };
   });
@@ -125,7 +126,7 @@ async function checkLayout(page, base, url, width) {
   if (r.nav < 5) {
     if (!r.menu) fail('nav links are hidden and there is no menu button');
     else {
-      await page.click('header .menu-btn');
+      await page.click('header .menu-btn, header .th-menu');
       const o = await look();
       if (o.nav < 5) fail(`menu opens with ${o.nav} links`);
       if (home && !o.login) fail('no Log in in the open menu');
@@ -158,7 +159,7 @@ async function checkClicks(page, base, url) {
       const h = a.getAttribute('href');
       if (a.dataset.short || a.closest('.thlf-back')) continue;
       const want = h.startsWith('https://calendly.com/') ? 'book_call_click'
-        : h.startsWith('https://pro.touchigh.ai') && (home || a.closest('header')) ? 'login_click'
+        : h.startsWith('https://pro.touchigh.ai') && (home || a.closest('header')) ? (/pro_click/.test(a.getAttribute('onclick')) ? 'pro_click' : 'login_click')
           : home && h.startsWith('/blog/') ? 'blog_click'
             : home && /^https:\/\/(dl\.acm|doi)\.org\//.test(h) ? 'paper_click' : null;
       if (!want) continue;

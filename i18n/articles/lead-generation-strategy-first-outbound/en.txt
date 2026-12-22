@@ -86,7 +86,7 @@ A founder looks across a tabletop city map at a building marked with an orange f
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">When does it make sense to hand outbound to someone else?</h2>
 <p>Doing this yourself works until it doesn't. The usual breaking points are research that gets skipped when the week fills up, calls nobody has time to make, and sequences that stall on day six. If that sounds familiar, you have three options: hire a salesperson, use an agency, or use a service that combines software with people.</p>
-<p>Whichever you choose, insist on what you would demand of yourself: a written view of your market before anyone sends a message, outreach across more than one channel, and agreed KPIs (key performance indicators) with a baseline. That is the model behind <a href="/pro/">ToucHigh PRO's strategy-first outbound</a>, where the market analysis comes before the first email.</p>
+<p>Whichever you choose, insist on what you would demand of yourself: a written view of your market before anyone sends a message, outreach across more than one channel, and agreed KPIs (key performance indicators) with a baseline. That is the model behind <a href="https://pro.touchigh.ai/">ToucHigh PRO's strategy-first outbound</a>, where the market analysis comes before the first email.</p>
 == insight_quote ==
 Networking is about genuine connections, not just collecting business cards.
 == insight ==

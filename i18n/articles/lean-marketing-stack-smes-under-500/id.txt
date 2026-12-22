@@ -56,7 +56,7 @@ Menara balok yang tersusun dari jendela situs web, pin peta, gelembung obrolan, 
 <li><strong>Fondasi murah biayanya tetapi butuh beberapa jam.</strong> Kerjakan sendiri di bulan pertama.</li>
 <li><strong>Iklan hanya mendapat anggaran uji coba kecil setelah bulan kedua</strong>, dan hanya untuk postingan yang mengungguli engagement biasa Anda.</li>
 </ul>
-<p>Pilihan paket memang ada untuk anggaran seperti ini. Paket GEO + Social dari ToucHigh, misalnya, mulai dari di bawah RMB 5.000 per bulan, sebagian kecil dari retainer agensi di AS, dan mencakup lapisan jawaban dan media sosial dalam satu alur kerja.</p>
+<p>Pilihan paket memang ada untuk anggaran seperti ini. Paket GEO + Social dari ToucHigh, misalnya, mulai dari di bawah US$800 per bulan, sebagian kecil dari retainer agensi di AS, dan mencakup lapisan jawaban dan media sosial dalam satu alur kerja.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Apa yang sebaiknya saya lakukan lebih dulu? Rencana 30 hari</h2>
 <ol>
@@ -90,7 +90,7 @@ Teori ketergantungan sumber daya menyatakan bahwa siapa pun yang mengendalikan s
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh memberi bisnis kecil satu alur kerja dan dua mesin pertumbuhan: SEO dan GEO ditambah media sosial untuk AS, berjalan otomatis mulai dari di bawah RMB 5.000 per bulan.
+ToucHigh memberi bisnis kecil satu alur kerja dan dua mesin pertumbuhan: SEO dan GEO ditambah media sosial untuk AS, berjalan otomatis mulai dari di bawah US$800 per bulan.
 == prop_items ==
 - <strong>Hari pertama:</strong> audit tentang di mana Anda tidak terlihat dalam pencarian AI di AS dan di mana media sosial Anda masih kurang.
 - <strong>Berkelanjutan:</strong> GEO Autopilot menulis dan menerapkan perbaikan serta artikel, dan Social Media Manager Autopilot menulis dan menjadwalkan postingan dalam bahasa Inggris AS yang alami. Setiap konten diberi skor prediksi kinerja sebelum tayang, sebuah estimasi, bukan jaminan.

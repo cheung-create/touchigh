@@ -1,0 +1,69 @@
+== title ==
+ToucHigh menganalisis Reassured: 3 audiens, 3 masalah, 3 ide kampanye
+== seo_title ==
+ToucHigh menganalisis Reassured: 3 audiens, 3 masalah, 3 ide kampanye | ToucHigh
+== desc ==
+Reassured menayangkan 15 iklan dan nol postingan organik dalam 60 hari, sementara lima pesaing memakai 107 postingan organik untuk membangun kepercayaan.
+== dek ==
+Reassured menayangkan 15 iklan dan nol postingan organik dalam 60 hari, sementara lima pesaing memakai 107 postingan organik untuk membangun kepercayaan.
+== section ==
+Studi kasus
+== tags ==
+Reassured | Asuransi jiwa | Studi kasus
+== keywords ==
+Reassured, Studi kasus, Asuransi jiwa, Persona, Pain point
+== read ==
+5
+== q ==
+Apa temuan analisis ToucHigh tentang Reassured?
+== a ==
+Reassured menayangkan 15 iklan dan nol postingan organik dalam 60 hari, sementara lima pesaing memakai 107 postingan organik untuk membangun kepercayaan.
+== takeaways ==
+- Clara Wren: Keamanan &amp; perlindungan finansial keluarga
+- Jordan Ellis: Orang dewasa usia kerja yang kurang diasuransikan, lahir 1956–96
+- Liam Foster: Literasi keuangan, kesehatan mental &amp; inklusivitas
+== alt ==
+ToucHigh menganalisis Reassured: 3 audiens, 3 masalah, 3 ide kampanye
+== body ==
+<h2>Celah di pasar</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Keamanan &amp; perlindungan finansial keluarga</td><td>Bias Masa Kini</td></tr><tr><td>Jordan Ellis</td><td>Orang dewasa usia kerja yang kurang diasuransikan, lahir 1956–96</td><td>Beban Finansial yang Dirasakan</td></tr><tr><td>Liam Foster</td><td>Literasi keuangan, kesehatan mental &amp; inklusivitas</td><td>Kesenjangan Literasi Keuangan</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Buat kampanye pertama Anda</h3><p>Mainkan kasus ini dalam 60 detik: pilih pembeli, cocokkan masalah, tentukan sudut pandang, lalu luncurkan.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Main sekarang</button></div>
+<h2>Kampanye 1 · Kepastian yang terjangkau</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · The Nurturing Guardian</strong><br>Keamanan &amp; perlindungan finansial keluarga</p></div>
+<p>Perlindungan keluarga mengisi 47% iklan Reassured, dan pesaing juga menerbitkan di sini — vonisnya DIPERSENGKETAKAN. Anda tak akan menang hanya dengan kehadiran, jadi bedakan Reassured lewat kesederhanaan dan harga.</p>
+<p><strong>Insight</strong><br>Hargai hari ini, tetapi jangan abaikan hari esok.</p><p>Ceritanya meminta keluarga menghargai hari ini tanpa mengabaikan esok. Reassured bisa membuatnya mudah karena membandingkan asuransi terkemuka Inggris untuk harga terbaik — keamanan esok hanya satu perbandingan lagi.</p>
+<h3>Cara meluncurkannya</h3><p>Pimpin dengan promosinya: hanya £10 sebulan, cinta hari ini melindungi hari esok keluarga Anda. Biarkan TOFU menghangatkan hati, MOFU menunjukkan betapa cepat penawaran datang, dan BOFU menutup dengan dua menit untuk perlindungan puluhan tahun.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="One Day Is Today" width="400" height="600" loading="lazy"><figcaption><b>Kesadaran</b> One Day Is Today</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="Tanpa Medis. Tanpa Jargon." width="400" height="600" loading="lazy"><figcaption><b>Pertimbangan</b> Tanpa Medis. Tanpa Jargon.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="Mulai £10 Sebulan" width="400" height="600" loading="lazy"><figcaption><b>Konversi</b> Mulai £10 Sebulan</figcaption></figure></div>
+<h2>Kampanye 2 · Perlindungan yang tak Anda sangka terjangkau</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · The Secure Provider</strong><br>Orang dewasa usia kerja yang kurang diasuransikan, lahir 1956–96</p></div>
+<p>Celah cakupan 'lahir 1956–96' adalah wilayah Reassured sendiri: 53% iklannya dibanding sekitar 0% dari pesaing, vonis DIMILIKI REASSURED. Tak ada yang lain memperebutkannya, jadi terus berinvestasi di sini.</p>
+<p><strong>Insight</strong><br>Beban terbesar sering menyingkap diri sebagai peluang yang berselubung ketakutan.</p><p>Takut akan biaya adalah beban dalam cerita ini, dan Reassured punya bukti nyata untuk meredakannya — berperingkat Excellent di Trustpilot dengan 90.000+ ulasan. Pengalaman orang lain membuat keputusan yang menakutkan terasa akrab.</p>
+<h3>Cara meluncurkannya</h3><p>Pimpin dengan baris promosi — ubah ketakutan menjadi ketangguhan — dan pertahankan di jalur berbayar, tempat Reassured harus melindungi dan mengoptimalkan. TOFU memainkan 'tebak harga', MOFU menunjukkan apa yang menentukannya, BOFU menutup di antar-jemput sekolah.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Lebih Murah dari yang Anda Kira" width="400" height="600" loading="lazy"><figcaption><b>Kesadaran</b> Lebih Murah dari yang Anda Kira</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="Kami Membandingkan. Anda Hemat." width="400" height="600" loading="lazy"><figcaption><b>Pertimbangan</b> Kami Membandingkan. Anda Hemat.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="Ketuk Tahun Kelahiran Anda" width="400" height="600" loading="lazy"><figcaption><b>Konversi</b> Ketuk Tahun Kelahiran Anda</figcaption></figure></div>
+<h2>Kampanye 3 · Urai jargon</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · The Financial Guardian</strong><br>Literasi keuangan, kesehatan mental &amp; inklusivitas</p></div>
+<p>Literasi keuangan, kesehatan mental, dan inklusivitas adalah 55% konten organik pesaing, dan Reassured absen. Deck menyebutnya celah kanal milik sendiri, bukan ruang kosong yang terbukti — Anda punya izin, jadi uji permintaan sambil jalan.</p>
+<p><strong>Insight</strong><br>Bicaralah untuk menaklukkan; diam melahirkan ketidakpastian.</p><p>Ceritanya mengatakan diam melahirkan ketidakpastian, dan janji Reassured sendiri menjawabnya: panduan bebas jargon, seperti mengobrol dengan teman. Berbicara dengan kata-kata sederhana hanyalah merek menjadi dirinya sendiri.</p>
+<h3>Cara meluncurkannya</h3><p>Perlakukan ini sebagai langkah berikutnya deck — pilot organik 13 minggu. Biarkan TOFU membongkar jargon, MOFU mengajarkan hanya lima istilah yang Anda butuhkan, dan BOFU menawarkan manusia sungguhan untuk ditanya, dengan perlindungan mulai £10 sebulan sebagai penutup.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Asuransi vs Perlindungan?" width="400" height="600" loading="lazy"><figcaption><b>Kesadaran</b> Asuransi vs Perlindungan?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 Mitos Uang" width="400" height="600" loading="lazy"><figcaption><b>Pertimbangan</b> 3 Mitos Uang</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="Obrolan Tanpa Tekanan" width="400" height="600" loading="lazy"><figcaption><b>Konversi</b> Obrolan Tanpa Tekanan</figcaption></figure></div>
+<h2>Cakupan analisis</h2><dl class="case-figs"><div><dd>157</dd><dt>konten berbayar + organik dianalisis</dt></div><div><dd>6</dd><dt>brand dibandingkan</dt></div><div><dd>3</dd><dt>pilar strategi</dt></div><div><dd>12</dd><dt>proposisi</dt></div><div><dd>72</dd><dt>konsep kreatif</dt></div></dl>
+<h2>Yang bisa ditiru pabrik</h2><ol><li>Mulailah dari satu pembeli nyata dan satu kekhawatiran nyata, bukan dari daftar produk.</li><li>Cari pertanyaan pembeli yang belum dijawab pesaing Anda.</li><li>Siapkan satu konten untuk tiap tahap: mengenal, membandingkan, bertanya.</li></ol>
+== insight_quote ==
+Hargai hari ini, tetapi jangan abaikan hari esok.
+== insight ==
+Menyeimbangkan kenikmatan masa kini dengan perencanaan masa depan memupuk keamanan dan sukacita sejati dalam kehidupan keluarga.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Siapa yang membuat studi ini?
+A: Tim di balik ToucHigh. Kami menganalisis pasar dan konten publik merek ini dengan mesin AI yang sama yang menggerakkan ToucHigh.
+Q: Apakah ini iklan sungguhan?
+A: Ini konsep kreatif dari studi, bukan iklan yang sudah tayang atau hasil terukur.
+Q: Bisakah pabrik memakai metode yang sama?
+A: Bisa. Metode ini berangkat dari pesaing dan pembeli, jadi cocok untuk mesin dan suku cadang maupun merek konsumen. Pesan panggilan 30 menit untuk melihatnya pada produk Anda.
+== note ==
+Tim di balik ToucHigh. Kami menganalisis pasar dan konten publik merek ini dengan mesin AI yang sama yang menggerakkan ToucHigh. Ini konsep kreatif dari studi, bukan iklan yang sudah tayang atau hasil terukur.

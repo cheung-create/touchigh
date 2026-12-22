@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">ปัญหา</a>
       <a href="#how">วิธีการทำงาน</a>
       <a href="#faq">คำถามที่พบบ่อย</a>
-      <a href="/th/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/th/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'amazon_nav'})}catch(e){}">บล็อก</a>
     </nav>
     <div class="nav-right">
@@ -333,7 +340,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">สำหรับผู้ขาย Amazon · Ads Autopilot</div>
         <h1><span>โฆษณา Amazon โดยไม่ต้องมีทีมโฆษณาเต็มเวลา</span> <span class="accent">ให้คะแนนก่อน แล้วจึงใช้จ่าย</span></h1>
         <p class="lead">Amazon กำลังย้ายการซื้อโฆษณาไปสู่เอเจนต์ AI และเครื่องมือของแพลตฟอร์มปรับแต่งเฉพาะภายใน Amazon ToucHigh Ads Autopilot จัดสรรงบของคุณบน Amazon, Meta และ Google จากกลยุทธ์เดียว ปรับสมดุลอัตโนมัติตาม ROAS ดูแลการตัดสินใจเรื่องครีเอทีฟล้าและงบประมาณ และให้คะแนนทุกไอเดียก่อนเผยแพร่</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>นัดคุยกลยุทธ์ 30 นาที</span> →</a> <a class="btn btn-ghost" href="/th/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">ดู ToucHigh PRO</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>นัดคุยกลยุทธ์ 30 นาที</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">ดู ToucHigh PRO</a></div>
         <div class="trust"><b>วัดผลด้วยเอนจินของ ToucHigh</b><span class="sep">·</span><span>Amazon · Meta · Google</span><span class="sep">·</span><span>บันทึกจากผลิตภัณฑ์จริง</span></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/ads</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh Ads Autopilot ปรับสมดุลงบประมาณบน Amazon, Meta และ Google บันทึกจากผลิตภัณฑ์จริง"><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>บันทึกจากผลิตภัณฑ์จริง: งบประมาณบน Amazon, Meta และ Google ปรับสมดุลอัตโนมัติตาม ROAS</span></p></div>
@@ -364,7 +371,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">ขายแบบ B2B หรือขายส่งด้วยหรือเปล่า?</div><h2>ToucHigh PRO สร้างไปป์ไลน์ที่โฆษณาสร้างไม่ได้</h2><p>สำหรับดีลกับผู้จัดจำหน่าย ผู้ซื้อค้าปลีก หรือค้าส่ง ToucHigh PRO ดำเนินการเข้าถึงลูกค้าแบบกลยุทธ์มาก่อน: เอเจนต์ AI และผู้เชี่ยวชาญที่เป็นมนุษย์ผ่านอีเมล การโทรแบบเย็น LinkedIn และแอปส่งข้อความธุรกิจ</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/th/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">สำรวจ ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>กลยุทธ์คำนวณก่อนจากแบรนด์และบัญชีคู่แข่งของคุณ</span></li><li><span class="chk">✓</span><span>จังหวะ 21 วัน ใน 4 ช่องทางและ 3 ระดับในองค์กร</span></li><li><span class="chk">✓</span><span>มนุษย์อนุมัติ 100% ของการส่งและโทรทุกสาย</span></li><li><span class="chk">✓</span><span>KPI เขียนไว้ในสัญญา</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">ขายแบบ B2B หรือขายส่งด้วยหรือเปล่า?</div><h2>ToucHigh PRO สร้างไปป์ไลน์ที่โฆษณาสร้างไม่ได้</h2><p>สำหรับดีลกับผู้จัดจำหน่าย ผู้ซื้อค้าปลีก หรือค้าส่ง ToucHigh PRO ดำเนินการเข้าถึงลูกค้าแบบกลยุทธ์มาก่อน: เอเจนต์ AI และผู้เชี่ยวชาญที่เป็นมนุษย์ผ่านอีเมล การโทรแบบเย็น LinkedIn และแอปส่งข้อความธุรกิจ</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">สำรวจ ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>กลยุทธ์คำนวณก่อนจากแบรนด์และบัญชีคู่แข่งของคุณ</span></li><li><span class="chk">✓</span><span>จังหวะ 21 วัน ใน 4 ช่องทางและ 3 ระดับในองค์กร</span></li><li><span class="chk">✓</span><span>มนุษย์อนุมัติ 100% ของการส่งและโทรทุกสาย</span></li><li><span class="chk">✓</span><span>KPI เขียนไว้ในสัญญา</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="อ่านเพิ่มเติม" style="padding-top:30px">
@@ -382,7 +389,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">เมื่อคุณพร้อม</div>
     <h2>รู้ว่าจะมอบอะไรให้ระบบอัตโนมัติก่อนใช้จ่าย</h2>
     <p class="lead">นัดโทรคุยฟรี 30 นาที นำ URL ร้านและคู่แข่งหนึ่งรายมา ToucHigh อ่านโฆษณาและคอนเทนต์ออร์แกนิกของพวกเขา แล้วเราจะแสดงแผนให้ดู</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>นัดคุยกลยุทธ์</span> →</a> <a class="btn btn-ghost on-dark" href="/th/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>นัดคุยกลยุทธ์</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -398,7 +405,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/th/">หน้าแรก</a>
         <a href="/th/#geo">GEO Autopilot</a>
         <a href="/th/#social">Social Autopilot</a>
-        <a href="/th/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — การเข้าถึงลูกค้าและการสร้างลีด</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — การเข้าถึงลูกค้าและการสร้างลีด</a>
       </div>
       <div>
         <h4>กรณีการใช้งาน</h4>

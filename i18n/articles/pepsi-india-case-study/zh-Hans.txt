@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 Pepsi India：3 类人群、3 个痛点、3 个营销思路
+== seo_title ==
+ToucHigh 分析 Pepsi India：3 类人群、3 个痛点、3 个营销思路 | ToucHigh
+== desc ==
+印度的美食创作者让餐桌上摆满了传统、家常菜和节日美食——却没有任何可乐品牌坐在那里。Pepsi 拥有搭配传统，可以率先拉开椅子入座。
+== dek ==
+印度的美食创作者让餐桌上摆满了传统、家常菜和节日美食——却没有任何可乐品牌坐在那里。
+== section ==
+案例
+== tags ==
+Pepsi India | 软饮料 | 案例
+== keywords ==
+Pepsi India, 案例, 软饮料, 人物画像, 痛点
+== read ==
+5
+== q ==
+ToucHigh 分析 Pepsi India 发现了什么？
+== a ==
+印度的美食创作者让餐桌上摆满了传统、家常菜和节日美食——却没有任何可乐品牌坐在那里。Pepsi 拥有搭配传统，可以率先拉开椅子入座。
+== takeaways ==
+- Aria Santosh：探索印度的饮食遗产：弥合认知与可及性的鸿沟
+- Vikram Joshi：在竞争激烈的享乐中平衡放纵与健康
+- Reva Desai：穿行于美食文化：庆典、选择与挑战
+== alt ==
+ToucHigh 分析 Pepsi India：3 类人群、3 个痛点、3 个营销思路
+== body ==
+<h2>市场上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>探索印度的饮食遗产：弥合认知与可及性的鸿沟</td><td>代际知识鸿沟</td></tr><tr><td>Vikram Joshi</td><td>在竞争激烈的享乐中平衡放纵与健康</td><td>健康与放纵的两难</td></tr><tr><td>Reva Desai</td><td>穿行于美食文化：庆典、选择与挑战</td><td>怀旧因素对美食选择的影响</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<h2>方案 1 · 印度真实美食时刻的饮品</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · 美食远航者</strong><br>探索印度的饮食遗产：弥合认知与可及性的鸿沟</p></div>
+<p>创作者把 47% 的美食内容投入印度美食传统，而所有可乐品牌都缺席——并且该品类自身的搭配内容已从 34% 衰减至 0%，已核实。这是“空白地带”：去占领它。</p>
+<p><strong>洞察</strong><br>传统因分享而兴盛，而不只是被讲述。</p><p>Pepsi 并非借用这个故事——它拥有数十年的餐饮搭配积累、在印度 125 年的历史，以及餐桌上的冰镇供应。在餐桌上分享传统，是它曾经走过、可以重新回归的赛道。</p>
+<h3>怎么上线</h3><p>这一支柱占日历的 50%，领衔本季度。漏斗顶部讲述餐桌的故事，漏斗中部证明为解辣而生的爽脆气泡，漏斗底部把一瓶冰镇 Pepsi 加进今晚的订单。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="印度最伟大的美食故事从未被写下来——它们是被端上桌的。餐桌就是档案馆。" width="480" height="720" loading="lazy"><figcaption><b>认知</b> 印度最伟大的美食故事从未被写下来——它们是被端上桌的。餐桌就是档案馆。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="浓烈的可乐，生来就是为了解辣——Pepsi 为印度的餐盘而生。" width="480" height="720" loading="lazy"><figcaption><b>考虑</b> 浓烈的可乐，生来就是为了解辣——Pepsi 为印度的餐盘而生。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="今晚的计划：点一道你所在城市最有名的菜——再把一瓶冰镇 Pepsi 加进购物车。" width="480" height="720" loading="lazy"><figcaption><b>转化</b> 今晚的计划：点一道你所在城市最有名的菜——再把一瓶冰镇 Pepsi 加进购物车。</figcaption></figure></div>
+<h2>方案 2 · 平衡而不乏味（零糖）</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · 美食探索者</strong><br>在竞争激烈的享乐中平衡放纵与健康</p></div>
+<p>Pepsi 已有 32% 的内容投入这条“平衡”路线，且没有任何竞争对手在场，创作者的健康信号也在显现。这是小基数上的“部分成立”，所以要深化它而不是凭空发明。</p>
+<p><strong>洞察</strong><br>健康不是放纵的敌人；它们可以在选择的餐桌上共舞。</p><p>“平衡”的故事站得住，因为 Pepsi 能拿出证明：Pepsi Black / 零糖在全国上架，是对用心选择的产品级回答。放纵与健康真的可以同桌。</p>
+<h3>怎么上线</h3><p>这一支柱占日历的 30%，由一条 Instagram Reel 领衔。漏斗顶部把平衡重新定义为选择，漏斗中部落地满满口味零糖分，漏斗底部让零糖成为本周订单里最容易加的一项。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="平衡不是节食——而是一张没有任何禁忌、一切皆由你选择的餐桌。" width="480" height="720" loading="lazy"><figcaption><b>认知</b> 平衡不是节食——而是一张没有任何禁忌、一切皆由你选择的餐桌。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi 零糖：满满的 Pepsi 口味，零糖分——这就是全部诀窍。" width="480" height="720" loading="lazy"><figcaption><b>考虑</b> Pepsi 零糖：满满的 Pepsi 口味，零糖分——这就是全部诀窍。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="把 Pepsi 零糖加进本周的订单——清单上最简单的平衡之举。" width="480" height="720" loading="lazy"><figcaption><b>转化</b> 把 Pepsi 零糖加进本周的订单——清单上最简单的平衡之举。</figcaption></figure></div>
+<h2>方案 3 · 节日餐桌，满心欢喜</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · 互联创作者</strong><br>穿行于美食文化：庆典、选择与挑战</p></div>
+<p>节日内容在 9 月至次年 1 月达到 38–39% 的峰值，已在两个周期中核实，创作者的节日美食也随之激增。结论是“新兴”——并且起势在 8 月，就在你的窗口之内。</p>
+<p><strong>洞察</strong><br>怀旧在每一口中品味联结的滋味。</p><p>Pepsi 已有节日声音——现有的节日问候以及 Yeh Dil Maange More 的庆祝基调。这个故事要求它把这份声音扎根于节日美食，那是记忆栖息的地方。</p>
+<h3>怎么上线</h3><p>这一支柱占日历的 20%，并遵循真实日期，比如 10 月 20 日的 Dussehra 领衔 Reel。漏斗顶部把节日定格为记忆，漏斗中部让 Pepsi 出现在浓郁美食的间隙，漏斗底部把冰箱备满。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="节日是一份带着记忆的菜单——菜肴就是宾客名单。" width="480" height="720" loading="lazy"><figcaption><b>认知</b> 节日是一份带着记忆的菜单——菜肴就是宾客名单。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="节日餐桌上的 Pepsi：在浓郁庆典美食的间隙，那一抹冰凉的火花。" width="480" height="720" loading="lazy"><figcaption><b>考虑</b> 节日餐桌上的 Pepsi：在浓郁庆典美食的间隙，那一抹冰凉的火花。</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="备好节日餐桌：客人上门之前，冰箱里先放好分享装。" width="480" height="720" loading="lazy"><figcaption><b>转化</b> 备好节日餐桌：客人上门之前，冰箱里先放好分享装。</figcaption></figure></div>
+<h2>分析覆盖了什么</h2><dl class="case-figs"><div><dd>12</dd><dt>个月的内容已分析</dt></div><div><dd>3</dd><dt>个策略支柱</dt></div><div><dd>21</dd><dt>条价值主张</dt></div><div><dd>39</dd><dt>篇帖子，13 周日历</dt></div><div><dd>108</dd><dt>个创意概念</dt></div></dl>
+<h2>工厂可以照着做的三件事</h2><ol><li>从一位真实的买家和一个真实的顾虑出发，而不是从产品目录出发。</li><li>找到买家在问、同行却没有回答的问题。</li><li>每个阶段准备一条内容：先被看见，再被比较，最后来询价。</li></ol>
+== insight_quote ==
+传统因分享而兴盛，而不只是被讲述。
+== insight ==
+文化习俗与知识在积极参与和分享中繁荣，而非单纯的陈述。亲身接触传统，能带来更深的欣赏，并促进代际之间的联结。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 这项研究是谁做的？
+A: 由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。
+Q: 这些是真实投放的广告吗？
+A: 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。
+Q: 工厂也能用这套方法吗？
+A: 可以。这套方法从同行和买家出发，消费品牌适用，机械和零部件也适用。预约 30 分钟沟通，看看您的产品怎么做。
+== note ==
+由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。

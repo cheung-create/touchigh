@@ -56,7 +56,7 @@ Une tour de blocs formée d'une fenêtre de site web, d'un repère de carte, d'u
 <li><strong>Les fondations coûtent peu mais prennent quelques heures.</strong> Faites-les vous-même le premier mois.</li>
 <li><strong>La publicité ne reçoit un petit budget de test qu'après le deuxième mois</strong>, et seulement derrière des posts qui dépassent votre engagement habituel.</li>
 </ul>
-<p>Des offres groupées existent précisément pour ce budget. L'offre groupée GEO + Social de ToucHigh, par exemple, démarre à moins de 5&nbsp;000 RMB par mois, une fraction des honoraires mensuels d'une agence américaine, et couvre les couches réponses et réseaux sociaux dans un seul flux de travail.</p>
+<p>Des offres groupées existent précisément pour ce budget. L'offre groupée GEO + Social de ToucHigh, par exemple, démarre à moins de US$800 par mois, une fraction des honoraires mensuels d'une agence américaine, et couvre les couches réponses et réseaux sociaux dans un seul flux de travail.</p>
 
 <h2 id="what-should-i-do-first-a-30-day-plan">Par quoi commencer ? Un plan sur 30 jours</h2>
 <ol>
@@ -90,7 +90,7 @@ La théorie de la dépendance aux ressources affirme que celui qui contrôle une
 == prop_eyebrow ==
 GEO Autopilot · Social Autopilot · Ads
 == prop_intro ==
-ToucHigh offre à une petite entreprise un seul flux de travail et deux moteurs de croissance : SEO et GEO, plus les réseaux sociaux américains, en pilote automatique à partir de moins de 5&nbsp;000 RMB par mois.
+ToucHigh offre à une petite entreprise un seul flux de travail et deux moteurs de croissance : SEO et GEO, plus les réseaux sociaux américains, en pilote automatique à partir de moins de US$800 par mois.
 == prop_items ==
 - <strong>Dès le premier jour :</strong> un audit des endroits où vous êtes invisible dans la recherche IA aux États-Unis et des faiblesses de vos réseaux sociaux.
 - <strong>En continu :</strong> GEO Autopilot rédige et met en ligne des corrections et des articles, et Social Media Manager Autopilot rédige et programme des posts en anglais américain natif. Chaque contenu reçoit un score de performance prévue avant sa mise en ligne, une estimation et non une garantie.

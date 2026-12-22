@@ -1,0 +1,20 @@
+{
+ "num": "c04",
+ "original": "en",
+ "cat": "case-studies",
+ "hero": "case-fujifilm",
+ "published": "2026-12-22T18:00:00+08:00",
+ "related": [
+  "sm-universe-case-study",
+  "caltex-malaysia-case-study",
+  "indrive-philippines-case-study"
+ ],
+ "sources": [
+  {
+   "name": "Agentic AI for Automating Professional Visibility and Countering Content Homogenization",
+   "url": "https://dl.acm.org/doi/10.1145/3805712.3808371",
+   "publisher": "ACM SIGIR",
+   "date": "2026"
+  }
+ ]
+}

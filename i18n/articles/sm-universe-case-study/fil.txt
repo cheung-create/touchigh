@@ -1,0 +1,69 @@
+== title ==
+Sinuri ng ToucHigh ang SM Universe: 3 audience, 3 problema, 3 ideya ng kampanya
+== seo_title ==
+Sinuri ng ToucHigh ang SM Universe: 3 audience, 3 problema, 3 ideya ng kampanya | ToucHigh
+== desc ==
+Halos tumriple taon-taon ang Singing content sa Singapore at pinag-aagawan na ngayon ang K-pop pathway — ngunit walang akademyang nagmamay-ari ng vocal…
+== dek ==
+Halos tumriple taon-taon ang Singing content sa Singapore at pinag-aagawan na ngayon ang K-pop pathway — ngunit walang akademyang nagmamay-ari ng vocal technique, ang larangang pinangibabawan ng mga creator.
+== section ==
+Mga case study
+== tags ==
+SM Universe | K-pop training | Mga case study
+== keywords ==
+SM Universe, Mga case study, K-pop training, Persona, Pain point
+== read ==
+5
+== q ==
+Ano ang natuklasan ng pagsusuri ng ToucHigh sa SM Universe?
+== a ==
+Halos tumriple taon-taon ang Singing content sa Singapore at pinag-aagawan na ngayon ang K-pop pathway — ngunit walang akademyang nagmamay-ari ng vocal technique, ang larangang pinangibabawan ng mga creator. Iyan ang pagkakataon ng SM Universe.
+== takeaways ==
+- Jin Min-ji: Pagtahak sa Paglalakbay ng Pagpapaunlad ng Boses
+- Aria Lim: Mga Nakaayos na Oportunidad sa Pagsasanay para sa mga Naghahangad na K-Pop Artist
+- Jasmine Tan: Pagpapalago sa Tunay na mga Boses: Pagtagumpayan ang mga Hamon sa Boses
+== alt ==
+Sinuri ng ToucHigh ang SM Universe: 3 audience, 3 problema, 3 ideya ng kampanya
+== body ==
+<h2>Ang bakanteng puwang sa merkado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>Pagtahak sa Paglalakbay ng Pagpapaunlad ng Boses</td><td>Takot sa Pagkabigo</td></tr><tr><td>Aria Lim</td><td>Mga Nakaayos na Oportunidad sa Pagsasanay para sa mga Naghahangad na K-Pop Artist</td><td>Information Asymmetry</td></tr><tr><td>Jasmine Tan</td><td>Pagpapalago sa Tunay na mga Boses: Pagtagumpayan ang mga Hamon sa Boses</td><td>Kakulangan ng Sumusuportang Komunidad</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Buuin ang una ninyong kampanya</h3><p>Laruin ang case na ito sa 60 segundo: piliin ang buyer, itugma ang problema, piliin ang anggulo, at ilunsad.</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">Maglaro na</button></div>
+<h2>Kampanya 1 · Angkinin ang Sining</h2>
+<div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · Ang Vocal Visionary</strong><br>Pagtahak sa Paglalakbay ng Pagpapaunlad ng Boses</p></div>
+<p>Ginawang 79% ng creator ang vocal technique ng kanilang Singing content, habang 4% ang ibinibigay ng SM Universe at 14% ang sa mga kakumpitensya. Ang hatol ay AUDIENCE LEFT → RECOVER — bukas na ang upuan ng awtoridad sa boses para kunin mo.</p>
+<p><strong>Insight</strong><br>Ang mga Alingawngaw ng Alinlangan</p><p>Kapani-paniwala ang The Echoes of Doubt dahil literal na teknik ang ibinebenta ng SM Universe — sinasanay nito ang mga boses para sa pinakamahirap na sistema sa pop, sa pamamagitan ng Kpop Vocal Class at 1:1 Private Class.</p>
+<h3>Paano ito ilulunsad</h3><p>Ito ang lead pillar at kalahati ng plano. Manguna sa panukalang nakaayos na curriculum: itinuturo ng TOFU ang hininga, range, run at kalusugan ng boses, binubuksan ng MOFU ang klase at ang mga trainer nito, at inililipat ng BOFU ang mga mang-aawit sa WhatsApp.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-1t1.webp" alt="Ang hininga ang makina: ang 60-segundong support drill na sinisimulan ng mga vocal trainer ng SM sa bawat klase." width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> Ang hininga ang makina: ang 60-segundong support drill na sinisimulan ng mga vocal trainer ng SM sa bawat klase.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1m1.webp" alt="Sa loob ng Kpop vocal class:" width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> Sa loob ng Kpop vocal class:</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1b1.webp" alt="Bukas na ang intake" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Bukas na ang intake</figcaption></figure></div>
+<h2>Kampanya 2 · Ang Tunay na Landas</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-lim.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Lim · Ang Aspiring Star Performer</strong><br>Mga Nakaayos na Oportunidad sa Pagsasanay para sa mga Naghahangad na K-Pop Artist</p></div>
+<p>Ang pathway content ay umakyat mula 0% hanggang 48% ng Singing content mula Agosto 2025. 96% ng sariling content ng SM Universe ang nandito laban sa 24% ng mga kakumpitensya — CONTESTED, brand-led: hawak mo ang pangunguna, hindi ang buong larangan.</p>
+<p><strong>Insight</strong><br>Ang Tahimik na Entablado</p><p>Matatag ang The Silent Stage dahil ang SM Universe ang nag-iisang akademya sa Singapore na nagpapatakbo ng aktuwal na training system ng SM Entertainment. Kapani-paniwala ang pagbubunyag ng tunay na pamantayan kapag ikaw mismo ang may hawak nito.</p>
+<h3>Paano ito ilulunsad</h3><p>Manguna sa panukalang trainer — mga propesyonal na nagtuturo ng aktuwal na sistema ng SM. Binabasag ng TOFU ang mga mito sa audition, ginagabayan ng MOFU ang mga pamantayan at curriculum, at nagsasara ang BOFU sa Audition Preparation o sa Professional Training Programme.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-2t1.webp" alt="Ang tunay na hinahanap sa mga audition ng SM—" width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> Ang tunay na hinahanap sa mga audition ng SM—</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2m1.webp" alt="Ang audition checklist na pamantayan ng SM: pagpili ng kanta, video, presentasyon" width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> Ang audition checklist na pamantayan ng SM: pagpili ng kanta, video, presentasyon</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2b1.webp" alt="Bukas na ang enrolment para sa audition preparation" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Bukas na ang enrolment para sa audition preparation</figcaption></figure></div>
+<h2>Kampanya 3 · Bawat Boses, Naririnig</h2>
+<div class="case-who"><img src="/assets/game/img/p/jasmine-tan-smu.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jasmine Tan · Ang Inspired Performer</strong><br>Pagpapalago sa Tunay na mga Boses: Pagtagumpayan ang mga Hamon sa Boses</p></div>
+<p>Pinipigilan ng mga mang-aawit ang kanilang boses dahil sa takot sa paghusga at paghihiwalay. Binuksan ng mga creator ang rehistrong ito noong 2026 sa 21–26% at wala pang akademyang pumasok — EMERGING, na 0% ang SM Universe at mga kakumpitensya.</p>
+<p><strong>Insight</strong><br>Ang Alingawngaw ng mga Nota</p><p>Kapani-paniwala ang The Echo of Notes dahil literal na inilalagay ng mga showcase at camp ng SM Universe ang mga boses ng first-timer sa entablado. Panatilihin ito sa rehistro ng kumpiyansa, hindi ng dalamhati — iyon ang pag-aalagang hinihingi ng espasyong ito sa iyo.</p>
+<h3>Paano ito ilulunsad</h3><p>Ituring itong pagsubok sa 20% ng plano, pinangungunahan ng 1:1 private class ng curriculum. Nagkukuwento ang TOFU ng mga unang pagtatanghal, ipinapakita ng MOFU ang kultura ng group class na walang pangungutya, at inaanyayahan ng BOFU ang mga mang-aawit na mag-book ng unang klase.</p>
+<h3>Mga creative concept</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-3t1.webp" alt="Ang unang nota sa harap ng mga tao ang pinakamahirap— at ang nagbabago sa lahat." width="217" height="325" loading="lazy"><figcaption><b>Awareness</b> Ang unang nota sa harap ng mga tao ang pinakamahirap— at ang nagbabago sa lahat.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3m1.webp" alt="Mga showcase night sa SM Universe: entabladong ginawa para sa mga first-timer at sa mga regular." width="217" height="325" loading="lazy"><figcaption><b>Consideration</b> Mga showcase night sa SM Universe: entabladong ginawa para sa mga first-timer at sa mga regular.</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3b1.webp" alt="Sumali sa susunod na showcase" width="217" height="325" loading="lazy"><figcaption><b>Conversion</b> Sumali sa susunod na showcase</figcaption></figure></div>
+<h2>Saklaw ng pagsusuri</h2><dl class="case-figs"><div><dd>1306</dd><dt>paid + organic na item ang sinuri</dt></div><div><dd>24</dd><dt>buwan ng content ang sinuri</dt></div><div><dd>12</dd><dt>brand ang pinaghambing</dt></div><div><dd>39</dd><dt>post sa 13-linggong calendar</dt></div><div><dd>72</dd><dt>creative concept</dt></div></dl>
+<h2>Ang puwedeng gayahin ng pabrika</h2><ol><li>Magsimula sa isang totoong buyer at isang totoong alalahanin, hindi sa listahan ng produkto.</li><li>Hanapin ang tanong ng mga buyer na hindi sinasagot ng mga kakumpitensya.</li><li>Maghanda ng isang content sa bawat yugto: unang pagkilala, paghahambing, pag-inquire.</li></ol>
+== insight_quote ==
+Ang mga Alingawngaw ng Alinlangan
+== insight ==
+Hindi sa pagiging perpekto ng resulta ang tagumpay kundi sa tapang na harapin ang takot at sundan ang boses — ang nakaayos na sining ang bumubuo ng paniniwala.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Sino ang gumawa ng pag-aaral na ito?
+A: Ang team sa likod ng ToucHigh. Sinuri namin ang merkado at pampublikong content ng brand gamit ang parehong AI engine na nagpapatakbo sa ToucHigh.
+Q: Totoong ads ba ang mga ito?
+A: Mga creative concept ito mula sa pag-aaral, hindi nailathalang ads o nasukat na resulta.
+Q: Magagamit ba ng pabrika ang parehong paraan?
+A: Oo. Nagsisimula ito sa mga kakumpitensya at buyer, kaya gumagana ito sa makinarya at piyesa gaya ng sa mga consumer brand. Mag-book ng 30 minutong tawag para makita ito sa inyong produkto.
+== note ==
+Ang team sa likod ng ToucHigh. Sinuri namin ang merkado at pampublikong content ng brand gamit ang parehong AI engine na nagpapatakbo sa ToucHigh. Mga creative concept ito mula sa pag-aaral, hindi nailathalang ads o nasukat na resulta.

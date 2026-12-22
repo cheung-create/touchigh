@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 Tim Hortons Singapore：3 类人群、3 个痛点、3 个营销思路
+== seo_title ==
+ToucHigh 分析 Tim Hortons Singapore：3 类人群、3 个痛点、3 个营销思路 | ToucHigh
+== desc ==
+在新加坡 12 个月的美食爱好者内容中，创作者把发现变成了最大的故事——而没有任何咖啡馆连锁品牌，包括 Tim Hortons 及其六家被追踪的竞争对手…
+== dek ==
+在新加坡 12 个月的美食爱好者内容中，创作者把发现变成了最大的故事——而没有任何咖啡馆连锁品牌，包括 Tim Hortons 及其六家被追踪的竞争对手，在讲这个故事。
+== section ==
+案例
+== tags ==
+Tim Hortons Singapore | 咖啡连锁 | 案例
+== keywords ==
+Tim Hortons Singapore, 案例, 咖啡连锁, 人物画像, 痛点
+== read ==
+5
+== q ==
+ToucHigh 分析 Tim Hortons Singapore 发现了什么？
+== a ==
+在新加坡 12 个月的美食爱好者内容中，创作者把发现变成了最大的故事——而没有任何咖啡馆连锁品牌，包括 Tim Hortons 及其六家被追踪的竞争对手，在讲这个故事。
+== takeaways ==
+- Theo Savory：应对餐饮选择：探索本地餐饮的挑战
+- Janice Tan：提升日常时刻：满足联结与享受的消费者需求
+- Ayla Chen：应对都市生活中的便利与健康
+== alt ==
+ToucHigh 分析 Tim Hortons Singapore：3 类人群、3 个痛点、3 个营销思路
+== body ==
+<h2>市场上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>Theo Savory</td><td>应对餐饮选择：探索本地餐饮的挑战</td><td>对美学与体验的期待</td></tr><tr><td>Janice Tan</td><td>提升日常时刻：满足联结与享受的消费者需求</td><td>社交联结</td></tr><tr><td>Ayla Chen</td><td>应对都市生活中的便利与健康</td><td>社会认同</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<h2>方案 1 · 发现之地</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · 风味探索者</strong><br>应对餐饮选择：探索本地餐饮的挑战</p></div>
+<p>发现占创作者为美食爱好者发布内容的 63%，而 Tim Hortons 和所有六家竞争对手均为 0%。这是严格意义上的“空白地带”——创作者高度聚集，所有品牌缺席。</p>
+<p><strong>洞察</strong><br>感知之盘</p><p>Tim Hortons 能讲这个故事，因为确有值得发现之处——带有门店查询的门店网络、独特的加拿大传承菜单，以及正在进行的 Matchaya 联名。它延伸的是品牌已在发布的内容。</p>
+<h3>怎么上线</h3><p>以关于值得发现的门店的产品特色语开场。这里没有任何品牌投放可见的付费，所以你可以通过自然内容占领这一支柱——漏斗顶部推销寻访，漏斗中部展示注入，漏斗底部点出最近的 Tims。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="咖啡多的是，值得寻访的地方却不多。" width="133" height="198" loading="lazy"><figcaption><b>认知</b> 咖啡多的是，值得寻访的地方却不多。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Matcha Cloud 的注入过程自带文案" width="133" height="198" loading="lazy"><figcaption><b>考虑</b> Matcha Cloud 的注入过程自带文案</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="离你最近的 Tims 就在门店查询里" width="133" height="198" loading="lazy"><figcaption><b>转化</b> 离你最近的 Tims 就在门店查询里</figcaption></figure></div>
+<h2>方案 2 · 小确幸，一同分享</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · 社区连接者</strong><br>提升日常时刻：满足联结与享受的消费者需求</p></div>
+<p>日常联结是 Tim Hortons 最强的一条线——占其内容的 27%，竞争对手为 14%。结论是“部分成立”，所以任务是深耕你已拥有的阵地，而不是开辟新阵地。</p>
+<p><strong>洞察</strong><br>归属的味道</p><p>归属的故事已经有了家——Tim Hortons 的“Now Brewing Smiles in Singapore”标语以及已有的以社区为先的帖子，意味着你是在延伸一种声音，而不是借用一种。</p>
+<h3>怎么上线</h3><p>以促销开场——5/8/10 美元 Deli 套餐和甜甜圈盒装七折，让分享简单易行。第四季度的节日窗口放大了团聚，所以围绕办公室和家庭餐桌的盒装来安排漏斗底部。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="一天中最美好的部分往往很小" width="133" height="198" loading="lazy"><figcaption><b>认知</b> 一天中最美好的部分往往很小</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="十二个甜甜圈。一屋子的热闹。" width="133" height="198" loading="lazy"><figcaption><b>考虑</b> 十二个甜甜圈。一屋子的热闹。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="预订周五的办公室盒装" width="133" height="198" loading="lazy"><figcaption><b>转化</b> 预订周五的办公室盒装</figcaption></figure></div>
+<h2>方案 3 · 为活力之城加油</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · 赋能型健康爱好者</strong><br>应对都市生活中的便利与健康</p></div>
+<p>活跃生活方式类内容占 Tim Hortons 自有内容的 14%，竞争对手缺席，而健康人设在创作者小组中不断上升。整套内容将其评为“新兴”——一条要培育的线，而不是要赢的战。</p>
+<p><strong>洞察</strong><br>健康的涟漪</p><p>这个故事可信，因为 Tim Hortons 已经出现在这里——Vibe x Tim Hortons Music Run 系列是真实的，新的冰蛋白拿铁系列给了跑者补给的选择。</p>
+<h3>怎么上线</h3><p>这一支柱在三个中互动最低——最不拥挤、成本最低的阵地。稳步建设：漏斗顶部点出运动后饥饿，漏斗中部把咖啡师现注与粉末桶相对照，漏斗底部以 Tims Rewards 领衔。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="新加坡清晨 6 点就在奔跑。是什么为它补给能量？" width="133" height="198" loading="lazy"><figcaption><b>认知</b> 新加坡清晨 6 点就在奔跑。是什么为它补给能量？</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="先是浓缩咖啡，内置蛋白" width="133" height="198" loading="lazy"><figcaption><b>考虑</b> 先是浓缩咖啡，内置蛋白</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="预订你的 Music Run 起跑线名额" width="133" height="198" loading="lazy"><figcaption><b>转化</b> 预订你的 Music Run 起跑线名额</figcaption></figure></div>
+<h2>分析覆盖了什么</h2><dl class="case-figs"><div><dd>12</dd><dt>个月的内容已分析</dt></div><div><dd>7</dd><dt>个品牌对比</dt></div><div><dd>3</dd><dt>个策略支柱</dt></div><div><dd>9</dd><dt>条价值主张</dt></div><div><dd>108</dd><dt>个创意概念</dt></div></dl>
+<h2>工厂可以照着做的三件事</h2><ol><li>从一位真实的买家和一个真实的顾虑出发，而不是从产品目录出发。</li><li>找到买家在问、同行却没有回答的问题。</li><li>每个阶段准备一条内容：先被看见，再被比较，最后来询价。</li></ol>
+== insight_quote ==
+感知之盘
+== insight ==
+当环境调动我们的感官，便提升了我们的互动，把一顿普通的饭变成难忘的时刻。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 这项研究是谁做的？
+A: 由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。
+Q: 这些是真实投放的广告吗？
+A: 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。
+Q: 工厂也能用这套方法吗？
+A: 可以。这套方法从同行和买家出发，消费品牌适用，机械和零部件也适用。预约 30 分钟沟通，看看您的产品怎么做。
+== note ==
+由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。

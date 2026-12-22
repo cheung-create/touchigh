@@ -87,7 +87,7 @@ Un dirigeant observe, sur une maquette de ville posée sur une table, un bâtime
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Quand est-il judicieux de confier la prospection à quelqu'un d'autre ?</h2>
 <p>Le faire soi-même fonctionne jusqu'au jour où ça ne marche plus. Les points de rupture habituels : la recherche sautée quand la semaine se remplit, les appels que personne n'a le temps de passer et les séquences qui s'arrêtent au sixième jour. Si cela vous parle, vous avez trois options : recruter un commercial, faire appel à une agence, ou recourir à un service qui combine logiciel et humains.</p>
-<p>Quel que soit votre choix, exigez ce que vous exigeriez de vous-même : une analyse écrite de votre marché avant l'envoi du moindre message, une prospection sur plus d'un canal, et des KPI (indicateurs clés de performance) convenus avec une référence de départ. C'est le modèle de <a href="/pro/">la prospection guidée par la stratégie de ToucHigh PRO</a>, où l'analyse du marché précède le premier e-mail.</p>
+<p>Quel que soit votre choix, exigez ce que vous exigeriez de vous-même : une analyse écrite de votre marché avant l'envoi du moindre message, une prospection sur plus d'un canal, et des KPI (indicateurs clés de performance) convenus avec une référence de départ. C'est le modèle de <a href="https://pro.touchigh.ai/">la prospection guidée par la stratégie de ToucHigh PRO</a>, où l'analyse du marché précède le premier e-mail.</p>
 == insight_quote ==
 Le réseautage repose sur de vrais liens, pas sur la simple collecte de cartes de visite.
 == insight ==

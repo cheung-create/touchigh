@@ -97,7 +97,7 @@ Eine Balkenwaage bleibt im Gleichgewicht: auf der einen Schale ein Stapel Softwa
 <li>Welche Kontoberechtigungen braucht es, und können Sie diese jederzeit widerrufen?</li>
 </ul>
 
-<p>Lassen Sie jede Option durch diese fünf Fragen laufen, und die Unterschiede werden klar. Nehmen Sie den <a href="/#social">Social-Media-Autopilot von ToucHigh</a>: Er vereint englisches Schreiben, Prognosen vor der Veröffentlichung und automatische Veröffentlichung in einem Ablauf und lässt sich mit Generative Engine Optimization (GEO) bündeln, also der Arbeit daran, in KI-Antworten zitiert zu werden. Ein Paket aus SEO, GEO und US-Social-Media kostet unter 5.000 RMB pro Monat.</p>
+<p>Lassen Sie jede Option durch diese fünf Fragen laufen, und die Unterschiede werden klar. Nehmen Sie den <a href="/#social">Social-Media-Autopilot von ToucHigh</a>: Er vereint englisches Schreiben, Prognosen vor der Veröffentlichung und automatische Veröffentlichung in einem Ablauf und lässt sich mit Generative Engine Optimization (GEO) bündeln, also der Arbeit daran, in KI-Antworten zitiert zu werden. Ein Paket aus SEO, GEO und US-Social-Media kostet unter US$800 pro Monat.</p>
 == insight_quote ==
 Ungleich verteilte Ressourcen ersticken Innovation; geteilte Ressourcen bringen alle gemeinsam voran.
 == insight ==

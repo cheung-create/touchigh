@@ -1,0 +1,69 @@
+== title ==
+ToucHighがTim Hortons Singaporeの市場を分析：3つの顧客層と3つの悩み
+== seo_title ==
+ToucHighがTim Hortons Singaporeの市場を分析：3つの顧客層と3つの悩み | ToucHigh
+== desc ==
+シンガポールのフーディー向けコンテンツ12か月を通じて、クリエイターは発見を最大のストーリーにしましたが、カフェチェーンでそれを語っているところはありませ…
+== dek ==
+シンガポールのフーディー向けコンテンツ12か月を通じて、クリエイターは発見を最大のストーリーにしましたが、カフェチェーンでそれを語っているところはありません。
+== section ==
+導入事例
+== tags ==
+Tim Hortons Singapore | コーヒーチェーン | 導入事例
+== keywords ==
+Tim Hortons Singapore, 導入事例, コーヒーチェーン, ペルソナ, 課題
+== read ==
+5
+== q ==
+ToucHighによるTim Hortons Singaporeの分析で何がわかりましたか？
+== a ==
+シンガポールのフーディー向けコンテンツ12か月を通じて、クリエイターは発見を最大のストーリーにしましたが、カフェチェーンでそれを語っているところはありません。Tim Hortonsも、追跡対象の競合6社も同じです。
+== takeaways ==
+- Theo Savory: 料理の選択を乗り越える：地元の飲食をめぐる課題を探る
+- Janice Tan: 日常の瞬間を高める：つながりとぜいたくへの消費者ニーズに応える
+- Ayla Chen: 都市のライフスタイルにおける利便性とウェルネスに応える
+== alt ==
+ToucHighがTim Hortons Singaporeの市場を分析：3つの顧客層と3つの悩み
+== body ==
+<h2>市場に残された空白</h2>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Theo Savory</td><td>料理の選択を乗り越える：地元の飲食をめぐる課題を探る</td><td>美的・体験的な期待</td></tr><tr><td>Janice Tan</td><td>日常の瞬間を高める：つながりとぜいたくへの消費者ニーズに応える</td><td>社会的つながり</td></tr><tr><td>Ayla Chen</td><td>都市のライフスタイルにおける利便性とウェルネスに応える</td><td>ソーシャルプルーフ</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<h2>キャンペーン1 · 発見の目的地</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · フレーバー・エクスプローラー</strong><br>料理の選択を乗り越える：地元の飲食をめぐる課題を探る</p></div>
+<p>発見は、クリエイターがフーディー向けに発信する内容の63%を占めますが、Tim Hortonsも競合6社もすべて0%。厳密な意味での「WHITESPACE」：クリエイターは高く、ブランドはすべて不在です。</p>
+<p><strong>インサイト</strong><br>知覚の一皿</p><p>Tim Hortonsがこのストーリーを語れるのは、実際に発見できるものがあるからです。ロケーター付きの店舗ネットワーク、独特のカナダ由来のヘリテージメニュー、活発なMatchayaコラボ。ブランドがすでに投稿していることを広げるものです。</p>
+<h3>公開の進め方</h3><p>「発見する価値のある店舗」に関するプロダクトフィーチャーを軸にします。ここでは目に見えるペイド出稿をしているブランドはないので、この柱はオーガニックで主張できます。TOFUで探索を売り、MOFUで注ぎを見せ、BOFUで最寄りのTimsを案内します。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="コーヒーはたくさんある。足を運ぶ価値のある場所は少ない。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> コーヒーはたくさんある。足を運ぶ価値のある場所は少ない。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Matcha Cloudの注ぎは、キャプションがいらない" width="133" height="198" loading="lazy"><figcaption><b>検討</b> Matcha Cloudの注ぎは、キャプションがいらない</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="最寄りのTimsは、ストアロケーターで" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 最寄りのTimsは、ストアロケーターで</figcaption></figure></div>
+<h2>キャンペーン2 · 小さな喜びを、分かち合う</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · コミュニティ・コネクター</strong><br>日常の瞬間を高める：つながりとぜいたくへの消費者ニーズに応える</p></div>
+<p>日常のつながりは、Tim Hortonsの最強のストランドで、コンテンツの27%（競合は14%）。判定は「PARTIAL」なので、新しい領域を主張するのではなく、すでに握っている領域を深めることが仕事です。</p>
+<p><strong>インサイト</strong><br>帰属意識の味</p><p>帰属意識のストーリーには、すでに拠り所があります。Tim Hortonsのタグライン「Now Brewing Smiles in Singapore」と既存のコミュニティ最優先の投稿により、借り物ではなく、すでにある声を広げることになります。</p>
+<h3>公開の進め方</h3><p>プロモーションを軸にします。デリセットが5/8/10ドル、ドーナツボックスが30%オフで、シェアを行動に移しやすくします。Q4の祝祭の時期は一体感を高めるので、BOFUをオフィスと家族の食卓用ボックスに合わせて展開します。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="一日で一番いいところは、小さなもの" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 一日で一番いいところは、小さなもの</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="ドーナツ12個。とてもにぎやかな部屋。" width="133" height="198" loading="lazy"><figcaption><b>検討</b> ドーナツ12個。とてもにぎやかな部屋。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="金曜日のオフィス用ボックスを予約" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 金曜日のオフィス用ボックスを予約</figcaption></figure></div>
+<h2>キャンペーン3 · アクティブな街に燃料を</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · 力強いウェルネス愛好家</strong><br>都市のライフスタイルにおける利便性とウェルネスに応える</p></div>
+<p>アクティブライフスタイルのコンテンツはTim Hortons自社ミックスの14%で、競合は不在、クリエイターパネルではウェルネスのペルソナが増えています。デッキの評価は「EMERGING」――勝つべき戦いではなく、育てるべきストランドです。</p>
+<p><strong>インサイト</strong><br>ウェルネスの波紋</p><p>このストーリーが信頼できるのは、Tim Hortonsがすでにここに存在しているからです。Vibe x Tim Hortons Music Runシリーズは実在し、新しいアイス・プロテインラテのラインは、ランナーに補給するものを提供します。</p>
+<h3>公開の進め方</h3><p>この柱は3つの中でエンゲージメントが最も低く、最も混雑しておらず、取りやすい領域です。着実に築きましょう。TOFUで運動後の空腹を名指しし、MOFUでバリスタの注ぎとパウダー容器を比べ、BOFUでTims Rewardsを軸にします。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="シンガポールは午前6時に走り出す。何で補給する？" width="133" height="198" loading="lazy"><figcaption><b>認知</b> シンガポールは午前6時に走り出す。何で補給する？</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="最初にエスプレッソ、プロテインは最初から入っている" width="133" height="198" loading="lazy"><figcaption><b>検討</b> 最初にエスプレッソ、プロテインは最初から入っている</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Music Runのスタートラインの枠を予約" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> Music Runのスタートラインの枠を予約</figcaption></figure></div>
+<h2>分析の対象</h2><dl class="case-figs"><div><dd>12</dd><dt>か月分のコンテンツを分析</dt></div><div><dd>7</dd><dt>ブランドを比較</dt></div><div><dd>3</dd><dt>本の戦略の柱</dt></div><div><dd>9</dd><dt>件のプロポジション</dt></div><div><dd>108</dd><dt>件のクリエイティブ案</dt></div></dl>
+<h2>工場がまねできること</h2><ol><li>製品カタログからではなく、実在する一人のバイヤーと一つの悩みから始めます。</li><li>バイヤーが尋ねているのに競合が答えていない質問を探します。</li><li>認知、比較、問い合わせの各段階に、コンテンツを1本ずつ用意します。</li></ol>
+== insight_quote ==
+知覚の一皿
+== insight ==
+環境が五感に働きかけるとき、私たちのやり取りは高まり、ただの食事が思い出に残る瞬間になる。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: この調査は誰が行いましたか？
+A: ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。
+Q: 実際に配信された広告ですか？
+A: 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。
+Q: 工場でも同じ方法を使えますか？
+A: はい。競合とバイヤーから始める方法なので、消費者向けブランドにも、機械や部品にも使えます。30分の相談で、貴社製品の場合をご覧ください。
+== note ==
+ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。

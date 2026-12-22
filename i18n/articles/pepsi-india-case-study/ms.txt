@@ -1,0 +1,69 @@
+== title ==
+ToucHigh menganalisis Pepsi India: 3 audiens, 3 masalah, 3 idea kempen
+== seo_title ==
+ToucHigh menganalisis Pepsi India: 3 audiens, 3 masalah, 3 idea kempen | ToucHigh
+== desc ==
+Pencipta makanan India memenuhi meja dengan warisan, masakan rumah dan makanan perayaan — dan tiada jenama kola duduk di sana. Pepsi mempunyai warisan…
+== dek ==
+Pencipta makanan India memenuhi meja dengan warisan, masakan rumah dan makanan perayaan — dan tiada jenama kola duduk di sana.
+== section ==
+Kajian kes
+== tags ==
+Pepsi India | Minuman ringan | Kajian kes
+== keywords ==
+Pepsi India, Kajian kes, Minuman ringan, Persona, Pain point
+== read ==
+5
+== q ==
+Apakah penemuan analisis ToucHigh tentang Pepsi India?
+== a ==
+Pencipta makanan India memenuhi meja dengan warisan, masakan rumah dan makanan perayaan — dan tiada jenama kola duduk di sana. Pepsi mempunyai warisan pasangan hidangan untuk menarik kerusi dahulu.
+== takeaways ==
+- Aria Santosh: Meneroka Warisan Kulinari India: Merapatkan Jurang Kesedaran dan Kebolehcapaian
+- Vikram Joshi: Mengimbangi Kemanjaan dan Kesihatan dalam Keseronokan yang Kompetitif
+- Reva Desai: Mengharungi Budaya Kulinari: Sambutan, Pilihan dan Cabaran
+== alt ==
+ToucHigh menganalisis Pepsi India: 3 audiens, 3 masalah, 3 idea kempen
+== body ==
+<h2>Ruang kosong dalam pasaran</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>Meneroka Warisan Kulinari India: Merapatkan Jurang Kesedaran dan Kebolehcapaian</td><td>Jurang Pengetahuan Antara Generasi</td></tr><tr><td>Vikram Joshi</td><td>Mengimbangi Kemanjaan dan Kesihatan dalam Keseronokan yang Kompetitif</td><td>Dilema Kesihatan lawan Kemanjaan</td></tr><tr><td>Reva Desai</td><td>Mengharungi Budaya Kulinari: Sambutan, Pilihan dan Cabaran</td><td>Faktor Nostalgia dalam Pilihan Kulinari</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Bina kempen pertama anda</h3><p>Main kes ini dalam 60 saat: pilih pembeli, padankan masalah, tentukan sudut dan lancarkan.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">Main sekarang</button></div>
+<h2>Kempen 1 · Minuman bagi Detik Makanan Sebenar India</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · Pengembara Kulinari</strong><br>Meneroka Warisan Kulinari India: Merapatkan Jurang Kesedaran dan Kebolehcapaian</p></div>
+<p>Pencipta meletakkan 47% kandungan Foodie mereka pada warisan makanan India sementara setiap kola tidak hadir — dan kandungan pasangan kategori sendiri merosot daripada 34% kepada 0%, disahkan. Itulah RUANG KOSONG: tuntutlah.</p>
+<p><strong>Insight</strong><br>Tradisi berkembang apabila dikongsi, bukan sekadar diceritakan.</p><p>Pepsi tidak meminjam cerita ini — ia mempunyai ekuiti pasangan hidangan berdekad-dekad, 125 tahun di India dan ketersediaan sejuk pada hidangan. Berkongsi tradisi di meja ialah lorong yang pernah dijalankannya dan boleh dimasuki semula.</p>
+<h3>Cara melancarkannya</h3><p>Tonggak ini mengambil 50% kalendar dan mendahului suku tahun. Biar TOFU menceritakan kisah meja, MOFU membuktikan karbonasi segar yang dibina untuk menembusi pedas, dan BOFU menambah Pepsi sejuk ke pesanan malam ini.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="Kisah makanan terhebat India tidak pernah ditulis – ia dihidangkan. Meja ialah arkibnya." width="480" height="720" loading="lazy"><figcaption><b>Kesedaran</b> Kisah makanan terhebat India tidak pernah ditulis – ia dihidangkan. Meja ialah arkibnya.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="Kola yang berani, dibina untuk menembusi pedas – Pepsi direka untuk pinggan India." width="480" height="720" loading="lazy"><figcaption><b>Pertimbangan</b> Kola yang berani, dibina untuk menembusi pedas – Pepsi direka untuk pinggan India.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="Rancangan malam ini: pesan hidangan yang menjadikan bandar anda terkenal – tambah Pepsi sejuk ke troli." width="480" height="720" loading="lazy"><figcaption><b>Penukaran</b> Rancangan malam ini: pesan hidangan yang menjadikan bandar anda terkenal – tambah Pepsi sejuk ke troli.</figcaption></figure></div>
+<h2>Kempen 2 · Seimbang Tanpa Bosan (Zero Sugar)</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · Peneroka Kulinari</strong><br>Mengimbangi Kemanjaan dan Kesihatan dalam Keseronokan yang Kompetitif</p></div>
+<p>Pepsi sudah memberikan 32% kandungannya kepada rentak keseimbangan ini tanpa kehadiran pesaing, dan isyarat kesihatan pencipta sedang muncul. Ia SEBAHAGIAN pada asas kecil, jadi anda memperdalamkannya dan bukan mencipta.</p>
+<p><strong>Insight</strong><br>Kesihatan bukan musuh kemanjaan; mereka boleh menari bersama di atas meja pilihan.</p><p>Cerita keseimbangan kukuh kerana Pepsi boleh membuktikannya: Pepsi Black / Zero Sugar ada di rak seluruh negara, jawapan benar produk kepada pilihan penuh kesedaran. Kemanjaan dan kesihatan benar-benar boleh berkongsi meja.</p>
+<h3>Cara melancarkannya</h3><p>Tonggak ini membawa 30% kalendar, diterajui Reel Instagram. TOFU membingkai semula keseimbangan sebagai pilihan, MOFU mendaratkan semua rasa tanpa gula, dan BOFU menjadikan Zero Sugar tambahan mudah pada pesanan minggu ini.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="Keseimbangan bukan diet – ia meja di mana tiada apa yang dilarang dan segalanya dipilih." width="480" height="720" loading="lazy"><figcaption><b>Kesedaran</b> Keseimbangan bukan diet – ia meja di mana tiada apa yang dilarang dan segalanya dipilih.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi Zero Sugar: semua rasa Pepsi, tanpa gula – itulah helahnya." width="480" height="720" loading="lazy"><figcaption><b>Pertimbangan</b> Pepsi Zero Sugar: semua rasa Pepsi, tanpa gula – itulah helahnya.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="Tambah Pepsi Zero Sugar ke pesanan minggu ini – langkah keseimbangan paling mudah dalam senarai." width="480" height="720" loading="lazy"><figcaption><b>Penukaran</b> Tambah Pepsi Zero Sugar ke pesanan minggu ini – langkah keseimbangan paling mudah dalam senarai.</figcaption></figure></div>
+<h2>Kempen 3 · Meja Perayaan, Hati Penuh</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · Pencipta Berhubung</strong><br>Mengharungi Budaya Kulinari: Sambutan, Pilihan dan Cabaran</p></div>
+<p>Kandungan perayaan memuncak pada 38–39% dari September hingga Januari, disahkan merentas dua kitaran, dan makanan perayaan pencipta melonjak bersamanya. Keputusannya ialah MUNCUL — dan pembinaan bermula pada Ogos, dalam tetingkap anda.</p>
+<p><strong>Insight</strong><br>Nostalgia menikmati rasa hubungan dalam setiap suapan.</p><p>Pepsi sudah mempunyai suara perayaan — ucapan perayaan sedia ada dan register sambutan Yeh Dil Maange More. Cerita ini meminta ia menambat suara itu dalam makanan perayaan, tempat kenangan bermastautin.</p>
+<h3>Cara melancarkannya</h3><p>Tonggak ini membawa 20% kalendar dan mengikut tarikh sebenar, seperti Reel utama Dussehra pada 20 Oktober. TOFU membingkai perayaan sebagai kenangan, MOFU meletakkan Pepsi antara suapan yang kaya, dan BOFU mengisi peti sejuk.</p>
+<h3>Konsep kreatif</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="Perayaan ialah menu dengan kenangan – hidangan ialah senarai tetamu." width="480" height="720" loading="lazy"><figcaption><b>Kesedaran</b> Perayaan ialah menu dengan kenangan – hidangan ialah senarai tetamu.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="Pepsi di meja perayaan: percikan sejuk antara suapan sambutan yang kaya." width="480" height="720" loading="lazy"><figcaption><b>Pertimbangan</b> Pepsi di meja perayaan: percikan sejuk antara suapan sambutan yang kaya.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="Stok meja perayaan: pek perkongsian dalam peti sejuk sebelum tetamu sampai ke pintu." width="480" height="720" loading="lazy"><figcaption><b>Penukaran</b> Stok meja perayaan: pek perkongsian dalam peti sejuk sebelum tetamu sampai ke pintu.</figcaption></figure></div>
+<h2>Skop analisis</h2><dl class="case-figs"><div><dd>12</dd><dt>bulan kandungan dianalisis</dt></div><div><dd>3</dd><dt>tonggak strategi</dt></div><div><dd>21</dd><dt>proposisi</dt></div><div><dd>39</dd><dt>hantaran dalam kalendar 13 minggu</dt></div><div><dd>108</dd><dt>konsep kreatif</dt></div></dl>
+<h2>Apa yang boleh ditiru oleh kilang</h2><ol><li>Mulakan dengan seorang pembeli sebenar dan satu kebimbangan sebenar, bukan senarai produk.</li><li>Cari soalan pembeli yang belum dijawab oleh pesaing anda.</li><li>Sediakan satu kandungan bagi setiap peringkat: mengenali, membandingkan, bertanya.</li></ol>
+== insight_quote ==
+Tradisi berkembang apabila dikongsi, bukan sekadar diceritakan.
+== insight ==
+Amalan dan pengetahuan budaya berkembang melalui penyertaan aktif dan perkongsian, bukan sekadar penerangan. Melibatkan diri dengan tradisi mewujudkan penghargaan lebih mendalam, memupuk hubungan antara generasi.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Siapakah yang membuat kajian ini?
+A: Pasukan di sebalik ToucHigh. Kami menganalisis pasaran dan kandungan awam jenama ini menggunakan enjin AI yang sama yang menggerakkan ToucHigh.
+Q: Adakah ini iklan sebenar?
+A: Ini konsep kreatif daripada kajian, bukan iklan yang telah disiarkan atau hasil yang diukur.
+Q: Bolehkah kilang menggunakan kaedah yang sama?
+A: Boleh. Kaedah ini bermula dengan pesaing dan pembeli, jadi ia sesuai untuk mesin dan alat ganti serta jenama pengguna. Tempah panggilan 30 minit untuk melihatnya bagi produk anda.
+== note ==
+Pasukan di sebalik ToucHigh. Kami menganalisis pasaran dan kandungan awam jenama ini menggunakan enjin AI yang sama yang menggerakkan ToucHigh. Ini konsep kreatif daripada kajian, bukan iklan yang telah disiarkan atau hasil yang diukur.

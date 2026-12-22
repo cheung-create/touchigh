@@ -18,7 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from site_config import L, ORDER, SITE  # noqa: E402
+from site_config import L, ORDER, SITE, PRO_URL  # noqa: E402
 import langmenu  # noqa: E402
 from registry import registry  # noqa: E402
 import blog_chrome  # noqa: E402
@@ -88,7 +88,7 @@ def home_url(hl):
 
 
 def pro_url(hl):
-    return "/pro/" if hl == "zh-Hans" else ("/pro/?lang=en" if hl == "en" else "/%s/pro/" % L[hl]["code"])
+    return PRO_URL
 
 
 def hub_url(hl):
@@ -167,7 +167,7 @@ def map_href(href, hl):
     if q == "/":
         new = home_url(hl)
     elif q == "/pro/":
-        new = _exists_or(pro_url(hl), path)
+        new = PRO_URL
     elif q in LANDING.values():
         key = next(k for k, v in LANDING.items() if v == q)
         new = _exists_or(landing_url(key, hl), path)

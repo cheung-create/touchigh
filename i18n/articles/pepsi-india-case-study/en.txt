@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses Pepsi India: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses Pepsi India: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+India's food creators fill the table with heritage, home cooking and festive food — and no cola brand is sitting there. Pepsi has the pairing heritage to…
+== dek ==
+India's food creators fill the table with heritage, home cooking and festive food — and no cola brand is sitting there.
+== section ==
+Case studies
+== tags ==
+Pepsi India | Soft drinks | Case studies
+== keywords ==
+Pepsi India, Case studies, Soft drinks, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of Pepsi India find?
+== a ==
+India's food creators fill the table with heritage, home cooking and festive food — and no cola brand is sitting there. Pepsi has the pairing heritage to pull up a chair first.
+== takeaways ==
+- Aria Santosh: Exploring India’s Culinary Heritage: Bridging Gaps in Awareness and Accessibility
+- Vikram Joshi: Balancing Indulgence and Health in Competitive Enjoyment
+- Reva Desai: Navigating Culinary Cultures: Celebrations, Choices and Challenges
+== alt ==
+ToucHigh analyses Pepsi India: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>Exploring India’s Culinary Heritage: Bridging Gaps in Awareness and Accessibility</td><td>Generational Knowledge Gap</td></tr><tr><td>Vikram Joshi</td><td>Balancing Indulgence and Health in Competitive Enjoyment</td><td>Health vs. Indulgence Dilemma</td></tr><tr><td>Reva Desai</td><td>Navigating Culinary Cultures: Celebrations, Choices and Challenges</td><td>The Nostalgia Factor in Culinary Choices</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · The Drink of India’s Real Food Moments</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · The Culinary Voyager</strong><br>Exploring India’s Culinary Heritage: Bridging Gaps in Awareness and Accessibility</p></div>
+<p>Creators put 47% of their Foodie content into India's food heritage while every cola is absent — and the category's own pairing content decayed from 34% to 0%, verified. That is open ground: claim it.</p>
+<p><strong>Insight</strong><br>Tradition thrives when shared, not just told.</p><p>Pepsi is not borrowing this story — it has decades of meal-pairing equity, 125 years in India and chilled availability at the meal. Sharing tradition at the table is a lane it once ran and can re-enter.</p>
+<h3>How to launch it</h3><p>This pillar takes 50% of the calendar and leads the quarter. Let TOFU tell the table's story, MOFU prove the crisp carbonation built to cut through spice, and BOFU add a chilled Pepsi to tonight's order.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="India’s greatest food stories were never written down – they were served. The table is the archive." width="480" height="720" loading="lazy"><figcaption><b>Awareness</b> India’s greatest food stories were never written down – they were served. The table is the archive.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="Bold cola, built to cut through spice – Pepsi is engineered for the Indian plate." width="480" height="720" loading="lazy"><figcaption><b>Consideration</b> Bold cola, built to cut through spice – Pepsi is engineered for the Indian plate.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="Tonight’s plan: order the dish your city is famous for – add a chilled Pepsi to the cart." width="480" height="720" loading="lazy"><figcaption><b>Conversion</b> Tonight’s plan: order the dish your city is famous for – add a chilled Pepsi to the cart.</figcaption></figure></div>
+<h2>Campaign 2 · Balance Without Boredom (Zero Sugar)</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · The Culinary Explorer</strong><br>Balancing Indulgence and Health in Competitive Enjoyment</p></div>
+<p>Pepsi already gives 32% of its content to this balance beat with zero competitor presence, and the creators' health signal is emerging. It is partly covered on a small base, so you deepen it rather than invent it.</p>
+<p><strong>Insight</strong><br>Health is not the enemy of indulgence; they can dance together on the table of choice.</p><p>The balance story holds because Pepsi can prove it: Pepsi Black / Zero Sugar is on shelf nationwide, the product-true answer to mindful choices. Indulgence and health really can share the table.</p>
+<h3>How to launch it</h3><p>This pillar carries 30% of the calendar, led by an Instagram Reel. TOFU reframes balance as choice, MOFU lands all the taste with none of the sugar, and BOFU makes Zero Sugar the easy add to this week's order.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="Balance isn’t a diet – it’s a table where nothing is forbidden and everything is chosen." width="480" height="720" loading="lazy"><figcaption><b>Awareness</b> Balance isn’t a diet – it’s a table where nothing is forbidden and everything is chosen.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi Zero Sugar: all the Pepsi taste, none of the sugar – that’s the whole trick." width="480" height="720" loading="lazy"><figcaption><b>Consideration</b> Pepsi Zero Sugar: all the Pepsi taste, none of the sugar – that’s the whole trick.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="Add Pepsi Zero Sugar to this week’s order – the easiest balance move on the list." width="480" height="720" loading="lazy"><figcaption><b>Conversion</b> Add Pepsi Zero Sugar to this week’s order – the easiest balance move on the list.</figcaption></figure></div>
+<h2>Campaign 3 · Festive Tables, Full Hearts</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · The Connected Creator</strong><br>Navigating Culinary Cultures: Celebrations, Choices and Challenges</p></div>
+<p>Festive content peaks at 38–39% from September to January, verified across two cycles, and creator festive food spikes with it. The verdict is emerging — and the build starts in August, inside your window.</p>
+<p><strong>Insight</strong><br>Nostalgia savors the taste of connection in every bite.</p><p>Pepsi already has a festive voice — existing festive greetings and the Yeh Dil Maange More celebration register. The story asks it to anchor that voice in festival food, where the memories live.</p>
+<h3>How to launch it</h3><p>This pillar carries 20% of the calendar and follows real dates, like the Dussehra lead Reel on 20 October. TOFU frames the festival as memory, MOFU puts Pepsi between rich bites, and BOFU stocks the fridge.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="A festival is a menu with a memory – the dishes are the guest list." width="480" height="720" loading="lazy"><figcaption><b>Awareness</b> A festival is a menu with a memory – the dishes are the guest list.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="Pepsi at the festive table: the cold spark between rich bites of celebration." width="480" height="720" loading="lazy"><figcaption><b>Consideration</b> Pepsi at the festive table: the cold spark between rich bites of celebration.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="Stock the festive table: sharing packs in the fridge before the guests hit the door." width="480" height="720" loading="lazy"><figcaption><b>Conversion</b> Stock the festive table: sharing packs in the fridge before the guests hit the door.</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>12</dd><dt>months of content analysed</dt></div><div><dd>3</dd><dt>strategy pillars</dt></div><div><dd>21</dd><dt>propositions</dt></div><div><dd>39</dd><dt>posts in a 13-week calendar</dt></div><div><dd>108</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+Tradition thrives when shared, not just told.
+== insight ==
+Cultural practices and knowledge flourish through active participation and sharing, rather than mere exposition. Engaging with tradition creates deeper appreciation, fostering connections across generations.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

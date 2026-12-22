@@ -17,9 +17,9 @@ costo de producir video con ia, cuánto cuesta un video publicitario, precio gen
 == q ==
 Las herramientas de video con IA dicen que son un 99% más baratas que una productora. ¿Cuánto le cuesta realmente producir video con IA a un pequeño vendedor como yo, una vez que se cuenta todo?
 == a ==
-Menos que una grabación tradicional, pero rara vez un 99% menos. Las producciones documentadas por la propia invideo costaron entre US$315 y US$750 por minuto terminado y entre US$750 y US$5.000 por proyecto, y la empresa dice que la cifra del 99% solo se sostiene frente a una cotización de seis cifras para una grabación con actores reales. Frente a los US$5.000–50.000 que DesignRush indica para un comercial típico, el ahorro es menor. El costo que la mayoría de las comparaciones omite es el rendimiento editorial: en un proyecto de invideo solo se usó alrededor del 25% de los clips generados, así que planifica generar de 3 a 4 veces más que tu corte final y ponle precio a tu tiempo de revisión.
+Menos que una grabación tradicional, pero rara vez un 99% menos. Las producciones documentadas por la propia invideo costaron entre US$315 y US$800 por minuto terminado y entre US$800 y US$5.000 por proyecto, y la empresa dice que la cifra del 99% solo se sostiene frente a una cotización de seis cifras para una grabación con actores reales. Frente a los US$5.000–50.000 que DesignRush indica para un comercial típico, el ahorro es menor. El costo que la mayoría de las comparaciones omite es el rendimiento editorial: en un proyecto de invideo solo se usó alrededor del 25% de los clips generados, así que planifica generar de 3 a 4 veces más que tu corte final y ponle precio a tu tiempo de revisión.
 == takeaways ==
-- invideo (un proveedor) reporta entre US$315 y US$750 por minuto terminado en cinco producciones documentadas con IA, con costos totales por proyecto de US$750 a US$5.000.
+- invideo (un proveedor) reporta entre US$315 y US$800 por minuto terminado en cinco producciones documentadas con IA, con costos totales por proyecto de US$800 a US$5.000.
 - El ahorro del 99% de invideo compara una promo de marca hecha con IA por US$1.500 con una cotización tradicional de US$100.000–500.000; la empresa recomienda usar esa cifra solo frente a una grabación de seis cifras.
 - La guía de precios 2026 de DesignRush sitúa los videos comerciales típicos en US$5.000–50.000 o más, una base más realista para la mayoría de los pequeños vendedores.
 - En un proyecto de invideo se generaron 164 clips y se usaron 41, alrededor del 25%; invideo aconseja presupuestar de 3 a 4 veces el volumen de generación del corte final.
@@ -31,7 +31,7 @@ Una balanza de arcilla sostiene de un lado un gran carro de equipo de filmación
 
 <h2>¿Cuánto cuesta producir video con IA por minuto terminado?</h2>
 
-<p>Las cifras públicas más detalladas vienen de un proveedor. En un <a href="https://invideo.io/faq/can-ai-agents-really-cut-video-production-costs-by-99-a/">desglose de costos de julio de 2026</a>, invideo documentó cinco producciones hechas con su agente de IA. Los costos totales fueron de US$750 a US$5.000 por proyecto, y el contenido terminado salió a entre US$315 y US$750 por minuto. invideo describe ese rango como una variación normal y no como un precio fijo.</p>
+<p>Las cifras públicas más detalladas vienen de un proveedor. En un <a href="https://invideo.io/faq/can-ai-agents-really-cut-video-production-costs-by-99-a/">desglose de costos de julio de 2026</a>, invideo documentó cinco producciones hechas con su agente de IA. Los costos totales fueron de US$800 a US$5.000 por proyecto, y el contenido terminado salió a entre US$315 y US$800 por minuto. invideo describe ese rango como una variación normal y no como un precio fijo.</p>
 
 <p>Léelas como cifras reportadas por el proveedor. invideo vende la herramienta y los casos de estudio son suyos. Aun así vale la pena estudiarlas, porque el análisis muestra sus cálculos, incluidas las partes que costaron más de lo previsto.</p>
 
@@ -95,7 +95,7 @@ ToucHigh ayuda a los equipos pequeños a gastar menos en anuncios que nunca iban
 Si quieres calcular tu propio costo por anuncio utilizable, agenda una llamada de 30 minutos y revisaremos contigo tu proceso creativo actual.
 == faq ==
 Q: ¿Cuánto cuesta hacer un anuncio de video con IA de 30 segundos?
-A: No hay un precio único confiable. Las producciones documentadas por invideo costaron entre US$315 y US$750 por minuto terminado, es decir, aproximadamente entre US$160 y US$375 por 30 segundos de contenido terminado, sin contar tu tiempo de revisión, las correcciones ni el gasto en pruebas. Son cifras reportadas por el proveedor para películas de marca, así que tómalas como un rango, no como una cotización.
+A: No hay un precio único confiable. Las producciones documentadas por invideo costaron entre US$315 y US$800 por minuto terminado, es decir, aproximadamente entre US$160 y US$375 por 30 segundos de contenido terminado, sin contar tu tiempo de revisión, las correcciones ni el gasto en pruebas. Son cifras reportadas por el proveedor para películas de marca, así que tómalas como un rango, no como una cotización.
 Q: ¿Es falsa la promesa del “99% más barato”?
 A: No es falsa, pero es condicional. El ejemplo del 99% de invideo compara una promo de marca hecha con IA por US$1.500 con una cotización tradicional de US$100.000–500.000, y la propia invideo dice que esa cifra solo debe usarse frente a una grabación de seis cifras. Frente al rango de US$5.000–50.000 que DesignRush indica para los comerciales típicos, el ahorro es menor.
 Q: ¿Por qué tengo que generar tantos clips?

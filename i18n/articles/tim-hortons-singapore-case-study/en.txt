@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses Tim Hortons Singapore: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses Tim Hortons Singapore: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+Across 12 months of Foodie content in Singapore, creators made discovery the biggest story — and no cafe chain, Tim Hortons and its six tracked…
+== dek ==
+Across 12 months of Foodie content in Singapore, creators made discovery the biggest story — and no cafe chain, Tim Hortons and its six tracked competitors included, is telling it.
+== section ==
+Case studies
+== tags ==
+Tim Hortons Singapore | Coffee chains | Case studies
+== keywords ==
+Tim Hortons Singapore, Case studies, Coffee chains, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of Tim Hortons Singapore find?
+== a ==
+Across 12 months of Foodie content in Singapore, creators made discovery the biggest story — and no cafe chain, Tim Hortons and its six tracked competitors included, is telling it.
+== takeaways ==
+- Theo Savory: Navigating Culinary Choices: Exploring Local Dining Challenges
+- Janice Tan: Elevating Everyday Moments: Addressing Consumer Needs for Connection and Indulgence
+- Ayla Chen: Addressing Convenience and Wellness in Urban Lifestyles
+== alt ==
+ToucHigh analyses Tim Hortons Singapore: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Theo Savory</td><td>Navigating Culinary Choices: Exploring Local Dining Challenges</td><td>Aesthetic and Experiential Expectations</td></tr><tr><td>Janice Tan</td><td>Elevating Everyday Moments: Addressing Consumer Needs for Connection and Indulgence</td><td>Social Connection</td></tr><tr><td>Ayla Chen</td><td>Addressing Convenience and Wellness in Urban Lifestyles</td><td>Social Proof</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · The Discovery Destination</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · The Flavorful Explorer</strong><br>Navigating Culinary Choices: Exploring Local Dining Challenges</p></div>
+<p>Discovery makes up 63% of what creators publish for Foodies, while Tim Hortons and all six competitors sit at 0%. That is open ground in the strict sense — creators high, every brand absent.</p>
+<p><strong>Insight</strong><br>The Plate of Perception</p><p>Tim Hortons can tell this story because there is something real to discover — a store network with a locator, a distinctive Canadian heritage menu and an active Matchaya collab. It extends what the brand already posts.</p>
+<h3>How to launch it</h3><p>Lead with the product-features line about stores worth discovering. No brand here runs visible paid, so you can claim this pillar organically — TOFU sells the hunt, MOFU shows the pour, BOFU names the nearest Tims.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="Plenty of coffee. Not enough places worth finding." width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Plenty of coffee. Not enough places worth finding.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="The Matcha Cloud pour captions itself" width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> The Matcha Cloud pour captions itself</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="Your nearest Tims is on the locator" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Your nearest Tims is on the locator</figcaption></figure></div>
+<h2>Campaign 2 · Small Joys, Shared</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · The Community Connector</strong><br>Elevating Everyday Moments: Addressing Consumer Needs for Connection and Indulgence</p></div>
+<p>Everyday connection is Tim Hortons' strongest strand — 27% of its content against 14% for competitors. The verdict is partly covered, so the job is to deepen ground you already hold, not to claim new ground.</p>
+<p><strong>Insight</strong><br>The Flavor of Belonging</p><p>The belonging story already has a home — Tim Hortons' 'Now Brewing Smiles in Singapore' tagline and its existing community-first posts mean you are extending a voice, not borrowing one.</p>
+<h3>How to launch it</h3><p>Lead with the promotion — $5/$8/$10 Deli sets and 30% off donut boxes make sharing simple to act on. The festive Q4 window amplifies togetherness, so time BOFU around boxes for the office and the family table.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="The best part of the day is small" width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> The best part of the day is small</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="Twelve donuts. One very loud room." width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Twelve donuts. One very loud room.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="Book the office box for Friday" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Book the office box for Friday</figcaption></figure></div>
+<h2>Campaign 3 · Fuel for the Active City</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · Empowered Wellness Enthusiast</strong><br>Addressing Convenience and Wellness in Urban Lifestyles</p></div>
+<p>Active-lifestyle content is 14% of Tim Hortons' own mix, competitors are absent and wellness personas are rising in the creator panel. The study rates it emerging — a strand to build, not a fight to win.</p>
+<p><strong>Insight</strong><br>The Ripple of Wellness</p><p>The story is credible because Tim Hortons already shows up here — the Vibe x Tim Hortons Music Run series is real, and the new Iced Protein Latte line gives runners something to refuel with.</p>
+<h3>How to launch it</h3><p>This pillar has the lowest engagement of the three — the least crowded, cheapest ground to claim. Build it steadily: TOFU names post-workout hunger, MOFU sets a barista pour against the powder tub, BOFU leads with Tims Rewards.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="Singapore runs at 6am. What refuels it?" width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Singapore runs at 6am. What refuels it?</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="Espresso first, protein built in" width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Espresso first, protein built in</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Book your Music Run start line spot" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Book your Music Run start line spot</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>12</dd><dt>months of content analysed</dt></div><div><dd>7</dd><dt>brands compared</dt></div><div><dd>3</dd><dt>strategy pillars</dt></div><div><dd>9</dd><dt>propositions</dt></div><div><dd>108</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+The Plate of Perception
+== insight ==
+When environments engage our senses, they elevate our interactions, turning mere meals into memorable moments.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

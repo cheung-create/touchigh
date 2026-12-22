@@ -87,7 +87,7 @@ Eine Gründerin blickt über einen Stadtplan auf einem Tisch zu einem Gebäude m
 
 <h2 id="when-does-it-make-sense-to-hand-outbound-to-someone-else">Wann ist es sinnvoll, Outbound an jemand anderen abzugeben?</h2>
 <p>Es selbst zu machen funktioniert, bis es nicht mehr funktioniert. Die üblichen Bruchstellen sind Recherche, die ausfällt, wenn die Woche voll wird, Anrufe, für die niemand Zeit hat, und Sequenzen, die an Tag sechs stecken bleiben. Wenn Ihnen das bekannt vorkommt, haben Sie drei Optionen: einen Vertriebsmitarbeiter einstellen, eine Agentur beauftragen oder einen Dienst nutzen, der Software mit Menschen kombiniert.</p>
-<p>Wofür Sie sich auch entscheiden, bestehen Sie auf dem, was Sie auch von sich selbst verlangen würden: eine schriftliche Einschätzung Ihres Marktes, bevor jemand eine Nachricht sendet, Ansprache über mehr als einen Kanal und vereinbarte KPIs (Key Performance Indicators, Leistungskennzahlen) mit Ausgangswert. Das ist das Modell hinter <a href="/pro/">dem strategiebasierten Outbound von ToucHigh PRO</a>, bei dem die Marktanalyse vor der ersten E-Mail kommt.</p>
+<p>Wofür Sie sich auch entscheiden, bestehen Sie auf dem, was Sie auch von sich selbst verlangen würden: eine schriftliche Einschätzung Ihres Marktes, bevor jemand eine Nachricht sendet, Ansprache über mehr als einen Kanal und vereinbarte KPIs (Key Performance Indicators, Leistungskennzahlen) mit Ausgangswert. Das ist das Modell hinter <a href="https://pro.touchigh.ai/">dem strategiebasierten Outbound von ToucHigh PRO</a>, bei dem die Marktanalyse vor der ersten E-Mail kommt.</p>
 == insight_quote ==
 Beim Networking geht es um echte Verbindungen, nicht nur ums Sammeln von Visitenkarten.
 == insight ==

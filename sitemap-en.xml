@@ -46,32 +46,6 @@
     </video:video>
   </url>
   <url>
-    <loc>https://touchigh.ai/pro/?lang=en</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/pro/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/pro/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/zh-hant/pro/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/ja/pro/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/ko/pro/"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/th/pro/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/vi/pro/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/id/pro/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/ms/pro/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/hi/pro/"/>
-    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/fil/pro/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/es/pro/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/fr/pro/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/de/pro/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/pt/pro/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/ar/pro/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/ru/pro/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/pro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/pro/"/>
-    <image:image><image:loc>https://touchigh.ai/og-cover.jpg</image:loc><image:title>ToucHigh PRO — strategy-first outbound and lead generation</image:title></image:image>
-  </url>
-  <url>
     <loc>https://touchigh.ai/supplier-ai-visibility/?lang=en</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1135,6 +1109,32 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t32.jpg</image:loc><image:title>AI Ad Tools for Small Business: What Meta Muse and X Lift Really Do</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/ballroom-dance-academy-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/ballroom-dance-academy-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/ballroom-dance-academy-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-ballroom.jpg</image:loc><image:title>ToucHigh analyses Ballroom Dance Academy: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/</loc>
     <lastmod>2027-02-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -1159,6 +1159,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/postly-mcp-ai-agent-publishing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/postly-mcp-ai-agent-publishing/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t84.jpg</image:loc><image:title>Postly and the New MCP Publishers: Letting an AI Agent Schedule Your Posts</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/fujifilm-uk-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/fujifilm-uk-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/fujifilm-uk-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-fujifilm.jpg</image:loc><image:title>ToucHigh analyses Fujifilm UK: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/ai-citation-rate-kpi/</loc>
@@ -1263,6 +1289,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/seo-best-practices-ai-overviews-ai-mode/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/seo-best-practices-ai-overviews-ai-mode/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t30.jpg</image:loc><image:title>SEO Best Practices for AI Overviews and AI Mode (October 2026)</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/pepsi-india-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/pepsi-india-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/pepsi-india-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-pepsi.jpg</image:loc><image:title>ToucHigh analyses Pepsi India: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/ai-agents-social-media-whats-real/</loc>
@@ -1421,6 +1473,58 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t40.jpg</image:loc><image:title>Break-Even ACoS, TACoS and ROAS: The Amazon Ads Math Every Seller Needs</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/indrive-philippines-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/indrive-philippines-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/indrive-philippines-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-indrive.jpg</image:loc><image:title>ToucHigh analyses inDrive Philippines: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/thomson-medical-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/thomson-medical-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/thomson-medical-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-thomson.jpg</image:loc><image:title>ToucHigh analyses Thomson Medical: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/landed-cost-tariffs-talking-to-buyers/</loc>
     <lastmod>2027-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -1523,6 +1627,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/factory-tour-video-buyer-trust/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/factory-tour-video-buyer-trust/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t124.jpg</image:loc><image:title>Factory Tour Videos: The Trust Asset Buyers Watch Before They Visit</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/reassured-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/reassured-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/reassured-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-reassured.jpg</image:loc><image:title>ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/buffer-vs-hootsuite-mcp/</loc>
@@ -2121,6 +2251,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/amazon-sponsored-products-first-campaign/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/amazon-sponsored-products-first-campaign/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t10.jpg</image:loc><image:title>Your First Amazon Sponsored Products Campaign: Auto vs Manual, Bids and Budget</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/tim-hortons-singapore-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/tim-hortons-singapore-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/tim-hortons-singapore-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-tim-hortons.jpg</image:loc><image:title>ToucHigh analyses Tim Hortons Singapore: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/factory-to-brand-seo-aeo-geo-us/</loc>
@@ -3007,6 +3163,32 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t127.jpg</image:loc><image:title>Export Marketing ROI: Measuring From Inquiry to Container</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/sm-universe-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/sm-universe-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/sm-universe-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-sm-universe.jpg</image:loc><image:title>ToucHigh analyses SM Universe: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/en/reduce-marketing-costs-ai-smes/</loc>
     <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -3057,6 +3239,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/backlinks-vs-primary-sources-chatgpt-citations/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/backlinks-vs-primary-sources-chatgpt-citations/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t04.jpg</image:loc><image:title>Do Backlinks Still Matter? ChatGPT Now Favors Primary Sources</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/caltex-malaysia-case-study/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/caltex-malaysia-case-study/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/caltex-malaysia-case-study/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/case-caltex.jpg</image:loc><image:title>ToucHigh analyses Caltex Malaysia: 3 audiences, 3 pain points, 3 campaign ideas</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/en/affordable-social-media-management-ai/</loc>

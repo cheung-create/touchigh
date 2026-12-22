@@ -40,7 +40,7 @@ def page_info(path_file):
         slug=slug, path=canon or rel, hl=_g(r'<html lang="([^"]+)"', s),
         title=_g(r"<h1>(.*?)</h1>", s), dek=_g(r'<p class="dek">(.*?)</p>', s),
         eyebrow=_g(r'<header class="a-head">\s*<div class="eyebrow">(.*?)</div>', s),
-        hero=_g(r'/assets/blog/hero/(t\d+)\.jpg', s), alt=_g(r'<figure class="hero-fig">.*?alt="([^"]*)"', s),
+        hero=_g(r'/assets/blog/hero/((?:t\d+|case-[a-z-]+))\.jpg', s), alt=_g(r'<figure class="hero-fig">.*?alt="([^"]*)"', s),
         read=_g(r'<div class="a-meta">.*?<span>[^<]*<time[^>]*>[^<]*</time></span><span>([^<]*)</span>', s),
         date=_g(r'"datePublished":"([^"]+)"', s), modified=_g(r'"dateModified":"([^"]+)"', s),
         og=_g(r'<meta property="og:image" content="([^"]+)"', s),

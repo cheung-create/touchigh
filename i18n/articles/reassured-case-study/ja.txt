@@ -1,0 +1,69 @@
+== title ==
+ToucHighがReassuredの市場を分析：3つの顧客層と3つの悩み
+== seo_title ==
+ToucHighがReassuredの市場を分析：3つの顧客層と3つの悩み | ToucHigh
+== desc ==
+Reassuredは60日間で広告を15本出しましたが、オーガニック投稿はゼロ。
+== dek ==
+Reassuredは60日間で広告を15本出しましたが、オーガニック投稿はゼロ。
+== section ==
+導入事例
+== tags ==
+Reassured | 生命保険 | 導入事例
+== keywords ==
+Reassured, 導入事例, 生命保険, ペルソナ, 課題
+== read ==
+5
+== q ==
+ToucHighによるReassuredの分析で何がわかりましたか？
+== a ==
+Reassuredは60日間で広告を15本出しましたが、オーガニック投稿はゼロ。
+== takeaways ==
+- Clara Wren: 家族の経済的安心と保護
+- Jordan Ellis: 保険が不十分な現役世代の成人（1956〜96年生まれ）
+- Liam Foster: 金融リテラシー、メンタルヘルス、インクルージョン
+== alt ==
+ToucHighがReassuredの市場を分析：3つの顧客層と3つの悩み
+== body ==
+<h2>市場に残された空白</h2>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>Clara Wren</td><td>家族の経済的安心と保護</td><td>現在バイアス</td></tr><tr><td>Jordan Ellis</td><td>保険が不十分な現役世代の成人（1956〜96年生まれ）</td><td>認識される経済的負担</td></tr><tr><td>Liam Foster</td><td>金融リテラシー、メンタルヘルス、インクルージョン</td><td>金融リテラシーのギャップ</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>最初のキャンペーンを作ってみる</h3><p>この事例を60秒でプレイできます。バイヤーを選び、悩みを合わせ、切り口を決めて公開しましょう。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">プレイする</button></div>
+<h2>キャンペーン1 · 手の届く安心</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · 慈しむ守護者</strong><br>家族の経済的安心と保護</p></div>
+<p>Reassuredの広告の47%が家族の保護で、競合もここで発信しているため、判定は「CONTESTED」。存在感だけでは勝てないので、シンプルさと価格でReassuredを差別化します。</p>
+<p><strong>インサイト</strong><br>今を慈しみ、明日を見捨てない。</p><p>このストーリーは、家族に今を慈しみ、明日を見捨てないよう促します。Reassuredは英国の主要保険会社を比較して最良の価格を探せるので、それを簡単にできます。明日の安心は、比較ひとつの先にあります。</p>
+<h3>公開の進め方</h3><p>プロモーションを軸にします。月わずか10ポンドで、今日の愛が家族の明日を守る。TOFUで心を温め、MOFUで見積もりがいかに早く届くかを示し、BOFUで2分で数十年の保障という点で締めくくります。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="いつかは今日" width="400" height="600" loading="lazy"><figcaption><b>認知</b> いつかは今日</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="健康診断なし。専門用語なし。" width="400" height="600" loading="lazy"><figcaption><b>検討</b> 健康診断なし。専門用語なし。</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="月10ポンドから" width="400" height="600" loading="lazy"><figcaption><b>コンバージョン</b> 月10ポンドから</figcaption></figure></div>
+<h2>キャンペーン2 · 払えると思っていなかった保障</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · 頼れる一家の大黒柱</strong><br>保険が不十分な現役世代の成人（1956〜96年生まれ）</p></div>
+<p>「1956〜96年生まれ」の保障ギャップはReassured自身の領域です。広告の53%に対し、競合はほぼ0%で、判定は「REASSURED-OWNED」。誰も争っていないので、ここに投資し続けます。</p>
+<p><strong>インサイト</strong><br>最大の重荷は、しばしば恐れの衣をまとったチャンスとして姿を現す。</p><p>このストーリーの重荷はコストへの恐れで、Reassuredにはそれを和らげる確かな実績があります。Trustpilotで「Excellent」の評価、9万件超のレビュー。他の人の経験が、気後れする決断をなじみのあるものに感じさせます。</p>
+<h3>公開の進め方</h3><p>「恐れを強さに変える」のプロモーションラインを軸に、ペイドで展開します。ここはReassuredが守り、最適化すべき領域です。TOFUは「価格当て」、MOFUは価格の決まり方、BOFUは送り迎えの合間に準備完了で締めます。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="思ったより安い" width="400" height="600" loading="lazy"><figcaption><b>認知</b> 思ったより安い</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="私たちが比較。あなたが節約。" width="400" height="600" loading="lazy"><figcaption><b>検討</b> 私たちが比較。あなたが節約。</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="生まれ年をタップ" width="400" height="600" loading="lazy"><figcaption><b>コンバージョン</b> 生まれ年をタップ</figcaption></figure></div>
+<h2>キャンペーン3 · 専門用語をやさしく解きほぐす</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · 財務の守護者</strong><br>金融リテラシー、メンタルヘルス、インクルージョン</p></div>
+<p>金融リテラシー、メンタルヘルス、インクルージョンは、競合のオーガニックコンテンツの55%を占め、Reassuredは不在です。デッキはこれを、実証済みのホワイトスペースではなく自社チャネルのギャップと位置づけます。許可はあるので、進めながら需要を試しましょう。</p>
+<p><strong>インサイト</strong><br>話せば勝てる。沈黙は不安を生む。</p><p>このストーリーは、沈黙が不安を生むと言い、Reassured自身の約束がそれに答えます。友人とおしゃべりするような、専門用語のないガイダンス。平易な言葉で声を上げることは、ブランドが自分らしくあるだけのことです。</p>
+<h3>公開の進め方</h3><p>これをデッキの次のステップ、13週間のオーガニック・パイロットとして扱います。TOFUで専門用語を斬り、MOFUで知っておくべき5つの用語を伝え、BOFUで本物の人間に聞ける機会を提供し、月10ポンドからの保障で締めます。</p>
+<h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="インシュランスとカバーの違い？" width="400" height="600" loading="lazy"><figcaption><b>認知</b> インシュランスとカバーの違い？</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="お金の神話3つ" width="400" height="600" loading="lazy"><figcaption><b>検討</b> お金の神話3つ</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="プレッシャーなしの相談" width="400" height="600" loading="lazy"><figcaption><b>コンバージョン</b> プレッシャーなしの相談</figcaption></figure></div>
+<h2>分析の対象</h2><dl class="case-figs"><div><dd>157</dd><dt>件の有料 + オーガニック投稿を分析</dt></div><div><dd>6</dd><dt>ブランドを比較</dt></div><div><dd>3</dd><dt>本の戦略の柱</dt></div><div><dd>12</dd><dt>件のプロポジション</dt></div><div><dd>72</dd><dt>件のクリエイティブ案</dt></div></dl>
+<h2>工場がまねできること</h2><ol><li>製品カタログからではなく、実在する一人のバイヤーと一つの悩みから始めます。</li><li>バイヤーが尋ねているのに競合が答えていない質問を探します。</li><li>認知、比較、問い合わせの各段階に、コンテンツを1本ずつ用意します。</li></ol>
+== insight_quote ==
+今を慈しみ、明日を見捨てない。
+== insight ==
+今の楽しみと将来の計画を両立させることが、家族の暮らしにおける真の安心と喜びを育む。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: この調査は誰が行いましたか？
+A: ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。
+Q: 実際に配信された広告ですか？
+A: 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。
+Q: 工場でも同じ方法を使えますか？
+A: はい。競合とバイヤーから始める方法なので、消費者向けブランドにも、機械や部品にも使えます。30分の相談で、貴社製品の場合をご覧ください。
+== note ==
+ToucHighを支えるチームです。ToucHighと同じAIエンジンで、ブランドの市場と公開コンテンツを分析しました。 調査で作成したクリエイティブ案です。配信済みの広告でも、実測の成果でもありません。

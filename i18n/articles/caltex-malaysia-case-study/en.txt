@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyses Caltex Malaysia: 3 audiences, 3 pain points, 3 campaign ideas
+== seo_title ==
+ToucHigh analyses Caltex Malaysia: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh
+== desc ==
+Malaysia's fuel brands are all selling the receipt — promos, rewards and loyalty — while the audience's biggest automotive conversation, how to keep the…
+== dek ==
+Malaysia's fuel brands are all selling the receipt — promos, rewards and loyalty — while the audience's biggest automotive conversation, how to keep the engine strong, is led by no brand.
+== section ==
+Case studies
+== tags ==
+Caltex Malaysia | Fuel retail | Case studies
+== keywords ==
+Caltex Malaysia, Case studies, Fuel retail, Persona, Pain point
+== read ==
+5
+== q ==
+What did ToucHigh's analysis of Caltex Malaysia find?
+== a ==
+Malaysia's fuel brands are all selling the receipt — promos, rewards and loyalty — while the audience's biggest automotive conversation, how to keep the engine strong, is led by no brand. That is Caltex's opening.
+== takeaways ==
+- The Automotive Innovator: Driving Optimal Performance: Automotive Awareness &amp; Maintenance
+- The Savvy Navigator: Convenience &amp; Affordability: Everyday Consumer Challenges
+- The Adventurous Soul: Revitalizing Community Bonds &amp; Loyalty Through Local Engagement
+== alt ==
+ToucHigh analyses Caltex Malaysia: 3 audiences, 3 pain points, 3 campaign ideas
+== body ==
+<h2>The opening in the market</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>Driving Optimal Performance: Automotive Awareness &amp; Maintenance</td><td>Desire for Control</td></tr><tr><td>The Savvy Navigator</td><td>Convenience &amp; Affordability: Everyday Consumer Challenges</td><td>Loss Aversion</td></tr><tr><td>The Adventurous Soul</td><td>Revitalizing Community Bonds &amp; Loyalty Through Local Engagement</td><td>The Need for Recognition</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Build your first campaign</h3><p>Play this case in 60 seconds: pick the buyer, match the pain point, choose the angle and launch.</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">Play now</button></div>
+<h2>Campaign 1 · The Techron Truth</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>Driving Optimal Performance: Automotive Awareness &amp; Maintenance</p></div>
+<p>Keeping the engine strong and protected is the audience's #1 conversation, yet it gets the least brand voice in the category — 8%. Engine care is absent from Caltex's own 90-day voice too: open ground.</p>
+<p><strong>Insight</strong><br>The Engine Within</p><p>The Engine Within holds because Caltex owns Techron — the only credible answer to the audience's engine-care questions. No rival can make this proof, so the story is Caltex's to tell rather than borrow.</p>
+<h3>How to launch it</h3><p>Lead with 'Clean engine, maximize power' at half the effort. TOFU says engines want power, not points, MOFU shows how Techron cleans as you drive, and BOFU says fill up today — on Reels and TikTok with Modern Gearhead creators.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-1t1.webp" alt="The category sells you points. Your engine wants power." width="156" height="156" loading="lazy"><figcaption><b>Awareness</b> The category sells you points. Your engine wants power.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1m1.webp" alt="How Techron cleans as you drive — deposit by deposit." width="156" height="156" loading="lazy"><figcaption><b>Consideration</b> How Techron cleans as you drive — deposit by deposit.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1b1.webp" alt="Fill up with Caltex Techron today." width="157" height="156" loading="lazy"><figcaption><b>Conversion</b> Fill up with Caltex Techron today.</figcaption></figure></div>
+<h2>Campaign 2 · Further For Less</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Savvy Navigator</strong><br>Convenience &amp; Affordability: Everyday Consumer Challenges</p></div>
+<p>Everyday value, rewards and convenience rose from 6% to 22% of the conversation in a year, and the verdict is contested. Rivals are already here, so the move is to differentiate and deepen, not to shout louder.</p>
+<p><strong>Insight</strong><br>Value moments over savings.</p><p>'Value moments over savings' is credible because Caltex already has the tools — Caltex Rewards, CaltexGO and StarCash turn every fill-up into measurable value. You are describing a system drivers can use today.</p>
+<h3>How to launch it</h3><p>Lead with 'Fuel the moments that truly matter' at 30% of effort. TOFU says most fill-ups give nothing back, MOFU demos tap, fuel, go at the pump, and BOFU asks drivers to join Rewards — timed to pay-day and school-run peaks.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-2t1.webp" alt="Every fill-up should give something back. Most don&#x27;t." width="156" height="157" loading="lazy"><figcaption><b>Awareness</b> Every fill-up should give something back. Most don't.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2m1.webp" alt="Tap, fuel, go — CaltexGO in ten seconds." width="156" height="157" loading="lazy"><figcaption><b>Consideration</b> Tap, fuel, go — CaltexGO in ten seconds.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2b1.webp" alt="Join Caltex Rewards today." width="157" height="157" loading="lazy"><figcaption><b>Conversion</b> Join Caltex Rewards today.</figcaption></figure></div>
+<h2>Campaign 3 · Enjoy The Journey</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Adventurous Soul</strong><br>Revitalizing Community Bonds &amp; Loyalty Through Local Engagement</p></div>
+<p>Community and loyalty is the loudest territory — 41% of category voice, up from 31% — and it is blocked because competitors own generic loyalty. Don't enter head-on; come in through the journey lens instead.</p>
+<p><strong>Insight</strong><br>Recognition transforms loyalty into community.</p><p>Caltex has tagline permission here — 'Enjoy the Journey' is already its line — and the study builds on the Grab appreciation it already runs. Recognition-led community extends what the brand does; it is not a new claim.</p>
+<h3>How to launch it</h3><p>Lead with the journey proposition at 20% of effort, but let this pillar take the Merdeka and Malaysia Day weeks. TOFU honours everyday heroes, MOFU shows journeys that matter, and BOFU invites drivers to drive further together.</p>
+<h3>Concept creatives</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-3t1.webp" alt="Behind every journey, someone keeps Malaysia moving." width="156" height="156" loading="lazy"><figcaption><b>Awareness</b> Behind every journey, someone keeps Malaysia moving.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3m1.webp" alt="The journeys that matter, fuelled by Caltex." width="156" height="156" loading="lazy"><figcaption><b>Consideration</b> The journeys that matter, fuelled by Caltex.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3b1.webp" alt="This Merdeka, drive further together." width="157" height="156" loading="lazy"><figcaption><b>Conversion</b> This Merdeka, drive further together.</figcaption></figure></div>
+<h2>What the analysis covered</h2><dl class="case-figs"><div><dd>12</dd><dt>months of content analysed</dt></div><div><dd>4</dd><dt>brands compared</dt></div><div><dd>3</dd><dt>strategy pillars</dt></div><div><dd>9</dd><dt>propositions</dt></div><div><dd>27</dd><dt>creative concepts</dt></div></dl>
+<h2>What a factory can copy</h2><ol><li>Start from one real buyer and one real worry, not from your product list.</li><li>Look for the question buyers ask that your competitors leave unanswered.</li><li>Plan one piece of content for each stage: first notice, comparison, enquiry.</li></ol>
+== insight_quote ==
+The Engine Within
+== insight ==
+Knowledge empowers when it respects the wheel of choice.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Who made this study?
+A: The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh.
+Q: Are these real ads?
+A: They are concept creatives from the study, not published ads or measured results.
+Q: Can a factory use the same method?
+A: Yes. The method starts from competitors and buyers, so it works for machinery and parts as well as for consumer brands. Book a 30-minute call to see it for your products.
+== note ==
+The team behind ToucHigh. We analysed the brand's market and public content on the same AI engine that powers ToucHigh. They are concept creatives from the study, not published ads or measured results.

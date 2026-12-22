@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">O problema</a>
       <a href="#how">Como funciona</a>
       <a href="#faq">Perguntas frequentes</a>
-      <a href="/pt/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/pt/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'amazon_nav'})}catch(e){}">Blog</a>
     </nav>
     <div class="nav-right">
@@ -333,7 +340,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">Para vendedores da Amazon · Ads Autopilot</div>
         <h1><span>Anúncios na Amazon sem uma equipe de anúncios em tempo integral.</span> <span class="accent">Primeiro avalie, depois invista.</span></h1>
         <p class="lead">A Amazon está passando a compra de anúncios para agentes de IA, e as ferramentas da plataforma otimizam dentro da Amazon. O Ads Autopilot da ToucHigh opera seu investimento em Amazon, Meta e Google com uma só estratégia, ajustado automaticamente por ROAS, com as decisões de fadiga criativa e orçamento tomadas por você, e cada conceito avaliado antes de ir ao ar.</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>Agende uma conversa estratégica de 30 min</span> →</a> <a class="btn btn-ghost" href="/pt/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">Ver o ToucHigh PRO</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>Agende uma conversa estratégica de 30 min</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">Ver o ToucHigh PRO</a></div>
         <div class="trust"><b>Medido com o motor da ToucHigh</b><span class="sep">·</span><span>Amazon · Meta · Google</span><span class="sep">·</span><span>Gravado no produto real</span></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/ads</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="O Ads Autopilot da ToucHigh ajustando o investimento em Amazon, Meta e Google, gravado no produto real."><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>Gravado no produto real: investimento em Amazon, Meta e Google ajustado automaticamente por ROAS.</span></p></div>
@@ -364,7 +371,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">Também vende B2B ou no atacado?</div><h2>O ToucHigh PRO constrói o pipeline que os anúncios não constroem.</h2><p>Para negócios com distribuidores, compradores do varejo ou atacadistas, o ToucHigh PRO faz prospecção com a estratégia primeiro: agentes de IA e especialistas humanos em e-mail, ligações a frio, LinkedIn e mensageiros corporativos.</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/pt/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">Conheça o ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>Estratégia calculada primeiro a partir da sua marca e dos perfis dos concorrentes</span></li><li><span class="chk">✓</span><span>Cadência de 21 dias em 4 canais e 3 níveis da organização</span></li><li><span class="chk">✓</span><span>Pessoas aprovam 100% dos envios e fazem cada ligação</span></li><li><span class="chk">✓</span><span>Metas de KPI escritas no contrato</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">Também vende B2B ou no atacado?</div><h2>O ToucHigh PRO constrói o pipeline que os anúncios não constroem.</h2><p>Para negócios com distribuidores, compradores do varejo ou atacadistas, o ToucHigh PRO faz prospecção com a estratégia primeiro: agentes de IA e especialistas humanos em e-mail, ligações a frio, LinkedIn e mensageiros corporativos.</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">Conheça o ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>Estratégia calculada primeiro a partir da sua marca e dos perfis dos concorrentes</span></li><li><span class="chk">✓</span><span>Cadência de 21 dias em 4 canais e 3 níveis da organização</span></li><li><span class="chk">✓</span><span>Pessoas aprovam 100% dos envios e fazem cada ligação</span></li><li><span class="chk">✓</span><span>Metas de KPI escritas no contrato</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="Leituras recomendadas" style="padding-top:30px">
@@ -382,7 +389,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">Quando você quiser</div>
     <h2>Saiba o que entregar à automação antes de gastar.</h2>
     <p class="lead">Agende uma conversa gratuita de 30 minutos. Traga a URL da sua loja e um concorrente; a ToucHigh lê os anúncios e o conteúdo orgânico dele e apresentamos um plano.</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>Agende sua conversa estratégica</span> →</a> <a class="btn btn-ghost on-dark" href="/pt/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>Agende sua conversa estratégica</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -398,7 +405,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/pt/">Início</a>
         <a href="/pt/#geo">GEO Autopilot</a>
         <a href="/pt/#social">Social Autopilot</a>
-        <a href="/pt/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — prospecção e geração de leads</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO — prospecção e geração de leads</a>
       </div>
       <div>
         <h4>Casos de uso</h4>

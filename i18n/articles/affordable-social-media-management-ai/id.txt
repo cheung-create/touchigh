@@ -97,7 +97,7 @@ Sebuah timbangan tetap seimbang dengan tumpukan kotak perangkat lunak, kamera, b
 <li>Izin akun apa saja yang dibutuhkannya, dan bisakah Anda mencabutnya kapan saja?</li>
 </ul>
 
-<p>Uji setiap opsi dengan lima pertanyaan ini dan perbedaannya akan terlihat jelas. Ambil contoh <a href="/#social">autopilot media sosial dari ToucHigh</a>: alat ini menyatukan penulisan berbahasa Inggris, prediksi sebelum terbit, dan penerbitan otomatis dalam satu alur, dan bisa dipaketkan dengan generative engine optimization (GEO), yaitu upaya agar dikutip dalam jawaban AI. Paket yang mencakup SEO, GEO, dan media sosial AS biayanya di bawah RMB 5.000 per bulan.</p>
+<p>Uji setiap opsi dengan lima pertanyaan ini dan perbedaannya akan terlihat jelas. Ambil contoh <a href="/#social">autopilot media sosial dari ToucHigh</a>: alat ini menyatukan penulisan berbahasa Inggris, prediksi sebelum terbit, dan penerbitan otomatis dalam satu alur, dan bisa dipaketkan dengan generative engine optimization (GEO), yaitu upaya agar dikutip dalam jawaban AI. Paket yang mencakup SEO, GEO, dan media sosial AS biayanya di bawah US$800 per bulan.</p>
 == insight_quote ==
 Ketimpangan sumber daya mematikan inovasi; berbagi sumber daya mengangkat semua pihak bersama-sama.
 == insight ==

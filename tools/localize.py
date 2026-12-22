@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Render the bilingual pages (home, /pro/, the two landing pages) into every other site language.
+"""Render the bilingual pages (home and the two landing pages) into every other site language.
 
 Source of truth = the zh-Hans/English page itself: every element with data-en / data-en-html is one
 segment (its English value), plus img alt / aria-label / the demo captions, plus the head metadata in
 i18n/pages.json. Translations live in i18n/<code>.json keyed by segment id (sha1 of the English text).
-Output: /<code>/, /<code>/pro/, /<code>/supplier-ai-visibility/, /<code>/amazon-ads-autopilot/.
+Output: /<code>/, /<code>/supplier-ai-visibility/, /<code>/amazon-ads-autopilot/.
 
   python3 tools/localize.py todo <code>      # print "id<TAB>English" for untranslated segments
   python3 tools/localize.py merge <code> f   # merge a "id<TAB>translation" file into i18n/<code>.json
@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, "i18n")
 MIN_COVERAGE = 0.97
 PAGES = json.load(open(os.path.join(I18N, "pages.json"), encoding="utf-8"))
-SRC_FILE = {"home": "index.html", "pro": "pro/index.html", "supplier": "supplier-ai-visibility/index.html", "amazon": "amazon-ads-autopilot/index.html"}
+SRC_FILE = {"home": "index.html", "supplier": "supplier-ai-visibility/index.html", "amazon": "amazon-ads-autopilot/index.html"}
 FONTS = {"zh-Hant": "Noto+Sans+TC", "ja": "Noto+Sans+JP", "ko": "Noto+Sans+KR", "th": "Noto+Sans+Thai", "hi": "Noto+Sans+Devanagari", "ar": "Noto+Sans+Arabic"}
 FONT_CSS = {"zh-Hant": "'Noto Sans TC'", "ja": "'Noto Sans JP'", "ko": "'Noto Sans KR'", "th": "'Noto Sans Thai'", "hi": "'Noto Sans Devanagari'", "ar": "'Noto Sans Arabic'"}
 

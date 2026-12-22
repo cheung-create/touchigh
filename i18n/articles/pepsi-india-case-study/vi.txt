@@ -1,0 +1,69 @@
+== title ==
+ToucHigh phân tích Pepsi India: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch
+== seo_title ==
+ToucHigh phân tích Pepsi India: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch | ToucHigh
+== desc ==
+Creator ẩm thực Ấn Độ lấp đầy bàn ăn bằng di sản, nấu ăn tại nhà và món lễ hội — và không hãng cola nào ngồi đó. Pepsi có di sản kết hợp món ăn để kéo…
+== dek ==
+Creator ẩm thực Ấn Độ lấp đầy bàn ăn bằng di sản, nấu ăn tại nhà và món lễ hội — và không hãng cola nào ngồi đó.
+== section ==
+Nghiên cứu điển hình
+== tags ==
+Pepsi India | Nước giải khát | Nghiên cứu điển hình
+== keywords ==
+Pepsi India, Nghiên cứu điển hình, Nước giải khát, Persona, Pain point
+== read ==
+5
+== q ==
+Phân tích Pepsi India của ToucHigh đã phát hiện điều gì?
+== a ==
+Creator ẩm thực Ấn Độ lấp đầy bàn ăn bằng di sản, nấu ăn tại nhà và món lễ hội — và không hãng cola nào ngồi đó. Pepsi có di sản kết hợp món ăn để kéo ghế ngồi trước.
+== takeaways ==
+- Aria Santosh: Khám phá di sản ẩm thực Ấn Độ: Thu hẹp khoảng cách về nhận thức và khả năng tiếp cận
+- Vikram Joshi: Cân bằng giữa buông thả và sức khỏe trong sự thưởng thức đầy cạnh tranh
+- Reva Desai: Vượt qua các nền văn hóa ẩm thực: Lễ hội, lựa chọn và thách thức
+== alt ==
+ToucHigh phân tích Pepsi India: 3 nhóm khách, 3 nỗi lo, 3 ý tưởng chiến dịch
+== body ==
+<h2>Khoảng trống trên thị trường</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain point</th><th>Angle</th></tr></thead><tbody><tr><td>Aria Santosh</td><td>Khám phá di sản ẩm thực Ấn Độ: Thu hẹp khoảng cách về nhận thức và khả năng tiếp cận</td><td>Khoảng cách kiến thức giữa các thế hệ</td></tr><tr><td>Vikram Joshi</td><td>Cân bằng giữa buông thả và sức khỏe trong sự thưởng thức đầy cạnh tranh</td><td>Thế lưỡng nan giữa sức khỏe và buông thả</td></tr><tr><td>Reva Desai</td><td>Vượt qua các nền văn hóa ẩm thực: Lễ hội, lựa chọn và thách thức</td><td>Yếu tố hoài niệm trong lựa chọn ẩm thực</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Tạo chiến dịch đầu tiên của bạn</h3><p>Chơi trường hợp này trong 60 giây: chọn người mua, ghép nỗi lo, chọn góc tiếp cận rồi khởi chạy.</p></div><button type="button" class="btn btn-primary" data-game="case_pepsi" data-game-case="pepsi" data-track="play-game" aria-haspopup="dialog">Chơi ngay</button></div>
+<h2>Chiến dịch 1 · Thức uống của những khoảnh khắc ẩm thực đích thực của Ấn Độ</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-santosh.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Santosh · Lữ khách ẩm thực</strong><br>Khám phá di sản ẩm thực Ấn Độ: Thu hẹp khoảng cách về nhận thức và khả năng tiếp cận</p></div>
+<p>Creator dành 47% nội dung Foodie cho di sản ẩm thực Ấn Độ trong khi không có hãng cola nào hiện diện — và nội dung kết hợp món ăn của chính ngành giảm từ 34% xuống 0%, đã xác minh. Đó là KHOẢNG TRỐNG: hãy giành lấy.</p>
+<p><strong>Insight</strong><br>Truyền thống thịnh vượng khi được chia sẻ, không chỉ được kể lại.</p><p>Pepsi không đi mượn câu chuyện này — hãng có hàng thập kỷ giá trị kết hợp bữa ăn, 125 năm ở Ấn Độ và luôn có sẵn bản ướp lạnh tại bữa ăn. Chia sẻ truyền thống trên bàn ăn là làn từng chạy và có thể quay lại.</p>
+<h3>Cách triển khai</h3><p>Trụ cột này chiếm 50% lịch và dẫn dắt quý. Để TOFU kể câu chuyện của bàn ăn, MOFU chứng minh vị ga sảng khoái sinh ra để át cay, và BOFU thêm một chai Pepsi lạnh vào đơn tối nay.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-1t1.webp" alt="Những câu chuyện ẩm thực vĩ đại nhất Ấn Độ chưa bao giờ được viết ra – chúng được dọn lên bàn. Bàn ăn chính là kho lưu trữ." width="480" height="720" loading="lazy"><figcaption><b>Nhận biết</b> Những câu chuyện ẩm thực vĩ đại nhất Ấn Độ chưa bao giờ được viết ra – chúng được dọn lên bàn. Bàn ăn chính là kho lưu trữ.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1m1.webp" alt="Cola đậm vị, sinh ra để át cay – Pepsi được thiết kế cho bữa ăn Ấn Độ." width="480" height="720" loading="lazy"><figcaption><b>Cân nhắc</b> Cola đậm vị, sinh ra để át cay – Pepsi được thiết kế cho bữa ăn Ấn Độ.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-1b1.webp" alt="Kế hoạch tối nay: gọi món nổi tiếng của thành phố bạn – thêm một chai Pepsi lạnh vào giỏ." width="480" height="720" loading="lazy"><figcaption><b>Chuyển đổi</b> Kế hoạch tối nay: gọi món nổi tiếng của thành phố bạn – thêm một chai Pepsi lạnh vào giỏ.</figcaption></figure></div>
+<h2>Chiến dịch 2 · Cân bằng mà không nhàm chán (Zero Sugar)</h2>
+<div class="case-who"><img src="/assets/game/img/p/vikram-joshi.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Vikram Joshi · Người khám phá ẩm thực</strong><br>Cân bằng giữa buông thả và sức khỏe trong sự thưởng thức đầy cạnh tranh</p></div>
+<p>Pepsi đã dành 32% nội dung cho nhịp cân bằng này mà không đối thủ nào hiện diện, và tín hiệu sức khỏe của creator đang nổi lên. Nó ở mức MỘT PHẦN trên nền nhỏ, nên bạn đào sâu thay vì phát minh.</p>
+<p><strong>Insight</strong><br>Sức khỏe không phải kẻ thù của sự buông thả; chúng có thể cùng nhảy múa trên bàn lựa chọn.</p><p>Câu chuyện cân bằng đứng vững vì Pepsi chứng minh được: Pepsi Black / Zero Sugar có trên kệ toàn quốc, câu trả lời đúng sản phẩm cho lựa chọn có chánh niệm. Buông thả và sức khỏe thực sự có thể chung một bàn.</p>
+<h3>Cách triển khai</h3><p>Trụ cột này chiếm 30% lịch, dẫn dắt bằng một Instagram Reel. TOFU định nghĩa lại cân bằng là sự lựa chọn, MOFU mang trọn vị mà không đường, và BOFU biến Zero Sugar thành món thêm dễ dàng vào đơn tuần này.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-2t1.webp" alt="Cân bằng không phải ăn kiêng – mà là một bàn ăn nơi không món nào bị cấm và mọi thứ đều do mình chọn." width="480" height="720" loading="lazy"><figcaption><b>Nhận biết</b> Cân bằng không phải ăn kiêng – mà là một bàn ăn nơi không món nào bị cấm và mọi thứ đều do mình chọn.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2m1.webp" alt="Pepsi Zero Sugar: toàn bộ vị Pepsi, không chút đường – đó là toàn bộ mẹo." width="480" height="720" loading="lazy"><figcaption><b>Cân nhắc</b> Pepsi Zero Sugar: toàn bộ vị Pepsi, không chút đường – đó là toàn bộ mẹo.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-2b1.webp" alt="Thêm Pepsi Zero Sugar vào đơn tuần này – bước cân bằng dễ nhất trong danh sách." width="480" height="720" loading="lazy"><figcaption><b>Chuyển đổi</b> Thêm Pepsi Zero Sugar vào đơn tuần này – bước cân bằng dễ nhất trong danh sách.</figcaption></figure></div>
+<h2>Chiến dịch 3 · Bàn tiệc lễ hội, trái tim tràn đầy</h2>
+<div class="case-who"><img src="/assets/game/img/p/reva-desai.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Reva Desai · Nhà sáng tạo kết nối</strong><br>Vượt qua các nền văn hóa ẩm thực: Lễ hội, lựa chọn và thách thức</p></div>
+<p>Nội dung lễ hội đạt đỉnh 38–39% từ tháng 9 đến tháng 1, đã xác minh qua hai chu kỳ, và ẩm thực lễ hội của creator tăng theo. Kết luận là ĐANG NỔI LÊN — và đợt tăng bắt đầu từ tháng Tám, trong khung thời gian của bạn.</p>
+<p><strong>Insight</strong><br>Hoài niệm nếm vị kết nối trong từng miếng ăn.</p><p>Pepsi đã có giọng nói lễ hội — lời chúc lễ hội sẵn có và chất liệu ăn mừng Yeh Dil Maange More. Câu chuyện yêu cầu neo giọng đó vào ẩm thực lễ hội, nơi ký ức sống.</p>
+<h3>Cách triển khai</h3><p>Trụ cột này chiếm 20% lịch và đi theo ngày thật, như Reel dẫn đầu Dussehra ngày 20/10. TOFU định hình lễ hội là ký ức, MOFU đặt Pepsi giữa những miếng ăn đậm đà, và BOFU trữ đầy tủ lạnh.</p>
+<h3>Ý tưởng sáng tạo</h3><div class="case-ads"><figure><img src="/assets/game/img/c/pepsi-3t1.webp" alt="Lễ hội là một thực đơn mang ký ức – các món ăn chính là danh sách khách mời." width="480" height="720" loading="lazy"><figcaption><b>Nhận biết</b> Lễ hội là một thực đơn mang ký ức – các món ăn chính là danh sách khách mời.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3m1.webp" alt="Pepsi trên bàn tiệc lễ hội: tia lạnh giữa những miếng ăn đậm đà của lễ kỷ niệm." width="480" height="720" loading="lazy"><figcaption><b>Cân nhắc</b> Pepsi trên bàn tiệc lễ hội: tia lạnh giữa những miếng ăn đậm đà của lễ kỷ niệm.</figcaption></figure><figure><img src="/assets/game/img/c/pepsi-3b1.webp" alt="Dự trữ cho bàn tiệc lễ hội: gói chia sẻ trong tủ lạnh trước khi khách đến cửa." width="480" height="720" loading="lazy"><figcaption><b>Chuyển đổi</b> Dự trữ cho bàn tiệc lễ hội: gói chia sẻ trong tủ lạnh trước khi khách đến cửa.</figcaption></figure></div>
+<h2>Phạm vi phân tích</h2><dl class="case-figs"><div><dd>12</dd><dt>tháng nội dung đã phân tích</dt></div><div><dd>3</dd><dt>trụ cột chiến lược</dt></div><div><dd>21</dd><dt>đề xuất giá trị</dt></div><div><dd>39</dd><dt>bài đăng trong lịch 13 tuần</dt></div><div><dd>108</dd><dt>ý tưởng sáng tạo</dt></div></dl>
+<h2>Điều nhà máy có thể áp dụng</h2><ol><li>Bắt đầu từ một người mua thật và một nỗi lo thật, không phải từ danh mục sản phẩm.</li><li>Tìm câu hỏi người mua đang hỏi mà đối thủ chưa trả lời.</li><li>Chuẩn bị một nội dung cho mỗi giai đoạn: nhận biết, so sánh, hỏi hàng.</li></ol>
+== insight_quote ==
+Truyền thống thịnh vượng khi được chia sẻ, không chỉ được kể lại.
+== insight ==
+Các thực hành và tri thức văn hóa nở rộ nhờ tham gia và chia sẻ chủ động, thay vì chỉ thuyết giảng. Gắn bó với truyền thống tạo nên sự trân trọng sâu sắc hơn, nuôi dưỡng kết nối giữa các thế hệ.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Ai thực hiện nghiên cứu này?
+A: Đội ngũ đứng sau ToucHigh. Chúng tôi phân tích thị trường và nội dung công khai của thương hiệu bằng chính công cụ AI vận hành ToucHigh.
+Q: Đây có phải quảng cáo thật không?
+A: Đây là ý tưởng sáng tạo từ nghiên cứu, không phải quảng cáo đã đăng hay kết quả đo được.
+Q: Nhà máy có dùng được cách này không?
+A: Có. Cách làm bắt đầu từ đối thủ và người mua nên dùng được cho máy móc, linh kiện lẫn thương hiệu tiêu dùng. Đặt cuộc gọi 30 phút để xem cách áp dụng cho sản phẩm của bạn.
+== note ==
+Đội ngũ đứng sau ToucHigh. Chúng tôi phân tích thị trường và nội dung công khai của thương hiệu bằng chính công cụ AI vận hành ToucHigh. Đây là ý tưởng sáng tạo từ nghiên cứu, không phải quảng cáo đã đăng hay kết quả đo được.

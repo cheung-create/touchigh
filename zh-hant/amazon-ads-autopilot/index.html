@@ -264,6 +264,13 @@ footer{border-top:1px solid var(--g100);padding:46px 0 34px;color:var(--g500);fo
 @media(max-width:560px){.g4,.g5{grid-template-columns:1fr}}
 .nav-login{padding:9px 16px;font-size:15px}
 @media(max-width:560px){.nav-right .nav-login{display:none}}
+.cols-strip{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;border:1px solid var(--g100);border-radius:var(--r-m);background:var(--g50);padding:18px 20px}
+.cols-strip .eyebrow{flex-basis:100%;margin-bottom:0}
+.cols-strip a{flex:1 1 300px;display:block;background:#fff;border:1px solid var(--g100);border-radius:var(--r);padding:14px 16px;color:var(--ink)}
+.cols-strip a:hover{border-color:var(--o)}
+.cols-strip a b{display:block;font-size:16px;line-height:1.35}
+.cols-strip a span{display:block;font-size:13px;color:var(--g500);margin-top:6px}
+.cols-strip .more{flex-basis:100%;font-size:13px}
 
 .frame video{width:100%;display:block}
 .steps .card .k{color:var(--o)}
@@ -313,7 +320,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       <a href="#problem">問題</a>
       <a href="#how">執行機制</a>
       <a href="#faq">常見問題</a>
-      <a href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_nav'})}catch(e){}">ToucHigh PRO</a>
       <a href="/blog/zh-hant/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'amazon_nav'})}catch(e){}">部落格</a>
     </nav>
     <div class="nav-right">
@@ -333,7 +340,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <div class="eyebrow">專為亞馬遜賣家 · 廣告自動駕駛</div>
         <h1><span>沒有專職廣告團隊，也能把亞馬遜廣告跑起來</span> <span class="accent">先評分，再花錢</span></h1>
         <p class="lead">亞馬遜正把廣告投放交給AI智慧代理，而平台工具只在亞馬遜站內最佳化。ToucHigh的廣告自動駕駛基於同一套策略，在Amazon、Meta和Google之間執行您的預算，以ROAS為目標自動調整，替您處理素材疲勞和預算決策，每個創意上線前都先評分。</p>
-        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>預約30分鐘策略溝通</span> →</a> <a class="btn btn-ghost" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">瞭解ToucHigh PRO</a></div>
+        <div class="hero-cta"><a class="btn btn-primary" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_hero')"><span>預約30分鐘策略溝通</span> →</a> <a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_hero'})}catch(e){}">瞭解ToucHigh PRO</a></div>
         <div class="trust"><b>經ToucHigh引擎實測驗證</b><span class="sep">·</span><span>Amazon · Meta · Google</span><span class="sep">·</span><span>錄製自真實產品</span></div>
       </div>
       <div><div class="frame"><div class="frame-bar"><span class="d"></span><span class="d"></span><span class="d"></span><span class="url">cloud.touchigh.ai/ads</span></div><video poster="/media/ads.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ToucHigh 廣告自動駕駛在 Amazon、Meta 與 Google 之間調整預算，錄製自真實產品。"><source src="/media/ads.webm" type="video/webm"><source src="/media/ads.mp4" type="video/mp4"></video></div><p class="fine" style="margin-top:10px"><span>錄製自真實產品：在Amazon、Meta和Google之間分配預算，以ROAS為目標自動調整。</span></p></div>
@@ -364,7 +371,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </section>
 <section id="pro" aria-label="ToucHigh PRO" style="padding-top:30px">
   <div class="wrap">
-<div class="pro-band"><div><div class="eyebrow">也做B2B或批發？</div><h2>ToucHigh PRO補上廣告給不了的商機。</h2><p>面向分銷商、零售採購和批發客戶，ToucHigh PRO提供策略先行的外拓：AI智慧代理+真人專家，覆蓋郵件、電話開發、LinkedIn和商務即時通訊。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">瞭解ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>先根據您的品牌和競品賬號計算策略</span></li><li><span class="chk">✓</span><span>21天節奏，覆蓋4個渠道、3個組織層級</span></li><li><span class="chk">✓</span><span>100%的傳送由人工稽核，每通電話都由真人撥打</span></li><li><span class="chk">✓</span><span>KPI基準寫進合同</span></li></ul></div></div>
+<div class="pro-band"><div><div class="eyebrow">也做B2B或批發？</div><h2>ToucHigh PRO補上廣告給不了的商機。</h2><p>面向分銷商、零售採購和批發客戶，ToucHigh PRO提供策略先行的外拓：AI智慧代理+真人專家，覆蓋郵件、電話開發、LinkedIn和商務即時通訊。</p><div class="hero-cta" style="margin-top:22px"><a class="btn btn-ghost" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_pro_band'})}catch(e){}">瞭解ToucHigh PRO →</a></div></div><div><ul class="checks"><li><span class="chk">✓</span><span>先根據您的品牌和競品賬號計算策略</span></li><li><span class="chk">✓</span><span>21天節奏，覆蓋4個渠道、3個組織層級</span></li><li><span class="chk">✓</span><span>100%的傳送由人工稽核，每通電話都由真人撥打</span></li><li><span class="chk">✓</span><span>KPI基準寫進合同</span></li></ul></div></div>
   </div>
 </section>
 <section id="reading" aria-label="延伸閱讀" style="padding-top:30px">
@@ -382,7 +389,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     <div class="eyebrow" style="text-align:center">準備好就開始吧</div>
     <h2>花錢之前，先想清楚交給自動化的是什麼。</h2>
     <p class="lead">預約一次30分鐘免費溝通。帶上您的店鋪網址和一個競爭對手，ToucHigh會分析它們的廣告和自然內容，我們再和您一起過一遍方案。</p>
-    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>預約策略溝通</span> →</a> <a class="btn btn-ghost on-dark" href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
+    <div class="hero-cta" style="justify-content:center"><a class="btn btn-primary" style="font-size:18px;padding:17px 34px" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" onclick="return book(event,'amazon_final')"><span>預約策略溝通</span> →</a> <a class="btn btn-ghost on-dark" href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_final'})}catch(e){}">ToucHigh PRO</a></div>
   </div>
 </section>
 </main>
@@ -398,7 +405,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
         <a href="/zh-hant/">主頁</a>
         <a href="/zh-hant/#geo">GEO自執行</a>
         <a href="/zh-hant/#social">社交媒體自動化營運</a>
-        <a href="/zh-hant/pro/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'amazon_footer'})}catch(e){}">ToucHigh PRO——外拓與獲客</a>
       </div>
       <div>
         <h4>應用場景</h4>

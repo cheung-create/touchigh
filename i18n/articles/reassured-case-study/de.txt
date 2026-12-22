@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analysiert Reassured: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen
+== seo_title ==
+ToucHigh analysiert Reassured: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen | ToucHigh
+== desc ==
+Reassured schaltete in 60 Tagen 15 Anzeigen und null organische Beiträge, während fünf Wettbewerber mit 107 organischen Beiträgen Vertrauen aufbauten.
+== dek ==
+Reassured schaltete in 60 Tagen 15 Anzeigen und null organische Beiträge, während fünf Wettbewerber mit 107 organischen Beiträgen Vertrauen aufbauten.
+== section ==
+Fallstudien
+== tags ==
+Reassured | Lebensversicherung | Fallstudien
+== keywords ==
+Reassured, Fallstudien, Lebensversicherung, Persona, Pain Point
+== read ==
+5
+== q ==
+Was hat die ToucHigh-Analyse von Reassured ergeben?
+== a ==
+Reassured schaltete in 60 Tagen 15 Anzeigen und null organische Beiträge, während fünf Wettbewerber mit 107 organischen Beiträgen Vertrauen aufbauten.
+== takeaways ==
+- Clara Wren: Finanzielle Sicherheit &amp; Absicherung der Familie
+- Jordan Ellis: Unterversicherte Erwerbstätige, Jahrgang 1956–96
+- Liam Foster: Finanzwissen, psychische Gesundheit &amp; Inklusion
+== alt ==
+ToucHigh analysiert Reassured: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen
+== body ==
+<h2>Die Lücke im Markt</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain Point</th><th>Angle</th></tr></thead><tbody><tr><td>Clara Wren</td><td>Finanzielle Sicherheit &amp; Absicherung der Familie</td><td>Gegenwartsverzerrung</td></tr><tr><td>Jordan Ellis</td><td>Unterversicherte Erwerbstätige, Jahrgang 1956–96</td><td>Wahrgenommene finanzielle Belastung</td></tr><tr><td>Liam Foster</td><td>Finanzwissen, psychische Gesundheit &amp; Inklusion</td><td>Lücke beim Finanzwissen</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Bauen Sie Ihre erste Kampagne</h3><p>Spielen Sie diesen Fall in 60 Sekunden: Käufer wählen, Problem zuordnen, Blickwinkel bestimmen und starten.</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">Jetzt spielen</button></div>
+<h2>Kampagne 1 · Erschwingliche Gewissheit</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · Der fürsorgliche Beschützer</strong><br>Finanzielle Sicherheit &amp; Absicherung der Familie</p></div>
+<p>Familienabsicherung füllt 47 % von Reassureds Anzeigen, und Wettbewerber veröffentlichen hier ebenfalls – das Urteil lautet UMKÄMPFT. Allein durch Präsenz gewinnen Sie nicht, setzen Sie Reassured also über Einfachheit und Preis ab.</p>
+<p><strong>Insight</strong><br>Genießen Sie das Jetzt, aber vergessen Sie das Morgen nicht.</p><p>Die Story bittet Familien, das Jetzt zu genießen, ohne das Morgen zu vergessen. Reassured kann das leicht machen, denn es vergleicht führende britische Versicherer für den besten Preis – die Sicherheit von morgen ist einen Vergleich entfernt.</p>
+<h3>So wird sie gestartet</h3><p>Starten Sie mit der Aktion: Für nur 10 £ im Monat schützt die Liebe von heute das Morgen Ihrer Familie. Lassen Sie TOFU das Herz erwärmen, MOFU zeigen, wie schnell Angebote kommen, und BOFU mit zwei Minuten für Jahrzehnte an Schutz abschließen.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="Ein Tag ist heute" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Ein Tag ist heute</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="Keine Gesundheitsprüfung. Kein Fachchinesisch." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> Keine Gesundheitsprüfung. Kein Fachchinesisch.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="Ab 10 £ im Monat" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Ab 10 £ im Monat</figcaption></figure></div>
+<h2>Kampagne 2 · Schutz, den Sie sich nie leisten zu können glaubten</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · Der sichere Versorger</strong><br>Unterversicherte Erwerbstätige, Jahrgang 1956–96</p></div>
+<p>Die Deckungslücke „Jahrgang 1956–96“ ist Reassureds eigenes Terrain: 53 % seiner Anzeigen gegenüber rund 0 % bei Wettbewerbern, ein Urteil REASSURED-BESETZT. Niemand sonst umkämpft sie, Sie investieren hier also weiter.</p>
+<p><strong>Insight</strong><br>Die größten Lasten entpuppen sich oft als Chancen im Gewand der Angst.</p><p>Die Angst vor den Kosten ist die Last in dieser Story, und Reassured hat echten Beleg, sie zu lindern – mit „Ausgezeichnet“ bei Trustpilot bewertet, über 90.000 Bewertungen. Die Erfahrung anderer lässt eine einschüchternde Entscheidung vertraut wirken.</p>
+<h3>So wird sie gestartet</h3><p>Starten Sie mit der Aktionszeile – Angst in Stärke verwandeln – und halten Sie sie in Paid, wo Reassured schützen und optimieren sollte. TOFU spielt „Raten Sie den Preis“, MOFU zeigt, was ihn bestimmt, BOFU schließt auf der Schulfahrt.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="Günstiger, als Sie denken" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Günstiger, als Sie denken</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="Wir vergleichen. Sie sparen." width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> Wir vergleichen. Sie sparen.</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="Tippen Sie Ihr Geburtsjahr an" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Tippen Sie Ihr Geburtsjahr an</figcaption></figure></div>
+<h2>Kampagne 3 · Fachchinesisch entzaubern</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · Der finanzielle Beschützer</strong><br>Finanzwissen, psychische Gesundheit &amp; Inklusion</p></div>
+<p>Finanzwissen, psychische Gesundheit und Inklusion machen 55 % der organischen Inhalte der Wettbewerber aus, und Reassured fehlt. Das Deck nennt es eine Lücke in den eigenen Kanälen, keinen bewiesenen Freiraum – Sie haben die Erlaubnis, testen Sie die Nachfrage also unterwegs.</p>
+<p><strong>Insight</strong><br>Reden, um zu bestehen; Schweigen nährt Unsicherheit.</p><p>Die Story sagt, Schweigen nährt Unsicherheit, und Reassureds eigenes Versprechen antwortet darauf: jargonfreie Beratung wie ein Gespräch mit einem Freund. In klaren Worten zu sprechen ist schlicht die Marke, die sie selbst ist.</p>
+<h3>So wird sie gestartet</h3><p>Verstehen Sie das als nächsten Schritt des Decks – einen 13-wöchigen organischen Pilot. Lassen Sie TOFU den Jargon entlarven, MOFU die einzigen fünf Begriffe lehren, die Sie brauchen, und BOFU einen echten Menschen zum Fragen anbieten, mit Schutz ab 10 £ im Monat als Abschluss.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="Versicherung vs. Schutz?" width="400" height="600" loading="lazy"><figcaption><b>Awareness</b> Versicherung vs. Schutz?</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 Geldmythen" width="400" height="600" loading="lazy"><figcaption><b>Consideration</b> 3 Geldmythen</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="Gespräch ohne Druck" width="400" height="600" loading="lazy"><figcaption><b>Conversion</b> Gespräch ohne Druck</figcaption></figure></div>
+<h2>Was die Analyse umfasste</h2><dl class="case-figs"><div><dd>157</dd><dt>Paid- + Organic-Inhalte analysiert</dt></div><div><dd>6</dd><dt>Marken verglichen</dt></div><div><dd>3</dd><dt>Strategie-Säulen</dt></div><div><dd>12</dd><dt>Propositions</dt></div><div><dd>72</dd><dt>Kreativkonzepte</dt></div></dl>
+<h2>Was eine Fabrik übernehmen kann</h2><ol><li>Beginnen Sie mit einem echten Einkäufer und einer echten Sorge, nicht mit der Produktliste.</li><li>Suchen Sie die Frage der Einkäufer, die Ihre Wettbewerber offenlassen.</li><li>Planen Sie je Phase einen Inhalt: erster Kontakt, Vergleich, Anfrage.</li></ol>
+== insight_quote ==
+Genießen Sie das Jetzt, aber vergessen Sie das Morgen nicht.
+== insight ==
+Gegenwartsfreude und Zukunftsplanung in Balance zu halten, nährt echte Sicherheit und Freude im Familienleben.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Wer hat diese Studie erstellt?
+A: Das Team hinter ToucHigh. Wir haben den Markt und die öffentlichen Inhalte der Marke mit derselben KI-Engine analysiert, die ToucHigh antreibt.
+Q: Sind das echte Anzeigen?
+A: Es sind Kreativkonzepte aus der Studie, keine veröffentlichten Anzeigen oder gemessenen Ergebnisse.
+Q: Kann eine Fabrik dieselbe Methode nutzen?
+A: Ja. Die Methode beginnt bei Wettbewerbern und Einkäufern und eignet sich daher für Maschinen und Teile ebenso wie für Konsummarken. Buchen Sie ein 30-minütiges Gespräch, um sie für Ihre Produkte zu sehen.
+== note ==
+Das Team hinter ToucHigh. Wir haben den Markt und die öffentlichen Inhalte der Marke mit derselben KI-Engine analysiert, die ToucHigh antreibt. Es sind Kreativkonzepte aus der Studie, keine veröffentlichten Anzeigen oder gemessenen Ergebnisse.

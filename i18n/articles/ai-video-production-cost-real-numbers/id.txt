@@ -17,9 +17,9 @@ biaya produksi video ai, biaya pembuatan video iklan, harga ai video generator, 
 == q ==
 Alat video AI mengklaim 99% lebih murah daripada rumah produksi. Berapa sebenarnya biaya produksi video AI untuk penjual kecil seperti saya, kalau semuanya dihitung?
 == a ==
-Lebih murah daripada syuting tradisional, tetapi jarang sampai 99% lebih murah. Produksi yang didokumentasikan sendiri oleh invideo menelan US$315–750 per menit jadi dan US$750–5.000 per proyek, dan invideo menyebut angka 99% hanya berlaku jika dibandingkan dengan penawaran syuting live-action bernilai ratusan ribu dolar. Dibandingkan dengan US$5.000–50.000 yang dicantumkan DesignRush untuk iklan komersial pada umumnya, penghematannya lebih kecil. Biaya yang paling sering dilewatkan dalam perbandingan adalah editorial yield: dalam satu proyek invideo, hanya sekitar 25% klip hasil generate yang dipakai, jadi rencanakan generate 3–4 kali lebih banyak daripada durasi final dan hitung juga waktu Anda untuk meninjaunya.
+Lebih murah daripada syuting tradisional, tetapi jarang sampai 99% lebih murah. Produksi yang didokumentasikan sendiri oleh invideo menelan US$315–750 per menit jadi dan US$800–5.000 per proyek, dan invideo menyebut angka 99% hanya berlaku jika dibandingkan dengan penawaran syuting live-action bernilai ratusan ribu dolar. Dibandingkan dengan US$5.000–50.000 yang dicantumkan DesignRush untuk iklan komersial pada umumnya, penghematannya lebih kecil. Biaya yang paling sering dilewatkan dalam perbandingan adalah editorial yield: dalam satu proyek invideo, hanya sekitar 25% klip hasil generate yang dipakai, jadi rencanakan generate 3–4 kali lebih banyak daripada durasi final dan hitung juga waktu Anda untuk meninjaunya.
 == takeaways ==
-- invideo (sebuah vendor) melaporkan US$315–750 per menit jadi dari lima produksi AI yang didokumentasikan, dengan total biaya proyek US$750–5.000.
+- invideo (sebuah vendor) melaporkan US$315–750 per menit jadi dari lima produksi AI yang didokumentasikan, dengan total biaya proyek US$800–5.000.
 - Penghematan 99% versi invideo membandingkan promo brand berbasis AI senilai US$1.500 dengan penawaran tradisional US$100.000–500.000; invideo menyarankan angka itu hanya dipakai jika pembandingnya syuting bernilai enam digit.
 - Panduan harga DesignRush 2026 menempatkan video komersial pada umumnya di kisaran US$5.000–50.000+, pembanding yang lebih realistis bagi kebanyakan penjual kecil.
 - Dalam satu proyek invideo, 164 klip di-generate dan 41 dipakai, sekitar 25%; invideo menyarankan menganggarkan volume generate 3–4 kali durasi final.
@@ -31,7 +31,7 @@ Timbangan dari tanah liat memuat gerobak kru film besar dengan lampu dan kamera 
 
 <h2>Berapa biaya produksi video AI per menit jadi?</h2>
 
-<p>Angka publik yang paling rinci berasal dari sebuah vendor. Dalam <a href="https://invideo.io/faq/can-ai-agents-really-cut-video-production-costs-by-99-a/">rincian biaya Juli 2026</a>, invideo mendokumentasikan lima produksi yang dibuat dengan agen AI-nya. Total biaya berkisar dari US$750 hingga US$5.000 per proyek, dan konten jadi rata-rata US$315 hingga US$750 per menit. invideo menyebut rentang itu sebagai variasi yang wajar, bukan satu harga tetap.</p>
+<p>Angka publik yang paling rinci berasal dari sebuah vendor. Dalam <a href="https://invideo.io/faq/can-ai-agents-really-cut-video-production-costs-by-99-a/">rincian biaya Juli 2026</a>, invideo mendokumentasikan lima produksi yang dibuat dengan agen AI-nya. Total biaya berkisar dari US$800 hingga US$5.000 per proyek, dan konten jadi rata-rata US$315 hingga US$800 per menit. invideo menyebut rentang itu sebagai variasi yang wajar, bukan satu harga tetap.</p>
 
 <p>Baca angka ini sebagai angka yang dilaporkan vendor. invideo menjual alatnya dan studi kasusnya pun milik mereka sendiri. Meski begitu, angka ini tetap layak dipelajari, karena laporannya menunjukkan cara perhitungannya, termasuk bagian-bagian yang ternyata lebih mahal dari rencana.</p>
 

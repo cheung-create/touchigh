@@ -5,7 +5,7 @@
   /amazon-ads-autopilot/    Amazon seller ads / AI ad agent use case
 
 Copy only restates capabilities the site already states (index.html, /pro/, llms.txt).
-The CSS is copied from pro/index.html so the design system stays identical.
+The CSS (tools/landing-base.css) is the design system of the former /pro/ page.
 Run from the repo root:  python3 tools/make_landings.py
 """
 import html
@@ -40,7 +40,7 @@ def book(loc, en, zh, cls="btn btn-primary", style=""):
 
 
 def pro_link(loc, en, zh, cls="btn btn-ghost"):
-    return ('<a class="%s" href="/pro/" onclick="try{gtag(\'event\',\'pro_click\',{location:\'%s\'})}catch(e){}" '
+    return ('<a class="%s" href="https://pro.touchigh.ai/" onclick="try{gtag(\'event\',\'pro_click\',{location:\'%s\'})}catch(e){}" '
             'data-en="%s" data-zh="%s">%s</a>' % (cls, loc, a(en), a(zh), E(zh)))
 
 
@@ -102,8 +102,7 @@ def jsonld(objs):
 
 
 def build(P):
-    pro_html = open(os.path.join(ROOT, "pro/index.html"), encoding="utf-8").read()
-    css = re.search(r"<style>.*?</style>", pro_html, re.S).group(0).replace("</style>", EXTRA_CSS + "</style>")
+    css = open(os.path.join(ROOT, "tools", "landing-base.css"), encoding="utf-8").read().strip().replace("</style>", EXTRA_CSS + "</style>")
     url = SITE + P["path"]
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": "zh-Hans",
               "mainEntity": [{"@type": "Question", "name": q[1], "acceptedAnswer": {"@type": "Answer", "text": q[3]}} for q in P["faq"]]}
@@ -198,7 +197,7 @@ def build(P):
     <a class="brand" href="/" aria-label="ToucHigh"><img src="/touchigh-lockup.svg" alt="ToucHigh" width="143" height="28"></a>
     <nav class="nav-links" aria-label="Primary">
       %s
-      <a href="/pro/" data-href-zh="/pro/" data-href-en="/pro/?lang=en" onclick="try{gtag('event','pro_click',{location:'%s_nav'})}catch(e){}" data-en="ToucHigh PRO" data-zh="ToucHigh PRO">ToucHigh PRO</a>
+      <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'%s_nav'})}catch(e){}" data-en="ToucHigh PRO" data-zh="ToucHigh PRO">ToucHigh PRO</a>
       <a href="/blog/" data-href-zh="/blog/" data-href-en="/blog/en/" style="color:var(--o);font-weight:600" onclick="try{gtag('event','blog_click',{location:'%s_nav'})}catch(e){}" data-en="Blog" data-zh="博客">博客</a>
     </nav>
     <div class="nav-right">
@@ -224,7 +223,7 @@ def build(P):
         <a href="/" data-href-zh="/" data-href-en="/?lang=en" data-en="Home" data-zh="主页">主页</a>
         <a href="/#geo" data-en="GEO Autopilot" data-zh="GEO自动执行">GEO自动执行</a>
         <a href="/#social" data-en="Social Autopilot" data-zh="社媒自动化">社媒自动化</a>
-        <a href="/pro/" data-href-zh="/pro/" data-href-en="/pro/?lang=en" onclick="try{gtag('event','pro_click',{location:'%s_footer'})}catch(e){}" data-en="ToucHigh PRO — outbound &amp; lead gen" data-zh="ToucHigh PRO——外拓与获客">ToucHigh PRO——外拓与获客</a>
+        <a href="https://pro.touchigh.ai/" onclick="try{gtag('event','pro_click',{location:'%s_footer'})}catch(e){}" data-en="ToucHigh PRO — outbound &amp; lead gen" data-zh="ToucHigh PRO——外拓与获客">ToucHigh PRO——外拓与获客</a>
       </div>
       <div>
         <h4 data-en="Use cases" data-zh="应用场景">应用场景</h4>
@@ -321,8 +320,8 @@ SUP_FAQ = [
      "GEO自动执行覆盖主流AI答案引擎，包括ChatGPT、Perplexity、Google AI概览、Gemini和Copilot。"),
     ("How do we start, and what does it cost?",
      "怎么开始？费用是多少？",
-     "Book a 30-minute strategy call; it includes a live AI-visibility read. ToucHigh starts under USD 500 a month for the GEO plus Social bundle. ToucHigh PRO, the managed outbound service, is scoped on the call.",
-     "预约一次30分钟策略沟通，其中包括一次在线AI可见度检测。ToucHigh的GEO+社媒套餐每月不到500美元起；托管式外拓服务ToucHigh PRO会在沟通中按需求定制方案。"),
+     "Book a 30-minute strategy call; it includes a live AI-visibility read. ToucHigh starts under US$800 a month for the GEO plus Social bundle. ToucHigh PRO, the managed outbound service, is scoped on the call.",
+     "预约一次30分钟策略沟通，其中包括一次在线AI可见度检测。ToucHigh的GEO+社媒套餐每月不到5000元起；托管式外拓服务ToucHigh PRO会在沟通中按需求定制方案。"),
 ]
 
 
@@ -351,7 +350,7 @@ def supplier_body():
        book("supplier_hero", "Get your AI-visibility audit", "预约AI可见度诊断"),
        pro_link("supplier_hero", "See ToucHigh PRO", "了解ToucHigh PRO"),
        t("b", "Measured with the ToucHigh engine", "经ToucHigh引擎实测验证"),
-       t("span", "GEO + Social from under $500 a month", "GEO+社媒套餐每月不到$500"),
+       t("span", "GEO + Social from under US$800 a month", "GEO+社媒套餐每月不到5000元"),
        video_frame("article", "cloud.touchigh.ai/seo", "Recorded from the live product: one trending query turned into a full GEO article.",
                    "录制自真实产品：一个热门搜索问题被写成一篇完整的GEO文章。",
                    "ToucHigh turning a trending query into a GEO article, recorded from the live product.")))
@@ -459,7 +458,7 @@ SUPPLIER = dict(
     service_type="Generative Engine Optimization (GEO) for factories and B2B suppliers",
     area=["US", "CN"], audience="Chinese factories and B2B suppliers selling to overseas buyers",
     service_desc="ToucHigh's GEO Autopilot audits where a factory is invisible across ChatGPT, Perplexity, Google AI Overviews, Gemini and Copilot, writes and ships the fixes (pages, answers, entity data) and programmatic GEO articles, scores every concept for predicted clickability before publishing and tracks AI-citation share. ToucHigh PRO, the managed outbound service, can turn that visibility into qualified conversations.",
-    offers={"@type": "Offer", "price": "500", "priceCurrency": "USD", "description": "GEO + Social bundle from under USD 500 / month"},
+    offers={"@type": "Offer", "price": "800", "priceCurrency": "USD", "description": "GEO + Social bundle from under US$800 / month"},
     nav=[("problem", "The problem", "问题"), ("how", "How it works", "运行机制"), ("faq", "FAQ", "常见问题")],
     foot_en="AI search visibility for Chinese factories and B2B suppliers selling overseas.",
     foot_zh="为出海的中国工厂与B2B供应商提升AI搜索可见度。",

@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 SM Universe：3 类人群、3 个痛点、3 个营销思路
+== seo_title ==
+ToucHigh 分析 SM Universe：3 类人群、3 个痛点、3 个营销思路 | ToucHigh
+== desc ==
+新加坡的唱歌内容同比几乎翻了三倍，K-pop 路径如今竞争激烈——然而声乐技巧这块被创作者占据主导的领域，却没有学院拥有。这就是 SM Universe…
+== dek ==
+新加坡的唱歌内容同比几乎翻了三倍，K-pop 路径如今竞争激烈——然而声乐技巧这块被创作者占据主导的领域，却没有学院拥有。
+== section ==
+案例
+== tags ==
+SM Universe | K-pop 培训 | 案例
+== keywords ==
+SM Universe, 案例, K-pop 培训, 人物画像, 痛点
+== read ==
+5
+== q ==
+ToucHigh 分析 SM Universe 发现了什么？
+== a ==
+新加坡的唱歌内容同比几乎翻了三倍，K-pop 路径如今竞争激烈——然而声乐技巧这块被创作者占据主导的领域，却没有学院拥有。这就是 SM Universe 的切入口。
+== takeaways ==
+- Jin Min-ji：走过声乐成长之旅
+- Aria Lim：为有志成为 K-Pop 艺人的人提供体系化培训机会
+- Jasmine Tan：培育真实的声音：克服声乐难题
+== alt ==
+ToucHigh 分析 SM Universe：3 类人群、3 个痛点、3 个营销思路
+== body ==
+<h2>市场上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>Jin Min-ji</td><td>走过声乐成长之旅</td><td>害怕失败</td></tr><tr><td>Aria Lim</td><td>为有志成为 K-Pop 艺人的人提供体系化培训机会</td><td>信息不对称</td></tr><tr><td>Jasmine Tan</td><td>培育真实的声音：克服声乐难题</td><td>缺乏支持性社群</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>动手做您的第一个营销方案</h3><p>用 60 秒玩一遍这个案例：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_sm-universe" data-game-case="sm-universe" data-track="play-game" aria-haspopup="dialog">开始玩</button></div>
+<h2>方案 1 · 掌握技艺</h2>
+<div class="case-who"><img src="/assets/game/img/p/jin-min-ji.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jin Min-ji · 声乐远见者</strong><br>走过声乐成长之旅</p></div>
+<p>创作者的唱歌内容中 79% 是声乐技巧，而 SM Universe 只有 4%，对手为 14%。结论是“受众流失 → 夺回”——声乐权威的位置空着，等你来占。</p>
+<p><strong>洞察</strong><br>怀疑的回响</p><p>“怀疑的回响”之所以可信，是因为技巧正是 SM Universe 所售卖的——它通过 K-pop 声乐课和 1 对 1 私教课，为流行乐中要求最严苛的体系训练嗓音。</p>
+<h3>怎么上线</h3><p>这是首要支柱，占整个计划的一半。以体系化课程主张开场：漏斗顶部教呼吸、音域、转音和嗓音健康，漏斗中部开放课堂和导师，漏斗底部把歌手引到 WhatsApp。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-1t1.webp" alt="呼吸是引擎：SM 声乐教练每节课都以这个 60 秒支撑练习开场。" width="217" height="325" loading="lazy"><figcaption><b>认知</b> 呼吸是引擎：SM 声乐教练每节课都以这个 60 秒支撑练习开场。</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1m1.webp" alt="走进 K-pop 声乐课：" width="217" height="325" loading="lazy"><figcaption><b>考虑</b> 走进 K-pop 声乐课：</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-1b1.webp" alt="现已开放招生" width="217" height="325" loading="lazy"><figcaption><b>转化</b> 现已开放招生</figcaption></figure></div>
+<h2>方案 2 · 真正的道路</h2>
+<div class="case-who"><img src="/assets/game/img/p/aria-lim.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Aria Lim · 有抱负的明星表演者</strong><br>为有志成为 K-Pop 艺人的人提供体系化培训机会</p></div>
+<p>自 2025 年 8 月以来，路径类内容在唱歌内容中的占比从 0% 升至 48%。SM Universe 自己的内容有 96% 在此，对手为 24%——“激烈争夺，品牌主导”：你握有领先，但并非整个战场。</p>
+<p><strong>洞察</strong><br>无声的舞台</p><p>“无声的舞台”之所以成立，是因为 SM Universe 是新加坡唯一运营真正 SM Entertainment 训练体系的学院。当你是掌握真实标准的人，揭示它才可信。</p>
+<h3>怎么上线</h3><p>以导师主张开场——专业人士教授真正的 SM 体系。漏斗顶部让试镜迷思退场，漏斗中部讲解标准与课程，漏斗底部以试镜准备或专业培训项目收尾。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-2t1.webp" alt="SM 试镜真正看重的是——" width="217" height="325" loading="lazy"><figcaption><b>认知</b> SM 试镜真正看重的是——</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2m1.webp" alt="SM 标准试镜清单：选曲、视频、展示" width="217" height="325" loading="lazy"><figcaption><b>考虑</b> SM 标准试镜清单：选曲、视频、展示</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-2b1.webp" alt="试镜准备报名开放" width="217" height="325" loading="lazy"><figcaption><b>转化</b> 试镜准备报名开放</figcaption></figure></div>
+<h2>方案 3 · 每个声音都被听见</h2>
+<div class="case-who"><img src="/assets/game/img/p/jasmine-tan-smu.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jasmine Tan · 受启发的表演者</strong><br>培育真实的声音：克服声乐难题</p></div>
+<p>歌手因害怕评判和孤立而收住自己的声音。创作者在 2026 年以 21–26% 的占比打开了这一领域，而没有任何学院入场——“新兴”，SM Universe 与对手均为 0%。</p>
+<p><strong>洞察</strong><br>音符的回响</p><p>“音符的回响”之所以可信，是因为 SM Universe 的汇演和训练营真实地把初次开口的声音送上舞台。把它保持在自信的基调，绝不能悲情——这是这个领域要求你的用心。</p>
+<h3>怎么上线</h3><p>把它当作占计划 20% 的测试，由课程中的 1 对 1 私教课领衔。漏斗顶部讲述首次表演的故事，漏斗中部展示零嘲笑的团体课文化，漏斗底部邀请歌手预约第一节课。</p>
+<h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/sm-universe-3t1.webp" alt="在众人面前唱出的第一个音最难——也是改变一切的那一个。" width="217" height="325" loading="lazy"><figcaption><b>认知</b> 在众人面前唱出的第一个音最难——也是改变一切的那一个。</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3m1.webp" alt="SM Universe 的汇演之夜：为初次登台者和常客打造的舞台。" width="217" height="325" loading="lazy"><figcaption><b>考虑</b> SM Universe 的汇演之夜：为初次登台者和常客打造的舞台。</figcaption></figure><figure><img src="/assets/game/img/c/sm-universe-3b1.webp" alt="加入下一场汇演" width="217" height="325" loading="lazy"><figcaption><b>转化</b> 加入下一场汇演</figcaption></figure></div>
+<h2>分析覆盖了什么</h2><dl class="case-figs"><div><dd>1306</dd><dt>条付费 + 自然内容已分析</dt></div><div><dd>24</dd><dt>个月的内容已分析</dt></div><div><dd>12</dd><dt>个品牌对比</dt></div><div><dd>39</dd><dt>篇帖子，13 周日历</dt></div><div><dd>72</dd><dt>个创意概念</dt></div></dl>
+<h2>工厂可以照着做的三件事</h2><ol><li>从一位真实的买家和一个真实的顾虑出发，而不是从产品目录出发。</li><li>找到买家在问、同行却没有回答的问题。</li><li>每个阶段准备一条内容：先被看见，再被比较，最后来询价。</li></ol>
+== insight_quote ==
+怀疑的回响
+== insight ==
+成功不是结果的完美，而是直面恐惧、追随嗓音的勇气——体系化的技艺培养信念。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 这项研究是谁做的？
+A: 由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。
+Q: 这些是真实投放的广告吗？
+A: 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。
+Q: 工厂也能用这套方法吗？
+A: 可以。这套方法从同行和买家出发，消费品牌适用，机械和零部件也适用。预约 30 分钟沟通，看看您的产品怎么做。
+== note ==
+由 ToucHigh 背后的团队完成。我们用驱动 ToucHigh 的同一套 AI 引擎，分析了该品牌所在的市场和公开内容。 它们是研究中的创意概念，不是已发布的广告，也不代表实测效果。

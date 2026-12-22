@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analyse Tim Hortons Singapore : 3 publics, 3 problèmes, 3 idées de campagne
+== seo_title ==
+ToucHigh analyse Tim Hortons Singapore : 3 publics, 3 problèmes, 3 idées de campagne | ToucHigh
+== desc ==
+Sur 12 mois de contenus Foodie à Singapour, les créateurs ont fait de la découverte la plus grande histoire, et aucune chaîne de cafés, Tim Hortons et…
+== dek ==
+Sur 12 mois de contenus Foodie à Singapour, les créateurs ont fait de la découverte la plus grande histoire, et aucune chaîne de cafés, Tim Hortons et ses six concurrents suivis inclus, ne la raconte.
+== section ==
+Études de cas
+== tags ==
+Tim Hortons Singapore | Chaînes de café | Études de cas
+== keywords ==
+Tim Hortons Singapore, Études de cas, Chaînes de café, Persona, Point de douleur
+== read ==
+5
+== q ==
+Qu’a révélé l’analyse de Tim Hortons Singapore par ToucHigh ?
+== a ==
+Sur 12 mois de contenus Foodie à Singapour, les créateurs ont fait de la découverte la plus grande histoire, et aucune chaîne de cafés, Tim Hortons et ses six concurrents suivis inclus, ne la raconte.
+== takeaways ==
+- Theo Savory: Naviguer entre choix culinaires : explorer les défis de la restauration locale
+- Janice Tan: Sublimer les moments du quotidien : répondre aux besoins de lien et de plaisir des consommateurs
+- Ayla Chen: Répondre aux besoins de praticité et de bien-être de la vie urbaine
+== alt ==
+ToucHigh analyse Tim Hortons Singapore : 3 publics, 3 problèmes, 3 idées de campagne
+== body ==
+<h2>L’espace libre sur le marché</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Point de douleur</th><th>Angle</th></tr></thead><tbody><tr><td>Theo Savory</td><td>Naviguer entre choix culinaires : explorer les défis de la restauration locale</td><td>Attentes esthétiques et expérientielles</td></tr><tr><td>Janice Tan</td><td>Sublimer les moments du quotidien : répondre aux besoins de lien et de plaisir des consommateurs</td><td>Lien social</td></tr><tr><td>Ayla Chen</td><td>Répondre aux besoins de praticité et de bien-être de la vie urbaine</td><td>Preuve sociale</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Créez votre première campagne</h3><p>Jouez ce cas en 60 secondes : choisissez l’acheteur, associez le problème, trouvez l’angle et lancez.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">Jouer</button></div>
+<h2>Campagne 1 · La destination de la découverte</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · L'Explorateur gourmand</strong><br>Naviguer entre choix culinaires : explorer les défis de la restauration locale</p></div>
+<p>La découverte représente 63 % de ce que les créateurs publient pour les Foodies, alors que Tim Hortons et les six concurrents sont à 0 %. C'est un TERRAIN LIBRE au sens strict : créateurs élevés, toutes les marques absentes.</p>
+<p><strong>Insight</strong><br>L'assiette de la perception</p><p>Tim Hortons peut raconter cette histoire car il y a quelque chose de réel à découvrir : un réseau de points de vente avec localisateur, un menu patrimonial canadien distinctif et une collaboration active avec Matchaya. Cela prolonge ce que la marque publie déjà.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec la ligne des caractéristiques produit sur des points de vente qui valent la découverte. Aucune marque ici ne fait de paid visible : vous pouvez donc revendiquer ce pilier en organique. Le TOFU vend la chasse, le MOFU montre le versement, le BOFU nomme le Tims le plus proche.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="Beaucoup de café. Pas assez d&#x27;endroits qui valent le détour." width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> Beaucoup de café. Pas assez d'endroits qui valent le détour.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Le versement du Matcha Cloud se légende tout seul" width="133" height="198" loading="lazy"><figcaption><b>Considération</b> Le versement du Matcha Cloud se légende tout seul</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="Votre Tims le plus proche est sur le localisateur" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Votre Tims le plus proche est sur le localisateur</figcaption></figure></div>
+<h2>Campagne 2 · Petites joies, partagées</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · Le Connecteur de communauté</strong><br>Sublimer les moments du quotidien : répondre aux besoins de lien et de plaisir des consommateurs</p></div>
+<p>Le lien du quotidien est le fil le plus fort de Tim Hortons : 27 % de ses contenus contre 14 % pour les concurrents. Le verdict est PARTIEL : il s'agit d'approfondir un terrain déjà tenu, pas d'en revendiquer un nouveau.</p>
+<p><strong>Insight</strong><br>La saveur de l'appartenance</p><p>L'histoire de l'appartenance a déjà un foyer : le slogan « Now Brewing Smiles in Singapore » de Tim Hortons et ses posts existants centrés sur la communauté signifient que vous prolongez une voix, sans en emprunter une.</p>
+<h3>Comment la lancer</h3><p>Ouvrez avec la promotion : les sets Deli à 5 $/8 $/10 $ et 30 % de réduction sur les boîtes de donuts rendent le partage facile à passer à l'acte. La fenêtre festive du T4 amplifie la convivialité : calez le BOFU sur les boîtes pour le bureau et la table familiale.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="Le meilleur moment de la journée est petit" width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> Le meilleur moment de la journée est petit</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="Douze donuts. Une salle très bruyante." width="133" height="198" loading="lazy"><figcaption><b>Considération</b> Douze donuts. Une salle très bruyante.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="Réservez la boîte du bureau pour vendredi" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez la boîte du bureau pour vendredi</figcaption></figure></div>
+<h2>Campagne 3 · Du carburant pour la ville active</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · Passionné de bien-être autonome</strong><br>Répondre aux besoins de praticité et de bien-être de la vie urbaine</p></div>
+<p>Les contenus de mode de vie actif représentent 14 % du mix propre de Tim Hortons, les concurrents sont absents et les personas bien-être montent dans le panel de créateurs. Le dossier le juge ÉMERGENT : un fil à construire, pas un combat à gagner.</p>
+<p><strong>Insight</strong><br>L'effet d'entraînement du bien-être</p><p>L'histoire est crédible car Tim Hortons est déjà présent ici : la série Vibe x Tim Hortons Music Run est réelle, et la nouvelle gamme Iced Protein Latte donne aux coureurs de quoi se ravitailler.</p>
+<h3>Comment la lancer</h3><p>Ce pilier a le plus faible engagement des trois : le terrain le moins encombré et le moins cher à revendiquer. Construisez-le régulièrement : le TOFU nomme la faim d'après-séance, le MOFU oppose un versement de barista au pot de poudre, le BOFU ouvre avec Tims Rewards.</p>
+<h3>Concepts créatifs</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="Singapour court à 6 h. Qu&#x27;est-ce qui la ravitaille ?" width="133" height="198" loading="lazy"><figcaption><b>Notoriété</b> Singapour court à 6 h. Qu'est-ce qui la ravitaille ?</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="D&#x27;abord l&#x27;espresso, protéines intégrées" width="133" height="198" loading="lazy"><figcaption><b>Considération</b> D'abord l'espresso, protéines intégrées</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Réservez votre place sur la ligne de départ du Music Run" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Réservez votre place sur la ligne de départ du Music Run</figcaption></figure></div>
+<h2>Ce que couvre l’analyse</h2><dl class="case-figs"><div><dd>12</dd><dt>mois de contenus analysés</dt></div><div><dd>7</dd><dt>marques comparées</dt></div><div><dd>3</dd><dt>piliers stratégiques</dt></div><div><dd>9</dd><dt>propositions</dt></div><div><dd>108</dd><dt>concepts créatifs</dt></div></dl>
+<h2>Ce qu’une usine peut reprendre</h2><ol><li>Partez d’un acheteur réel et d’une inquiétude réelle, pas de votre catalogue.</li><li>Cherchez la question que posent les acheteurs et que vos concurrents laissent sans réponse.</li><li>Prévoyez un contenu par étape : découverte, comparaison, demande.</li></ol>
+== insight_quote ==
+L'assiette de la perception
+== insight ==
+Quand les lieux sollicitent nos sens, ils rehaussent nos échanges et transforment de simples repas en moments mémorables.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Qui a réalisé cette étude ?
+A: L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh.
+Q: S’agit-il de vraies publicités ?
+A: Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.
+Q: Une usine peut-elle utiliser la même méthode ?
+A: Oui. La méthode part des concurrents et des acheteurs ; elle convient donc aux machines et aux pièces comme aux marques grand public. Réservez un appel de 30 minutes pour la voir appliquée à vos produits.
+== note ==
+L’équipe à l’origine de ToucHigh. Nous avons analysé le marché et les contenus publics de la marque avec le même moteur d’IA que celui de ToucHigh. Ce sont des concepts créatifs issus de l’étude, pas des publicités diffusées ni des résultats mesurés.

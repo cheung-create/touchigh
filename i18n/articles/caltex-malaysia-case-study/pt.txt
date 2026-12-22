@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analisa Caltex Malaysia: 3 públicos, 3 problemas, 3 ideias de campanha
+== seo_title ==
+ToucHigh analisa Caltex Malaysia: 3 públicos, 3 problemas, 3 ideias de campanha | ToucHigh
+== desc ==
+Todas as marcas de combustível da Malásia estão vendendo o recibo — promoções, recompensas e fidelidade — enquanto a maior conversa automotiva do…
+== dek ==
+Todas as marcas de combustível da Malásia estão vendendo o recibo — promoções, recompensas e fidelidade — enquanto a maior conversa automotiva do público, como manter o motor forte, não é liderada por nenhuma marca.
+== section ==
+Estudos de caso
+== tags ==
+Caltex Malaysia | Varejo de combustíveis | Estudos de caso
+== keywords ==
+Caltex Malaysia, Estudos de caso, Varejo de combustíveis, Persona, Ponto de dor
+== read ==
+5
+== q ==
+O que a análise da ToucHigh sobre Caltex Malaysia descobriu?
+== a ==
+Todas as marcas de combustível da Malásia estão vendendo o recibo — promoções, recompensas e fidelidade — enquanto a maior conversa automotiva do público, como manter o motor forte, não é liderada por nenhuma marca. Essa é a brecha da Caltex.
+== takeaways ==
+- The Automotive Innovator: Desempenho Ideal ao Volante: Conhecimento e Manutenção Automotiva
+- The Savvy Navigator: Conveniência e Economia: Desafios do Consumidor no Dia a Dia
+- The Adventurous Soul: Renovando Laços e Fidelidade na Comunidade por Meio do Engajamento Local
+== alt ==
+ToucHigh analisa Caltex Malaysia: 3 públicos, 3 problemas, 3 ideias de campanha
+== body ==
+<h2>O espaço aberto no mercado</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Ponto de dor</th><th>Ângulo</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>Desempenho Ideal ao Volante: Conhecimento e Manutenção Automotiva</td><td>Desejo de Controle</td></tr><tr><td>The Savvy Navigator</td><td>Conveniência e Economia: Desafios do Consumidor no Dia a Dia</td><td>Aversão à Perda</td></tr><tr><td>The Adventurous Soul</td><td>Renovando Laços e Fidelidade na Comunidade por Meio do Engajamento Local</td><td>A Necessidade de Reconhecimento</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Crie sua primeira campanha</h3><p>Jogue este caso em 60 segundos: escolha o comprador, combine o problema, defina o ângulo e lance.</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">Jogar agora</button></div>
+<h2>Campanha 1 · A Verdade Da Techron</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>Desempenho Ideal ao Volante: Conhecimento e Manutenção Automotiva</p></div>
+<p>Manter o motor forte e protegido é a conversa nº 1 do público, mas é a que recebe menos voz de marca na categoria — 8%. O cuidado com o motor também está ausente da própria voz da Caltex nos últimos 90 dias: ESPAÇO LIVRE.</p>
+<p><strong>Insight</strong><br>O Motor por Dentro</p><p>O Motor por Dentro se sustenta porque a Caltex é dona da Techron — a única resposta crível às dúvidas do público sobre cuidado com o motor. Nenhum rival pode apresentar essa prova, então a história é da Caltex para contar, não para tomar emprestada.</p>
+<h3>Como lançar</h3><p>Comece com 'Motor limpo, potência máxima' com metade do esforço. O TOFU diz que motores querem potência, não pontos, o MOFU mostra como a Techron limpa enquanto você dirige e o BOFU diz abasteça hoje — em Reels e TikTok com criadores Entusiastas Modernos de Motores.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-1t1.webp" alt="A categoria vende pontos. Seu motor quer potência." width="156" height="156" loading="lazy"><figcaption><b>Reconhecimento</b> A categoria vende pontos. Seu motor quer potência.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1m1.webp" alt="Como a Techron limpa enquanto você dirige — depósito por depósito." width="156" height="156" loading="lazy"><figcaption><b>Consideração</b> Como a Techron limpa enquanto você dirige — depósito por depósito.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1b1.webp" alt="Abasteça hoje com Caltex Techron." width="157" height="156" loading="lazy"><figcaption><b>Conversão</b> Abasteça hoje com Caltex Techron.</figcaption></figure></div>
+<h2>Campanha 2 · Mais Longe Por Menos</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Savvy Navigator</strong><br>Conveniência e Economia: Desafios do Consumidor no Dia a Dia</p></div>
+<p>Valor do dia a dia, recompensas e conveniência passaram de 6% para 22% da conversa em um ano, e o veredito é DISPUTADO. Os rivais já estão aqui, então o movimento é diferenciar e aprofundar, não gritar mais alto.</p>
+<p><strong>Insight</strong><br>Momentos de valor acima da economia.</p><p>'Momentos de valor acima da economia' é crível porque a Caltex já tem as ferramentas — Caltex Rewards, CaltexGO e StarCash transformam cada abastecimento em valor mensurável. Você está descrevendo um sistema que os motoristas podem usar hoje.</p>
+<h3>Como lançar</h3><p>Comece com 'Abasteça os momentos que realmente importam' com 30% do esforço. O TOFU diz que a maioria dos abastecimentos não devolve nada, o MOFU demonstra toque, abasteça, vá na bomba e o BOFU pede que os motoristas entrem no Rewards — no ritmo dos picos de dia de pagamento e de ida à escola.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-2t1.webp" alt="Todo abastecimento deveria devolver alguma coisa. A maioria não devolve." width="156" height="157" loading="lazy"><figcaption><b>Reconhecimento</b> Todo abastecimento deveria devolver alguma coisa. A maioria não devolve.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2m1.webp" alt="Toque, abasteça, vá — CaltexGO em dez segundos." width="156" height="157" loading="lazy"><figcaption><b>Consideração</b> Toque, abasteça, vá — CaltexGO em dez segundos.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2b1.webp" alt="Entre hoje no Caltex Rewards." width="157" height="157" loading="lazy"><figcaption><b>Conversão</b> Entre hoje no Caltex Rewards.</figcaption></figure></div>
+<h2>Campanha 3 · Aproveite A Jornada</h2>
+<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Adventurous Soul</strong><br>Renovando Laços e Fidelidade na Comunidade por Meio do Engajamento Local</p></div>
+<p>Comunidade e fidelidade é o território mais barulhento — 41% da voz da categoria, contra 31% antes — e está BLOQUEADO porque os concorrentes dominam a fidelidade genérica. Não entre de frente; entre pela lente da jornada.</p>
+<p><strong>Insight</strong><br>O reconhecimento transforma fidelidade em comunidade.</p><p>A Caltex tem permissão de slogan aqui — 'Enjoy the Journey' já é a sua frase — e o material se apoia no reconhecimento do Grab que ela já promove. Uma comunidade guiada pelo reconhecimento amplia o que a marca já faz; não é uma nova alegação.</p>
+<h3>Como lançar</h3><p>Comece com a proposta da jornada com 20% do esforço, mas deixe este pilar assumir as semanas da Merdeka e do Dia da Malásia. O TOFU homenageia os heróis do dia a dia, o MOFU mostra as jornadas que importam e o BOFU convida os motoristas a dirigir mais longe, juntos.</p>
+<h3>Conceitos criativos</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-3t1.webp" alt="Por trás de cada jornada, alguém mantém a Malásia em movimento." width="156" height="156" loading="lazy"><figcaption><b>Reconhecimento</b> Por trás de cada jornada, alguém mantém a Malásia em movimento.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3m1.webp" alt="As jornadas que importam, abastecidas pela Caltex." width="156" height="156" loading="lazy"><figcaption><b>Consideração</b> As jornadas que importam, abastecidas pela Caltex.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3b1.webp" alt="Neste Merdeka, dirija mais longe, juntos." width="157" height="156" loading="lazy"><figcaption><b>Conversão</b> Neste Merdeka, dirija mais longe, juntos.</figcaption></figure></div>
+<h2>O que a análise cobriu</h2><dl class="case-figs"><div><dd>12</dd><dt>meses de conteúdo analisados</dt></div><div><dd>4</dd><dt>marcas comparadas</dt></div><div><dd>3</dd><dt>pilares estratégicos</dt></div><div><dd>9</dd><dt>propostas</dt></div><div><dd>27</dd><dt>conceitos criativos</dt></div></dl>
+<h2>O que uma fábrica pode copiar</h2><ol><li>Comece por um comprador real e uma preocupação real, não pela lista de produtos.</li><li>Procure a pergunta que os compradores fazem e os concorrentes não respondem.</li><li>Planeje um conteúdo para cada etapa: primeiro contato, comparação e consulta.</li></ol>
+== insight_quote ==
+O Motor por Dentro
+== insight ==
+O conhecimento empodera quando respeita a roda da escolha.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Quem fez este estudo?
+A: A equipe por trás da ToucHigh. Analisamos o mercado e o conteúdo público da marca com o mesmo motor de IA que move a ToucHigh.
+Q: São anúncios reais?
+A: São conceitos criativos do estudo, não anúncios publicados nem resultados medidos.
+Q: Uma fábrica pode usar o mesmo método?
+A: Sim. O método parte dos concorrentes e dos compradores, por isso funciona para máquinas e peças assim como para marcas de consumo. Agende uma conversa de 30 minutos para ver com os seus produtos.
+== note ==
+A equipe por trás da ToucHigh. Analisamos o mercado e o conteúdo público da marca com o mesmo motor de IA que move a ToucHigh. São conceitos criativos do estudo, não anúncios publicados nem resultados medidos.

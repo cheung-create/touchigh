@@ -1,0 +1,69 @@
+== title ==
+ToucHigh analysiert Tim Hortons Singapore: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen
+== seo_title ==
+ToucHigh analysiert Tim Hortons Singapore: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen | ToucHigh
+== desc ==
+In 12 Monaten Foodie-Inhalten in Singapur machten Creator Entdeckung zur größten Geschichte – und keine Café-Kette, Tim Hortons und seine sechs…
+== dek ==
+In 12 Monaten Foodie-Inhalten in Singapur machten Creator Entdeckung zur größten Geschichte – und keine Café-Kette, Tim Hortons und seine sechs beobachteten Wettbewerber eingeschlossen, erzählt sie.
+== section ==
+Fallstudien
+== tags ==
+Tim Hortons Singapore | Kaffeeketten | Fallstudien
+== keywords ==
+Tim Hortons Singapore, Fallstudien, Kaffeeketten, Persona, Pain Point
+== read ==
+5
+== q ==
+Was hat die ToucHigh-Analyse von Tim Hortons Singapore ergeben?
+== a ==
+In 12 Monaten Foodie-Inhalten in Singapur machten Creator Entdeckung zur größten Geschichte – und keine Café-Kette, Tim Hortons und seine sechs beobachteten Wettbewerber eingeschlossen, erzählt sie.
+== takeaways ==
+- Theo Savory: Kulinarische Entscheidungen meistern: lokale Gastro-Herausforderungen erkunden
+- Janice Tan: Alltagsmomente aufwerten: Verbrauchsbedürfnisse nach Verbindung und Genuss ansprechen
+- Ayla Chen: Komfort und Wellness im urbanen Lebensstil ansprechen
+== alt ==
+ToucHigh analysiert Tim Hortons Singapore: 3 Zielgruppen, 3 Probleme, 3 Kampagnenideen
+== body ==
+<h2>Die Lücke im Markt</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Pain Point</th><th>Angle</th></tr></thead><tbody><tr><td>Theo Savory</td><td>Kulinarische Entscheidungen meistern: lokale Gastro-Herausforderungen erkunden</td><td>Ästhetische und erlebnisbezogene Erwartungen</td></tr><tr><td>Janice Tan</td><td>Alltagsmomente aufwerten: Verbrauchsbedürfnisse nach Verbindung und Genuss ansprechen</td><td>Soziale Verbindung</td></tr><tr><td>Ayla Chen</td><td>Komfort und Wellness im urbanen Lebensstil ansprechen</td><td>Sozialer Beweis</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>Bauen Sie Ihre erste Kampagne</h3><p>Spielen Sie diesen Fall in 60 Sekunden: Käufer wählen, Problem zuordnen, Blickwinkel bestimmen und starten.</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">Jetzt spielen</button></div>
+<h2>Kampagne 1 · Das Entdeckungsziel</h2>
+<div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · Der geschmacksfreudige Entdecker</strong><br>Kulinarische Entscheidungen meistern: lokale Gastro-Herausforderungen erkunden</p></div>
+<p>Entdeckung macht 63 % dessen aus, was Creator für Foodies veröffentlichen, während Tim Hortons und alle sechs Wettbewerber bei 0 % liegen. Das ist FREIRAUM im strengen Sinn – Creator hoch, jede Marke abwesend.</p>
+<p><strong>Insight</strong><br>Der Teller der Wahrnehmung</p><p>Tim Hortons kann diese Geschichte erzählen, weil es etwas Echtes zu entdecken gibt – ein Filialnetz mit Finder, ein unverwechselbares kanadisches Heritage-Menü und eine aktive Matchaya-Kollaboration. Es erweitert, was die Marke schon postet.</p>
+<h3>So wird sie gestartet</h3><p>Starten Sie mit der Produktmerkmal-Linie über entdeckenswerte Filialen. Keine Marke hier schaltet sichtbar Paid, Sie können diese Säule also organisch besetzen – TOFU verkauft die Jagd, MOFU zeigt das Eingießen, BOFU nennt das nächste Tims.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="Viel Kaffee. Zu wenige Orte, die sich lohnen." width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Viel Kaffee. Zu wenige Orte, die sich lohnen.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Das Matcha-Cloud-Eingießen untertitelt sich selbst" width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Das Matcha-Cloud-Eingießen untertitelt sich selbst</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="Dein nächstes Tims steht im Filialfinder" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Dein nächstes Tims steht im Filialfinder</figcaption></figure></div>
+<h2>Kampagne 2 · Kleine Freuden, geteilt</h2>
+<div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · Der Gemeinschaftsverbinder</strong><br>Alltagsmomente aufwerten: Verbrauchsbedürfnisse nach Verbindung und Genuss ansprechen</p></div>
+<p>Alltagsverbindung ist Tim Hortons’ stärkster Strang – 27 % seiner Inhalte gegenüber 14 % bei Wettbewerbern. Das Urteil lautet TEILWEISE, die Aufgabe ist also, Terrain zu vertiefen, das Sie schon halten, nicht neues zu beanspruchen.</p>
+<p><strong>Insight</strong><br>Der Geschmack der Zugehörigkeit</p><p>Die Zugehörigkeitsgeschichte hat schon ein Zuhause – Tim Hortons’ Tagline „Now Brewing Smiles in Singapore“ und die bestehenden Community-first-Beiträge bedeuten, dass Sie eine Stimme erweitern, nicht eine leihen.</p>
+<h3>So wird sie gestartet</h3><p>Starten Sie mit der Aktion – die Deli-Sets für 5/8/10 $ und 30 % Rabatt auf Donut-Boxen machen Teilen leicht umsetzbar. Das festliche Q4-Fenster verstärkt Zusammensein, takten Sie BOFU also um Boxen für Büro und Familientisch.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="Das Beste am Tag ist klein" width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Das Beste am Tag ist klein</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="Zwölf Donuts. Ein sehr lauter Raum." width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Zwölf Donuts. Ein sehr lauter Raum.</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="Buch die Büro-Box für Freitag" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Buch die Büro-Box für Freitag</figcaption></figure></div>
+<h2>Kampagne 3 · Treibstoff für die aktive Stadt</h2>
+<div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · Selbstbestimmter Wellness-Enthusiast</strong><br>Komfort und Wellness im urbanen Lebensstil ansprechen</p></div>
+<p>Active-Lifestyle-Inhalte machen 14 % von Tim Hortons’ eigenem Mix aus, Wettbewerber fehlen, und Wellness-Personas steigen im Creator-Panel. Das Deck stuft es als AUFKOMMEND ein – ein Strang zum Aufbauen, kein Kampf, den man gewinnen muss.</p>
+<p><strong>Insight</strong><br>Die Welle des Wohlbefindens</p><p>Die Story ist glaubwürdig, weil Tim Hortons hier schon auftritt – die Serie Vibe x Tim Hortons Music Run ist real, und die neue Iced-Protein-Latte-Linie gibt Läufern etwas zum Auftanken.</p>
+<h3>So wird sie gestartet</h3><p>Diese Säule hat das geringste Engagement der drei – das am wenigsten besetzte, günstigste Terrain. Bauen Sie sie stetig auf: TOFU benennt den Hunger nach dem Training, MOFU stellt einen Barista-Guss der Pulverdose gegenüber, BOFU führt mit Tims Rewards.</p>
+<h3>Kreativkonzepte</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="Singapur läuft um 6 Uhr morgens. Was tankt es wieder auf?" width="133" height="198" loading="lazy"><figcaption><b>Awareness</b> Singapur läuft um 6 Uhr morgens. Was tankt es wieder auf?</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="Erst Espresso, Protein inklusive" width="133" height="198" loading="lazy"><figcaption><b>Consideration</b> Erst Espresso, Protein inklusive</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Sichere dir deinen Startplatz beim Music Run" width="133" height="198" loading="lazy"><figcaption><b>Conversion</b> Sichere dir deinen Startplatz beim Music Run</figcaption></figure></div>
+<h2>Was die Analyse umfasste</h2><dl class="case-figs"><div><dd>12</dd><dt>Monate Content analysiert</dt></div><div><dd>7</dd><dt>Marken verglichen</dt></div><div><dd>3</dd><dt>Strategie-Säulen</dt></div><div><dd>9</dd><dt>Propositions</dt></div><div><dd>108</dd><dt>Kreativkonzepte</dt></div></dl>
+<h2>Was eine Fabrik übernehmen kann</h2><ol><li>Beginnen Sie mit einem echten Einkäufer und einer echten Sorge, nicht mit der Produktliste.</li><li>Suchen Sie die Frage der Einkäufer, die Ihre Wettbewerber offenlassen.</li><li>Planen Sie je Phase einen Inhalt: erster Kontakt, Vergleich, Anfrage.</li></ol>
+== insight_quote ==
+Der Teller der Wahrnehmung
+== insight ==
+Wenn Umgebungen unsere Sinne ansprechen, werten sie unsere Interaktionen auf und machen aus bloßen Mahlzeiten unvergessliche Momente.
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: Wer hat diese Studie erstellt?
+A: Das Team hinter ToucHigh. Wir haben den Markt und die öffentlichen Inhalte der Marke mit derselben KI-Engine analysiert, die ToucHigh antreibt.
+Q: Sind das echte Anzeigen?
+A: Es sind Kreativkonzepte aus der Studie, keine veröffentlichten Anzeigen oder gemessenen Ergebnisse.
+Q: Kann eine Fabrik dieselbe Methode nutzen?
+A: Ja. Die Methode beginnt bei Wettbewerbern und Einkäufern und eignet sich daher für Maschinen und Teile ebenso wie für Konsummarken. Buchen Sie ein 30-minütiges Gespräch, um sie für Ihre Produkte zu sehen.
+== note ==
+Das Team hinter ToucHigh. Wir haben den Markt und die öffentlichen Inhalte der Marke mit derselben KI-Engine analysiert, die ToucHigh antreibt. Es sind Kreativkonzepte aus der Studie, keine veröffentlichten Anzeigen oder gemessenen Ergebnisse.

@@ -1,0 +1,69 @@
+== title ==
+ToucHigh 分析 Reassured：3 類人群、3 個痛點、3 個行銷思路
+== seo_title ==
+ToucHigh 分析 Reassured：3 類人群、3 個痛點、3 個行銷思路 | ToucHigh
+== desc ==
+Reassured 在 60 天內投放了 15 則廣告、零則自然貼文，而五家對手用 107 則自然貼文建立信任。
+== dek ==
+Reassured 在 60 天內投放了 15 則廣告、零則自然貼文，而五家對手用 107 則自然貼文建立信任。
+== section ==
+案例
+== tags ==
+Reassured | 人壽保險 | 案例
+== keywords ==
+Reassured, 案例, 人壽保險, 人物樣貌, 痛點
+== read ==
+5
+== q ==
+ToucHigh 分析 Reassured 發現了什麼？
+== a ==
+Reassured 在 60 天內投放了 15 則廣告、零則自然貼文，而五家對手用 107 則自然貼文建立信任。
+== takeaways ==
+- Clara Wren：家庭財務安全與保障
+- Jordan Ellis：保障不足的工作年齡成人，1956–96 年出生
+- Liam Foster：財務素養、心理健康與包容
+== alt ==
+ToucHigh 分析 Reassured：3 類人群、3 個痛點、3 個行銷思路
+== body ==
+<h2>市場上的空白</h2>
+<div class="tw"><table><thead><tr><th>人物樣貌</th><th>痛點</th><th>角度</th></tr></thead><tbody><tr><td>Clara Wren</td><td>家庭財務安全與保障</td><td>現時偏誤</td></tr><tr><td>Jordan Ellis</td><td>保障不足的工作年齡成人，1956–96 年出生</td><td>感知財務負擔</td></tr><tr><td>Liam Foster</td><td>財務素養、心理健康與包容</td><td>財務素養落差</td></tr></tbody></table></div>
+<div class="case-play"><div><h3>動手做您的第一個行銷方案</h3><p>用 60 秒玩一遍這個案例：選買家、配痛點、挑角度、上線。</p></div><button type="button" class="btn btn-primary" data-game="case_reassured" data-game-case="reassured" data-track="play-game" aria-haspopup="dialog">開始玩</button></div>
+<h2>方案 1 · 買得起的安心</h2>
+<div class="case-who"><img src="/assets/game/img/p/clara-wren.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Clara Wren · 呵護型守護者</strong><br>家庭財務安全與保障</p></div>
+<p>家庭保障占 Reassured 廣告的 47%，對手也在這裡發文——結論為「競爭激烈」。光靠曝光無法取勝，所以要以簡單與價格讓 Reassured 脫穎而出。</p>
+<p><strong>洞察</strong><br>珍惜當下，但別捨棄明天。</p><p>這個故事請家庭珍惜當下，同時不捨棄明天。Reassured 能讓這件事變得容易，因為它比較英國主要保險公司，找出最優惠的價格——明天的安全，只差一次比較。</p>
+<h3>怎麼上線</h3><p>以促銷為主軸：每月只要 £10，今日的愛守護家人的明天。讓 TOFU 暖心，MOFU 展示報價有多快，BOFU 以「兩分鐘，換數十年保障」收尾。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-1t1.webp" alt="有一天，就是今天" width="400" height="600" loading="lazy"><figcaption><b>認知</b> 有一天，就是今天</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1m1.webp" alt="免體檢。沒有術語。" width="400" height="600" loading="lazy"><figcaption><b>考慮</b> 免體檢。沒有術語。</figcaption></figure><figure><img src="/assets/game/img/c/reassured-1b1.webp" alt="每月 £10 起" width="400" height="600" loading="lazy"><figcaption><b>轉換</b> 每月 £10 起</figcaption></figure></div>
+<h2>方案 2 · 你不知道自己負擔得起的保障</h2>
+<div class="case-who"><img src="/assets/game/img/p/jordan-ellis.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Jordan Ellis · 安穩的供養者</strong><br>保障不足的工作年齡成人，1956–96 年出生</p></div>
+<p>「1956–96 年出生」的保障缺口是 Reassured 自己的領地：其廣告占 53%，對手約為 0%，結論為「Reassured 專屬」。沒有人與它爭奪，所以請繼續在這裡投入。</p>
+<p><strong>洞察</strong><br>最大的負擔，往往是披著恐懼外衣的機會。</p><p>對成本的恐懼是這個故事中的負擔，而 Reassured 有真實的證據可以緩解它——在 Trustpilot 上獲評優異，擁有 90,000+ 則評價。別人的經驗，讓令人卻步的決定變得熟悉。</p>
+<h3>怎麼上線</h3><p>以促銷訊息為主軸——把恐懼化為堅毅——並留在付費投放中，Reassured 應該在那裡守護並優化。TOFU 玩「猜猜價格」，MOFU 展示價格如何決定，BOFU 以接送孩子上學收尾。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-2t1.webp" alt="比你想的便宜" width="400" height="600" loading="lazy"><figcaption><b>認知</b> 比你想的便宜</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2m1.webp" alt="我們比價。你省錢。" width="400" height="600" loading="lazy"><figcaption><b>考慮</b> 我們比價。你省錢。</figcaption></figure><figure><img src="/assets/game/img/c/reassured-2b1.webp" alt="點選你的出生年份" width="400" height="600" loading="lazy"><figcaption><b>轉換</b> 點選你的出生年份</figcaption></figure></div>
+<h2>方案 3 · 破解術語迷霧</h2>
+<div class="case-who"><img src="/assets/game/img/p/liam-foster.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Liam Foster · 財務守護者</strong><br>財務素養、心理健康與包容</p></div>
+<p>財務素養、心理健康與包容占對手自然內容的 55%，而 Reassured 缺席。簡報稱之為自有管道的缺口，而非已證實的空白地帶——你有權進入，所以邊做邊測試需求。</p>
+<p><strong>洞察</strong><br>交談以克服；沉默滋生不確定。</p><p>故事說沉默滋生不確定，而 Reassured 自己的承諾正是答案：無術語的指引，就像和朋友聊天。用平實的話開口，不過就是品牌做自己。</p>
+<h3>怎麼上線</h3><p>把這視為簡報的下一步——為期 13 週的自然內容試點。讓 TOFU 破解術語，MOFU 教你只需要的五個術語，BOFU 提供真人可問，並以每月 £10 起的保障作結。</p>
+<h3>創意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/reassured-3t1.webp" alt="保險 vs 保障？" width="400" height="600" loading="lazy"><figcaption><b>認知</b> 保險 vs 保障？</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3m1.webp" alt="3 個金錢迷思" width="400" height="600" loading="lazy"><figcaption><b>考慮</b> 3 個金錢迷思</figcaption></figure><figure><img src="/assets/game/img/c/reassured-3b1.webp" alt="無壓力聊聊" width="400" height="600" loading="lazy"><figcaption><b>轉換</b> 無壓力聊聊</figcaption></figure></div>
+<h2>分析涵蓋了什麼</h2><dl class="case-figs"><div><dd>157</dd><dt>則付費 + 自然內容已分析</dt></div><div><dd>6</dd><dt>個品牌比較</dt></div><div><dd>3</dd><dt>個策略支柱</dt></div><div><dd>12</dd><dt>則價值主張</dt></div><div><dd>72</dd><dt>個創意概念</dt></div></dl>
+<h2>工廠可以照著做的三件事</h2><ol><li>從一位真實的買家和一個真實的顧慮出發，而不是從產品目錄出發。</li><li>找到買家在問、同行卻沒有回答的問題。</li><li>每個階段準備一則內容：先被看見，再被比較，最後來詢價。</li></ol>
+== insight_quote ==
+珍惜當下，但別捨棄明天。
+== insight ==
+在享受當下與規劃未來之間取得平衡，孕育家庭生活中真正的安全與快樂。
+== prop_intro ==
+
+== prop_items ==
+
+== prop_outro ==
+
+== faq ==
+Q: 這項研究是誰做的？
+A: 由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。
+Q: 這些是真實投放的廣告嗎？
+A: 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。
+Q: 工廠也能用這套方法嗎？
+A: 可以。這套方法從同行和買家出發，消費品牌適用，機械和零組件也適用。預約 30 分鐘溝通，看看您的產品怎麼做。
+== note ==
+由 ToucHigh 背後的團隊完成。我們用驅動 ToucHigh 的同一套 AI 引擎，分析了該品牌所在的市場和公開內容。 它們是研究中的創意概念，不是已發布的廣告，也不代表實測成效。
