@@ -19,30 +19,30 @@ ToucHighによるCaltex Malaysiaの分析で何がわかりましたか？
 == a ==
 マレーシアの燃料ブランドはこぞってレシートを売っています。プロモーション、リワード、ロイヤルティ。その一方で、オーディエンスにとって最大の自動車の話題、エンジンを力強く保つ方法を主導するブランドはありません。それがCaltexの突破口です。
 == takeaways ==
-- The Automotive Innovator: 最高のパフォーマンスを引き出す：自動車の知識とメンテナンス
-- The Savvy Navigator: 利便性と手頃さ：日々の消費者の課題
-- The Adventurous Soul: 地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する
+- オートモーティブ・イノベーター: 最高のパフォーマンスを引き出す：自動車の知識とメンテナンス
+- 賢いナビゲーター: 利便性と手頃さ：日々の消費者の課題
+- 冒険好きな魂: 地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する
 == alt ==
 ToucHighがCaltex Malaysiaの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
-<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</td><td>コントロールへの欲求</td></tr><tr><td>The Savvy Navigator</td><td>利便性と手頃さ：日々の消費者の課題</td><td>損失回避</td></tr><tr><td>The Adventurous Soul</td><td>地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する</td><td>承認欲求</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>オートモーティブ・イノベーター</td><td>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</td><td>コントロールへの欲求</td></tr><tr><td>賢いナビゲーター</td><td>利便性と手頃さ：日々の消費者の課題</td><td>損失回避</td></tr><tr><td>冒険好きな魂</td><td>地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する</td><td>承認欲求</td></tr></tbody></table></div>
 <div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · Techronの真実</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</p></div>
-<p>エンジンを力強く守ることは、オーディエンスの#1の話題でありながら、カテゴリ内でブランドの発信が最も少なく、わずか8%です。Caltex自身の90日間の発信にもエンジンケアはありません：WHITESPACE。</p>
+<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>オートモーティブ・イノベーター</strong><br>最高のパフォーマンスを引き出す：自動車の知識とメンテナンス</p></div>
+<p>エンジンを力強く守ることは、オーディエンスの#1の話題でありながら、カテゴリ内でブランドの発信が最も少なく、わずか8%です。Caltex自身の90日間の発信にもエンジンケアはありません：空白地帯。</p>
 <p><strong>インサイト</strong><br>エンジンの内側</p><p>「エンジンの内側」が成り立つのは、CaltexがTechronを持っているからです。エンジンケアに関するオーディエンスの疑問に対する、唯一の信頼できる答え。競合にはこの証明はできず、借り物ではなくCaltex自身が語れるストーリーです。</p>
 <h3>公開の進め方</h3><p>半分の労力で「クリーンなエンジンで、パワーを最大限に」を軸にします。TOFUでエンジンが求めるのはポイントではなくパワーだと伝え、MOFUでTechronが走りながら洗浄する様子を示し、BOFUで今日の給油を促します。ReelsとTikTokで、モダン・ギアヘッドのクリエイターと展開します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-1t1.webp" alt="カテゴリが売るのはポイント。あなたのエンジンが求めるのはパワー。" width="156" height="156" loading="lazy"><figcaption><b>認知</b> カテゴリが売るのはポイント。あなたのエンジンが求めるのはパワー。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1m1.webp" alt="Techronが走りながら、堆積物を一つひとつ洗浄する仕組み。" width="156" height="156" loading="lazy"><figcaption><b>検討</b> Techronが走りながら、堆積物を一つひとつ洗浄する仕組み。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1b1.webp" alt="今日はCaltex Techronで給油を。" width="157" height="156" loading="lazy"><figcaption><b>コンバージョン</b> 今日はCaltex Techronで給油を。</figcaption></figure></div>
 <h2>キャンペーン2 · より少ない出費で、さらに遠くへ</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Savvy Navigator</strong><br>利便性と手頃さ：日々の消費者の課題</p></div>
-<p>日常の価値、リワード、利便性は、1年で会話の6%から22%へ拡大し、判定は「CONTESTED」。競合はすでに参入済みなので、声を大きくするのではなく、差別化と深掘りが次の一手です。</p>
+<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>賢いナビゲーター</strong><br>利便性と手頃さ：日々の消費者の課題</p></div>
+<p>日常の価値、リワード、利便性は、1年で会話の6%から22%へ拡大し、判定は「競争激化」。競合はすでに参入済みなので、声を大きくするのではなく、差別化と深掘りが次の一手です。</p>
 <p><strong>インサイト</strong><br>節約よりも、大切な瞬間を。</p><p>「節約よりも、大切な瞬間を」が説得力を持つのは、CaltexにはすでにCaltex Rewards、CaltexGO、StarCashという手段があり、給油のたびに目に見える価値が生まれるからです。ドライバーが今日から使える仕組みを語っているのです。</p>
 <h3>公開の進め方</h3><p>施策の30%を「本当に大切な瞬間に、燃料を」に充てます。TOFUでほとんどの給油は何も返さないと伝え、MOFUで給油所での「タップして、給油して、出発」をデモし、BOFUでリワードへの参加を促します。給料日と送り迎えのピークに合わせます。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-2t1.webp" alt="給油のたびに、何かが返ってくるべき。ほとんどはそうではありません。" width="156" height="157" loading="lazy"><figcaption><b>認知</b> 給油のたびに、何かが返ってくるべき。ほとんどはそうではありません。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2m1.webp" alt="タップして、給油して、出発――CaltexGOなら10秒。" width="156" height="157" loading="lazy"><figcaption><b>検討</b> タップして、給油して、出発――CaltexGOなら10秒。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2b1.webp" alt="今日からCaltex Rewardsに参加しよう。" width="157" height="157" loading="lazy"><figcaption><b>コンバージョン</b> 今日からCaltex Rewardsに参加しよう。</figcaption></figure></div>
 <h2>キャンペーン3 · 旅を楽しもう</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Adventurous Soul</strong><br>地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する</p></div>
-<p>コミュニティとロイヤルティは最も声の大きいテリトリーで、カテゴリの発信の41%（31%から上昇）を占めますが、競合が一般的なロイヤルティを押さえているため「BLOCKED」です。正面から入らず、旅というレンズから入りましょう。</p>
+<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>冒険好きな魂</strong><br>地域との関わりを通じて、コミュニティの絆とロイヤルティを再生する</p></div>
+<p>コミュニティとロイヤルティは最も声の大きいテリトリーで、カテゴリの発信の41%（31%から上昇）を占めますが、競合が一般的なロイヤルティを押さえているため「足止め状態」です。正面から入らず、旅というレンズから入りましょう。</p>
 <p><strong>インサイト</strong><br>承認は、ロイヤルティをコミュニティに変える。</p><p>Caltexにはここでタグラインの許諾があります。「Enjoy the Journey」はすでに同社のラインであり、デッキはすでに展開中のGrabへの感謝施策の上に築かれています。承認を軸にしたコミュニティは、ブランドの既存の取り組みを広げるもので、新しい主張ではありません。</p>
 <h3>公開の進め方</h3><p>施策の20%は旅のプロポジションを軸にしつつ、この柱でムルデカ週とマレーシア・デー週を担います。TOFUで日常のヒーローを称え、MOFUで大切な旅を見せ、BOFUでドライバーをみんなでもっと遠くへと誘います。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-3t1.webp" alt="すべての旅の裏には、マレーシアを動かし続ける誰かがいる。" width="156" height="156" loading="lazy"><figcaption><b>認知</b> すべての旅の裏には、マレーシアを動かし続ける誰かがいる。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3m1.webp" alt="大切な旅を、Caltexが支えます。" width="156" height="156" loading="lazy"><figcaption><b>検討</b> 大切な旅を、Caltexが支えます。</figcaption></figure><figure><img src="/assets/game/img/c/caltex-3b1.webp" alt="このムルデカ、みんなでもっと遠くへ。" width="157" height="156" loading="lazy"><figcaption><b>コンバージョン</b> このムルデカ、みんなでもっと遠くへ。</figcaption></figure></div>

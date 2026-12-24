@@ -19,30 +19,30 @@ ToucHighによるBallroom Dance Academyの分析で何がわかりましたか�
 == a ==
 Ballroom Dance Academyは90日間でオーガニック投稿39件を公開しましたが、競合4社は402件を公開し、広告の出稿はゼロでした。自らのカテゴリで最も静かな声です。
 == takeaways ==
-- The Rhythm Seeker: ダンスで力を引き出す：機会と承認をつなぐ
-- The Empowered Family Builder: 総合的なコミュニティへの関わりと成長を育む
-- The Vibrant Trailblazer: ダンスの課題を乗り越える：自信、コミュニティ、スキル
+- リズムシーカー: ダンスで力を引き出す：機会と承認をつなぐ
+- エンパワード・ファミリービルダー: 総合的なコミュニティへの関わりと成長を育む
+- 活気あふれるトレイルブレイザー: ダンスの課題を乗り越える：自信、コミュニティ、スキル
 == alt ==
 ToucHighがBallroom Dance Academyの市場を分析：3つの顧客層と3つの悩み
 == body ==
 <h2>市場に残された空白</h2>
-<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>The Rhythm Seeker</td><td>ダンスで力を引き出す：機会と承認をつなぐ</td><td>地位と居場所は、観客の前で勝ち取るもの。</td></tr><tr><td>The Empowered Family Builder</td><td>総合的なコミュニティへの関わりと成長を育む</td><td>上達は階段であって、跳躍ではない。</td></tr><tr><td>The Vibrant Trailblazer</td><td>ダンスの課題を乗り越える：自信、コミュニティ、スキル</td><td>踊りを阻むのは才能ではなく、恥をかくという想像上のコストだ。</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>ペルソナ</th><th>課題</th><th>アングル</th></tr></thead><tbody><tr><td>リズムシーカー</td><td>ダンスで力を引き出す：機会と承認をつなぐ</td><td>地位と居場所は、観客の前で勝ち取るもの。</td></tr><tr><td>エンパワード・ファミリービルダー</td><td>総合的なコミュニティへの関わりと成長を育む</td><td>上達は階段であって、跳躍ではない。</td></tr><tr><td>活気あふれるトレイルブレイザー</td><td>ダンスの課題を乗り越える：自信、コミュニティ、スキル</td><td>踊りを阻むのは才能ではなく、恥をかくという想像上のコストだ。</td></tr></tbody></table></div>
 <div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · ダンサーが見てもらえる舞台</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Rhythm Seeker</strong><br>ダンスで力を引き出す：機会と承認をつなぐ</p></div>
-<p>承認は、このカテゴリで持続的に最も大きい葛藤であり、毎四半期、投稿の44〜89%を占めます。ブランドも競合も大量に発信しているため、状況は「CONTESTED」。勝つ鍵は、ただ参加することではなく差別化することです。</p>
+<div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>リズムシーカー</strong><br>ダンスで力を引き出す：機会と承認をつなぐ</p></div>
+<p>承認は、このカテゴリで持続的に最も大きい葛藤であり、毎四半期、投稿の44〜89%を占めます。ブランドも競合も大量に発信しているため、状況は「競争激化」。勝つ鍵は、ただ参加することではなく差別化することです。</p>
 <p><strong>インサイト</strong><br>多くのスタジオはダンスを教えます。Ballroom Dance Academyは、踊る姿を見てもらえる場所を与えます</p><p>このストーリーは、BDASがすでに持っているものに根ざしています。AURUM、LLUVIA、ALHAMBRAのガラと選手権、そして国際チャンピオンArkady Bakenovによる競技プログラム。競合は、自分たちが運営していない舞台を真似することはできません。</p>
 <h3>公開の進め方</h3><p>「あなたの練習の先にあるのは、修了証ではなくスポットライト。」を軸にします。承認には39投稿中14投稿を充て、TOFUでダンサーが「見てもらえた」と語り、MOFUでクラスからマンスリー・ソーシャル、ガラの舞台までを示し、BOFUで実際のダンサーにバトンを渡します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/ballroom-1t1.webp" alt="本当に見てもらえた" width="217" height="325" loading="lazy"><figcaption><b>認知</b> 本当に見てもらえた</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-1m1.webp" alt="すべてのリズムシーカーに、物語がある。" width="217" height="325" loading="lazy"><figcaption><b>検討</b> すべてのリズムシーカーに、物語がある。</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-1b1.webp" alt="見てもらいたい。仲間になりたい。" width="132" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 見てもらいたい。仲間になりたい。</figcaption></figure></div>
 <h2>キャンペーン2 · 専門的な指導を行うアカデミー</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-family-builder.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Empowered Family Builder</strong><br>総合的なコミュニティへの関わりと成長を育む</p></div>
-<p>競合は投稿の26.4%をダンス教育に充てていますが、BDASは2.6%です。そのためデッキではこの成長ストランドを「BLOCKED」としています。競合に任せず、取り戻すべき領域です。</p>
+<div class="case-who"><img src="/assets/game/img/p/bda-family-builder.webp" alt="" width="96" height="96" loading="lazy"><p><strong>エンパワード・ファミリービルダー</strong><br>総合的なコミュニティへの関わりと成長を育む</p></div>
+<p>競合は投稿の26.4%をダンス教育に充てていますが、BDASは2.6%です。そのためデッキではこの成長ストランドを「足止め状態」としています。競合に任せず、取り戻すべき領域です。</p>
 <p><strong>インサイト</strong><br>Ballroom Dance Academyは、文字どおり「専門的な指導とコーチングを行うアカデミー」</p><p>BDASがこう言えるのは、すでに事実だからです。ポジショニングは「シンガポール最高峰のプロフェッショナル・ボールルーム・スクール」。スタンダード、ラテン、ニューヴォーグにわたる、ビギナー体験からファンデーション、オープンへの本物の道筋があります。</p>
 <h3>公開の進め方</h3><p>「単なるレッスンではなく、階段を上り始めよう。」を軸にします。計画は指導に比重を移し、TOFUで週ごとの本物の上達を見せ、MOFUで道のりを一段ずつ示し、BOFUで/beginnersへ誘導して予約につなげます。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/ballroom-2t1.webp" alt="今年一番の決断だった" width="217" height="325" loading="lazy"><figcaption><b>認知</b> 今年一番の決断だった</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-2m1.webp" alt="BDASでのエンパワード・ファミリービルダーの歩み" width="217" height="325" loading="lazy"><figcaption><b>検討</b> BDASでのエンパワード・ファミリービルダーの歩み</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-2b1.webp" alt="行き詰まることへの不安。" width="132" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 行き詰まることへの不安。</figcaption></figure></div>
 <h2>キャンペーン3 · 誰でも踊れる場所（Anyone Can Dance）</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-vibrant-trailblazer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Vibrant Trailblazer</strong><br>ダンスの課題を乗り越える：自信、コミュニティ、スキル</p></div>
-<p>自信に関するコンテンツは2025年9月までほぼゼロでしたが、その後増え続けており、デッキの評価は「EMERGING」です。まだ1サイクルだけなので、カテゴリが混み合う前に押さえる、初期の賭けとして扱いましょう。</p>
+<div class="case-who"><img src="/assets/game/img/p/bda-vibrant-trailblazer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>活気あふれるトレイルブレイザー</strong><br>ダンスの課題を乗り越える：自信、コミュニティ、スキル</p></div>
+<p>自信に関するコンテンツは2025年9月までほぼゼロでしたが、その後増え続けており、デッキの評価は「台頭中」です。まだ1サイクルだけなので、カテゴリが混み合う前に押さえる、初期の賭けとして扱いましょう。</p>
 <p><strong>インサイト</strong><br>Ballroom Dance Academyははっきりと言います。「ニューカマーも初心者も、あらゆるレベルの方を歓迎します。」</p><p>BDASはすでに、あらゆるレベルの方を歓迎すると明言しており、キッズクラスと4週間のビギナー体験も運営しています。「誰もが居場所を持てる」は、新たな約束ではなく、すでにあるものの説明です。</p>
 <h3>公開の進め方</h3><p>「不器用な足でも大丈夫。あとは私たちにお任せください。」を軸にします。この柱は有料の入口でもあります。競合の広告は、キッズ43%、自信30%、誰でも踊れる23%で、BDASは何も出稿していません。BOFUは/beginnersへ誘導しましょう。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/ballroom-3t1.webp" alt="もう夢中" width="217" height="325" loading="lazy"><figcaption><b>認知</b> もう夢中</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-3m1.webp" alt="あなたの旅。あなたのダンス。" width="217" height="325" loading="lazy"><figcaption><b>検討</b> あなたの旅。あなたのダンス。</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-3b1.webp" alt="私、運動音痴で。" width="132" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 私、運動音痴で。</figcaption></figure></div>

@@ -30,19 +30,19 @@ ToucHighがinDrive Philippinesの市場を分析：3つの顧客層と3つの悩
 <div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_indrive" data-game-case="indrive" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 運賃を自分で決める</h2>
 <div class="case-who"><img src="/assets/game/img/p/isaiah-corpuz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Isaiah Corpuz</strong><br>ライドシェアの悩みを乗り越える：料金、安全、コントロール</p></div>
-<p>まさにこの葛藤について、inDriveはすでに圧倒的な声です。直近の四半期では21件中18件、86%。判定は「CLAIMABLE / OWNED」で、追いかけるのではなく、すでに握っている領域を守る立場です。</p>
+<p>まさにこの葛藤について、inDriveはすでに圧倒的な声です。直近の四半期では21件中18件、86%。判定は「獲得可能・保有」で、追いかけるのではなく、すでに握っている領域を守る立場です。</p>
 <p><strong>インサイト</strong><br>信頼の価格</p><p>公正さは借り物ではありません。Google Adsで最もタグ付けされたブランド特性であり、手頃さの75件に対して91件検出され、グローバルのタグラインとも一致します。だからこそ「信頼の価格」に説得力があります。</p>
 <h3>公開の進め方</h3><p>すべてのバナーで「一緒に運賃を決める」を軸にします。TOFUで「料金は本当は誰が決めるべき？」と問いかけ、MOFUで乗車前に運賃に合意する様子を示し、BOFUでリスクを取り除きます。オファーが気に入らなければ、断るだけ。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-1t1.webp" alt="乗車料金は、本来誰が決めるべき？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 乗車料金は、本来誰が決めるべき？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1m1.webp" alt="乗車前に運賃を設定し、合意しよう。" width="297" height="198" loading="lazy"><figcaption><b>検討</b> 乗車前に運賃を設定し、合意しよう。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-1b1.webp" alt="運賃を投稿して、今日から乗ろう。" width="297" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 運賃を投稿して、今日から乗ろう。</figcaption></figure></div>
 <h2>キャンペーン2 · 安全と信頼</h2>
 <div class="case-who"><img src="/assets/game/img/p/karla-limon.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Karla Limon</strong><br>ライドシェアサービスの安全性と信頼を高める</p></div>
-<p>安全と信頼は8四半期のうち少なくとも4四半期で再登場し、Angkasが毎回85〜100%のシェアを握っています。あなたにとっては「WHITESPACE」。inDriveがこれまで一度も主張してこなかった、継続的な領域で、作り出した空白ではありません。</p>
+<p>安全と信頼は8四半期のうち少なくとも4四半期で再登場し、Angkasが毎回85〜100%のシェアを握っています。あなたにとっては「空白地帯」。inDriveがこれまで一度も主張してこなかった、継続的な領域で、作り出した空白ではありません。</p>
 <p><strong>インサイト</strong><br>信頼のライド</p><p>「信頼のライド」は、inDriveの広告がすでに発しているシグナルの上に築かれています。自社のGoogle Adsのブランド特性のうち、信頼性は69回タグ付けされています。誰が運転するかを示すことで、その特性が目に見える証拠に変わります。</p>
 <h3>公開の進め方</h3><p>約束ではなく、証拠で先導します。TOFUで乗車が安全だと感じられる条件を問いかけ、MOFUで予約前にドライバーの評価を見せ、BOFUで評価に不安を感じたらキャンセルできると伝えます。ステージごとに12コンセプト、横長のディスプレイバナーで展開します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-2t1.webp" alt="乗車が安全だと感じられる決め手は何？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 乗車が安全だと感じられる決め手は何？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2m1.webp" alt="予約前にドライバーの評価を確認。" width="297" height="198" loading="lazy"><figcaption><b>検討</b> 予約前にドライバーの評価を確認。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-2b1.webp" alt="次の乗車で、評価のあるドライバーを予約しよう。" width="297" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 次の乗車で、評価のあるドライバーを予約しよう。</figcaption></figure></div>
 <h2>キャンペーン3 · 時間と渋滞</h2>
 <div class="case-who"><img src="/assets/game/img/p/alonzo-cruz.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Alonzo V. Cruz</strong><br>都市の渋滞を乗り越える：効率的な交通ソリューションの必要性</p></div>
-<p>渋滞と無駄な時間は毎四半期登場しますが、MaximとAngkasは、一般的な渋滞への不満として語っているだけです。判定は「CONTESTED（差別化可能）」。混み合った葛藤ですが、あなたの切り口ではありません。</p>
+<p>渋滞と無駄な時間は毎四半期登場しますが、MaximとAngkasは、一般的な渋滞への不満として語っているだけです。判定は「競争激化（差別化可能）」。混み合った葛藤ですが、あなたの切り口ではありません。</p>
 <p><strong>インサイト</strong><br>損失の曲がりくねった道を進む</p><p>この領域で、あなたは新参者ではありません。inDriveはすでに渋滞をめぐる会話の中で、少数派ながら実質的なシェアを持っています。乗客はドライバーのオファーを比べて1つを選ぶため、「損失の曲がりくねった道を進む」には製品の裏付けがあります。</p>
 <h3>公開の進め方</h3><p>「手元に残る時間」を軸にします。TOFUで渋滞は本当に避けられないのかと問いかけ、MOFUで乗車前にリアルタイムのルートを見せ、BOFUでピーク時の乗車を1回試してみるよう促します。すべての見出しとCTAは9語以内で。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/indrive-3t1.webp" alt="渋滞にはまるのは、今や本当に避けられないこと？" width="297" height="198" loading="lazy"><figcaption><b>認知</b> 渋滞にはまるのは、今や本当に避けられないこと？</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3m1.webp" alt="近道を知っているドライバーを選ぼう。" width="297" height="198" loading="lazy"><figcaption><b>検討</b> 近道を知っているドライバーを選ぼう。</figcaption></figure><figure><img src="/assets/game/img/c/indrive-3b1.webp" alt="今日の通勤に、最速のオファーを予約しよう。" width="297" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 今日の通勤に、最速のオファーを予約しよう。</figcaption></figure></div>

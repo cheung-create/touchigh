@@ -30,19 +30,19 @@ ToucHighがThomson Medicalの市場を分析：3つの顧客層と3つの悩み
 <div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_thomson" data-game-case="thomson" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 家族の絆とマイルストーンづくり</h2>
 <div class="case-who"><img src="/assets/game/img/p/lina-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lina Tan · 家族の暮らしを楽しく設計する人</strong><br>儚い子ども時代の瞬間を慈しむ：現代の子育ての苦労</p></div>
-<p>この葛藤はオーディエンスコンテンツの26.5%を占めますが、Thomson Medicalは0%で、12か月間ずっと高い水準でした。デッキで唯一の「WHITESPACE」判定で、手つかずの領域であり、最初に投資すべき場所です。</p>
+<p>この葛藤はオーディエンスコンテンツの26.5%を占めますが、Thomson Medicalは0%で、12か月間ずっと高い水準でした。デッキで唯一の「空白地帯」判定で、手つかずの領域であり、最初に投資すべき場所です。</p>
 <p><strong>インサイト</strong><br>真のつながりは、完璧さではなく、共有された不完全さの中で花開く。</p><p>Thomson Medicalがこのストーリーを語れるのは、妊娠から子ども時代、その先まで、家族に寄り添うひとつのグループとして全行程に関わっているからです。語るマイルストーンは、自らがケアするものです。</p>
 <h3>公開の進め方</h3><p>計画の26%を占める最大の柱です。小児科・子どもの健康を軸に、TOFUで計画外の瞬間を祝い、MOFUで家族を知るケアチームを見せ、BOFUで次のマイルストーン健診を予約してもらいます。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-1t1.webp" alt="完璧な写真が大切なのではない。そこにいることが大切。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 完璧な写真が大切なのではない。そこにいることが大切。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1m1.webp" alt="予定どおりにいかない日のための、私たちの小児科チーム。" width="133" height="198" loading="lazy"><figcaption><b>検討</b> 予定どおりにいかない日のための、私たちの小児科チーム。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-1b1.webp" alt="お子さまの次のマイルストーン健診を予約。" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> お子さまの次のマイルストーン健診を予約。</figcaption></figure></div>
 <h2>キャンペーン2 · 親の心の負担と、現代家族のプレッシャー</h2>
 <div class="case-who"><img src="/assets/game/img/p/lian-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Lian Tan · ナーチャリング・ジャグラー</strong><br>現代の人間関係と、個人の幸福の複雑さを乗り越える</p></div>
-<p>心の負担はThomson Medicalのコンテンツの15.2%、競合は17.1%で「PARTIAL」。近いものの、わずかに声量で負けています。12か月間オーディエンスでは高い水準でした。守り、深めましょう。</p>
+<p>心の負担はThomson Medicalのコンテンツの15.2%、競合は17.1%で「部分的」。近いものの、わずかに声量で負けています。12か月間オーディエンスでは高い水準でした。守り、深めましょう。</p>
 <p><strong>インサイト</strong><br>完璧は蜃気楼。現実の混沌を受け入れよう。</p><p>完璧を手放そうと親に伝えるのは、ファミリーケアで長い実績を持つブランドからのほうが響きます。Thomson Medicalの女性、子ども、ファミリーヘルスの歴史は、1979年から45年以上です。</p>
 <h3>公開の進め方</h3><p>グループ全体の1,000人以上の専門家を軸にします。サポートには顔が必要です。TOFUで負担を声に出して名付け、MOFUで「調子はどうですか」と尋ねるGPやカウンセラーを見せ、BOFUで約束なしの会話を1回提案します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-2t1.webp" alt="子育ては、業績評価ではない。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 子育ては、業績評価ではない。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2m1.webp" alt="私たちのチームは、診断だけでなく、負担を一緒に背負います。" width="133" height="198" loading="lazy"><figcaption><b>検討</b> 私たちのチームは、診断だけでなく、負担を一緒に背負います。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-2b1.webp" alt="ファミリーウェルネス・チェックインを予約。" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> ファミリーウェルネス・チェックインを予約。</figcaption></figure></div>
 <h2>キャンペーン3 · 新米の親の不安と、産後の孤立／サポート</h2>
 <div class="case-who"><img src="/assets/game/img/p/mei-lin-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Mei Lin Tan · 絆を育む人</strong><br>親になる感情の旅路を乗り越える</p></div>
-<p>このテーマは、前年はずっと不在だったのが、ウィンドウあたり0件から26.5件に上昇しました。Thomson Medicalはすでにコンテンツの39.4%を充て、競合は14.6%。「AUDIENCE LEFT」なので、リカバリーを主導しましょう。</p>
+<p>このテーマは、前年はずっと不在だったのが、ウィンドウあたり0件から26.5件に上昇しました。Thomson Medicalはすでにコンテンツの39.4%を充て、競合は14.6%。「視聴者離れ」なので、リカバリーを主導しましょう。</p>
 <p><strong>インサイト</strong><br>比較は不満を生むが、つながりは成長を育む。</p><p>Thomson Medicalはシンガポールで初めて院内にIVFクリニックを備えた民間病院なので、赤ちゃんが来る前からケアを始められます。比較よりつながりというストーリーを、最初から語れるのです。</p>
 <h3>公開の進め方</h3><p>産後ケアを軸にして、この柱に24%のウェイトを与えます。TOFUで出産後の孤立の実態を見せ、MOFUで初日から相談することを当たり前に感じさせ、BOFUで産後健診を予約してもらいます。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/thomson-3t1.webp" alt="新米ママになることは、誰かとの競争ではない。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 新米ママになることは、誰かとの競争ではない。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3m1.webp" alt="感情の旅路のすべてのステージに、私たちの産婦人科チーム。" width="133" height="198" loading="lazy"><figcaption><b>検討</b> 感情の旅路のすべてのステージに、私たちの産婦人科チーム。</figcaption></figure><figure><img src="/assets/game/img/c/thomson-3b1.webp" alt="産後の心のウェルビーイング・チェックを予約。" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 産後の心のウェルビーイング・チェックを予約。</figcaption></figure></div>
