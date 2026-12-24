@@ -15,13 +15,13 @@
  * WEB_FORM_URL is a questionnaire that opens in any browser without a login (腾讯问卷). Once it is set, the
  * booking buttons go straight to it on every device, and nothing of the above is used any more.
  *
- *   WEB_FORM_URL the questionnaire link ('' = not in use yet)
+ *   WEB_FORM_URL the questionnaire link ('' = not in use, the buttons then work as described above)
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
  */
 (function () {
-  var WEB_FORM_URL = '';   // https://wj.qq.com/s2/...
+  var WEB_FORM_URL = 'https://wj.qq.com/s2/29178998/5yal/';
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
   var BIZ_QR_IMG = '';
