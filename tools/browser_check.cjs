@@ -11,7 +11,8 @@
  *     phones and CI machines use other fonts than this one; if the nav links are folded,
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
- *   - booking opens the WeCom form popup on Chinese pages and the Calendly popup on all other pages
+ *   - booking opens the questionnaire (or, when lead-form.js has no WEB_FORM_URL, the WeCom form popup) on Chinese
+ *     pages and the Calendly popup on all other pages
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
  */
@@ -154,7 +155,8 @@ async function checkClicks(page, base, url) {
   const out = await page.evaluate(([home]) => {
     addEventListener('click', e => e.preventDefault());                       // stay on the page
     const events = () => dataLayer.filter(a => a[0] === 'event');
-    const res = [];
+    const res = [], opened = [];
+    window.open = u => { opened.push(String(u)); return null; };              // the questionnaire opens in a new tab
     for (const a of document.querySelectorAll('a[href]')) {
       const h = a.getAttribute('href');
       if (a.dataset.short || a.closest('.thlf-back')) continue;
@@ -163,12 +165,12 @@ async function checkClicks(page, base, url) {
           : home && h.startsWith('/blog/') ? 'blog_click'
             : home && /^https:\/\/(dl\.acm|doi)\.org\//.test(h) ? 'paper_click' : null;
       if (!want) continue;
-      const before = events().length, cal = (window.__cal || []).length;
+      const before = events().length, cal = (window.__cal || []).length, tabs = opened.length;
       a.click();
       const got = events().slice(before), hit = got.filter(e => e[1] === want);
       const form = document.querySelector('.thlf-back');
       const bad = hit.length !== 1 ? `${want} sent ${hit.length} times` : !(hit[0][2] || {}).location ? `${want} has no location` : null;
-      const popup = want === 'book_call_click' ? (form ? 'form' : (window.__cal || []).length > cal ? 'calendly' : 'none') : null;
+      const popup = want === 'book_call_click' ? (form ? 'form' : /^https:\/\/wj\.qq\.com\/s2\/\d+\/\w+\/$/.test(opened[tabs]) ? 'form' : (window.__cal || []).length > cal ? 'calendly' : 'none') : null;
       if (form) form.querySelector('.thlf-x').click();
       res.push({ want, text: a.textContent.trim().slice(0, 30), loc: hit[0] && (hit[0][2] || {}).location, bad, popup });
     }
@@ -177,7 +179,7 @@ async function checkClicks(page, base, url) {
   if (!out.some(r => r.want === 'book_call_click')) failures.push(`${url}: no booking link found`);
   for (const r of out) {
     if (r.bad) failures.push(`${url}: "${r.text}" ${r.bad}`);
-    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the WeCom form' : 'Calendly'}`);
+    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the questionnaire' : 'Calendly'}`);
   }
   return out.length;
 }
