@@ -4,11 +4,10 @@
     python3 tools/build_china.py OUT_DIR
 
 What it produces (a plain static folder; upload its contents to the web root of touchigh.com):
-  * Simplified-Chinese pages are canonical on https://touchigh.com (so Baidu indexes them there) and
-    carry the same hreflang cluster as touchigh.ai: zh-CN -> touchigh.com, every other language and
-    x-default -> touchigh.ai. Google then shows touchigh.com to searchers in mainland China and
-    touchigh.ai everywhere else, with no duplicate-content conflict.
-  * Pages in other languages are copied unchanged (still canonical on touchigh.ai).
+  * Simplified-Chinese pages are canonical on https://touchigh.com (so Baidu indexes them there)
+    and carry a zh-CN / x-default hreflang cluster, with no duplicate-content conflict.
+  * Only Simplified-Chinese and English pages are shipped; all other languages, their
+    localized assets and their sitemaps are excluded from the China edition.
   * Nothing loads from Google: Google Fonts is replaced by self-hosted Inter + system CJK fonts, and the
     shared analytics loader (/assets/js/ta.js) never loads Google Analytics on touchigh.com; it loads
     Baidu Tongji instead once its key is set there.
@@ -40,6 +39,19 @@ ALT = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="https://touchi
 URL = re.compile(r'https://touchigh\.ai(/[^"\'\s<>)\\]*)?')
 HTML_LANG = re.compile(r'<html[^>]*\slang="([^"]+)"')
 
+# China edition ships only Simplified Chinese and English; other locales stay off touchigh.com.
+KEEP_LANGS = {"zh-Hans", "en"}
+DROP_LANGS = {"ar", "de", "es", "fil", "fr", "hi", "id", "ja", "ko", "ms",
+              "pt", "ru", "th", "vi", "zh-hant"}
+DROP_LANG_SUFFIX = re.compile(r"-(%s)\.[a-z0-9]+$" % "|".join(sorted(DROP_LANGS)))
+LMENU = re.compile(r"(<!--lmenu-->)(.*?)(<!--/lmenu-->)", re.S)
+LMENU_ITEM = re.compile(r"[ \t]*<li><a [^>]*\bhreflang=\"([^\"]+)\"[^>]*>.*?</a></li>\n?", re.S)
+HREFLANG = re.compile(r"(<!--hreflang-->)(.*?)(<!--/hreflang-->)", re.S)
+HREFLANG_LINE = re.compile(r"[ \t]*<link rel=\"alternate\" hreflang=\"([^\"]+)\"[^>]*>\n?")
+KEEP_HREFLANG = {"zh-Hans", "zh-CN", "en", "x-default"}
+ALANGS = re.compile(r'<div class="a-langs">.*?</div>', re.S)
+ALANGS_LINK = re.compile(r'<a [^>]*\bhreflang="([^"]+)"[^>]*>.*?</a>', re.S)
+
 
 def tracked_files():
     try:
@@ -66,6 +78,41 @@ def page_path(rel):
     return "/" + rel
 
 
+def keep_file(rel, lang_of):
+    """Keep only zh-Hans / en HTML and assets that are not locale-specific."""
+    parts = rel.split("/")
+    if parts[0] in DROP_LANGS:
+        return False
+    if len(parts) > 2 and parts[0] == "blog" and parts[1] in DROP_LANGS:
+        return False
+    if rel.endswith(".html"):
+        return lang_of.get(page_path(rel)) in KEEP_LANGS
+    if DROP_LANG_SUFFIX.search(parts[-1]):
+        return False
+    return True
+
+
+def trim_language_blocks(s):
+    """Remove non-zh/en options from the language menu, hreflang cluster and
+    the per-article "other language versions" block."""
+    def _menu(m):
+        body = LMENU_ITEM.sub(lambda x: x.group(0) if x.group(1) in KEEP_LANGS else "", m.group(2))
+        return m.group(1) + body + m.group(3)
+
+    def _hreflang(m):
+        body = HREFLANG_LINE.sub(lambda x: x.group(0) if x.group(1) in KEEP_HREFLANG else "", m.group(2))
+        return m.group(1) + body + m.group(3)
+
+    def _alangs(m):
+        body = ALANGS_LINK.sub(lambda x: x.group(0) if x.group(1) in KEEP_LANGS else "", m.group(0))
+        return body if ALANGS_LINK.search(body) else ""
+
+    s = LMENU.sub(_menu, s)
+    s = HREFLANG.sub(_hreflang, s)
+    s = ALANGS.sub(_alangs, s)
+    return s
+
+
 def main(out):
     cfg = json.load(open(CFG_FILE, encoding="utf-8")) if os.path.exists(CFG_FILE) else {}
     files = [f for f in tracked_files() if f.split("/")[0] not in SKIP_TOP and os.path.exists(os.path.join(ROOT, f))]
@@ -73,13 +120,15 @@ def main(out):
         shutil.rmtree(out)
     os.makedirs(out)
 
-    # 1) language of every page, so links can be sent to the right host
+    # 1) language of every page (full set, so URL rewriting still knows every locale),
+    #    then whitelist files for the China edition
     lang_of = {}
     for rel in files:
         if rel.endswith(".html"):
             head = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read(4000)
             m = HTML_LANG.search(head)
             lang_of[page_path(rel)] = m.group(1) if m else ""
+    files = [f for f in files if keep_file(f, lang_of)]
 
     def to_com(path):
         """True when an absolute touchigh.ai URL with this path should point to touchigh.com."""
@@ -116,7 +165,7 @@ def main(out):
         if cfg.get(key):
             verify += '<meta name="%s" content="%s" />\n' % (name, cfg[key])
 
-    n_zh = n_html = 0
+    n_zh = n_en = n_html = 0
     for rel in files:
         src, dst = os.path.join(ROOT, rel), os.path.join(out, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -125,6 +174,7 @@ def main(out):
             continue
         s = open(src, encoding="utf-8").read()
         n_html += 1
+        s = trim_language_blocks(s)
         # Google Fonts -> self-hosted
         m = GFONT.search(s)
         if m:
@@ -134,6 +184,8 @@ def main(out):
             n_zh += 1
             s = fix_alternates(rewrite_urls(s))
             s = s.replace('<html lang="zh-Hans"', '<html lang="zh-Hans" data-edition="cn"', 1)
+        elif lang_of.get(page_path(rel)) == "en":
+            n_en += 1
         if cfg.get("head_snippet") and not rel.startswith("login/") and "/assets/js/track.js" not in s:
             s = s.replace("</head>", cfg["head_snippet"] + "\n</head>", 1)
         if rel == "index.html" and verify:
@@ -166,7 +218,8 @@ def main(out):
         s = open(feed, encoding="utf-8").read()
         open(feed, "w", encoding="utf-8").write(rewrite_urls(s))
 
-    print("China edition: %d pages (%d Simplified Chinese, canonical on touchigh.com) -> %s" % (n_html, n_zh, out))
+    print("China edition: %d pages (%d Simplified Chinese, %d English; other languages excluded) -> %s"
+          % (n_html, n_zh, n_en, out))
 
 
 if __name__ == "__main__":
