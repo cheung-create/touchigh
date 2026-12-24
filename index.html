@@ -282,10 +282,10 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </style>
 <link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">
 <link rel="stylesheet" href="/assets/css/lang-menu.css">
-<!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens. -->
+<!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=1" media="(max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=2" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 </head>
 <body>
@@ -1257,7 +1257,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
     loadCalendly();
   };
 
-  // Calendly popup widget. Chinese pages do not load it: their booking buttons open the WeCom form
+  // Calendly popup widget. Chinese pages do not load it: their booking buttons open a questionnaire
   // (assets/js/lead-form.js), and calendly.com is slow or blocked in mainland China.
   function loadCalendly(){
     if(/^zh/i.test(document.documentElement.lang)||document.getElementById('cal-widget')) return;
@@ -1319,8 +1319,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.2}).observe(sec);else{seen=true;run();}
 })();
 </script>
-<script src="/assets/js/mobile.js?v=1" defer onerror="document.documentElement.classList.remove('mjs')"></script>
+<script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
 <script src="/assets/js/campaign-game.js?v=2" defer></script>
-<script src="/assets/js/lead-form.js" defer></script>
+<script src="/assets/js/lead-form.js?v=2" defer></script>
 </body>
 </html>

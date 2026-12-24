@@ -3,7 +3,7 @@
  * and the folding rows are not buttons. Sets classes and attributes only, never inline styles: the page's CSS
  * selects on style="…". */
 (function () {
-  var phone = matchMedia('(max-width: 767px)');
+  var phone = matchMedia('screen and (max-width: 767px)');
   var all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var main = document.getElementById('main');
   if (!main) return;
@@ -87,11 +87,12 @@
   var bar = document.getElementById('m-bar'), top = main.querySelector('.m-cta'), end = main.querySelector('.m-final');
   if (bar && top && end && 'IntersectionObserver' in window) {
     var past = false, done = false;
-    var watch = function (el, set) {
-      new IntersectionObserver(function (es) { set(es[es.length - 1]); bar.classList.toggle('on', past && !done); }).observe(el);
+    // the watched area has no end below (hero button) or above (closing part), so a jump cannot skip over it
+    var watch = function (el, area, set) {
+      new IntersectionObserver(function (es) { set(es[es.length - 1].isIntersecting); bar.classList.toggle('on', past && !done); }, { rootMargin: area }).observe(el);
     };
-    watch(top, function (e) { past = !e.isIntersecting && e.boundingClientRect.bottom < 80; });
-    watch(end, function (e) { done = e.isIntersecting || e.boundingClientRect.top < 0; });
+    watch(top, '-72px 0px 99999px 0px', function (seen) { past = !seen; });
+    watch(end, '99999px 0px 0px 0px', function (seen) { done = seen; });
   }
 
   function fit() {

@@ -231,12 +231,14 @@
     try { gtag('event', 'lead_form_open', { location: where }); } catch (e) {}
   }
 
+  var leaving = 0;
   // capture phase, so the Calendly handlers on the same links never run on Chinese pages
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="calendly.com/a-touchigh"]');
     if (!a || !lang()) return;
     e.preventDefault();
     e.stopPropagation();
+    if (leaving) return;
     // stopPropagation above also stops the link's own onclick (book()), so send its book_call_click here,
     // with the same location name, to keep one booking event across all languages
     var on = /book\(event,\s*'([^']+)'/.exec(a.getAttribute('onclick') || '');
@@ -245,8 +247,10 @@
     if (WEB_FORM_URL) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       // phones: same tab, so the back button returns to the page; desktop: a new tab
-      if (PHONE) location.href = WEB_FORM_URL;
-      else window.open(WEB_FORM_URL, '_blank', 'noopener');
+      if (PHONE) {
+        // a very early tap would leave before the tracker has loaded and could send the two events above
+        leaving = setTimeout(function () { leaving = 0; location.href = WEB_FORM_URL; }, window.google_tag_manager || performance.now() > 4000 ? 0 : 600);
+      } else window.open(WEB_FORM_URL, '_blank', 'noopener');
       return;
     }
     if (/MicroMessenger|wxwork/i.test(navigator.userAgent)) {
