@@ -12,6 +12,15 @@
  *   WeChat   - the button goes straight to the form.
  * Every other language keeps Calendly.
  *
+ * WeChat mini program (off until MP_APPID is filled in): on a phone, outside WeChat, the button then opens the
+ * mini program's booking page straight away; copying the form link and the QR code become the fallback.
+ * It needs a published mini program owned by a company (not a person), with「明文 Scheme 拉起此小程序」switched on
+ * in its admin console: 账号设置 > 基本设置 > 隐私与安全. Nothing has to be set up for the website's domain.
+ * https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/url-scheme.html
+ * Inside WeChat this kind of link does not work, so there the button keeps opening the form itself.
+ *
+ *   MP_APPID     the mini program's AppID, 'wx…' ('' = off)
+ *   MP_PATH      its booking page; the page gets ?from=<which button> as its query
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
@@ -20,6 +29,8 @@
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
   var BIZ_QR_IMG = '';
+  var MP_APPID = '';
+  var MP_PATH = 'pages/book/index';
   if (!FORM_URL) return;
 
   var me = document.currentScript && document.currentScript.src;
@@ -31,6 +42,10 @@
       lead: '留下称呼、电话和方便的时间，我们会在 1 个工作日内通过电话或微信联系您，确认沟通时间。沟通方式可选电话、微信或腾讯会议。',
       steps: ['用微信扫码填写，约 1 分钟', '1 个工作日内，商务同事联系您确认时间', '30 分钟沟通，讲清服务内容和价格'],
       stepsMob: ['在微信或企业微信里填写，约 1 分钟', '1 个工作日内，商务同事联系您确认时间', '30 分钟沟通，讲清服务内容和价格'],
+      stepMp: '在微信小程序里填写，约 1 分钟',
+      mp: '打开微信小程序填写',
+      mpTip: '浏览器询问时，请选「打开」。没有跳转，就再点一次上面的按钮。',
+      mpMore: '打不开？用其他方式填写',
       wx: '在微信里填写',
       wxGo: '已复制链接，正在打开微信…',
       wxTip: '链接已复制。在微信里把它粘贴发给「文件传输助手」，点开就能填写。',
@@ -53,6 +68,10 @@
       lead: '留下稱呼、電話和方便的時間，我們會在 1 個工作日內透過電話或微信聯繫您，確認溝通時間。溝通方式可選電話、微信或騰訊會議。',
       steps: ['用微信掃碼填寫，約 1 分鐘', '1 個工作日內，商務同事聯繫您確認時間', '30 分鐘溝通，講清服務內容和價格'],
       stepsMob: ['在微信或企業微信裡填寫，約 1 分鐘', '1 個工作日內，商務同事聯繫您確認時間', '30 分鐘溝通，講清服務內容和價格'],
+      stepMp: '在微信小程式裡填寫，約 1 分鐘',
+      mp: '開啟微信小程式填寫',
+      mpTip: '瀏覽器詢問時，請選「開啟」。沒有跳轉，就再點一次上面的按鈕。',
+      mpMore: '打不開？用其他方式填寫',
       wx: '在微信裡填寫',
       wxGo: '已複製連結，正在開啟微信…',
       wxTip: '連結已複製。在微信裡把它貼上傳給「檔案傳輸助手」，點開就能填寫。',
@@ -104,7 +123,7 @@
     '.thlf-tip[hidden]{display:none}' +
     '.thlf-url{display:block;margin-top:6px;font-size:13px;word-break:break-all;-webkit-user-select:all;user-select:all;color:#C2571B}' +
     '.thlf-more{margin-top:4px;font-size:13px;color:#4D4541}.thlf-more summary{cursor:pointer;text-decoration:underline;list-style:none}.thlf-more summary::-webkit-details-marker{display:none}' +
-    '.thlf-more .thlf-qr{margin-top:12px}.thlf-more .thlf-qr img{width:150px}' +
+    '.thlf-more .thlf-qr{margin-top:12px}.thlf-more .thlf-qr img{width:150px}.thlf-alt{margin-top:12px}' +
     '.thlf-note{margin:0;padding:14px 36px 18px;border-top:1px solid #F0E6E0;font-size:12px;line-height:1.6;color:#8A7F7A}' +
     '.thlf-note a{color:#4D4541;text-decoration:underline}' +
     '.thlf-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:999px;border:0;background:#F5EFEB;color:#1D1D1D;font-size:20px;line-height:36px;cursor:pointer}' +
@@ -117,6 +136,10 @@
   var PHONE = /Android|iPhone|iPad|iPod|HarmonyOS|Mobile/i.test(navigator.userAgent) ||
     (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
   var WECOM = 'wxwork://wedocs/opendocwithurl?url=' + encodeURIComponent(FORM_URL);
+
+  function mpUrl(where) {
+    return 'weixin://dl/business/?appid=' + MP_APPID + '&path=' + MP_PATH + '&query=' + encodeURIComponent('from=' + where) + '&env_version=release';
+  }
 
   // synchronous copy, so it still counts as part of the tap before WeChat opens
   function copyNow(text) {
@@ -148,7 +171,7 @@
   }
 
   function show(from, where) {
-    var t = TEXT[lang()];
+    var t = TEXT[lang()], mini = PHONE && MP_APPID;
     if (!document.getElementById('thlf-css')) {
       var st = document.createElement('style'); st.id = 'thlf-css'; st.textContent = CSS;
       document.head.appendChild(st);
@@ -162,7 +185,14 @@
     var steps = function (list) {
       return '<ol>' + list.map(function (x, i) { return '<li><b>' + (i + 1) + '</b><span>' + x + '</span></li>'; }).join('') + '</ol>';
     };
-    var side = PHONE ?
+    var side = mini ?
+      '<div class="thlf-act">' +
+        '<a class="thlf-b thlf-b1" href="' + mpUrl(where).replace(/&/g, '&amp;') + '" data-mp>' + t.mp + '</a>' +
+        '<p class="thlf-tip">' + t.mpTip + '</p>' +
+        '<details class="thlf-more"><summary>' + t.mpMore + '</summary><div class="thlf-act thlf-alt">' +
+          '<a class="thlf-b thlf-b2" href="weixin://" data-wx>' + t.wx + '</a>' +
+          '<p class="thlf-tip" data-wxtip hidden></p>' + qrs + '</div></details>' +
+      '</div>' : PHONE ?
       '<div class="thlf-act">' +
         '<a class="thlf-b thlf-b1" href="weixin://" data-wx>' + t.wx + '</a>' +
         '<p class="thlf-tip" data-wxtip hidden></p>' +
@@ -179,7 +209,7 @@
         '<div class="thlf-in' + (PHONE ? ' m' : (BIZ_QR_IMG ? ' two' : '')) + '"><div>' +
           '<h2 id="thlf-t">' + t.title + '</h2>' +
           '<p>' + t.lead + '</p>' +
-          steps(PHONE ? t.stepsMob : t.steps) +
+          steps(mini ? [t.stepMp].concat(t.stepsMob.slice(1)) : PHONE ? t.stepsMob : t.steps) +
           (PHONE ? '' : '<a class="thlf-link" href="' + FORM_URL + '" target="_blank" rel="noopener">' + t.openDesk + '</a>') +
         '</div>' +
         '<div>' + side + '</div>' +
@@ -209,8 +239,10 @@
         }
         wxTip.hidden = false;
       });
+      var mp = back.querySelector('[data-mp]');
+      if (mp) mp.addEventListener('click', function () { ev('lead_form_mini'); });
       var wk = back.querySelector('[data-wk]'), wkTip = back.querySelector('[data-wktip]');
-      wk.addEventListener('click', function () {
+      if (wk) wk.addEventListener('click', function () {
         ev('lead_form_wecom');
         var left = false, seen = function () { if (document.hidden) left = true; };
         document.addEventListener('visibilitychange', seen);
@@ -243,5 +275,9 @@
       return;
     }
     show(a, where);
+    if (PHONE && MP_APPID) {   // straight on to the mini program; the popup stays behind it in case nothing opens
+      try { gtag('event', 'lead_form_mini', { location: where }); } catch (_) {}
+      location.href = mpUrl(where);
+    }
   }, true);
 })();
