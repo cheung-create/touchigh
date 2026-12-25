@@ -239,6 +239,9 @@
     e.preventDefault();
     e.stopPropagation();
     if (leaving) return;
+    // the phone menu closes itself on the link's click, which never gets there
+    var head = a.closest('header'), menu = head && head.querySelector('.th-menu[aria-expanded="true"],.menu-btn[aria-expanded="true"]');
+    if (menu) menu.click();
     // stopPropagation above also stops the link's own onclick (book()), so send its book_call_click here,
     // with the same location name, to keep one booking event across all languages
     var on = /book\(event,\s*'([^']+)'/.exec(a.getAttribute('onclick') || '');
@@ -246,8 +249,8 @@
     try { gtag('event', 'book_call_click', { location: where }); } catch (_) {}
     if (WEB_FORM_URL) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
-      // phones: same tab, so the back button returns to the page; desktop: a new tab
-      if (PHONE) {
+      // phones and WeChat's own browser: same tab, so the back button returns to the page; desktop: a new tab
+      if (PHONE || /MicroMessenger|wxwork/i.test(navigator.userAgent)) {
         // a very early tap would leave before the tracker has loaded and could send the two events above
         leaving = setTimeout(function () { leaving = 0; location.href = WEB_FORM_URL; }, window.google_tag_manager || performance.now() > 4000 ? 0 : 600);
       } else window.open(WEB_FORM_URL, '_blank', 'noopener');

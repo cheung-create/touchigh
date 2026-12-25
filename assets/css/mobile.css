@@ -265,7 +265,7 @@ html[dir="rtl"] #main .m-phases .m-acc-h{padding:16px 18px 16px 44px!important}
 #main .m-leadbar>span:last-child{margin:0!important}
 #main .m-month{margin-top:12px!important;padding:22px 20px!important;border-radius:20px!important}
 #main .m-month ol{display:block!important;margin-top:14px!important}
-#main .m-month li{display:grid!important;grid-template-columns:76px minmax(0,1fr);gap:4px 12px!important;padding:14px 0!important}
+#main .m-month li{display:grid!important;grid-template-columns:84px minmax(0,1fr);gap:4px 12px!important;padding:14px 0!important}
 #main .m-month li>span{grid-column:2}
 #main .m-month li>span:nth-of-type(1){grid-area:1/2}
 #main .m-month>p{margin-top:4px!important;padding-top:16px!important}
@@ -313,6 +313,8 @@ html[dir="rtl"] #main .m-mods .m-acc-h{padding:17px 18px 17px 44px!important}
 #main .m-team h3{margin-top:12px!important}
 html:not([lang^="zh"]) #main .m-team h3{font-size:15px!important;hyphens:manual;overflow-wrap:break-word}
 #main .m-team ul{margin-top:6px!important;gap:2px!important}
+/* long German and Russian words: a hyphen, never a bare break */
+html[lang="de"] #main .m-papers b,html[lang="de"] #main .m-team li,html[lang="de"] #main .m-team h3,html[lang="de"] #main .m-month li>span,html[lang="ru"] #main .m-papers b,html[lang="ru"] #main .m-team li,html[lang="ru"] #main .m-team h3{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:12 4 4}
 
 /* ---- 11 founders: Zhao Kui first ---- */
 #main #leadership{padding-top:0!important}
@@ -328,9 +330,9 @@ html:not([lang^="zh"]) #main .m-team h3{font-size:15px!important;hyphens:manual;
 html:not([lang^="zh"]):not([lang="ja"]) #main .m-founders .m-fz .m-face+p>span{display:none}
 #main .m-founders .m-fz>p:nth-of-type(2){font-size:15px!important}
 #main .m-founders .m-fz>p:nth-of-type(3){font-size:15px!important}
-#main .m-founders :is(.m-fa,.m-fk) .m-face{float:inline-start;width:76px;height:76px;margin-inline-end:14px;border-radius:18px}
-#main .m-founders :is(.m-fa,.m-fk) .m-face+p{padding-top:12px}
-#main .m-founders :is(.m-fa,.m-fk)>p:nth-of-type(3){clear:both;padding-top:12px;margin:0!important}
+#main .m-founders .m-fa .m-face,#main .m-founders .m-fk .m-face{float:inline-start;width:76px;height:76px;margin-inline-end:14px;border-radius:18px}
+#main .m-founders .m-fa .m-face+p,#main .m-founders .m-fk .m-face+p{padding-top:12px}
+#main .m-founders .m-fa>p:nth-of-type(3),#main .m-founders .m-fk>p:nth-of-type(3){clear:both;padding-top:12px;margin:0!important}
 #main .m-cred{display:block!important;margin-top:22px!important}
 #main .m-cred>div{margin-top:18px;display:grid!important;gap:10px!important}
 #main :is(.m-cred>div,.m-all,.th-pi>div)>a{justify-content:center;height:auto!important;min-height:46px;padding:9px 20px!important;text-align:center}
@@ -371,7 +373,7 @@ html[dir="rtl"] #main .m-plist>.m-acc-h{padding:17px 18px 17px 44px!important}
 .th .th-foot nav a{padding:3px 0}
 
 /* ---- booking bar ---- */
-.th .m-bar{position:fixed;inset:auto 0 0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--ln);box-shadow:0 -12px 32px -20px rgba(29,29,29,.35);visibility:hidden;transform:translateY(110%);transition:transform .25s ease,visibility .25s}
+.th .m-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--ln);box-shadow:0 -12px 32px -20px rgba(29,29,29,.35);visibility:hidden;transform:translateY(110%);transition:transform .25s ease,visibility .25s}
 .th .m-bar.on{visibility:visible;transform:none}
 .th .m-bar>p{min-width:0;margin:0;line-height:1.3}
 .m-bar-p{display:block;font-size:13px;color:var(--g)}
