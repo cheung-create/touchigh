@@ -19,29 +19,29 @@ ToucHigh 分析 Ballroom Dance Academy 发现了什么？
 == a ==
 Ballroom Dance Academy 在 90 天内发布了 39 条自然内容，四家对手共发布了 402 条，而且它的广告投放为零——是自己品类中声音最小的一个。
 == takeaways ==
-- The Rhythm Seeker：赋能舞蹈：连接机会与认可
-- The Empowered Family Builder：培育整体社区参与与成长
-- The Vibrant Trailblazer：应对舞蹈挑战：信心、社群与技艺
+- 节奏追寻者：赋能舞蹈：连接机会与认可
+- 赋能型家庭缔造者：培育整体社区参与与成长
+- 活力开拓者：应对舞蹈挑战：信心、社群与技艺
 == alt ==
 ToucHigh 分析 Ballroom Dance Academy：3 类人群、3 个痛点、3 个营销思路
 == body ==
 <h2>市场上的空白</h2>
-<div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>The Rhythm Seeker</td><td>赋能舞蹈：连接机会与认可</td><td>地位与归属，要在观众面前赢得。</td></tr><tr><td>The Empowered Family Builder</td><td>培育整体社区参与与成长</td><td>能力是一架阶梯，而非一次飞跃。</td></tr><tr><td>The Vibrant Trailblazer</td><td>应对舞蹈挑战：信心、社群与技艺</td><td>阻碍人们跳舞的不是能力，而是想象中出丑的代价。</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>人物画像</th><th>痛点</th><th>角度</th></tr></thead><tbody><tr><td>节奏追寻者</td><td>赋能舞蹈：连接机会与认可</td><td>地位与归属，要在观众面前赢得。</td></tr><tr><td>赋能型家庭缔造者</td><td>培育整体社区参与与成长</td><td>能力是一架阶梯，而非一次飞跃。</td></tr><tr><td>活力开拓者</td><td>应对舞蹈挑战：信心、社群与技艺</td><td>阻碍人们跳舞的不是能力，而是想象中出丑的代价。</td></tr></tbody></table></div>
 <div class="case-play"><div><h3>试做您的第一个营销方案</h3><p>用 60 秒试做这个方案：选买家、配痛点、挑角度、上线。</p></div><button type="button" class="btn btn-primary" data-game="case_ballroom" data-game-case="ballroom" data-track="play-game" aria-haspopup="dialog">探索营销策略</button></div>
 <h2>方案 1 · 让舞者被看见的舞台</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Rhythm Seeker</strong><br>赋能舞蹈：连接机会与认可</p></div>
+<div class="case-who"><img src="/assets/game/img/p/bda-rhythm-seeker.webp" alt="" width="96" height="96" loading="lazy"><p><strong>节奏追寻者</strong><br>赋能舞蹈：连接机会与认可</p></div>
 <p>认可是行业中持续排名第一的矛盾，每个季度都占据 44–89% 的帖子。品牌与对手都在大量发声，因此属于“激烈争夺”——要靠差异化取胜，而不是靠露面。</p>
 <p><strong>洞察</strong><br>大多数舞蹈室教你跳舞，Ballroom Dance Academy 给你一个被看见的地方</p><p>这个故事建立在 BDAS 已拥有的资产之上——AURUM、LLUVIA 和 ALHAMBRA 盛会与锦标赛，以及由国际冠军 Arkady Bakenov 主导的竞技培养计划。对手无法复制自己并不运营的舞台。</p>
 <h3>怎么上线</h3><p>以“你的付出，终将迎来聚光灯，而不只是一张证书。”开场。认可占 39 篇帖子中的 14 篇——漏斗顶部让舞者说出“我被看见了”，漏斗中部勾勒从课堂到每月社交舞会再到盛会舞池的路径，漏斗底部交给真实的舞者。</p>
 <h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/ballroom-1t1.webp" alt="我真的被看见了" width="217" height="325" loading="lazy"><figcaption><b>认知</b> 我真的被看见了</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-1m1.webp" alt="每一位节奏追寻者都有一段旅程。" width="217" height="325" loading="lazy"><figcaption><b>考虑</b> 每一位节奏追寻者都有一段旅程。</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-1b1.webp" alt="你渴望被看见，渴望归属。" width="132" height="198" loading="lazy"><figcaption><b>转化</b> 你渴望被看见，渴望归属。</figcaption></figure></div>
 <h2>方案 2 · 专业教学的学院</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-family-builder.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Empowered Family Builder</strong><br>培育整体社区参与与成长</p></div>
+<div class="case-who"><img src="/assets/game/img/p/bda-family-builder.webp" alt="" width="96" height="96" loading="lazy"><p><strong>赋能型家庭缔造者</strong><br>培育整体社区参与与成长</p></div>
 <p>对手把 26.4% 的帖子投入舞蹈教学，而 BDAS 只有 2.6%。这就是整套内容将这一发展方向标为“受阻”的原因，也是它应当夺回而不是拱手相让的原因。</p>
 <p><strong>洞察</strong><br>Ballroom Dance Academy 名副其实：“一所专业教学与指导的学院”</p><p>BDAS 敢这么说，是因为它本就如此——其定位是“新加坡顶尖专业国标舞学校”，设有贯穿标准舞、拉丁舞和新复古舞的真实路径：入门体验、基础、公开。</p>
 <h3>怎么上线</h3><p>以“踏上阶梯，而不只是上一节课。”开场。计划向教学倾斜，因此漏斗顶部展示真实的逐周进步，漏斗中部逐级铺开进阶路径，漏斗底部引导大家前往 /beginners 预约。</p>
 <h3>创意概念</h3><div class="case-ads"><figure><img src="/assets/game/img/c/ballroom-2t1.webp" alt="今年最棒的决定" width="217" height="325" loading="lazy"><figcaption><b>认知</b> 今年最棒的决定</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-2m1.webp" alt="赋能型家庭缔造者在 BDAS 的旅程" width="217" height="325" loading="lazy"><figcaption><b>考虑</b> 赋能型家庭缔造者在 BDAS 的旅程</figcaption></figure><figure><img src="/assets/game/img/c/ballroom-2b1.webp" alt="害怕停滞不前。" width="132" height="198" loading="lazy"><figcaption><b>转化</b> 害怕停滞不前。</figcaption></figure></div>
 <h2>方案 3 · 人人皆可的空间（人人都能跳舞）</h2>
-<div class="case-who"><img src="/assets/game/img/p/bda-vibrant-trailblazer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Vibrant Trailblazer</strong><br>应对舞蹈挑战：信心、社群与技艺</p></div>
+<div class="case-who"><img src="/assets/game/img/p/bda-vibrant-trailblazer.webp" alt="" width="96" height="96" loading="lazy"><p><strong>活力开拓者</strong><br>应对舞蹈挑战：信心、社群与技艺</p></div>
 <p>自信类内容在 2025 年 9 月之前几乎为零，此后一路攀升——整套内容将其评为“新兴”。目前只有一个周期，所以把它当作一次早期押注，抢在行业蜂拥而至之前占位。</p>
 <p><strong>洞察</strong><br>Ballroom Dance Academy 说得很直白：“我们欢迎各个水平的所有人——新人、初学者。”</p><p>BDAS 已经表示欢迎各个水平的所有人，并且已经开设儿童课程和为期四周的初学者体验课——所以“人人皆可的空间”描述的是已有的现实，而不是做出新的承诺。</p>
 <h3>怎么上线</h3><p>以“带上你的两只左脚，剩下的交给我们。”开场。这一支柱同时也是你的付费入口——对手的广告 43% 是儿童、30% 是自信、23% 是人人都能跳，而 BDAS 一个都没买——所以把漏斗底部导向 /beginners。</p>

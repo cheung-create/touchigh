@@ -19,29 +19,29 @@ Caltex Malaysia, دراسات الحالة, تجزئة الوقود, الشخص�
 == a ==
 كل علامات الوقود في ماليزيا تبيع الإيصال — عروض ومكافآت وولاء — بينما أكبر حديث للجمهور عن السيارات، كيف تُبقي المحرك قويًا، لا تقوده أي علامة. وهذه فرصة Caltex.
 == takeaways ==
-- The Automotive Innovator: قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها
-- The Savvy Navigator: الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية
-- The Adventurous Soul: إحياء روابط المجتمع والولاء عبر المشاركة المحلية
+- المبتكر في عالم السيارات: قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها
+- المتنقل الذكي: الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية
+- الروح المغامرة: إحياء روابط المجتمع والولاء عبر المشاركة المحلية
 == alt ==
 ToucHigh تحلّل Caltex Malaysia: ثلاث شرائح وثلاث مشكلات وثلاث أفكار لحملات
 == body ==
 <h2>الفرصة المتاحة في السوق</h2>
-<div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>The Automotive Innovator</td><td>قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها</td><td>الرغبة في السيطرة</td></tr><tr><td>The Savvy Navigator</td><td>الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية</td><td>النفور من الخسارة</td></tr><tr><td>The Adventurous Soul</td><td>إحياء روابط المجتمع والولاء عبر المشاركة المحلية</td><td>الحاجة إلى التقدير</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>الشخصية</th><th>نقطة الألم</th><th>الزاوية</th></tr></thead><tbody><tr><td>المبتكر في عالم السيارات</td><td>قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها</td><td>الرغبة في السيطرة</td></tr><tr><td>المتنقل الذكي</td><td>الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية</td><td>النفور من الخسارة</td></tr><tr><td>الروح المغامرة</td><td>إحياء روابط المجتمع والولاء عبر المشاركة المحلية</td><td>الحاجة إلى التقدير</td></tr></tbody></table></div>
 <div class="case-play"><div><h3>جرّب حملتك الأولى</h3><p>جرّب هذه الاستراتيجية في 60 ثانية: اختر المشتري، وطابق المشكلة، واختر الزاوية، ثم أطلق الحملة.</p></div><button type="button" class="btn btn-primary" data-game="case_caltex" data-game-case="caltex" data-track="play-game" aria-haspopup="dialog">استكشف الاستراتيجيات</button></div>
 <h2>الحملة 1 · حقيقة Techron</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Automotive Innovator</strong><br>قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها</p></div>
+<div class="case-who"><img src="/assets/game/img/p/caltex-automotive-innovator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>المبتكر في عالم السيارات</strong><br>قيادة الأداء الأمثل: الوعي بالسيارات وصيانتها</p></div>
 <p>إبقاء المحرك قويًا ومحميًا هو الحديث رقم #1 لدى الجمهور، ومع ذلك ينال أقل صوت من العلامات في القطاع — 8%. والعناية بالمحرك غائبة أيضًا عن صوت Caltex خلال 90 يومًا: مساحة شاغرة.</p>
 <p><strong>الرؤية</strong><br>المحرك في داخلك</p><p>تصمد «المحرك في داخلك» لأن Caltex تملك Techron — الجواب الوحيد الموثوق عن أسئلة الجمهور حول العناية بالمحرك. لا يستطيع أي منافس تقديم هذا الإثبات، فالقصة قصة Caltex لترويها لا لتستعيرها.</p>
 <h3>كيف تُطلقها</h3><p>ابدأ بـ «محرك نظيف، قوة أكبر» بنصف الجهد. المرحلة العليا تقول إن المحركات تريد القوة لا النقاط، والوسطى تُظهر كيف ينظّف Techron أثناء القيادة، والسفلى تقول عبّئ اليوم — على Reels وTikTok مع مبدعي عشاق السيارات العصريين.</p>
 <h3>أفكار إبداعية</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-1t1.webp" alt="القطاع يبيع لك النقاط. ومحركك يريد القوة." width="156" height="156" loading="lazy"><figcaption><b>الوعي</b> القطاع يبيع لك النقاط. ومحركك يريد القوة.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1m1.webp" alt="كيف ينظّف Techron أثناء القيادة — رواسبًا تلو رواسب." width="156" height="156" loading="lazy"><figcaption><b>الدراسة</b> كيف ينظّف Techron أثناء القيادة — رواسبًا تلو رواسب.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-1b1.webp" alt="عبّئ من Caltex Techron اليوم." width="157" height="156" loading="lazy"><figcaption><b>التحويل</b> عبّئ من Caltex Techron اليوم.</figcaption></figure></div>
 <h2>الحملة 2 · مسافة أبعد بكلفة أقل</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Savvy Navigator</strong><br>الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية</p></div>
+<div class="case-who"><img src="/assets/game/img/p/caltex-savvy-navigator.webp" alt="" width="96" height="96" loading="lazy"><p><strong>المتنقل الذكي</strong><br>الراحة والقدرة على تحمل التكاليف: تحديات المستهلك اليومية</p></div>
 <p>ارتفعت القيمة اليومية والمكافآت والراحة من 6% إلى 22% من الحديث خلال عام، والحكم هو متنازع عليه. المنافسون هنا بالفعل، لذا الخطوة هي التميّز والتعمق لا رفع الصوت.</p>
 <p><strong>الرؤية</strong><br>القيمة في اللحظات لا في التوفير فقط.</p><p>«القيمة في اللحظات لا في التوفير» موثوقة لأن Caltex تملك الأدوات بالفعل — Caltex Rewards وCaltexGO وStarCash تحوّل كل تعبئة إلى قيمة قابلة للقياس. أنت تصف منظومة يستطيع السائقون استخدامها اليوم.</p>
 <h3>كيف تُطلقها</h3><p>ابدأ بـ «زوّد اللحظات التي تهم فعلًا» بنسبة 30% من الجهد. المرحلة العليا تقول إن معظم التعبئات لا تعطي شيئًا بالمقابل، والوسطى تعرض المس وعبّئ وانطلق عند المضخة، والسفلى تدعو السائقين إلى الانضمام إلى Rewards — بتوقيت ذروات يوم الراتب ومشاوير المدرسة.</p>
 <h3>أفكار إبداعية</h3><div class="case-ads"><figure><img src="/assets/game/img/c/caltex-2t1.webp" alt="كل تعبئة يجب أن تعطيك شيئًا بالمقابل. ومعظمها لا يفعل." width="156" height="157" loading="lazy"><figcaption><b>الوعي</b> كل تعبئة يجب أن تعطيك شيئًا بالمقابل. ومعظمها لا يفعل.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2m1.webp" alt="المس، عبّئ، انطلق — CaltexGO في عشر ثوانٍ." width="156" height="157" loading="lazy"><figcaption><b>الدراسة</b> المس، عبّئ، انطلق — CaltexGO في عشر ثوانٍ.</figcaption></figure><figure><img src="/assets/game/img/c/caltex-2b1.webp" alt="انضم إلى Caltex Rewards اليوم." width="157" height="157" loading="lazy"><figcaption><b>التحويل</b> انضم إلى Caltex Rewards اليوم.</figcaption></figure></div>
 <h2>الحملة 3 · استمتع بالرحلة</h2>
-<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>The Adventurous Soul</strong><br>إحياء روابط المجتمع والولاء عبر المشاركة المحلية</p></div>
+<div class="case-who"><img src="/assets/game/img/p/caltex-adventurous-soul.webp" alt="" width="96" height="96" loading="lazy"><p><strong>الروح المغامرة</strong><br>إحياء روابط المجتمع والولاء عبر المشاركة المحلية</p></div>
 <p>المجتمع والولاء هو الساحة الأعلى صوتًا — 41% من صوت القطاع، ارتفاعًا من 31% — وهو محجوب لأن المنافسين يملكون الولاء العام. لا تدخل مواجهةً؛ ادخل من عدسة الرحلة بدلًا من ذلك.</p>
 <p><strong>الرؤية</strong><br>التقدير يحوّل الولاء إلى مجتمع.</p><p>لدى Caltex إذن بالشعار هنا — «استمتع بالرحلة» هو شعارها أصلًا — ويبني العرض على تقدير Grab الذي تقدمه بالفعل. المجتمع القائم على التقدير يمدّ ما تفعله العلامة؛ وليس ادعاءً جديدًا.</p>
 <h3>كيف تُطلقها</h3><p>ابدأ بطرح الرحلة بنسبة 20% من الجهد، لكن دع هذه الركيزة تستحوذ على أسبوعي ميرديكا ويوم ماليزيا. المرحلة العليا تكرّم أبطال الحياة اليومية، والوسطى تُظهر الرحلات التي تهم، والسفلى تدعو السائقين إلى القيادة أبعد معًا.</p>

@@ -30,19 +30,19 @@ ToucHighがTim Hortons Singaporeの市場を分析：3つの顧客層と3つの�
 <div class="case-play"><div><h3>最初のキャンペーンを試作する</h3><p>60秒でこの戦略を試せます。買い手を選び、悩みを合わせ、切り口を決めて公開します。</p></div><button type="button" class="btn btn-primary" data-game="case_tim-hortons" data-game-case="tim-hortons" data-track="play-game" aria-haspopup="dialog">戦略を見てみる</button></div>
 <h2>キャンペーン1 · 発見の目的地</h2>
 <div class="case-who"><img src="/assets/game/img/p/theo-savory.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Theo Savory · フレーバー・エクスプローラー</strong><br>料理の選択を乗り越える：地元の飲食をめぐる課題を探る</p></div>
-<p>発見は、クリエイターがフーディー向けに発信する内容の63%を占めますが、Tim Hortonsも競合6社もすべて0%。厳密な意味での「WHITESPACE」：クリエイターは高く、ブランドはすべて不在です。</p>
+<p>発見は、クリエイターがフーディー向けに発信する内容の63%を占めますが、Tim Hortonsも競合6社もすべて0%。厳密な意味での「空白地帯」：クリエイターは高く、ブランドはすべて不在です。</p>
 <p><strong>インサイト</strong><br>知覚の一皿</p><p>Tim Hortonsがこのストーリーを語れるのは、実際に発見できるものがあるからです。ロケーター付きの店舗ネットワーク、独特のカナダ由来のヘリテージメニュー、活発なMatchayaコラボ。ブランドがすでに投稿していることを広げるものです。</p>
 <h3>公開の進め方</h3><p>「発見する価値のある店舗」に関するプロダクトフィーチャーを軸にします。ここでは目に見えるペイド出稿をしているブランドはないので、この柱はオーガニックで主張できます。TOFUで探索を売り、MOFUで注ぎを見せ、BOFUで最寄りのTimsを案内します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-1t1.webp" alt="コーヒーはたくさんある。足を運ぶ価値のある場所は少ない。" width="133" height="198" loading="lazy"><figcaption><b>認知</b> コーヒーはたくさんある。足を運ぶ価値のある場所は少ない。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1m1.webp" alt="Matcha Cloudの注ぎは、キャプションがいらない" width="133" height="198" loading="lazy"><figcaption><b>検討</b> Matcha Cloudの注ぎは、キャプションがいらない</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-1b1.webp" alt="最寄りのTimsは、ストアロケーターで" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 最寄りのTimsは、ストアロケーターで</figcaption></figure></div>
 <h2>キャンペーン2 · 小さな喜びを、分かち合う</h2>
 <div class="case-who"><img src="/assets/game/img/p/janice-tan.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Janice Tan · コミュニティ・コネクター</strong><br>日常の瞬間を高める：つながりとぜいたくへの消費者ニーズに応える</p></div>
-<p>日常のつながりは、Tim Hortonsの最強のストランドで、コンテンツの27%（競合は14%）。判定は「PARTIAL」なので、新しい領域を主張するのではなく、すでに握っている領域を深めることが仕事です。</p>
+<p>日常のつながりは、Tim Hortonsの最強のストランドで、コンテンツの27%（競合は14%）。判定は「部分的」なので、新しい領域を主張するのではなく、すでに握っている領域を深めることが仕事です。</p>
 <p><strong>インサイト</strong><br>帰属意識の味</p><p>帰属意識のストーリーには、すでに拠り所があります。Tim Hortonsのタグライン「Now Brewing Smiles in Singapore」と既存のコミュニティ最優先の投稿により、借り物ではなく、すでにある声を広げることになります。</p>
 <h3>公開の進め方</h3><p>プロモーションを軸にします。デリセットが5/8/10ドル、ドーナツボックスが30%オフで、シェアを行動に移しやすくします。Q4の祝祭の時期は一体感を高めるので、BOFUをオフィスと家族の食卓用ボックスに合わせて展開します。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-2t1.webp" alt="一日で一番いいところは、小さなもの" width="133" height="198" loading="lazy"><figcaption><b>認知</b> 一日で一番いいところは、小さなもの</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2m1.webp" alt="ドーナツ12個。とてもにぎやかな部屋。" width="133" height="198" loading="lazy"><figcaption><b>検討</b> ドーナツ12個。とてもにぎやかな部屋。</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-2b1.webp" alt="金曜日のオフィス用ボックスを予約" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> 金曜日のオフィス用ボックスを予約</figcaption></figure></div>
 <h2>キャンペーン3 · アクティブな街に燃料を</h2>
 <div class="case-who"><img src="/assets/game/img/p/ayla-chen.webp" alt="" width="96" height="96" loading="lazy"><p><strong>Ayla Chen · 力強いウェルネス愛好家</strong><br>都市のライフスタイルにおける利便性とウェルネスに応える</p></div>
-<p>アクティブライフスタイルのコンテンツはTim Hortons自社ミックスの14%で、競合は不在、クリエイターパネルではウェルネスのペルソナが増えています。デッキの評価は「EMERGING」――勝つべき戦いではなく、育てるべきストランドです。</p>
+<p>アクティブライフスタイルのコンテンツはTim Hortons自社ミックスの14%で、競合は不在、クリエイターパネルではウェルネスのペルソナが増えています。デッキの評価は「台頭中」――勝つべき戦いではなく、育てるべきストランドです。</p>
 <p><strong>インサイト</strong><br>ウェルネスの波紋</p><p>このストーリーが信頼できるのは、Tim Hortonsがすでにここに存在しているからです。Vibe x Tim Hortons Music Runシリーズは実在し、新しいアイス・プロテインラテのラインは、ランナーに補給するものを提供します。</p>
 <h3>公開の進め方</h3><p>この柱は3つの中でエンゲージメントが最も低く、最も混雑しておらず、取りやすい領域です。着実に築きましょう。TOFUで運動後の空腹を名指しし、MOFUでバリスタの注ぎとパウダー容器を比べ、BOFUでTims Rewardsを軸にします。</p>
 <h3>クリエイティブ案</h3><div class="case-ads"><figure><img src="/assets/game/img/c/tim-hortons-3t1.webp" alt="シンガポールは午前6時に走り出す。何で補給する？" width="133" height="198" loading="lazy"><figcaption><b>認知</b> シンガポールは午前6時に走り出す。何で補給する？</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3m1.webp" alt="最初にエスプレッソ、プロテインは最初から入っている" width="133" height="198" loading="lazy"><figcaption><b>検討</b> 最初にエスプレッソ、プロテインは最初から入っている</figcaption></figure><figure><img src="/assets/game/img/c/tim-hortons-3b1.webp" alt="Music Runのスタートラインの枠を予約" width="133" height="198" loading="lazy"><figcaption><b>コンバージョン</b> Music Runのスタートラインの枠を予約</figcaption></figure></div>
