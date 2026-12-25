@@ -86,7 +86,6 @@
   "days": "jours",
   "posts": "publications",
   "topic_posts": "{n} publ.",
-  "topic_open": "Cliquez ici",
   "gap_tag": "Le moins traité",
   "crowded": "Les concurrents ont déjà mis en ligne {n} publications sur ce sujet : ce n’est donc pas celui qu’ils traitent le moins. Nous pouvons l’utiliser, mais sous un autre angle. Essayez un autre sujet.",
   "buyers": "Acheteurs étrangers",
@@ -184,7 +183,6 @@
     "Publier, répondre aux demandes, transmettre les prospects"
    ]
   ],
-  "loop": "Le bilan fixe les sujets du mois suivant, et nous recommençons chaque mois.",
   "yours": "Vous faites trois choses par mois",
   "yours_list": [
    "Valider le calendrier une fois",
@@ -197,12 +195,21 @@
   "real_pillars": "axes de contenu",
   "real_plan": "sujets clés dans un plan de 13 semaines",
   "cta_h": "À quoi cela ressemblerait-il pour votre usine ?",
-  "cta_s": "Commencez par 30 minutes : nous découvrons vos produits et vos marchés cibles, puis nous vous présentons le service, le prix et notre façon de travailler.",
   "promise": "200 prospects garantis en trois mois, et remboursement si vous n’êtes pas satisfait",
   "book": "Réserver un appel",
   "price": "Voir l’offre et le prix",
   "another": "Voir un autre cas",
-  "lead_done": "Le prospect est entre les mains de votre équipe commerciale. Descendez pour voir comment se déroule un mois complet."
+  "topics_h": "Sujets",
+  "bot": "Bot ToucHigh",
+  "got": "Compris",
+  "mute": "Masquer les conseils",
+  "unmute": "Afficher les conseils automatiquement",
+  "yes": "C'est celui-là.",
+  "replay": "Rejouer",
+  "close": "Fermer",
+  "reach": "Portée",
+  "engage": "Engagement",
+  "result": "Résultats"
  },
  "cases": {
   "phone-battery": {

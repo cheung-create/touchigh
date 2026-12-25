@@ -86,7 +86,6 @@
   "days": "araw",
   "posts": "post",
   "topic_posts": "{n} post",
-  "topic_open": "Tingnan",
   "gap_tag": "Pinakabihira",
   "crowded": "Nakagawa na ang mga kakumpitensya ng {n} post tungkol dito, kaya hindi ito ang pinakabihira nilang talakayin. Puwede pa rin itong gamitin, sa ibang anggulo. Subukan ang ibang paksa.",
   "buyers": "Mga mamimili sa ibang bansa",
@@ -184,7 +183,6 @@
     "Pag-post, pagsagot sa mga inquiry, pagpasa ng mga lead"
    ]
   ],
-  "loop": "Ang pagsusuri ang nagtatakda ng mga paksa sa susunod na buwan, at ganito ulit ang ginagawa namin bawat buwan.",
   "yours": "Tatlong bagay ang gagawin ninyo bawat buwan",
   "yours_list": [
    "Suriin ang kalendaryo nang isang beses",
@@ -197,12 +195,21 @@
   "real_pillars": "direksyon ng content",
   "real_plan": "pangunahing paksa sa 13-linggong plano",
   "cta_h": "Ano ang magiging hitsura nito para sa inyong pabrika?",
-  "cta_s": "Magsimula sa 30 minuto: aalamin namin ang inyong produkto at target na merkado, saka ipapaliwanag ang serbisyo, ang presyo, at kung paano tayo magtutulungan.",
   "promise": "200 lead ang garantiya sa loob ng tatlong buwan, at ibabalik ang bayad kung hindi kayo kuntento",
   "book": "Mag-book ng tawag",
   "price": "Tingnan ang package at presyo",
   "another": "Ibang case study",
-  "lead_done": "Nasa inyong sales team na ang lead. Mag-scroll pababa para makita ang takbo ng isang buong buwan."
+  "topics_h": "Mga paksa",
+  "bot": "ToucHigh bot",
+  "got": "Gets ko",
+  "mute": "Itago ang tips",
+  "unmute": "Awtomatikong ipakita ang tips",
+  "yes": "Iyan nga.",
+  "replay": "Ulitin",
+  "close": "Isara",
+  "reach": "Reach",
+  "engage": "Engagement",
+  "result": "Resulta"
  },
  "cases": {
   "phone-battery": {

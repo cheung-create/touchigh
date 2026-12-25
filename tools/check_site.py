@@ -235,8 +235,8 @@ def check_factory_tour():
         except (OSError, ValueError) as e:
             errors.append("%s: %s" % (rel, e))
     for name, c in cases["cases"].items():
-        for m in c["mats"][:2] + c["alt"]:
-            if not os.path.exists(os.path.join(ROOT, "assets", "game", "img", "f", m + ".webp")):
+        for m in ["f/" + p for p in c["mats"][:2] + c["alt"] + [c["art"]]] + ["p/" + p for p in c["faces"]]:
+            if not os.path.exists(os.path.join(ROOT, "assets", "game", "img", *(m + ".webp").split("/"))):
                 errors.append("factory tour, %s: picture %s is missing" % (name, m))
 
 

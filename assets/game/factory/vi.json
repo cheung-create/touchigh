@@ -86,7 +86,6 @@
   "days": "ngày",
   "posts": "bài đăng",
   "topic_posts": "{n} bài đăng",
-  "topic_open": "Xem số bài",
   "gap_tag": "Ít nói đến nhất",
   "crowded": "Đối thủ đã đăng {n} bài về chủ đề này, nên đây không phải là chủ đề họ ít nói đến nhất. Vẫn có thể dùng, nhưng với góc tiếp cận khác. Hãy thử một chủ đề khác.",
   "buyers": "Người mua quốc tế",
@@ -184,7 +183,6 @@
     "Đăng bài, trả lời yêu cầu, chuyển khách tiềm năng"
    ]
   ],
-  "loop": "Kết quả đánh giá định chủ đề tháng sau, và tháng nào chúng tôi cũng làm lại như vậy.",
   "yours": "Mỗi tháng bạn làm ba việc",
   "yours_list": [
    "Duyệt lịch một lần",
@@ -197,12 +195,21 @@
   "real_pillars": "hướng nội dung",
   "real_plan": "chủ đề trọng tâm trong kế hoạch 13 tuần",
   "cta_h": "Với nhà máy của bạn thì sẽ thế nào?",
-  "cta_s": "Bắt đầu bằng 30 phút trao đổi: chúng tôi tìm hiểu sản phẩm và thị trường mục tiêu của bạn, rồi giải thích dịch vụ, giá và cách hợp tác.",
   "promise": "Cam kết 200 khách tiềm năng trong ba tháng, hoàn tiền nếu bạn không hài lòng",
   "book": "Đặt lịch gọi",
   "price": "Xem gói dịch vụ và giá",
   "another": "Xem dự án khác",
-  "lead_done": "Khách tiềm năng đã đến tay đội bán hàng của bạn. Cuộn xuống để xem một tháng làm việc diễn ra thế nào."
+  "topics_h": "Chủ đề",
+  "bot": "ToucHigh bot",
+  "got": "Đã hiểu",
+  "mute": "Ẩn mẹo",
+  "unmute": "Tự động hiện mẹo",
+  "yes": "Chính nó.",
+  "replay": "Xem lại",
+  "close": "Đóng",
+  "reach": "Độ phủ",
+  "engage": "Tương tác",
+  "result": "Kết quả"
  },
  "cases": {
   "phone-battery": {

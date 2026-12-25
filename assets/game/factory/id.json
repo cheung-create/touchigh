@@ -86,7 +86,6 @@
   "days": "hari",
   "posts": "postingan",
   "topic_posts": "{n} postingan",
-  "topic_open": "Lihat jumlah",
   "gap_tag": "Paling jarang",
   "crowded": "Pesaing sudah membuat {n} postingan tentang topik ini, jadi ini bukan topik yang paling jarang mereka bahas. Topik ini tetap bisa dipakai, dengan sudut pandang lain. Coba topik lain.",
   "buyers": "Pembeli internasional",
@@ -184,7 +183,6 @@
     "Memposting, membalas pertanyaan, menyerahkan prospek"
    ]
   ],
-  "loop": "Hasil tinjauan menentukan topik bulan berikutnya, dan kami mengulang proses ini setiap bulan.",
   "yours": "Tiga hal yang Anda lakukan setiap bulan",
   "yours_list": [
    "Meninjau kalender sekali",
@@ -197,12 +195,21 @@
   "real_pillars": "arah konten",
   "real_plan": "topik utama dalam rencana 13 minggu",
   "cta_h": "Seperti apa jadinya untuk pabrik Anda?",
-  "cta_s": "Mulai dengan 30 menit: kami mempelajari produk dan pasar sasaran Anda, lalu menjelaskan layanan, harga, dan cara kerja sama.",
   "promise": "200 prospek dijamin dalam tiga bulan, dan uang kembali jika Anda tidak puas",
   "book": "Jadwalkan panggilan",
   "price": "Lihat paket dan harga",
   "another": "Lihat kasus lain",
-  "lead_done": "Prospek sudah sampai di tim penjualan Anda. Gulir ke bawah untuk melihat alur kerja selama sebulan."
+  "topics_h": "Topik",
+  "bot": "ToucHigh bot",
+  "got": "Mengerti",
+  "mute": "Sembunyikan tips",
+  "unmute": "Tampilkan tips otomatis",
+  "yes": "Itu dia.",
+  "replay": "Putar ulang",
+  "close": "Tutup",
+  "reach": "Jangkauan",
+  "engage": "Engagement",
+  "result": "Hasil"
  },
  "cases": {
   "phone-battery": {

@@ -4,7 +4,7 @@
   "phone-battery": {
    "stats": {"peers": 4, "days": 90, "posts": 1231, "searches": 20},
    "topics": [584, 137, 43, 0], "gap": 3,
-   "buyers": ["wrench", "truck", "tag"], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
+   "faces": ["jordan-ellis", "vikram-joshi", "fuji-creative-connector"], "asks": 0, "art": "battery-line", "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["battery-product", "battery-coating", "questions"], "alt": ["battery-line", "battery-line", "battery-product"],
    "en": {
     "post": "Know the battery before you order it.",
@@ -26,7 +26,7 @@
   "energy-storage": {
    "stats": {"peers": 5, "days": 90, "posts": 1420, "searches": 21},
    "topics": [648, 123, 89, 13], "gap": 3,
-   "buyers": ["sun", "truck", "shop"], "concernOrder": [2, 0, 1], "pillarOrder": [1, 2, 0],
+   "faces": ["fuji-creative-explorer", "bda-family-builder", "reva-desai"], "asks": 0, "art": "storage-line", "concernOrder": [2, 0, 1], "pillarOrder": [1, 2, 0],
    "mats": ["storage-product", "storage-crate", "questions"], "alt": ["storage-line", "storage-crate", "storage-product"],
    "en": {
     "post": "6.2 kW is how much it can run at once. 16 kWh is how much it holds.",
@@ -48,7 +48,7 @@
   "bathroom": {
    "stats": {"peers": 4, "days": 90, "posts": 202, "searches": 21},
    "topics": [31, 22, 0], "gap": 2,
-   "buyers": ["shop", "building", "tag"], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
+   "faces": ["theo-savory", "clara-wren", "mei-lin-tan"], "asks": 1, "art": "bath-seat", "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["bath-lift", "bath-bar", "questions"], "alt": ["bath-seat", "bath-bar", "bath-lift"],
    "en": {
     "post": "Getting up, on your own terms.",

@@ -86,7 +86,6 @@
   "days": "hari",
   "posts": "hantaran",
   "topic_posts": "{n} hantaran",
-  "topic_open": "Lihat jumlah",
   "gap_tag": "Paling jarang",
   "crowded": "Pesaing sudah membuat {n} hantaran tentang topik ini, jadi ini bukan topik yang paling jarang mereka bincangkan. Topik ini masih boleh digunakan, dengan sudut yang berbeza. Cuba topik lain.",
   "buyers": "Pembeli antarabangsa",
@@ -184,7 +183,6 @@
     "Menyiar, membalas pertanyaan, menyerahkan prospek"
    ]
   ],
-  "loop": "Hasil semakan menentukan topik bulan berikutnya, dan kami mengulangi proses ini setiap bulan.",
   "yours": "Tiga perkara yang anda lakukan setiap bulan",
   "yours_list": [
    "Menyemak kalendar sekali",
@@ -197,12 +195,21 @@
   "real_pillars": "hala tuju kandungan",
   "real_plan": "topik utama dalam pelan 13 minggu",
   "cta_h": "Bagaimana pula untuk kilang anda?",
-  "cta_s": "Mulakan dengan 30 minit: kami fahami produk dan pasaran sasaran anda, kemudian terangkan perkhidmatan, harga dan cara kerjasama.",
   "promise": "200 prospek dijamin dalam tiga bulan, dan wang dikembalikan jika anda tidak berpuas hati",
   "book": "Tempah panggilan",
   "price": "Lihat pakej dan harga",
   "another": "Lihat kes lain",
-  "lead_done": "Prospek sudah sampai kepada pasukan jualan anda. Tatal ke bawah untuk melihat aliran kerja dalam sebulan."
+  "topics_h": "Topik",
+  "bot": "ToucHigh bot",
+  "got": "Faham",
+  "mute": "Sembunyikan tip",
+  "unmute": "Papar tip secara automatik",
+  "yes": "Itulah dia.",
+  "replay": "Main semula",
+  "close": "Tutup",
+  "reach": "Capaian",
+  "engage": "Penglibatan",
+  "result": "Hasil"
  },
  "cases": {
   "phone-battery": {

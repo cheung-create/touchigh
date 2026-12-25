@@ -86,7 +86,6 @@
   "days": "dias",
   "posts": "posts",
   "topic_posts": "{n} posts",
-  "topic_open": "Clique e veja",
   "gap_tag": "Menos abordado",
   "crowded": "A concorrência já fez {n} posts sobre isso, então não é o tema que ela menos aborda. Ainda dá para usar, com outro enfoque. Tente outro tema.",
   "buyers": "Compradores internacionais",
@@ -184,7 +183,6 @@
     "Publicar, responder consultas e passar os leads"
    ]
   ],
-  "loop": "A revisão define os temas do mês seguinte, e todo mês repetimos o ciclo.",
   "yours": "Você faz três coisas por mês",
   "yours_list": [
    "Revisar o calendário uma vez",
@@ -197,12 +195,21 @@
   "real_pillars": "linhas de conteúdo",
   "real_plan": "temas-chave em um plano de 13 semanas",
   "cta_h": "Como seria isso na sua fábrica?",
-  "cta_s": "Comece com 30 minutos: conhecemos seus produtos e mercados-alvo e depois explicamos o serviço, o preço e como trabalhamos juntos.",
   "promise": "200 leads garantidos em três meses e reembolso se não ficar satisfeito",
   "book": "Agendar conversa",
   "price": "Ver o pacote e o preço",
   "another": "Ver outro caso",
-  "lead_done": "O lead já está com a sua equipe de vendas. Role para baixo e veja como funciona um mês completo."
+  "topics_h": "Temas",
+  "bot": "Bot da ToucHigh",
+  "got": "Entendi",
+  "mute": "Ocultar dicas",
+  "unmute": "Mostrar dicas automaticamente",
+  "yes": "É esse.",
+  "replay": "Rever",
+  "close": "Fechar",
+  "reach": "Alcance",
+  "engage": "Engajamento",
+  "result": "Resultados"
  },
  "cases": {
   "phone-battery": {
