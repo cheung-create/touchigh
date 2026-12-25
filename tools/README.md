@@ -17,6 +17,7 @@ Run everything from the repo root.
 | `hub_i18n.py` | Renders `/blog/<code>/` from the English hub; cards use the article in that language when it exists, otherwise the English version. |
 | `blog_chrome.py` | Keeps the blog's nav, closing call to action, footer and each article's help box ("How ToucHigh helps") in step with the home page (wording read from `index.html` and the home page's translation memory); Chinese blog pages load `assets/js/lead-form.js`. Applied by `articles.py` and `hub_i18n.py`; `python3 tools/blog_chrome.py` rewrites every blog page. The per-article `prop_*` fields are no longer shown. |
 | `case_articles.py` | Writes the case-study article sources (`i18n/articles/*-case-study/`) from the campaign game's data in `assets/game/<lang>/` and the wording in `i18n/cases.json`. The game itself is `assets/js/campaign-game.js` + `assets/css/campaign-game.css`; `[data-game]` buttons or `#play=<case>` open it. NB: `assets/` is in .gitignore, so add new files there with `git add -f`. |
+| (home page) factory tour | "See how a factory markets overseas": `assets/js/factory-tour.js` + `assets/css/factory-tour.css`, opened by the hero card or `#factory`, `#factory=<case>`, `#factory=<case>/<step 1-6>`. Six steps in the order of the home page, each with "we do / you do / you get". Numbers, order, pictures and the English sample content: `assets/game/factory/cases.json`; wording: `assets/game/factory/<lang>.json`, one file per language with the same fields as `en.json` (`check_site.py` compares them; `tr` = the translation under the English samples, empty in `en.json`). The cases come from pilot clients: keep names, logos and results out. Chats and buyers are invented and labelled so. After a change raise `?v=` of both files in `index.html`; the script passes it on to the JSON. "Ask for a change" in step 4 really changes the piece: another picture (`alt`), another English headline with the same meaning (`en.alt`, so the translation below it stays right) or the next day. |
 | `langmenu.py` | The shared accessible language menu (`assets/css/lang-menu.css`, `assets/js/lang-menu.js`) and the hreflang cluster. |
 | `sitemaps.py` | `sitemap-<hl>.xml` per language + the index at `/sitemap.xml`; updates robots.txt. |
 | `build_i18n.py` | Runs everything above in order (static pages, hubs, articles, menus on every page, sitemaps). |
@@ -28,7 +29,8 @@ Run everything from the repo root.
 GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing pattern
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
 `blog_click`, `paper_click`, `pro_click` (links to pro.touchigh.ai), `landing_click`
-(article → landing page), `language_switch`. Campaign builder (shown to visitors as "Try your first campaign", never as a game; engine `assets/js/campaign-game.js`,
+(article → landing page), `language_switch`. Factory tour on the home page (never called a game to visitors): `play_game_click`, `game_start`, `game_step`, `game_autofill`,
+`game_complete`, `game_replay`, each with `case` = the factory id. Campaign builder (now only in the blog's brand case studies; engine `assets/js/campaign-game.js`,
 wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
