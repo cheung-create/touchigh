@@ -38,14 +38,14 @@
    },
    {
     "we": "Publier selon le calendrier que vous avez validé et entretenir les comptes au quotidien",
-    "you": "Relire une fois par mois le calendrier du mois suivant. Ce que vous refusez n’est pas publié",
-    "get": "Un mois entier planifié d’avance, et vous voyez chaque contenu avant sa mise en ligne",
+    "you": "Relire le calendrier une fois par mois et demander les changements voulus",
+    "get": "Les contenus paraissent sur vos propres comptes sociaux, aux dates du calendrier",
     "when": "Vous validez entre le 16 et le 21, et nous publions le mois suivant"
    },
    {
     "we": "Répondre aux commentaires et messages, et ne faire que trois choses : saluer l’acheteur, cerner son besoin, obtenir ses coordonnées",
     "you": "Répondre aux questions de prix, de quantité minimale et de délai",
-    "get": "Qui est l’acheteur, ce qu’il veut et comment le joindre",
+    "get": "Un prospect : le nom de l’acheteur et un moyen de le joindre, avec les besoins qu’il nous a indiqués",
     "when": "Tout le mois"
    },
    {
@@ -76,7 +76,7 @@
    "Rien n’est publié au hasard. Chaque contenu répond à une inquiétude de l’acheteur.",
    "De vrais produits et un véritable atelier sont les supports les plus convaincants d’une usine.",
    "Rien n’est publié avant votre validation.",
-   "Nous répondons en anglais aux commentaires et messages. Peu importe donc si personne ne parle anglais à l’usine.",
+   "Nous répondons en anglais aux commentaires et messages. Les questions de prix, de quantité minimale et de délai vous sont transmises.",
    "Nous amenons l’acheteur jusqu’à votre équipe commerciale. La commande, c’est à vous de la gagner."
   ],
   "next": "Suivant",
@@ -136,7 +136,7 @@
   ],
   "change_got": "C’est noté : « {x} ». Nous faisons la modification et vous la montrons. Rien n’est publié avant votre validation.",
   "change_back": "C’est modifié. Merci d’y jeter un nouveau coup d’œil.",
-  "cal_done": "Les trois sont validés. Tout le mois fonctionne de la même façon : vous validez, puis nous publions. Nous commençons généralement par Facebook et Instagram.",
+  "cal_done": "Les trois sont validés et partent à la date prévue. Nous commençons généralement par Facebook et Instagram.",
   "sim": "Exemple simulé avec un acheteur fictif",
   "ours": "Notre réponse",
   "ticks": [
@@ -159,6 +159,7 @@
    "Origine"
   ],
   "lead_from": "Message Facebook",
+  "lead_note": "Un prospect, c’est un nom et un moyen de joindre l’acheteur",
   "send": "Transmettre au commercial",
   "sent": "Transmis à votre équipe commerciale",
   "sales": "Votre équipe commerciale",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "Et si le client rapporte la batterie au bout de quelques jours ?",
+    "Les batteries livrées auront-elles le modèle et la capacité annoncés ?",
     "Il y a tant de modèles. Un seul fournisseur peut-il les couvrir ?",
     "Est-ce une usine ou un intermédiaire ?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "Les réparateurs redoutent les retours. Des données qu’ils peuvent vérifier avant de commander valent mieux que les mots « bonne qualité ».",
+    "Les réparateurs redoutent un produit différent de l’annonce, que le client rapporte. Des données qu’ils peuvent vérifier avant de commander valent mieux que les mots « bonne qualité ».",
     "Les grossistes se réapprovisionnent par modèle. Envoyez-leur une seule liste, et ils savent tout de suite ce que vous pouvez couvrir.",
     "Les acheteurs en marque propre ont besoin d’un fabricant capable de les livrer pendant des années. Voir la ligne de production les convainc plus qu’une affirmation."
    ],
@@ -273,6 +274,11 @@
     "post": "Examinez la batterie avant de la commander.",
     "video": "Elle finira dans un téléphone.",
     "article": "Comment vérifier un fournisseur de batteries de téléphone avant votre première commande",
+    "alt": [
+     "Modèle. Capacité. Grade des cellules. Vérifiez les trois.",
+     "Une batterie de téléphone commence ici.",
+     "Batteries de téléphone : cinq questions à poser au fournisseur"
+    ],
     "chat": [
      [
       "Bonjour, fournissez-vous des batteries d’iPhone ? J’ai deux boutiques de réparation.",
@@ -304,7 +310,7 @@
     "La fiabilité du fournisseur",
     "Vidéos de vraies commandes emballées et expédiées"
    ],
-   "gap": "Les publications des cinq concurrents comptent 549 vidéos, et 13 seulement montrent l’emballage ou l’expédition de commandes. Cette usine a déjà des images de ce type : nous commençons donc par ce sujet.",
+   "gap": "Sur les 1 420 publications des cinq concurrents, 13 seulement sont des vidéos de vraies commandes emballées ou expédiées. Cette usine a déjà des images de ce type : nous commençons donc par là.",
    "buyers": [
     [
      "Installateur solaire",
@@ -356,6 +362,11 @@
     "post": "6,2 kW, c’est ce qu’elle peut alimenter en même temps. 16 kWh, c’est ce qu’elle stocke.",
     "video": "Emballé, mis en caisse, prêt à partir.",
     "article": "kW ou kWh ? Comment choisir la capacité d’une batterie domestique",
+    "alt": [
+     "16 kWh : combien de temps pour une maison ?",
+     "Voyez comment une commande quitte l’usine.",
+     "Quelle taille de batterie pour une maison ?"
+    ],
     "chat": [
      [
       "Bonjour, j’installe des systèmes solaires. Avez-vous des batteries pour les maisons ?",
@@ -438,6 +449,11 @@
     "post": "Se lever, à sa façon.",
     "video": "Pas de mur à côté des toilettes ? Cette barre se relève et se fixe au mur de derrière.",
     "article": "Quelle aide technique de salle de bains pour quel besoin",
+    "alt": [
+     "Un appui pour se lever.",
+     "Baissée quand il faut. Relevée le reste du temps.",
+     "Barre d’appui ou siège de douche ? Comment choisir"
+    ],
     "chat": [
      [
       "Bonjour, nous gérons cinq maisons de retraite. Fournissez-vous des barres d’appui et des sièges de douche ?",

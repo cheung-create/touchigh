@@ -26,7 +26,7 @@
   var CAL = 'https://calendly.com/a-touchigh/30min';
   var NS = 'http://www.w3.org/2000/svg';
   var STEPS = 6;
-  var cache = {}, tour = null, opening = false, resumed = false;
+  var cache = {}, tour = null, opening = false, resumed = false, leaving = false;
 
   function lang() {
     var l = (document.documentElement.lang || 'en').toLowerCase();
@@ -47,10 +47,11 @@
     if (opening || (tour && tour.isOpen())) return;
     opening = true;
     if (from) from.setAttribute('aria-busy', 'true');   /* the card shows that it is loading */
-    var l = lang();
+    var l = lang(), at = location.href;
     function ready() { opening = false; if (from) from.removeAttribute('aria-busy'); }
     Promise.all([load('cases'), load(l).catch(function () { l = 'en'; return load('en'); })]).then(function (r) {
       ready();
+      if (location.href !== at) { hash(); return; }   /* the visitor has gone on meanwhile */
       if (!resumed) track('play_game_click', { location: where || 'page' });
       if (!tour || tour.lang !== l) tour = build(l, r[0], r[1]);
       if (from) { try { history.pushState(null, '', '#factory'); } catch (e) {} }   /* the browser's Back closes the tour */
@@ -99,13 +100,14 @@
   function build(L, DATA, TX) {
     var U = TX.ui, IMG = BASE + 'assets/game/img/', KIND = ['post', 'video', 'article'];
     var REDUCE = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    var RTL = document.documentElement.dir === 'rtl';
-    var S = { id: DATA.order[0], step: 1, by: {} }, timers = [], raf = 0, from = null, pushed = false, arrived = 0, helped = 0, inerted = [];
+    var RTL = document.documentElement.dir === 'rtl', TOUCH = !!(window.matchMedia && window.matchMedia('(hover: none)').matches);
+    var HOME = [3, 10, 17];   /* where the three samples stand in the calendar */
+    var S = { id: DATA.order[0], step: 1, by: {} }, timers = [], raf = 0, from = null, pushed = false, arrived = 0, answered = 0, inerted = [];
 
     function C() { return DATA.cases[S.id]; }
     function X() { return TX.cases[S.id]; }
     function st() {
-      return S.by[S.id] || (S.by[S.id] = { t0: 0, solved: {}, topics: {}, b: -1, c: -1, mine: -1, fill: [], cal: ['wait', 'wait', 'wait'], at: 0, day: [3, 10, 17], alt: [{}, {}, {}], turn: 0, sent: false });
+      return S.by[S.id] || (S.by[S.id] = { t0: 0, solved: {}, topics: {}, b: -1, c: -1, mine: -1, fill: [], cal: ['wait', 'wait', 'wait'], at: 0, day: HOME.slice(), alt: [{}, {}, {}], todo: null, turn: 0, sent: false });
     }
     function fmt(s, v) { return String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] == null ? m : v[k]; }); }
     function nf(n) { try { return new Intl.NumberFormat((document.documentElement.lang || 'en') + '-u-nu-latn', { useGrouping: 'always' }).format(n); } catch (e) { return Number(n).toLocaleString('en'); } }
@@ -114,7 +116,7 @@
     function stop() { timers.forEach(clearTimeout); timers = []; if (raf) cancelAnimationFrame(raf); raf = 0; }
     function img(src, cls) { var i = el('img', cls); i.alt = ''; i.decoding = 'async'; i.src = IMG + src + '.webp'; return i; }
     function english(tag, cls, text) { var n = el(tag, cls, text); n.lang = 'en'; n.dir = 'ltr'; n.setAttribute('translate', 'no'); return n; }
-    function translated(text, cls) { return text ? el('small', 'ft-tr' + (cls ? ' ' + cls : ''), text) : null; }
+    function translated(text, cls) { return text ? add(el('small', 'ft-tr' + (cls ? ' ' + cls : '')), phrases(el('span'), text)) : null; }
     function small() { return window.matchMedia('(max-width: 700px)').matches; }
     function lost() { var a = document.activeElement; return !a || a === document.body || !(root.contains(a) || layer.contains(a)) || a.disabled || !a.offsetParent; }
     function focus(n) { if (n) { try { n.focus({ preventScroll: true }); } catch (e) {} } }
@@ -135,12 +137,13 @@
     var steps = el('ol', 'ic-steps');
     U.steps.forEach(function (name, i) {
       var b = btn('ft-step', name);
-      b.setAttribute('aria-label', i + 1 + ' ' + name);
       b.addEventListener('click', function () { go(i + 1); });
       add(steps, add(el('li'), b));
     });
     var stage = el('div', 'ic-stage');
-    add(root, add(shell, bar, steps, stage));
+    var voice = el('p', 'ft-sr'); voice.setAttribute('role', 'status');   /* what the bot and the short notes say, for screen readers */
+    add(root, add(shell, bar, steps, stage, voice));
+    function say(text) { voice.textContent = ''; setTimeout(function () { voice.textContent = text; }, 60); }
     /* toast, sparks, drag picture, preview and bot live in a layer of their own, so nothing covers them */
     var layer = el('div', 'ic ic-layer ft');
     if (document.documentElement.dir) layer.dir = document.documentElement.dir;
@@ -149,7 +152,8 @@
     var toastT = 0;
     function toast(text, kind) {
       var t = layer.querySelector('.ic-toast');
-      if (!t) { t = el('div', 'ic-toast'); t.setAttribute('role', 'status'); layer.appendChild(t); }
+      if (!t) { t = el('div', 'ic-toast'); t.setAttribute('aria-hidden', 'true'); layer.appendChild(t); }
+      say(text);
       t.className = 'ic-toast' + (kind ? ' is-' + kind : '');
       t.textContent = text;
       void t.offsetWidth; t.classList.add('is-on');
@@ -211,14 +215,14 @@
       var muted = false, seen = {}, cur = null, shutT = 0, talkT = 0;
       try { muted = localStorage.getItem('th_game_tips') === 'off'; } catch (e) {}
       var wrap = el('div', 'ic-bot'), av = btn('ic-bot-av'), face = img('bot/idle'), bub = el('div', 'ic-bot-bub');
-      av.setAttribute('aria-label', U.bot); bub.setAttribute('role', 'status');
+      av.setAttribute('aria-label', U.bot);
       add(wrap, bub, add(av, add(el('span', 'ic-bot-face'), face), el('i', 'ic-bot-dot')));
       layer.appendChild(wrap);
       function pose(p) { face.src = IMG + 'bot/' + p + '.webp'; }
       function hush() { clearInterval(talkT); clearTimeout(shutT); }
       function close(flag) { hush(); pose('idle'); wrap.classList.remove('is-open'); wrap.classList.toggle('has-new', !!flag); }
       function open(m, keep) {
-        hush(); cur = m;
+        hush(); cur = m; say(m.text);
         bub.innerHTML = '';
         var k = el('p', 'ic-bot-k'), n = el('b', '', U.bot), act = el('div', 'ic-bot-act');
         n.setAttribute('translate', 'no');
@@ -235,7 +239,7 @@
         if (REDUCE) pose(m.bad ? 'point' : 'talk');
         else { var on = false, t = 0; talkT = setInterval(function () { on = !on; pose(on ? 'talk' : m.bad ? 'point' : 'idle'); if (++t > 8) { clearInterval(talkT); pose(m.bad ? 'point' : 'idle'); } }, 240); }
         /* an unasked tip leaves by itself, so that it never stays over the board */
-        if (!keep) shutT = setTimeout(function f() { if (bub.matches(':hover') || bub.contains(document.activeElement)) shutT = setTimeout(f, 1500); else close(); }, Math.max(4500, m.text.length * (/^(zh|ja|ko)/.test(L) ? 170 : 75)));
+        if (!keep) shutT = setTimeout(function f() { if (!TOUCH && bub.matches(':hover') || bub.contains(document.activeElement)) shutT = setTimeout(f, 1500); else close(); }, Math.max(4500, m.text.length * (/^(zh|ja|ko)/.test(L) ? 170 : 75)));
       }
       av.addEventListener('click', function () { if (wrap.classList.contains('is-open')) close(); else open({ text: U.why[S.step - 1] }, true); });
       document.addEventListener('pointerdown', function (e) { if (wrap.classList.contains('is-open') && !wrap.contains(e.target)) close(); }, true);
@@ -247,12 +251,21 @@
           wrap.classList.remove('is-open');
           shutT = setTimeout(function () { open(cur); }, REDUCE ? 0 : 900);
         },
-        miss: function (text) { if (muted) toast(text, 'bad'); else open({ text: text, bad: true }); },
+        miss: function (text, node) {   /* on a phone the reason stands under the choice, so that it covers nothing */
+          unmiss();
+          if (small()) {
+            var p = el('p', 'ft-no', text);
+            node.parentNode.insertBefore(p, node.nextSibling); say(text);
+            if (p.getBoundingClientRect().bottom > innerHeight - 90) show(p, 'center');   /* clear of the edge and of the bot */
+          } else if (muted) toast(text, 'bad'); else open({ text: text, bad: true });
+        },
         cheer: function () { close(); pose('cheer'); shutT = setTimeout(function () { pose('idle'); }, 2600); },
         close: close,
         reset: function () { seen = {}; close(); }
       };
     })();
+
+    function unmiss() { var p = stage.querySelector('.ft-no'); if (p) p.remove(); }
 
     /* ---------- wires between ports ---------- */
     function port(node, out) { var p = el('span', 'ic-port' + (out ? ' ic-port-out' : '')); p.setAttribute('aria-hidden', 'true'); node.appendChild(p); return node; }
@@ -262,7 +275,8 @@
       board.appendChild(svg);
       function at(node, out) {
         var box = board.getBoundingClientRect(), r = (node.querySelector(out ? '.ic-port-out' : '.ic-port:not(.ic-port-out)') || node).getBoundingClientRect();
-        return { x: r.left + r.width / 2 - box.left, y: r.top + r.height / 2 - box.top };
+        var css = getComputedStyle(node), m = css.transform !== 'none' && window.DOMMatrixReadOnly ? new DOMMatrixReadOnly(css.transform) : { m41: 0, m42: 0 };
+        return { x: r.left + r.width / 2 - box.left - m.m41, y: r.top + r.height / 2 - box.top - m.m42 };   /* where the card will rest */
       }
       function clear() {
         var w = board.clientWidth;
@@ -281,12 +295,19 @@
       return { at: at, clear: clear, line: line };
     }
     /* follow one press on the whole window until it ends */
+    var drop = null;   /* gives up a drag that is still going on */
     function follow(id, move, up, cancel) {
       function mv(e) { if (e.pointerId !== id) return; if (e.pointerType === 'mouse' && !e.buttons) { off(); cancel(); return; } move(e); }
       function en(e) { if (e.pointerId === id) { off(); up(e); } }
       function ca(e) { if (e.pointerId === id) { off(); cancel(); } }
-      function off() { window.removeEventListener('pointermove', mv, true); window.removeEventListener('pointerup', en, true); window.removeEventListener('pointercancel', ca, true); layer.classList.remove('is-drag'); }
+      function off() { window.removeEventListener('pointermove', mv, true); window.removeEventListener('pointerup', en, true); window.removeEventListener('pointercancel', ca, true); drop = null; layer.classList.remove('is-drag'); }
       window.addEventListener('pointermove', mv, true); window.addEventListener('pointerup', en, true); window.addEventListener('pointercancel', ca, true);
+      drop = function () {
+        off(); cancel();
+        /* the button is still down: letting it go must not count as a choice */
+        function rel(e) { if (e.type === 'pointerup') dragged = Date.now(); window.removeEventListener('pointerup', rel, true); window.removeEventListener('pointerdown', rel, true); }
+        window.addEventListener('pointerup', rel, true); window.addEventListener('pointerdown', rel, true);
+      };
     }
     var dragged = 0;   /* a drag ends with a click that must not count */
     function under(list, e, pad) {
@@ -333,7 +354,7 @@
     function footer(wrap) {   /* "Show result" until the step is solved, then what came out of it */
       foot = el('div', 'ft-foot');
       help = btn('ic-ghost ic-auto', U.help);
-      help.addEventListener('click', function () { track('game_autofill', { 'case': S.id, step: S.step }); helped = Date.now(); help.disabled = true; bot.close(); VIEW.help(); });
+      help.addEventListener('click', function () { track('game_autofill', { 'case': S.id, step: S.step }); help.disabled = true; bot.close(); VIEW.help(); });
       add(wrap, add(foot, help));
     }
     function who(i) {
@@ -344,7 +365,7 @@
     function result(text, sub, quiet) {
       var i = S.step - 1, end = el('section', 'ic-insight ft-end'), top = el('div', 'ft-end-t'), t = el('p', 'ic-ititle', text);
       next = btn('ic-cta is-glow'); add(next, el('span', '', U.next), icon('arrow', 'is-dir'));
-      next.addEventListener('click', function () { if (Date.now() - helped > 500) go(S.step + 1); });   /* a double tap on "Show result" must not skip the answer */
+      next.addEventListener('click', function () { if (Date.now() - answered > 400) go(S.step + 1); });   /* a double tap on the answer must not skip what it says */
       add(end, add(top, add(el('div'), el('p', 'ic-ik', U.side[i].when), t, sub ? el('p', 'ft-sub', sub) : null), next), who(i));
       t.id = 'ft-said'; next.setAttribute('aria-describedby', 'ft-said');
       foot.innerHTML = '';
@@ -353,12 +374,14 @@
     }
     function solve(text, sub) {
       st().solved[S.step] = 1;
+      answered = Date.now();
       frame();
+      var no = stage.querySelector('.ft-no'); if (no) no.remove();
       hush();   /* the panel says it */
       bot.cheer();
       result(text, sub);
-      focus(next);
-      later(function () { var r = foot.getBoundingClientRect(); if (r.bottom > window.innerHeight - 8) show(foot, small() ? 'start' : 'end'); }, 120);
+      if (!layer.querySelector('.ic-modal')) focus(next);
+      later(function () { var r = foot.getBoundingClientRect(); if (r.bottom > window.innerHeight - 8) show(foot, small() ? 'start' : 'end'); }, small() ? 1400 : 120);   /* on a phone: first see the board, then the text */
     }
     function frame() {
       [].forEach.call(steps.children, function (li, i) {
@@ -366,6 +389,7 @@
         li.className = (on ? 'is-on' : '') + (!on && st().solved[i + 1] ? ' is-done' : '');
         var b = li.firstChild, r, dx = 0;
         if (on) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+        b.setAttribute('aria-label', i + 1 + ' ' + U.steps[i] + (st().solved[i + 1] ? ' \u2713' : ''));
         b.style.removeProperty('--dx');
         if (on && small()) {   /* on a phone only this label shows: keep a long one inside the screen */
           r = b.getBoundingClientRect();
@@ -376,6 +400,18 @@
       sel.value = S.id;
     }
 
+    function choice(s, go) {   /* arrow keys on the closed list only move the choice; Enter goes there, leaving the list takes it back */
+      var keys = false, was = 0;
+      function yes() { was = s.selectedIndex; go(); }
+      s.addEventListener('focus', function () { was = s.selectedIndex; keys = false; });
+      s.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && s.selectedIndex !== was) { e.preventDefault(); yes(); return; }
+        keys = !e.altKey && !/^(Enter| |Tab|Shift)$/.test(e.key);
+      });
+      s.addEventListener('pointerdown', function () { keys = false; });
+      s.addEventListener('blur', function () { s.selectedIndex = was; });
+      s.addEventListener('change', function () { if (!keys) yes(); });
+    }
     function langPicker() {   /* from the page's own language menu; the next page opens the same case at the same step */
       var links = document.querySelectorAll('header .lm-list a[href]');
       if (links.length < 2) return null;
@@ -386,18 +422,9 @@
         o.selected = a.lang.toLowerCase() === document.documentElement.lang.toLowerCase();
         s.appendChild(o);
       });
-      /* arrow keys on the closed list only move the choice; Enter goes there, leaving the list takes it back */
-      var keys = false, was = s.selectedIndex;
-      s.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' && s.selectedIndex !== was) { e.preventDefault(); leave(); return; }
-        keys = !e.altKey && !/^(Enter| |Tab|Shift)$/.test(e.key);
-      });
-      s.addEventListener('pointerdown', function () { keys = false; });
-      s.addEventListener('blur', function () { s.selectedIndex = was; });
-      s.addEventListener('change', function () { if (!keys) leave(); });
+      choice(s, leave);
       function leave() {
         var o = s.options[s.selectedIndex], u = new URL(o.value, location.href), l = o.getAttribute('data-l');
-        was = s.selectedIndex;
         track('language_switch', { language: l, location: 'game' });
         try { localStorage.setItem('tl', l === 'zh-Hans' ? 'zh' : l.toLowerCase()); sessionStorage.setItem('ft-go', '1'); } catch (e) {}   /* as in lang-menu.js */
         u.hash = 'factory=' + S.id + '/' + S.step;
@@ -408,13 +435,16 @@
 
     /* ---------- moving between steps ---------- */
     function go(n, quiet) {
-      stop(); wires = null;
+      if (drop) drop();
+      stop(); hush(); wires = null;
       S.step = Math.max(1, Math.min(STEPS, n));
       arrived = Date.now();
       var s = st(), wrap = el('div', 'ic-view ft-view is-s' + S.step);
       if (!s.t0) { s.t0 = Date.now(); if (!resumed) track('game_start', { 'case': S.id }); }
       resumed = false;
       track('game_step', { 'case': S.id, step: S.step });
+      try { history.replaceState(history.state, '', '#factory=' + S.id + '/' + S.step); } catch (e) {}   /* a link to this very step */
+      layer.classList.remove('is-end');
       layer.querySelectorAll('.ic-modal,.ic-ghost-drag').forEach(function (m) { m.remove(); });
       stage.innerHTML = '';
       stage.appendChild(wrap);
@@ -455,7 +485,7 @@
 
       function reveal(i, quiet) {
         var r = rows[i], v = c.topics[i];
-        r.b.classList.add('is-open');
+        r.b.classList.add('is-open'); r.b.classList.toggle('is-zero', !v);
         r.b.style.setProperty('--w', Math.max(v / max * 100, v ? 1.5 : 0) + '%');
         r.n.textContent = fmt(U.topic_posts, { n: nf(v) });
         if (!quiet) fresh = i;
@@ -481,7 +511,7 @@
           return;
         }
         reveal(i);
-        if (!s.solved[1]) bot.miss(fmt(U.crowded, { n: nf(c.topics[i]) }));
+        if (!s.solved[1]) bot.miss(fmt(U.crowded, { n: nf(c.topics[i]) }), rows[i].b);
       }
       wires = function () {
         if (!board.isConnected) return;
@@ -533,7 +563,8 @@
         });
       }
       function empty(k, text) { if (!N[k].length) { lists[k].innerHTML = ''; lists[k].appendChild(ghosts(3, text)); } }
-      function miss(n, text) { again(n, 'is-miss'); n.classList.add('is-no'); bot.miss(text); }
+      function miss(n, text) { again(n, 'is-miss'); n.classList.add('is-no'); n.setAttribute('aria-disabled', 'true'); bot.miss(text, n); }
+      function tell(text) { unmiss(); hush(); bot.close(); phrases(hint, text); say(text); }
       function need(k) { N[k].forEach(function (n, i) { if (k === 'b' || i === s.b) n.classList.add('is-hint'); }); }
 
       function choose(k, i) {
@@ -543,14 +574,14 @@
         if (k === 'b') {
           if (s.b === i) return;
           s.b = i; s.c = -1; N.c = []; N.p = [];
-          fillC(); empty('p', U.pick_concern); phrases(hint, U.pick_concern); paint();
+          fillC(); empty('p', U.pick_concern); tell(U.pick_concern); paint();
           if (small()) later(function () { show(cols.c, 'start'); }, 60);
           return;
         }
         if (k === 'c') {
           if (s.c > -1) return;
           if (i !== s.b) { miss(n, fmt(U.wrong_concern, { x: x.buyers[i][0] })); need('c'); return; }
-          s.c = i; fillP(); phrases(hint, U.pick_pillar); fresh = 'bc'; paint(); sparks(n); toast(U.yes, 'good');
+          s.c = i; fillP(); tell(U.pick_pillar); fresh = 'bc'; paint(); sparks(n);
           if (small()) later(function () { show(cols.p, 'start'); }, 60);
           return;
         }
@@ -574,7 +605,7 @@
           B.setAttribute('aria-pressed', B.classList.contains('is-active') ? 'true' : 'false');
           if (P) { P.classList.toggle('is-linked', done ? on : s.c === i); P.classList.toggle('is-dim', s.c > -1 && !(done ? on : s.c === i)); }
           if (A) { A.classList.toggle('is-pick', done && i === s.mine); A.classList.toggle('is-out', done && !on); }
-          [B, P, A].forEach(function (n) { if (n) { n.classList.remove('is-hint'); if (done || s.c > -1 && n === P) n.classList.remove('is-no', 'is-miss'); n.classList.toggle('is-faint', done && shown === 3 && i !== s.mine); } });
+          [B, P, A].forEach(function (n) { if (n) { n.classList.remove('is-hint'); if (n !== B) n.setAttribute('aria-pressed', n === P ? String(done ? i === s.mine : s.c === i) : String(done && i === s.mine)); if (done) n.removeAttribute('aria-disabled'); if (done || s.c > -1 && n === P) n.classList.remove('is-no', 'is-miss'); n.classList.toggle('is-faint', done && shown === 3 && i !== s.mine); } });
         });
         board.classList.toggle('has-p', s.b > -1); board.classList.toggle('has-t', s.c > -1);
         wires();
@@ -626,16 +657,11 @@
         }
       });
       if (s.solved[2] || s.b > -1) fillC(); else empty('c', U.pick_buyer);
-      if (s.solved[2] || s.c > -1) fillP(); else empty('p', U.pick_concern);
+      if (s.solved[2] || s.c > -1) fillP(); else empty('p', s.b > -1 ? U.pick_concern : '');
       if (!s.solved[2] && s.b > -1) phrases(hint, s.c > -1 ? U.pick_pillar : U.pick_concern);
       if (s.solved[2]) { phrases(hint, U.three_done); result(x.why[s.mine], '', true); }
       paint();
       VIEW.help = function () { finish(s.b > -1 ? s.b : c.asks); };
-    }
-    function trail() {   /* buyer, worry, direction: what the content is made for */
-      var c = C(), x = X(), i = st().mine > -1 ? st().mine : c.asks, t = el('div', 'ic-pair ic-trail2');
-      return add(t, add(el('span', 'ic-chip'), img('p/' + c.faces[i]), el('b', '', x.buyers[i][0])), el('span', 'ic-link'),
-        add(el('span', 'ic-chip is-pain'), el('span', '', x.concerns[i])), el('span', 'ic-link'), add(el('span', 'ic-chip is-pain is-angle'), el('span', '', x.pillars[i][0])));
     }
 
     /* ---------- 3. make content: one real material for each piece ---------- */
@@ -646,7 +672,6 @@
         { ic: 'talk', name: U.questions, fits: 2 }, { pic: c.mats[0], name: x.mats[0], fits: 0 }, { ic: 'globe', name: U.trap_web, no: U.wrong_web }
       ];
       heading(wrap, 3);
-      wrap.appendChild(trail());
       var make = el('div', 'ic-make'), left = el('div', 'ic-exprs'), list = el('div', 'ic-xl'), dock = el('div', 'ic-dock'), row = el('div', 'ic-slots');
       mats.forEach(function (m, i) {
         var b = btn('ic-expr'), th = el('span', 'ic-xthumb');
@@ -659,7 +684,7 @@
       });
       KIND.forEach(function (k, i) {
         var d = btn('ic-slot');
-        d.addEventListener('click', function () { if (s.fill[i]) preview(i, d); else { at = i; paint(); } });
+        d.addEventListener('click', function () { if (s.fill[i]) preview(i, d); else if (at !== i) { at = i; unmiss(); paint(); } });
         slots.push(d); row.appendChild(d);
       });
       add(wrap, add(make, add(left, el('h3', 'ic-col-h', U.material), list), add(dock, el('h3', 'ic-col-h', U.steps[2]), row)));
@@ -671,7 +696,7 @@
           var full = !!s.fill[i];
           if (full !== d.classList.contains('is-full') || !d.firstChild) {
             d.innerHTML = '';
-            add(d, add(el('span', 'ic-sh'), icon(KIND[i]), el('span', '', U.formats[i])));
+            add(d, add(el('span', 'ic-sh'), icon(KIND[i]), el('span', '', U.formats[i])), el('span', 'ft-dir', x.pillars[c.dir[i]][0]));
             if (full) add(d, add(el('span', 'wg ft-wg'), add(el('span', 'ft-show'), piece(i)), x.tr[KIND[i]] ? translated(x.tr[KIND[i]]) : null));
             else add(d, el('span', 'ic-empty', x.needs[i]));
           }
@@ -684,10 +709,11 @@
       function put(i, to) {
         var m = mats[i], b = cards[i];
         if (to < 0 || s.fill[to]) return;
-        if (m.no) { b.classList.add('is-no'); again(b, 'is-miss'); bot.miss(m.no); return; }
-        if (m.fits !== to) { again(b, 'is-miss'); bot.miss(U.wrong_mat); return; }
+        if (m.no) { b.classList.add('is-no'); again(b, 'is-miss'); bot.miss(m.no, b); return; }
+        if (m.fits !== to) { again(b, 'is-miss'); bot.miss(U.wrong_mat, b); return; }
         s.fill[to] = 1; bot.close(); paint(to);
         if (free() < 0) { solve(U.mats_done); return; }
+        unmiss();
         toast(U.right_mat, 'good');
         refocus(cards.filter(function (q) { return !q.disabled; })[0]);
       }
@@ -719,15 +745,18 @@
       m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', U.formats[i]);
       close.setAttribute('aria-label', U.close); close.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS.x + '</svg>';
       var body = el('div', 'ft-pv-t'), tr = x.tr[k];
-      add(body, el('p', 'ft-pv-k', U.formats[i]), english('h3', 'ft-pv-h', C().en[k]), tr ? el('p', 'ft-pv-s', tr) : null, el('p', 'ft-pv-n', x.needs[i]));
+      add(body, el('p', 'ft-pv-k', U.formats[i]), english('h3', 'ft-pv-h', C().en[k]), tr ? el('p', 'ft-pv-s', tr) : null, add(el('dl', 'ft-pv-n'),
+        add(el('div'), el('dt', '', U.concerns), el('dd', '', x.concerns[C().dir[i]])), add(el('div'), el('dt', '', U.pillars), el('dd', '', x.pillars[C().dir[i]][0]))));   /* whose worry this piece answers */
       add(m, add(card, close, add(el('div', 'ft-pv is-' + k), piece(i), body)));
       function shutIt() { m.remove(); document.removeEventListener('keydown', key, true); focus(back); }
       function key(e) {
+        if (!m.isConnected) { document.removeEventListener('keydown', key, true); return; }
         if (e.key === 'Escape') { e.stopPropagation(); shutIt(); }
         else if (e.key === 'Tab') { e.preventDefault(); close.focus(); }
         else if (!/^(Enter| |ArrowUp|ArrowDown)$/.test(e.key)) e.stopPropagation();
       }
-      m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.ic-modal-x')) shutIt(); });
+      var t0 = Date.now();   /* the second half of a double click must not close it again */
+      m.addEventListener('click', function (e) { if (e.target.closest('.ic-modal-x') || e.target === m && Date.now() - t0 > 400) shutIt(); });
       document.addEventListener('keydown', key, true);
       layer.appendChild(m);
       close.focus();
@@ -742,7 +771,9 @@
       var plan = el('div', 'ft-plan'), cal = el('div', 'ft-cal'), grid = el('div', 'ft-grid'), side = el('div', 'ft-side'), card = el('div', 'wg ft-rv'), sideH = el('h3', 'ic-col-h');
       add(wrap, add(plan, add(cal, el('h3', 'ic-col-h', U.calendar), grid), add(side, sideH, card)));
       footer(wrap);
+      if (s.todo) { change.apply(null, s.todo); }   /* left while a change was being made: it is ready now */
       s.cal = s.cal.map(function (v) { return v === 'ask' || v === 'fix' ? 'wait' : v; });
+      if (!s.solved[4]) while (s.cal[s.at] === 'ok') s.at = (s.at + 1) % 3;
       function open() { return s.cal.filter(function (v) { return v !== 'ok' && v !== 'live'; }).length; }
       function look(i) { return { pic: s.alt[i].pic ? c.alt[i] : '', text: s.alt[i].text ? c.en.alt[i] : '' }; }
       function drawGrid() {
@@ -750,16 +781,18 @@
         U.weekdays.forEach(function (d) { grid.appendChild(el('span', 'ft-wd', d)); });
         for (var d = 1; d <= 30; d++) (function (d) {
           var f = s.day.indexOf(d), cell = f > -1 ? btn('ft-day is-f') : el('div', 'ft-day');
-          add(cell, el('span', 'ft-dn', String(d)), f > -1 ? piece(f, look(f)) : icon(d % 2 ? 'post' : 'video'));
+          var kept = [0, 1].filter(function (k) { return HOME[k] === d && s.day[k] !== d; })[0];   /* a moved piece changes places */
+          var kind = icon((kept == null ? d : s.day[kept]) % 2 ? 'post' : 'video');
+          add(cell, el('span', 'ft-dn', String(d)), f > -1 ? piece(f, look(f)) : kind, f === 2 ? kind : null);   /* an article comes on top of the day's post, whose sign stands under the number */
           if (f > -1) {
-            cell.setAttribute('aria-label', fmt(U.day, { n: d }) + ' ' + U.formats[f]); cell.appendChild(icon('check', 'ft-ok')); cells[f] = cell;
+            cell.appendChild(icon('check', 'ft-ok')); cells[f] = cell;
             cell.addEventListener('click', function () { if (s.cal[s.at] !== 'fix') { s.at = f; paint(); } });
           }
           grid.appendChild(cell);
         })(d);
         mark();
       }
-      function mark() { cells.forEach(function (n, i) { n.setAttribute('data-s', s.cal[i]); n.classList.toggle('is-at', i === s.at && !s.solved[4]); }); }
+      function mark() { cells.forEach(function (n, i) { n.setAttribute('data-s', s.cal[i]); n.setAttribute('aria-label', fmt(U.day, { n: s.day[i] }) + ', ' + U.formats[i] + ', ' + U[STATE[s.cal[i]]]); n.classList.toggle('is-at', i === s.at && !s.solved[4]); }); }
       function paint(keep) {
         var i = s.at, k = KIND[i], v = s.cal[i], had = card.contains(document.activeElement), alt = s.alt[i];
         card.innerHTML = '';
@@ -770,18 +803,18 @@
         add(head, add(el('b'), el('span', fresh === 2 ? 'is-new' : '', fmt(U.day, { n: s.day[i] }))), el('span', 'wg-chip ' + (v === 'ok' || v === 'live' ? 'is-ok' : 'is-mint'), U[STATE[v]]));
         var box = piece(i, look(i));
         if (fresh === 0) box.classList.add('is-new'); if (fresh === 1) text.classList.add('is-new');
-        add(t, text, translated(x.tr[k]), acts);
+        add(t, text, translated(alt.text ? x.tr.alt[i] : x.tr[k]), acts);
         add(card, head, add(el('div', 'ft-rv-b is-' + k), box, t));
         function act(cls, label, fn) { var b = btn(cls, label); b.setAttribute('aria-describedby', 'ft-rv'); b.addEventListener('click', fn); acts.appendChild(b); return b; }
         if (v === 'wait' || v === 'back') {
           act('ft-b is-main', U.approve, function () { set(i, 'ok'); sparks(cells[i]); done(); });
-          act('ft-b', U.change, function () { set(i, 'ask'); });
+          act('ft-b', U.change, function () { arrived = Date.now(); set(i, 'ask'); });
         } else if (v === 'ask') {
           acts.appendChild(el('p', '', U.change_q));
           U.changes.forEach(function (label, j) {
-            act('ft-b', label, function () { toast(fmt(U.change_got, { x: label }), 'good'); set(i, 'fix'); wait(function () { change(i, j); }, 2400); });
+            act('ft-b', label, function () { toast(fmt(U.change_got, { x: label }), 'good'); set(i, 'fix'); s.todo = [i, j]; wait(function () { change(i, j); after(j); }, 2400); });
           });
-          act('ft-b is-x', '', function () { set(i, 'wait'); }).setAttribute('aria-label', U.prev);
+          act('ft-b is-x', '', function () { arrived = Date.now(); set(i, 'wait'); }).setAttribute('aria-label', U.prev);
           acts.lastChild.appendChild(icon('x'));
         } else if (v === 'fix') acts.appendChild(el('span', 'ft-dots'));
         if (had) focus(acts.querySelector('button') || cells[i]);
@@ -790,9 +823,13 @@
       function set(i, v) { s.cal[i] = v; paint(true); }
       function change(i, t) {   /* the change is made and can be seen */
         if (t === 2) s.day[i] += s.day[i] % 7 === 3 ? 1 : -1; else s.alt[i][ASK[t]] = !s.alt[i][ASK[t]];
-        s.cal[i] = 'back'; s.at = i; fresh = t;
-        drawGrid(); paint(true);
+        s.cal[i] = 'back'; s.at = i; s.todo = null;
+      }
+      function after(t) {
+        var had = lost() || card.contains(document.activeElement) || cells.indexOf(document.activeElement) > -1;
+        fresh = t; drawGrid(); paint(true);
         toast(U.change_back, 'good');
+        if (had) focus(card.querySelector('.is-main'));
       }
       function done() {
         if (open()) { var had = lost() || cells.indexOf(document.activeElement) > -1; later(function () { do { s.at = (s.at + 1) % 3; } while (s.cal[s.at] === 'ok'); paint(); if (had) focus(card.querySelector('.is-main')); }, 420); return; }
@@ -802,7 +839,7 @@
       }
       drawGrid(); paint();
       if (s.solved[4]) { cal.classList.add('is-live'); result(U.cal_done, '', true); }
-      VIEW.help = function () { stop(); s.cal = ['ok', 'ok', 'ok']; done(); };
+      VIEW.help = function () { stop(); s.todo = null; s.cal = ['ok', 'ok', 'ok']; done(); };
     }
 
     /* ---------- 5. reply to enquiries ---------- */
@@ -812,17 +849,17 @@
       var board = el('div', 'ic-tree ft-talk'), c1 = column('is-1', U.buyers), c2 = column('is-2', U.lead_from), c3 = column('is-3', U.ours);
       var buyer = port(el('div', 'ic-persona is-active'), true), ticks = el('ol', 'ft-ticks');
       add(buyer, img('p/' + c.faces[c.asks], 'ic-ava'), add(el('span', 'ic-pt'), el('b', '', x.buyers[c.asks][0]), el('small', '', x.buyers[c.asks][1])));
-      U.ticks.forEach(function (t) { add(ticks, add(el('li'), icon('check'), el('span', '', t))); });
+      U.ticks.forEach(function (t) { add(ticks, add(el('li'), icon('check'), el('span', '', t), el('span', 'ft-sr'))); });
       var chat = el('div', 'wg ft-chat'), log = el('div', 'ft-log'), opts = el('div', 'ic-tcl ft-opts');
-      log.setAttribute('aria-live', 'polite'); log.tabIndex = -1;
-      port(chat, false); port(chat, true); chat.appendChild(log); c2.firstChild.classList.add('is-name');
+      log.setAttribute('role', 'log'); log.setAttribute('aria-label', U.lead_from); log.tabIndex = 0;
+      port(chat, false); port(chat, true); chat.appendChild(log);
       add(board, add(c1, buyer, ticks, el('small', 'ft-sim', U.sim)), add(c2, chat), add(c3, opts));
       var W = wiring(board);
       wrap.appendChild(board);
       footer(wrap);
-      function msg(who, t, i) { var m = el('div', 'ft-msg is-' + who); add(m, english('p', '', c.en.chat[t][i]), translated(x.tr.chat[t][i])); log.appendChild(m); return m; }
+      function msg(who, t, i) { var m = el('div', 'ft-msg is-' + who); add(m, el('span', 'ft-sr', (who === 'us' ? U.ours : x.buyers[c.asks][0]) + ': '), english('p', '', c.en.chat[t][i]), translated(x.tr.chat[t][i])); log.appendChild(m); return m; }
       /* greeted with our first reply, need clear with the buyer's answer, contact with the last message */
-      function tick(n) { [].forEach.call(ticks.children, function (li, i) { li.classList.toggle('is-ok', n > i); }); }
+      function tick(n) { [].forEach.call(ticks.children, function (li, i) { li.classList.toggle('is-ok', n > i); li.lastChild.textContent = n > i ? ' \u2713' : ''; }); }
       function ask(fresh) {
         opts.innerHTML = '';
         tick([0, 2, 3, 3][s.turn]);
@@ -842,7 +879,7 @@
           add(b, english('span', 'ic-an', c.en.chat[t][i]), translated(x.tr.chat[t][i], 'ic-ad'));
           b.addEventListener('click', function () {
             if (busy || b.classList.contains('is-no')) return;
-            if (i === 2) { again(b, 'is-miss'); b.classList.add('is-no'); bot.miss(t ? U.wrong_reply2 : U.wrong_reply1); return; }
+            if (i === 2) { again(b, 'is-miss'); b.classList.add('is-no'); b.setAttribute('aria-disabled', 'true'); bot.miss(t ? U.wrong_reply2 : U.wrong_reply1, b); return; }
             reply(t, b);
           });
           opts.appendChild(b);
@@ -850,6 +887,7 @@
       }
       function reply(t, b) {
         busy = true;
+        unmiss();
         if (b) { [].forEach.call(opts.children, function (n) { n.classList.add(n === b ? 'is-pick' : 'is-out'); }); live = b; sparks(b); }
         wires();
         bot.close();
@@ -866,7 +904,15 @@
           if (had && s.turn < 2) focus(opts.querySelector('button')); else refocus(next);
         }, REDUCE ? 700 : 2100);
       }
-      function bottom() { log.scrollTop = log.scrollHeight; if (small() && s.turn < 3) show(chat, 'center'); }
+      function rest() {   /* the newest message in sight, and no older one cut in half at the top */
+        log.style.paddingBottom = log.style.height = '';
+        var max = log.scrollHeight - log.clientHeight, pad = parseFloat(getComputedStyle(log).paddingBottom) || 0, top = log.getBoundingClientRect().top - log.scrollTop, to = max;
+        if (max > 0) [].some.call(log.children, function (m) { var y = m.getBoundingClientRect().top - top - 22; if (y < max - pad + 6) return false; to = y; return true; });
+        if (to > max && getComputedStyle(log).maxHeight !== 'none') log.style.height = log.offsetHeight - to + max + 'px';   /* one column: the window closes up */
+        else if (to > max) log.style.paddingBottom = pad + to - max + 'px';
+        log.scrollTop = to;
+      }
+      function bottom() { rest(); if (small() && s.turn < 3) show(chat, 'center'); }
       wires = function () {
         if (!board.isConnected) return;
         W.clear();
@@ -878,7 +924,7 @@
       for (var t = 0; t <= seen; t++) { msg('them', t, 0); if (t < seen) msg('us', t, 1); }
       ask();
       if (s.solved[5]) result(U.chat_done, '', true); else if (s.turn > 2) solve(U.chat_done);
-      log.scrollTop = log.scrollHeight;
+      rest();
       VIEW.help = function () { (function one() { if (s.turn >= 2) return; if (!busy) reply(s.turn); if (s.turn < 2) wait(one, REDUCE ? 900 : 2500); })(); };
     }
 
@@ -890,7 +936,7 @@
       var board = el('div', 'ic-tree ft-hand'), c1 = column('is-1', U.lead), c3 = column('is-3', U.sales);
       var card = el('div', 'wg ft-lead'), dl = el('dl'), sales = port(el('div', 'ic-persona ft-sales'), false), ul = el('ol', 'ft-ss');
       [c.lead.name, x.lead[0], x.lead[1], x.lead[2], c.lead.contact, U.lead_from].forEach(function (v, i) {
-        var dd = el('dd'), t = el('bdi', '', v), at = i === 4 ? v.indexOf('@') + 1 : 0;
+        var dd = el('dd'), t = i === 4 ? el('bdi', '', v) : phrases(el('bdi'), v), at = i === 4 ? v.indexOf('@') + 1 : 0;
         if (i === 0 || i === 4) t.setAttribute('translate', 'no');
         if (at) t.insertBefore(el('wbr'), t.firstChild.splitText(at));   /* a long address breaks after the @ */
         dd.appendChild(t);
@@ -900,12 +946,13 @@
       add(card, add(el('div', 'ft-lead-h'), img('p/' + c.faces[c.asks]), add(el('div'), el('b', '', c.lead.name), el('small', '', x.buyers[c.asks][0]))), dl);
       U.sales_steps.forEach(function (t) { add(ul, el('li', '', t)); });
       add(sales, img('p/caltex-automotive-innovator', 'ic-ava'), add(el('span', 'ic-pt'), el('b', '', U.sales)));
-      add(board, add(c1, card, el('small', 'ft-sim', U.sim)), add(c3, sales, ul, el('small', 'ft-sim', U.sales_note)));
+      add(board, add(c1, card, add(el('div', 'ft-note'), el('span', '', U.lead_note), el('small', '', U.sim))), add(c3, sales, ul, el('small', 'ft-sim', U.sales_note)));
       var W = wiring(board);
       wrap.appendChild(board);
       foot = el('div', 'ft-foot');
       var end = el('section', 'ic-insight ft-end'), send = btn('ic-cta is-glow'); add(send, el('span', '', U.send), icon('arrow', 'is-dir'));
-      add(end, add(el('div', 'ft-end-t'), add(el('div'), el('p', 'ic-ik', U.side[5].when), el('p', 'ic-ititle', U.why[5])), send), who(5));
+      add(end, add(el('div', 'ft-end-t'), add(el('div'), el('p', 'ic-ik', U.side[5].when), el('p', 'ic-ititle', U.why[5])), small() ? null : send), who(5));
+      if (small()) c1.insertBefore(send, card.nextSibling);   /* on a phone the button stands right under the card */
       add(wrap, add(foot, end));
       wires = function () {
         if (!board.isConnected) return;
@@ -914,7 +961,7 @@
       };
       function pass() {
         if (sending) return;
-        sending = true; send.disabled = true; bot.close(); wires();
+        sending = true; send.setAttribute('aria-disabled', 'true'); bot.close(); wires();
         sales.classList.add('is-active');
         if (!REDUCE && !small()) {
           var a = card.getBoundingClientRect(), b = sales.getBoundingClientRect(), g = add(el('div', 'ic-ghost-drag ft-fly'), img('p/' + c.faces[c.asks]), el('span', '', c.lead.name));
@@ -941,7 +988,7 @@
       var c = C(), x = X(), res = el('div', 'ic-res');
       var sim = el('section', 'ic-sim'), hd = el('div', 'ic-sim-hd'), kick = el('p', 'ic-live'), replay = btn('ic-text-link', '↻ ' + U.replay);
       add(kick, el('i'), document.createTextNode(U.sim));
-      add(sim, add(hd, kick, replay));
+      add(sim, add(hd, el('h3', 'ic-sim-t', U.month), replay));
       var board = el('div', 'ic-sim-board'), srcs = el('div', 'ic-sim-src'), fun = el('div', 'ic-fun');
       KIND.forEach(function (k, i) {
         var b = el('div', 'ic-src on'), th = el('span', 'ic-src-th');
@@ -959,8 +1006,8 @@
       var month = el('div', 'ft-month'), tl = el('ol', 'ft-tl'), yl = el('ul', 'ft-yl');
       U.month_steps.forEach(function (d) { add(tl, add(el('li'), el('b', '', d[0]), el('span', '', d[1]))); });
       U.yours_list.forEach(function (t) { add(yl, add(el('li'), icon('check'), el('span', '', t))); });
-      add(month, el('h3', '', U.month), tl, add(el('div', 'ft-yours'), el('b', '', U.yours), yl));
-      sim.appendChild(month);
+      add(month, tl, add(el('div', 'ft-yours'), el('b', '', U.yours), yl));
+      add(sim, kick, month);
 
       var win = el('section', 'ic-win'), badge = icon('check', 'ic-win-badge'), h = el('h2', 'ic-win-h', U.sent);
       h.tabIndex = -1;
@@ -992,7 +1039,9 @@
         go(1);
       });
       add(nx, add(el('div', 'ic-next-txt'), el('h3', '', U.cta_h), el('small', '', U.promise)), add(cta, book, price, other));
-      add(wrap, add(res, sim, add(el('div', 'ic-duo'), win, real), nx));
+      if (small()) add(wrap, add(res, win, nx, sim, real));   /* the result and the next step first */
+      else add(wrap, add(res, sim, add(el('div', 'ic-duo'), win, real), nx));
+      layer.classList.add('is-end');
 
       function celebrate(first) {
         res.classList.add('is-win'); sim.classList.add('is-done');
@@ -1013,7 +1062,6 @@
       function lead() { var fx = fun.children[2].querySelector('.ic-band-fx'); if (fx.children.length < 3) fx.appendChild(icon('lead', 'ic-lead')); }
       replay.addEventListener('click', function () { rep.classList.remove('is-on'); play(false); });
       play(true);
-      bot.cheer();
     }
     function run(sim, srcs, fun, lead) {   /* small lights: people see the content, some write, a few leave their contact */
       var end = Date.now() + 3600, tiers = [].slice.call(fun.querySelectorAll('.ic-tier'));
@@ -1045,12 +1093,13 @@
     var VIEW = [viewPeers, viewStrategy, viewContent, viewCalendar, viewChat, viewLead];
 
     /* ---------- controls ---------- */
-    sel.addEventListener('change', function () { S.id = sel.value; delete S.by[S.id]; go(1, true); });   /* chosen again = played again */
+    choice(sel, function () { S.id = sel.value; delete S.by[S.id]; go(1); });   /* chosen again = played again */
+    stage.addEventListener('click', function (e) { if (e.detail && Date.now() - arrived < 350) { e.preventDefault(); e.stopPropagation(); } }, true);   /* the second half of a double click */
     shut.addEventListener('click', function () { close(); });
 
     function onKey(e) {
       if (document.querySelector('.thlf-back, .calendly-overlay')) return;
-      if (e.key === 'Escape') { close(); return; }
+      if (e.key === 'Escape') { if (drop && layer.classList.contains('is-drag')) drop(); else close(); return; }
       if (e.key === 'Tab' && !('inert' in HTMLElement.prototype)) {   /* older browsers: keep Tab inside */
         var f = [].filter.call(document.querySelectorAll('.ft button:not(:disabled),.ft select,.ft a[href]'), function (n) { return n.offsetParent; });
         var at = f.indexOf(document.activeElement), to = e.shiftKey ? (at < 1 ? f.length - 1 : -1) : (at < 0 || at === f.length - 1 ? 0 : -1);
@@ -1074,6 +1123,7 @@
     }
     function close(keepHash) {
       if (!root.isConnected) return;
+      if (drop) drop();
       stop(); bot.reset(); wires = null;
       layer.querySelectorAll('.ic-modal,.ic-toast,.ic-ghost-drag').forEach(function (n) { n.remove(); });
       document.removeEventListener('keydown', onKey);
@@ -1081,13 +1131,13 @@
       root.remove(); layer.remove();
       document.documentElement.classList.remove('ic-locked');
       if (!keepHash && /^#(factory|campaign|play)/.test(location.hash)) {
-        try { if (pushed) history.back(); else history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+        try { if (pushed) { leaving = true; setTimeout(function () { leaving = false; }, 1500); history.back(); } else history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
       }
       pushed = false;
       if (from && from.focus) focus(from);
     }
     var rz = 0;
-    window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (wires) wires(); }, 80); });
+    window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (!root.isConnected) return; frame(); if (wires) wires(); }, 80); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (wires) wires(); });
 
     return {
@@ -1099,7 +1149,7 @@
         from = el0 || document.activeElement;
         pushed = !!el0;
         S.by = {};   /* the next client starts with an open question */
-        if (DATA.cases[id]) S.id = id;
+        S.id = DATA.cases[id] ? id : DATA.order[0];
         document.body.appendChild(root); document.body.appendChild(layer);
         setInert(true);
         document.documentElement.classList.add('ic-locked');
@@ -1121,6 +1171,11 @@
   });
   function hash() {   /* #campaign and #play are the old addresses of this builder */
     var m = /^#(?:factory|campaign|play)(?:=([\w-]+)(?:\/([1-6]))?)?$/.exec(location.hash);
+    if (leaving) {   /* just closed: an older address of the tour must not open it again */
+      leaving = false;
+      if (m) try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      return;
+    }
     if (tour && tour.isOpen()) { if (m) tour.jump(m[1], +m[2]); else tour.close(); return; }
     if (!m) return;
     try { resumed = !!sessionStorage.getItem('ft-go'); sessionStorage.removeItem('ft-go'); } catch (e) {}   /* same visit, other language */

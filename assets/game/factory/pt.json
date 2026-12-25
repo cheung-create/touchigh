@@ -38,14 +38,14 @@
    },
    {
     "we": "Publicamos conforme o calendário que você aprovou e cuidamos das contas no dia a dia",
-    "you": "Revisar uma vez por mês o calendário do mês seguinte. O que você recusar não vai ao ar",
-    "get": "Um mês inteiro planejado com antecedência, e você vê cada conteúdo antes de ir ao ar",
+    "you": "Revisar o calendário uma vez por mês e pedir as mudanças que quiser",
+    "get": "O conteúdo sai nas suas próprias contas de redes sociais, nas datas do calendário",
     "when": "Você revisa entre os dias 16 e 21, e publicamos no mês seguinte"
    },
    {
     "we": "Respondemos a comentários e mensagens e fazemos só três coisas: cumprimentar, perguntar do que o comprador precisa e obter o contato dele",
     "you": "Responder às perguntas sobre preço, pedido mínimo e prazo de entrega",
-    "get": "Quem é o comprador, o que ele quer e como falar com ele",
+    "get": "Um lead: o nome do comprador e uma forma de contato, junto com o que ele nos disse que precisa",
     "when": "O mês todo"
    },
    {
@@ -76,7 +76,7 @@
    "Nada é publicado por impulso. Cada conteúdo responde a uma preocupação do comprador.",
    "Produtos reais e uma oficina real são o material mais convincente que uma fábrica tem.",
    "Nada vai ao ar antes da sua aprovação.",
-   "Respondemos em inglês aos comentários e mensagens, então não importa se ninguém na fábrica fala o idioma.",
+   "Respondemos em inglês aos comentários e mensagens. As perguntas sobre preço, pedido mínimo e prazo de entrega nós repassamos a você.",
    "Levamos o comprador até a sua equipe de vendas. Conquistar o pedido é com você."
   ],
   "next": "Avançar",
@@ -136,7 +136,7 @@
   ],
   "change_got": "Anotado: “{x}”. Vamos fazer o ajuste e mostrar de novo. Nada vai ao ar até você aprovar.",
   "change_back": "Ajuste feito. Dê mais uma olhada, por favor.",
-  "cal_done": "Os três estão aprovados. O mês inteiro funciona do mesmo jeito: você revisa, depois nós publicamos. Normalmente começamos pelo Facebook e pelo Instagram.",
+  "cal_done": "Os três estão aprovados e saem na data marcada. Normalmente começamos pelo Facebook e pelo Instagram.",
   "sim": "Exemplo simulado com um comprador fictício",
   "ours": "Nossa resposta",
   "ticks": [
@@ -159,6 +159,7 @@
    "Origem"
   ],
   "lead_from": "Mensagem do Facebook",
+  "lead_note": "Um lead é um nome e uma forma de contato",
   "send": "Passar para vendas",
   "sent": "Passado à sua equipe de vendas",
   "sales": "Sua equipe de vendas",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "E se o cliente devolver a bateria em poucos dias?",
+    "As baterias que chegarem terão o modelo e a capacidade anunciados?",
     "São muitos modelos. Um só fornecedor consegue atender?",
     "É uma fábrica ou um intermediário?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "As assistências técnicas têm medo de devoluções. Dados que elas podem conferir antes do pedido funcionam melhor do que as palavras “boa qualidade”.",
+    "As assistências técnicas têm medo de receber algo diferente do anunciado e o cliente devolver. Dados que elas podem conferir antes do pedido funcionam melhor do que as palavras “boa qualidade”.",
     "Atacadistas repõem por modelo. Mande uma lista, e eles sabem na hora o que você consegue atender.",
     "Compradores de marca própria precisam de um fabricante que possa fornecer por anos. Ver a linha de produção convence mais do que uma afirmação."
    ],
@@ -273,6 +274,11 @@
     "post": "Conheça a bateria antes de fazer o pedido.",
     "video": "Ela vai parar dentro de um celular.",
     "article": "Como verificar um fornecedor de baterias de celular antes do primeiro pedido",
+    "alt": [
+     "Modelo. Capacidade. Grau da célula. Confira os três.",
+     "Uma bateria de celular começa aqui.",
+     "Vai comprar baterias de celular? Faça estas cinco perguntas ao fornecedor"
+    ],
     "chat": [
      [
       "Oi, vocês fornecem baterias de iPhone? Tenho duas assistências técnicas.",
@@ -304,7 +310,7 @@
     "A confiabilidade do fornecedor",
     "Vídeos de pedidos reais sendo embalados e enviados"
    ],
-   "gap": "Entre os posts dos cinco concorrentes há 549 vídeos, e só 13 mostram pedidos sendo embalados ou enviados. Esta fábrica já tem imagens assim, então começamos por este tema.",
+   "gap": "Dos 1.420 posts dos cinco concorrentes, só 13 são vídeos de pedidos reais sendo embalados ou enviados. Esta fábrica já tem imagens assim, então começamos por aqui.",
    "buyers": [
     [
      "Instalador solar",
@@ -356,6 +362,11 @@
     "post": "6,2 kW é o quanto ela alimenta ao mesmo tempo. 16 kWh é o quanto ela armazena.",
     "video": "Embalado, na caixa de madeira e pronto para envio.",
     "article": "kW ou kWh? Como escolher a capacidade de uma bateria residencial",
+    "alt": [
+     "16 kWh: quanto tempo duram em uma casa?",
+     "Veja como um pedido sai da fábrica.",
+     "Qual o tamanho certo de uma bateria residencial?"
+    ],
     "chat": [
      [
       "Olá, eu instalo sistemas solares. Vocês têm baterias para residências?",
@@ -438,6 +449,11 @@
     "post": "Levantar, do seu jeito.",
     "video": "Não há parede ao lado do vaso? Esta barra é articulada e se fixa na parede de trás.",
     "article": "Qual apoio de banheiro escolher para cada necessidade",
+    "alt": [
+     "Um apoio na hora de levantar.",
+     "Abaixada quando precisa. Levantada quando não.",
+     "Barra de apoio ou assento para banho? Como escolher"
+    ],
     "chat": [
      [
       "Bom dia, administramos cinco casas de repouso. Vocês fornecem barras de apoio e assentos para banho?",

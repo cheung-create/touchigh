@@ -38,14 +38,14 @@
    },
    {
     "we": "Nach dem Kalender veröffentlichen, den Sie freigegeben haben, und die Accounts laufend pflegen",
-    "you": "Einmal im Monat den Kalender für den nächsten Monat prüfen. Was Sie ablehnen, geht nicht raus",
-    "get": "Ein ganzer Monat im Voraus geplant, und Sie sehen jeden Inhalt vor der Veröffentlichung",
+    "you": "Einmal im Monat den Kalender prüfen und Änderungswünsche nennen",
+    "get": "Die Inhalte erscheinen auf Ihren eigenen Social-Media-Accounts, an den im Kalender geplanten Tagen",
     "when": "Sie prüfen vom 16. bis 21., wir posten im Folgemonat"
    },
    {
     "we": "Kommentare und Nachrichten beantworten und nur drei Dinge tun: begrüßen, den Bedarf klären, Kontaktdaten einholen",
     "you": "Fragen zu Preis, Mindestmenge und Lieferzeit beantworten",
-    "get": "Wer der Einkäufer ist, was er braucht und wie Sie ihn erreichen",
+    "get": "Ein Lead: Name des Einkäufers und ein Kontaktweg, dazu der Bedarf, den er uns genannt hat",
     "when": "Den ganzen Monat"
    },
    {
@@ -76,7 +76,7 @@
    "Nichts wird aus einer Laune heraus gepostet. Jeder Inhalt räumt eine Sorge eines Einkäufers aus.",
    "Echte Produkte und eine echte Werkstatt sind das überzeugendste Material, das eine Fabrik hat.",
    "Nichts geht raus, bevor Sie es freigeben.",
-   "Wir antworten auf Kommentare und Nachrichten auf Englisch. Es macht also nichts, wenn in der Fabrik niemand Englisch spricht.",
+   "Wir antworten auf Kommentare und Nachrichten auf Englisch. Fragen zu Preis, Mindestmenge und Lieferzeit leiten wir an Sie weiter.",
    "Wir bringen den Einkäufer zu Ihrem Vertriebsteam. Den Auftrag gewinnen Sie selbst."
   ],
   "next": "Weiter",
@@ -136,7 +136,7 @@
   ],
   "change_got": "Notiert: {x}. Wir ändern es und zeigen es Ihnen noch einmal. Nichts geht raus, bis Sie es freigeben.",
   "change_back": "Geändert. Bitte sehen Sie es sich noch einmal an.",
-  "cal_done": "Alle drei sind freigegeben. So läuft der ganze Monat: Sie prüfen, dann veröffentlichen wir. Meist beginnen wir mit Facebook und Instagram.",
+  "cal_done": "Alle drei sind freigegeben und gehen am geplanten Tag raus. Meist beginnen wir mit Facebook und Instagram.",
   "sim": "Simuliertes Beispiel mit fiktivem Einkäufer",
   "ours": "Unsere Antwort",
   "ticks": [
@@ -159,6 +159,7 @@
    "Quelle"
   ],
   "lead_from": "Facebook-Nachricht",
+  "lead_note": "Ein Lead ist ein Name und ein Kontaktweg",
   "send": "An Vertrieb geben",
   "sent": "An Ihr Vertriebsteam übergeben",
   "sales": "Ihr Vertriebsteam",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "Was, wenn der Kunde den Akku nach ein paar Tagen reklamiert?",
+    "Stimmen Modell und Kapazität der gelieferten Akkus mit den Angaben überein?",
     "So viele Modelle. Kann ein Lieferant sie alle abdecken?",
     "Ist das eine Fabrik oder ein Zwischenhändler?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "Reparaturshops fürchten Rückläufer. Angaben, die sie vor der Bestellung prüfen können, wirken besser als die Worte „gute Qualität“.",
+    "Reparaturshops fürchten Ware, die nicht den Angaben entspricht und vom Kunden zurückkommt. Angaben, die sie vor der Bestellung prüfen können, wirken besser als die Worte „gute Qualität“.",
     "Großhändler bestellen nach Modell nach. Schicken Sie eine Liste, und sie wissen sofort, was Sie abdecken können.",
     "Eigenmarken-Einkäufer brauchen einen Hersteller, der über Jahre liefern kann. Die Produktionslinie zu sehen überzeugt sie mehr als jede Behauptung."
    ],
@@ -273,6 +274,11 @@
     "post": "Lernen Sie den Akku kennen, bevor Sie ihn bestellen.",
     "video": "Am Ende steckt er in einem Handy.",
     "article": "So prüfen Sie einen Lieferanten für Handyakkus vor der ersten Bestellung",
+    "alt": [
+     "Modell. Kapazität. Zellgüte. Alles drei prüfbar.",
+     "Hier entsteht ein Handyakku.",
+     "Handyakkus kaufen? Diese fünf Fragen an den Lieferanten"
+    ],
     "chat": [
      [
       "Hallo, liefern Sie iPhone-Akkus? Ich habe zwei Reparaturshops.",
@@ -304,7 +310,7 @@
     "Wie verlässlich ein Lieferant ist",
     "Videos von echten Aufträgen beim Verpacken und Versand"
    ],
-   "gap": "Unter den Beiträgen der fünf Wettbewerber sind 549 Videos, und nur 13 davon zeigen, wie Aufträge verpackt oder versendet werden. Diese Fabrik hat solche Aufnahmen schon, deshalb beginnen wir mit diesem Thema.",
+   "gap": "Unter den 1.420 Beiträgen der fünf Wettbewerber sind nur 13 Videos, in denen echte Aufträge verpackt oder versendet werden. Diese Fabrik hat solche Aufnahmen schon, deshalb beginnen wir hier.",
    "buyers": [
     [
      "Solarinstallateur",
@@ -356,6 +362,11 @@
     "post": "6,2 kW: So viel kann er gleichzeitig versorgen. 16 kWh: So viel speichert er.",
     "video": "Verpackt, in der Holzkiste, versandbereit.",
     "article": "kW oder kWh? So wählen Sie die Größe eines Heimspeichers",
+    "alt": [
+     "16 kWh: Wie lange reicht das für ein Haus?",
+     "So verlässt ein Auftrag die Fabrik.",
+     "Wie groß sollte ein Heimspeicher sein?"
+    ],
     "chat": [
      [
       "Hallo, ich installiere Solaranlagen. Haben Sie Batteriespeicher für Privathäuser?",
@@ -438,6 +449,11 @@
     "post": "Aufstehen, so wie Sie es möchten.",
     "video": "Keine Wand neben dem WC? Dieser Griff lässt sich hochklappen und wird an der Wand dahinter befestigt.",
     "article": "Welches Hilfsmittel im Bad für welchen Bedarf",
+    "alt": [
+     "Ein fester Halt beim Aufstehen.",
+     "Unten, wenn man ihn braucht. Oben, wenn nicht.",
+     "Haltegriff oder Duschsitz? So wählen Sie"
+    ],
     "chat": [
      [
       "Guten Morgen, wir betreiben fünf Pflegeheime. Liefern Sie Haltegriffe und Duschsitze?",

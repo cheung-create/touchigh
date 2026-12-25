@@ -38,14 +38,14 @@
    },
    {
     "we": "Memposting sesuai kalender yang Anda setujui, dan merawat akun sehari-hari",
-    "you": "Tinjau kalender bulan depan satu kali. Yang Anda tolak tidak akan tayang",
-    "get": "Konten sebulan penuh direncanakan sejak awal, dan Anda melihat setiap konten sebelum tayang",
+    "you": "Tinjau kalender sebulan sekali dan sampaikan jika ada yang perlu diubah",
+    "get": "Konten tayang di akun media sosial Anda sendiri, sesuai tanggal di kalender",
     "when": "Anda meninjau antara tanggal 16 dan 21, lalu kami memposting di bulan berikutnya"
    },
    {
     "we": "Membalas komentar dan pesan, dan hanya melakukan tiga hal: menyapa, menanyakan kebutuhan, mendapatkan kontak",
     "you": "Jawab pertanyaan soal harga, jumlah pesanan minimum, dan waktu pengiriman",
-    "get": "Siapa pembelinya, apa yang ia cari, dan bagaimana menghubunginya",
+    "get": "Satu prospek: nama pembeli dan satu cara untuk menghubunginya, beserta kebutuhan yang ia sampaikan",
     "when": "Sepanjang bulan"
    },
    {
@@ -76,7 +76,7 @@
    "Tidak ada yang diposting asal-asalan. Setiap konten menjawab satu kekhawatiran pembeli.",
    "Produk asli dan bengkel asli adalah materi terkuat yang dimiliki pabrik.",
    "Tidak ada yang tayang sebelum Anda setujui.",
-   "Kami membalas komentar dan pesan dalam bahasa Inggris, jadi tidak masalah jika tidak ada yang bisa berbahasa Inggris di pabrik.",
+   "Kami membalas komentar dan pesan dalam bahasa Inggris. Pertanyaan soal harga, jumlah pesanan minimum, dan waktu pengiriman kami teruskan kepada Anda.",
    "Kami membawa pembeli ke tim penjualan Anda. Soal pesanan, Anda yang bernegosiasi."
   ],
   "next": "Lanjut",
@@ -136,7 +136,7 @@
   ],
   "change_got": "Kami catat: {x}. Kami akan mengubahnya lalu menunjukkannya lagi kepada Anda. Tidak ada yang tayang sebelum Anda setujui.",
   "change_back": "Sudah diubah. Silakan lihat sekali lagi.",
-  "cal_done": "Ketiganya sudah disetujui. Sebulan penuh berjalan dengan cara yang sama: Anda meninjau, baru kami memposting. Biasanya kami mulai dengan Facebook dan Instagram.",
+  "cal_done": "Ketiganya sudah disetujui dan akan tayang sesuai tanggalnya. Biasanya kami mulai dengan Facebook dan Instagram.",
   "sim": "Contoh simulasi dengan pembeli fiktif",
   "ours": "Balasan kami",
   "ticks": [
@@ -159,6 +159,7 @@
    "Sumber"
   ],
   "lead_from": "Pesan Facebook",
+  "lead_note": "Prospek berarti nama dan satu cara menghubungi pembeli",
   "send": "Serahkan ke tim penjualan",
   "sent": "Sudah diserahkan ke tim penjualan Anda",
   "sales": "Tim penjualan Anda",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "Bagaimana kalau baru beberapa hari pelanggan sudah minta retur?",
+    "Apakah model dan kapasitas baterai yang datang sesuai keterangannya?",
     "Modelnya banyak sekali. Apa satu pemasok bisa memenuhi semuanya?",
     "Ini pabrik atau perantara?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "Toko servis takut barang dikembalikan. Fakta yang bisa dicek sebelum memesan lebih meyakinkan daripada kata-kata “kualitas bagus”.",
+    "Toko servis takut barang tidak sesuai keterangan lalu dikembalikan pelanggan. Fakta yang bisa dicek sebelum memesan lebih meyakinkan daripada kata-kata “kualitas bagus”.",
     "Pedagang grosir menambah stok per model. Kirim satu daftar, dan mereka langsung tahu apa yang bisa Anda penuhi.",
     "Pembeli private label butuh produsen yang bisa memasok bertahun-tahun. Melihat lini produksinya lebih meyakinkan daripada sekadar klaim."
    ],
@@ -273,6 +274,11 @@
     "post": "Kenali baterainya sebelum Anda memesan.",
     "video": "Baterai ini nantinya ada di dalam sebuah ponsel.",
     "article": "Cara memeriksa pemasok baterai ponsel sebelum pesanan pertama Anda",
+    "alt": [
+     "Model. Kapasitas. Grade sel. Ketiganya bisa dicek.",
+     "Baterai ponsel dimulai dari sini.",
+     "Mau beli baterai ponsel? Tanyakan lima hal ini ke pemasok"
+    ],
     "chat": [
      [
       "Halo, apakah Anda memasok baterai iPhone? Saya punya dua toko servis.",
@@ -304,7 +310,7 @@
     "Apakah pemasok bisa dipercaya",
     "Video pesanan nyata yang dikemas dan dikirim"
    ],
-   "gap": "Postingan kelima pesaing mencakup 549 video, dan hanya 13 yang memperlihatkan pesanan dikemas atau dikirim. Pabrik ini sudah punya rekaman seperti itu, jadi kami mulai dari topik ini.",
+   "gap": "Dari 1.420 postingan kelima pesaing, hanya 13 yang berupa video pengemasan atau pengiriman pesanan sungguhan. Pabrik ini sudah punya rekaman seperti itu, jadi kami mulai dari sini.",
    "buyers": [
     [
      "Pemasang panel surya",
@@ -356,6 +362,11 @@
     "post": "6,2 kW adalah daya yang bisa dipakai sekaligus. 16 kWh adalah energi yang bisa disimpan.",
     "video": "Sudah dikemas, masuk peti, siap dikirim.",
     "article": "kW atau kWh? Cara memilih kapasitas baterai rumah",
+    "alt": [
+     "Berapa lama 16 kWh cukup untuk satu rumah?",
+     "Lihat bagaimana satu pesanan meninggalkan pabrik.",
+     "Seberapa besar baterai rumah yang pas?"
+    ],
     "chat": [
      [
       "Halo, saya memasang sistem tenaga surya. Apakah Anda punya baterai untuk rumah?",
@@ -438,6 +449,11 @@
     "post": "Bangun berdiri, dengan cara Anda sendiri.",
     "video": "Tidak ada dinding di samping kloset? Pegangan ini bisa dilipat ke atas dan dipasang di dinding belakang.",
     "article": "Alat bantu kamar mandi yang tepat untuk setiap kebutuhan",
+    "alt": [
+     "Ada pegangan saat Anda berdiri.",
+     "Turunkan saat dipakai. Lipat saat tidak.",
+     "Pegangan atau kursi mandi? Cara memilihnya"
+    ],
     "chat": [
      [
       "Selamat pagi, kami mengelola lima panti lansia. Apakah Anda memasok pegangan kamar mandi dan kursi mandi?",

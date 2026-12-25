@@ -38,14 +38,14 @@
    },
    {
     "we": "Đăng theo lịch bạn đã duyệt và chăm sóc tài khoản hằng ngày",
-    "you": "Mỗi tháng duyệt lịch của tháng sau một lần. Nội dung nào bạn không đồng ý sẽ không được đăng",
-    "get": "Nội dung cả tháng được lên kế hoạch trước, và bạn xem từng nội dung trước khi đăng",
+    "you": "Mỗi tháng duyệt lịch một lần, cần sửa gì thì báo",
+    "get": "Nội dung đăng trên chính tài khoản mạng xã hội của bạn, đúng ngày trong lịch",
     "when": "Bạn duyệt trong khoảng ngày 16–21, chúng tôi đăng vào tháng sau"
    },
    {
     "we": "Trả lời bình luận và tin nhắn, và chỉ làm ba việc: chào hỏi, hỏi nhu cầu, xin thông tin liên hệ",
     "you": "Trả lời các câu hỏi về giá, số lượng đặt tối thiểu và thời gian giao hàng",
-    "get": "Biết rõ người mua là ai, cần gì và liên hệ bằng cách nào",
+    "get": "Một khách tiềm năng: tên và một cách liên lạc của người mua, kèm nhu cầu họ đã cho biết",
     "when": "Cả tháng"
    },
    {
@@ -76,7 +76,7 @@
    "Không có gì được đăng theo cảm hứng. Mỗi nội dung đều giải tỏa một nỗi lo của người mua.",
    "Sản phẩm thật và xưởng thật là tư liệu thuyết phục nhất của một nhà máy.",
    "Không có gì được đăng trước khi bạn duyệt.",
-   "Chúng tôi trả lời bình luận và tin nhắn bằng tiếng Anh, nên nhà máy không có ai nói được tiếng Anh cũng không sao.",
+   "Chúng tôi trả lời bình luận và tin nhắn bằng tiếng Anh. Câu hỏi về giá, số lượng đặt tối thiểu và thời gian giao hàng được chuyển cho bạn trả lời.",
    "Chúng tôi đưa người mua đến đội bán hàng của bạn. Đơn hàng là do bạn đàm phán."
   ],
   "next": "Tiếp",
@@ -136,7 +136,7 @@
   ],
   "change_got": "Đã nhận yêu cầu: {x}. Chúng tôi sẽ sửa rồi gửi bạn xem lại. Không có gì được đăng cho đến khi bạn duyệt.",
   "change_back": "Đã sửa xong. Mời bạn xem lại.",
-  "cal_done": "Cả ba đã được duyệt. Cả tháng cũng làm như vậy: bạn duyệt, rồi chúng tôi mới đăng. Thường chúng tôi bắt đầu với Facebook và Instagram.",
+  "cal_done": "Cả ba đã được duyệt và sẽ đăng đúng ngày. Thường chúng tôi bắt đầu với Facebook và Instagram.",
   "sim": "Ví dụ mô phỏng, người mua là hư cấu",
   "ours": "Câu trả lời của chúng tôi",
   "ticks": [
@@ -159,6 +159,7 @@
    "Nguồn"
   ],
   "lead_from": "Tin nhắn Facebook",
+  "lead_note": "Một khách tiềm năng là tên và một cách liên lạc",
   "send": "Chuyển cho đội bán hàng",
   "sent": "Đã chuyển cho đội bán hàng của bạn",
   "sales": "Đội bán hàng của bạn",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "Mới vài ngày khách đã quay lại đòi trả thì sao?",
+    "Pin nhận về có đúng model và dung lượng như đã nói không?",
     "Nhiều model như vậy, một nhà cung cấp có lo đủ không?",
     "Đây là nhà máy hay bên trung gian?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "Tiệm sửa chữa sợ hàng bị trả lại. Thông tin kiểm tra được trước khi đặt hàng có sức nặng hơn câu “chất lượng tốt”.",
+    "Tiệm sửa chữa sợ hàng không đúng mô tả rồi bị khách trả lại. Thông tin kiểm tra được trước khi đặt hàng có sức nặng hơn câu “chất lượng tốt”.",
     "Nhà bán sỉ nhập hàng theo model. Gửi một danh sách là họ biết ngay bạn đáp ứng được những gì.",
     "Khách đặt hàng nhãn riêng cần nhà sản xuất cung cấp được lâu dài. Cho họ thấy dây chuyền thì thuyết phục hơn một lời quảng cáo."
    ],
@@ -273,6 +274,11 @@
     "post": "Hiểu rõ viên pin trước khi đặt hàng.",
     "video": "Viên pin này rồi sẽ nằm trong một chiếc điện thoại.",
     "article": "Cách kiểm tra nhà cung cấp pin điện thoại trước đơn hàng đầu tiên",
+    "alt": [
+     "Model, dung lượng, hạng cell. Kiểm tra được cả ba.",
+     "Một viên pin điện thoại bắt đầu từ đây.",
+     "Mua pin điện thoại? Hãy hỏi nhà cung cấp năm điều này"
+    ],
     "chat": [
      [
       "Chào bạn, bên bạn có cung cấp pin iPhone không? Tôi có hai tiệm sửa chữa.",
@@ -304,7 +310,7 @@
     "Nhà cung cấp có đáng tin không",
     "Video đóng gói và gửi đơn hàng thật"
    ],
-   "gap": "Trong các bài đăng của năm đối thủ có 549 video, và chỉ 13 video cho thấy cảnh đóng gói hoặc gửi hàng. Nhà máy này đã có sẵn cảnh quay như vậy, nên chúng tôi bắt đầu từ chủ đề này.",
+   "gap": "Trong 1.420 bài đăng của năm đối thủ, chỉ 13 video quay cảnh đóng gói hoặc gửi đơn hàng thật. Nhà máy này đã có sẵn cảnh quay như vậy, nên chúng tôi bắt đầu từ đây.",
    "buyers": [
     [
      "Đơn vị lắp đặt điện mặt trời",
@@ -356,6 +362,11 @@
     "post": "6,2 kW là công suất dùng được cùng một lúc. 16 kWh là lượng điện trữ được.",
     "video": "Đã đóng gói, đóng thùng, sẵn sàng gửi đi.",
     "article": "kW hay kWh? Cách chọn dung lượng pin lưu trữ gia đình",
+    "alt": [
+     "16 kWh dùng cho một gia đình được bao lâu?",
+     "Xem một đơn hàng rời nhà máy như thế nào.",
+     "Pin lưu trữ gia đình cỡ nào là vừa?"
+    ],
     "chat": [
      [
       "Chào bạn, tôi lắp đặt điện mặt trời. Bên bạn có pin lưu trữ cho nhà ở không?",
@@ -438,6 +449,11 @@
     "post": "Đứng dậy, theo cách của chính mình.",
     "video": "Bên cạnh bồn cầu không có tường? Tay vịn này gập lên được và gắn vào tường phía sau.",
     "article": "Nhu cầu nào thì chọn thiết bị hỗ trợ phòng tắm nào",
+    "alt": [
+     "Có chỗ để vịn khi bạn đứng dậy.",
+     "Hạ xuống khi cần. Gập lên khi không dùng.",
+     "Tay vịn hay ghế tắm? Cách chọn"
+    ],
     "chat": [
      [
       "Chào buổi sáng, chúng tôi có năm viện dưỡng lão. Bên bạn có cung cấp tay vịn và ghế tắm không?",

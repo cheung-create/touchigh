@@ -38,14 +38,14 @@
    },
    {
     "we": "Pag-post ayon sa kalendaryong inaprubahan ninyo, at araw-araw na pag-aalaga sa mga account",
-    "you": "Suriin nang isang beses ang kalendaryo ng susunod na buwan. Hindi ilalabas ang tatanggihan ninyo",
-    "get": "Nakaplano nang maaga ang buong buwan, at nakikita ninyo ang bawat content bago ito ilabas",
+    "you": "Suriin ang kalendaryo minsan sa isang buwan at sabihin kung may babaguhin",
+    "get": "Lumalabas ang content sa sarili ninyong social media account, ayon sa petsa sa kalendaryo",
     "when": "Magsusuri kayo mula ika-16 hanggang ika-21, at magpo-post kami sa susunod na buwan"
    },
    {
     "we": "Pagsagot sa mga komento at mensahe, at tatlong bagay lang: batiin ang mamimili, alamin ang kailangan niya, kunin ang contact details",
     "you": "Sagutin ang mga tanong tungkol sa presyo, minimum order, at lead time",
-    "get": "Kung sino ang mamimili, ano ang gusto niya, at paano siya makokontak",
+    "get": "Isang lead: pangalan ng mamimili at isang paraan para makontak siya, kasama ang pangangailangang sinabi niya",
     "when": "Buong buwan"
    },
    {
@@ -76,7 +76,7 @@
    "Walang ipino-post nang basta-basta. Bawat content ay sumasagot sa isang inaalala ng mamimili.",
    "Ang totoong produkto at totoong workshop ang pinakamabisang materyales ng isang pabrika.",
    "Walang ilalabas hangga't hindi ninyo naaaprubahan.",
-   "Sa Ingles kami sumasagot sa mga komento at mensahe, kaya ayos lang kung walang marunong mag-Ingles sa pabrika.",
+   "Sa Ingles kami sumasagot sa mga komento at mensahe. Ipinapasa namin sa inyo ang mga tanong tungkol sa presyo, minimum order, at lead time.",
    "Dinadala namin ang mamimili sa inyong sales team. Kayo na ang makikipag-usap tungkol sa order."
   ],
   "next": "Susunod",
@@ -136,7 +136,7 @@
   ],
   "change_got": "Natanggap namin: {x}. Babaguhin namin ito at ipapakita ulit sa inyo. Walang ilalabas hangga't hindi ninyo naaaprubahan.",
   "change_back": "Nabago na. Pakitingnan ulit.",
-  "cal_done": "Aprubado na ang tatlo. Ganito rin ang buong buwan: susuriin muna ninyo, saka kami magpo-post. Karaniwan, nagsisimula kami sa Facebook at Instagram.",
+  "cal_done": "Aprubado na ang tatlo at ilalabas sa takdang petsa. Karaniwan, nagsisimula kami sa Facebook at Instagram.",
   "sim": "Halimbawang simulasyon, kathang-isip ang mamimili",
   "ours": "Ang sagot namin",
   "ticks": [
@@ -159,6 +159,7 @@
    "Pinagmulan"
   ],
   "lead_from": "Mensahe sa Facebook",
+  "lead_note": "Ang lead ay pangalan at isang paraan para makontak ang mamimili",
   "send": "Ipasa sa sales team",
   "sent": "Naipasa na sa inyong sales team",
   "sales": "Ang inyong sales team",
@@ -237,7 +238,7 @@
     ]
    ],
    "concerns": [
-    "Paano kung ilang araw pa lang, ibinalik na ito ng customer?",
+    "Tugma ba sa sinabi ang modelo at kapasidad ng darating na baterya?",
     "Ang daming modelo. Kaya ba lahat ng iisang supplier?",
     "Pabrika ba ito, o middleman?"
    ],
@@ -256,7 +257,7 @@
     ]
    ],
    "why": [
-    "Takot ang mga repair shop sa mga ibinabalik na baterya. Mas mabisa ang impormasyong masusuri bago umorder kaysa sa mga salitang “magandang kalidad”.",
+    "Takot ang mga repair shop na iba sa sinabi ang dumating at ibalik ito ng customer. Mas mabisa ang impormasyong masusuri bago umorder kaysa sa mga salitang “magandang kalidad”.",
     "Nagre-restock ang mga wholesaler ayon sa modelo. Magpadala ng isang listahan, at malalaman nila agad kung ano ang kaya ninyong i-supply.",
     "Kailangan ng mamimiling may sariling brand ng manufacturer na makapagsu-supply nang maraming taon. Mas nakakakumbinsi ang makita ang production line kaysa sa puro salita."
    ],
@@ -273,6 +274,11 @@
     "post": "Kilalanin ang baterya bago kayo umorder.",
     "video": "Sa isang phone ito mapupunta.",
     "article": "Paano suriin ang supplier ng baterya ng phone bago ang unang order",
+    "alt": [
+     "Modelo. Kapasidad. Cell grade. Masusuri ang tatlo.",
+     "Dito nagsisimula ang baterya ng phone.",
+     "Bibili ng baterya ng phone? Itanong muna ang limang ito sa supplier"
+    ],
     "chat": [
      [
       "Hi, nagsu-supply ba kayo ng baterya ng iPhone? May dalawa akong repair shop.",
@@ -304,7 +310,7 @@
     "Mapagkakatiwalaan ba ang supplier",
     "Mga video ng pag-iimpake at pagpapadala ng totoong order"
    ],
-   "gap": "May 549 na video sa mga post ng limang kakumpitensya, at 13 lang ang nagpapakita ng pag-iimpake o pagpapadala ng order. Mayroon nang ganitong footage ang pabrikang ito, kaya sa paksang ito kami magsisimula.",
+   "gap": "Sa 1,420 post ng limang kakumpitensya, 13 video lang ang nagpapakita ng totoong order na iniimpake o ipinapadala. Mayroon nang ganitong footage ang pabrikang ito, kaya dito kami magsisimula.",
    "buyers": [
     [
      "Solar installer",
@@ -356,6 +362,11 @@
     "post": "6.2 kW ang kaya nitong paganahin nang sabay-sabay. 16 kWh ang kaya nitong iimbak.",
     "video": "Naka-impake, nasa crate, handa nang ipadala.",
     "article": "kW o kWh? Paano pumili ng kapasidad ng baterya para sa bahay",
+    "alt": [
+     "16 kWh: gaano katagal kaya nito ang isang bahay?",
+     "Tingnan kung paano umaalis sa pabrika ang isang order.",
+     "Gaano kalaking baterya ang bagay sa bahay?"
+    ],
     "chat": [
      [
       "Hello, nagkakabit ako ng mga solar system. May baterya ba kayo para sa bahay?",
@@ -438,6 +449,11 @@
     "post": "Pagtayo, sa sarili ninyong paraan.",
     "video": "Walang pader sa tabi ng inidoro? Naititiklop pataas ang grab bar na ito at ikinakabit sa pader sa likod.",
     "article": "Tamang pantulong sa banyo para sa bawat pangangailangan",
+    "alt": [
+     "May mahahawakan kapag tatayo ka.",
+     "Ibaba kapag kailangan. Itaas kapag hindi.",
+     "Grab bar o shower seat? Paano pumili"
+    ],
     "chat": [
      [
       "Magandang umaga, may lima kaming care home. Nagsu-supply ba kayo ng grab bar at shower seat?",

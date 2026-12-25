@@ -4,13 +4,13 @@
   "phone-battery": {
    "stats": {"peers": 4, "days": 90, "posts": 1231, "searches": 20},
    "topics": [584, 137, 43, 0], "gap": 3,
-   "faces": ["jordan-ellis", "vikram-joshi", "fuji-creative-connector"], "asks": 0, "art": "battery-line", "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
+   "faces": ["jordan-ellis", "vikram-joshi", "fuji-creative-connector"], "asks": 0, "art": "battery-line", "dir": [0, 2, 2], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["battery-product", "battery-coating", "questions"], "alt": ["battery-line", "battery-line", "battery-product"],
    "en": {
     "post": "Know the battery before you order it.",
     "video": "This ends up in a phone.",
     "article": "How to check a phone battery supplier before your first order",
-    "alt": ["Before you order it, know the battery.", "It ends up inside a phone.", "Before your first order: how to check a phone battery supplier"],
+    "alt": ["Model. Capacity. Cell grade. Check all three.", "A phone battery starts here.", "Buying phone batteries? Ask the supplier these five things"],
     "chat": [
      ["Hi, do you supply iPhone batteries? I run two repair shops.",
       "Hi, thanks for your message! Yes, we do. Which models do you need most, and about how many a month?",
@@ -26,13 +26,13 @@
   "energy-storage": {
    "stats": {"peers": 5, "days": 90, "posts": 1420, "searches": 21},
    "topics": [648, 123, 89, 13], "gap": 3,
-   "faces": ["fuji-creative-explorer", "bda-family-builder", "reva-desai"], "asks": 0, "art": "storage-line", "concernOrder": [2, 0, 1], "pillarOrder": [1, 2, 0],
+   "faces": ["fuji-creative-explorer", "bda-family-builder", "reva-desai"], "asks": 0, "art": "storage-line", "dir": [0, 1, 0], "concernOrder": [2, 0, 1], "pillarOrder": [1, 2, 0],
    "mats": ["storage-product", "storage-crate", "questions"], "alt": ["storage-line", "storage-crate", "storage-product"],
    "en": {
     "post": "6.2 kW is how much it can run at once. 16 kWh is how much it holds.",
     "video": "Packed, crated, ready to ship.",
     "article": "kW or kWh? How to size a home battery",
-    "alt": ["How much it can run at once: 6.2 kW. How much it holds: 16 kWh.", "Packed and crated. Ready to ship.", "How to size a home battery: kW or kWh?"],
+    "alt": ["16 kWh: how long will it run a home?", "See how an order leaves the factory.", "How big should a home battery be?"],
     "chat": [
      ["Hello, I install solar systems. Do you have batteries for homes?",
       "Hello, thanks for writing! Yes, we do. What size do your customers usually need, and which country are you in?",
@@ -48,13 +48,13 @@
   "bathroom": {
    "stats": {"peers": 4, "days": 90, "posts": 202, "searches": 21},
    "topics": [31, 22, 0], "gap": 2,
-   "faces": ["theo-savory", "clara-wren", "mei-lin-tan"], "asks": 1, "art": "bath-seat", "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
+   "faces": ["theo-savory", "clara-wren", "mei-lin-tan"], "asks": 1, "art": "bath-seat", "dir": [1, 1, 0], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["bath-lift", "bath-bar", "questions"], "alt": ["bath-seat", "bath-bar", "bath-lift"],
    "en": {
     "post": "Getting up, on your own terms.",
     "video": "No wall beside the toilet? This bar folds up and fixes to the wall behind.",
     "article": "Which bathroom aid for which need",
-    "alt": ["Get up on your own terms.", "No wall beside the toilet? This bar fixes to the wall behind and folds up.", "Different needs: which bathroom aid to choose"],
+    "alt": ["Something to hold when you stand up.", "Down when you need it. Up when you don't.", "Grab bar or shower seat? How to choose"],
     "chat": [
      ["Good morning, we run five care homes. Do you supply grab bars and shower seats?",
       "Good morning, thank you for contacting us! Yes, we do. Which rooms are you fitting out, and roughly how many?",
