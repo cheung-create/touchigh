@@ -67,13 +67,14 @@ EXTRA_CSS = """
 SCRIPT = """<script>
 (function(){
   var CAL='%s';
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.querySelectorAll('[data-en]').forEach(function(el){var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;});
     document.querySelectorAll('[data-en-html]').forEach(function(el){var t=el.getAttribute('data-'+l+'-html'); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('[data-href-en]').forEach(function(x){var h=x.getAttribute(l==='en'?'data-href-en':'data-href-zh'); if(h) x.setAttribute('href',h);});
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l, page:'%s'}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l, page:'%s'}); }catch(e){}
   };
   window.book=function(e,loc){
     try{ gtag('event','book_call_click',{location:loc}); }catch(_){}
@@ -83,6 +84,7 @@ SCRIPT = """<script>
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   if(p==='en'||p==='zh') setLang(p); else if(saved==='en') setLang('en'); else setLang('zh');
+  opened=true;
   document.querySelectorAll('.nav-links a').forEach(function(x){x.addEventListener('click',function(){
     var n=document.querySelector('.nav-links'); if(n) n.classList.remove('open');
     var mb=document.querySelector('.menu-btn'); if(mb) mb.setAttribute('aria-expanded','false');});});

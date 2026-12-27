@@ -1248,6 +1248,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
 
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.title=l==='zh'?'ToucHigh-专注于中国工厂海外社媒获客':'ToucHigh — Overseas social media lead generation for Chinese factories';
@@ -1261,7 +1262,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
       b.classList.toggle('active', b.getAttribute('data-lang')===l);
     });
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l}); }catch(e){}
     loadCalendly();
   };
 
@@ -1291,6 +1292,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
   if(p==='en'||p==='zh') setLang(p);
   else if(saved==='en') setLang('en');
   else setLang('zh');
+  opened=true;
   loadCalendly();
 
   var y=document.getElementById('yr'); if(y) y.textContent=(new Date()).getFullYear();

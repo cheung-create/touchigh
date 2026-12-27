@@ -7,6 +7,7 @@
  *                 (tools/china_config.json), and Baidu Tongji loads once BAIDU_ID is filled in.
  * Wherever track.js is used, bridge() hands it the site's gtag('event', ...) calls, because it
  * only accepts its own event names (cta_click with an id, demo_switch, blog_filter, language_switch).
+ * A meeting booked in the Calendly popup is sent as generate_lead (see below), on every host.
  * Any other host (previews, localhost, a temporary IP) -> nothing loads.
  *
  * The inline snippet on each page still defines window.dataLayer and gtag(),
@@ -35,6 +36,20 @@
   function loadGA() {
     load('https://www.googletagmanager.com/gtag/js?id=' + GA_ID);
   }
+
+  // Calendly tells the page when a meeting is booked. book_call_click is only the button; this is the booking itself.
+  // It carries the location of the button that opened the popup and nothing about the visitor. Not sent when the
+  // popup could not load and Calendly opened in a new tab. Chinese pages do not use Calendly.
+  var booked = {};
+  window.addEventListener('message', function (e) {
+    var d = e.data;
+    if (e.origin !== 'https://calendly.com' || !d || d.event !== 'calendly.event_scheduled') return;
+    var id = (d.payload && d.payload.invitee && d.payload.invitee.uri) || 'x', dl = window.dataLayer || [], from = '';
+    if (booked[id]) return;
+    booked[id] = 1;
+    for (var i = dl.length - 1; i >= 0 && !from; i--) if (dl[i] && dl[i][1] === 'book_call_click') from = (dl[i][2] || {}).location || '';
+    try { window.gtag('event', 'generate_lead', { location: from || 'page', form: 'calendly' }); } catch (_) {}
+  });
 
   // gtag('event', name, params) -> thTrack: 'game_start' {case:'pepsi'} becomes the click id 'game-start-pepsi'
   function bridge() {
