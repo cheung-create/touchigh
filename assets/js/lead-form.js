@@ -251,8 +251,10 @@
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       // phones and WeChat's own browser: same tab, so the back button returns to the page; desktop: a new tab
       if (PHONE || /MicroMessenger|wxwork/i.test(navigator.userAgent)) {
-        // a very early tap would leave before the tracker has loaded and could send the two events above
-        leaving = setTimeout(function () { leaving = 0; location.href = WEB_FORM_URL; }, window.google_tag_manager || performance.now() > 4000 ? 0 : 600);
+        // a very early tap would leave before the tracker has loaded and could send the two events above;
+        // Baidu (touchigh.com only) sends them as pictures, which a page that is leaving drops, so it always gets a moment
+        leaving = setTimeout(function () { leaving = 0; location.href = WEB_FORM_URL; },
+          !window.google_tag_manager && performance.now() < 4000 ? 600 : window._hmt ? 300 : 0);
       } else window.open(WEB_FORM_URL, '_blank', 'noopener');
       return;
     }
