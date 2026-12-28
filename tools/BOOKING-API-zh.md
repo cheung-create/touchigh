@@ -1,0 +1,57 @@
+# 官网预约表单的接收接口（/api/booking）
+
+中文页面的「预约沟通」可以在本站直接弹出表单（`assets/js/lead-form.js`），填完由浏览器发到我们自己的接口。
+现在没有接口，所以 `SUBMIT_URL` 是空的，按钮仍然打开腾讯问卷。接口做好以后，按本页最后一节切换。
+
+为什么要自己接收：表单服务商和企业微信、飞书表格的写入地址都带密钥，写进网页源码，谁都能拿去乱填。
+自己的接口把密钥留在服务器上，并且能明确告诉网页「收到了」，网页才能把「提交成功」记进统计。
+
+## 接口要做什么
+
+`POST https://touchigh.com/api/booking`
+
+- 请求头 `Content-Type: text/plain;charset=UTF-8`，正文是 JSON。用 text/plain 是为了不触发浏览器的预检请求，和现有的 `/api/collect` 一样。
+- 只接受来源（Origin）是 `https://touchigh.com` 和 `https://touchigh.ai` 的请求。回应要带 `Access-Control-Allow-Origin: <来源>`，否则 touchigh.ai 的网页读不到结果。
+
+| 字段 | 必填 | 说明 |
+| --- | --- | --- |
+| `id` | 是 | 这一次预约的编号。重试时不变，同一个编号只存一次 |
+| `name` `phone` `company` `product` | 是 | 称呼、手机号、公司名称、主营产品 |
+| `agree` | 是 | 必须是 `true`，表示客户勾选了同意。不是就拒绝。请连同提交时间一起存，作为同意的记录 |
+| `way` `date` `slot` `wechat` `site` `market`（数组） `stage` | 否 | 沟通方式、日期、时段、微信号、网址、目标市场、海外社媒现状 |
+| `place` `page` `lang` | 否 | 点的是哪个按钮、哪个页面、简体还是繁体 |
+| `fax` | 否 | 网页上看不见的一格。有内容就是机器人：照常回 ok，但不存、不通知 |
+
+回应：
+
+- 存好了：HTTP 200，`{"ok":true}`。**一定要存好才回**，网页收到它才告诉客户「已收到」，并记一次「提交成功」。
+- 其他情况：HTTP 4xx 或 5xx，`{"ok":false}`。网页会保留客户填的内容，请客户重试，或者改用腾讯问卷。
+
+存好以后，用企业微信群机器人通知商务同事。通知失败不影响给客户的回应，但要重试并记日志。
+
+## 安全和个人信息
+
+- 存在中国大陆的服务器上，文件或数据库不能放在网站目录里，只给需要跟进的同事看。
+- 日志里不写称呼、手机号和微信号。
+- 群机器人地址只放在服务器上，不写进网页，也不提交到代码仓库。
+- 同一个地址一小时最多 10 次；正文超过 8 KB 直接拒绝。
+- 商务跟进结束后删除；客户要求提前删除时照办（隐私政策第 5 节的承诺）。
+
+`tools/booking-receiver/server.mjs` 是按以上要求写的可运行示例（Node 18 以上，不用装依赖）。用别的语言写也可以，照着字段和回应来就行。
+
+    BOOKING_FILE=/var/lib/touchigh/bookings.jsonl WECOM_WEBHOOK='群机器人地址' node server.mjs
+
+    # nginx
+    location = /api/booking { proxy_pass http://127.0.0.1:5610; proxy_set_header X-Real-IP $remote_addr; }
+
+## 接口做好以后，怎么切换
+
+1. 先确认：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.ai' -d '{}'` 应当回 400 和 `{"ok":false}`，并带 `Access-Control-Allow-Origin: https://touchigh.ai`。
+2. `assets/js/lead-form.js`：`SUBMIT_URL = 'https://touchigh.com/api/booking'`。
+3. 把 `lead-form.js?v=` 改成 4：`index.html`、`tools/blog_chrome.py`、`tools/make_landings.py`，再重新生成页面（touchigh.com 的脚本可能缓存 7 天）。`zh/` 和 `zh-hant/` 下的 privacy、terms、data-deletion 共 6 页要手工改，生成脚本不会动它们。
+4. 隐私政策（`zh/`、`zh-hant/`、英文三份）的「预约信息（中文页面）」换成：
+   > 点「预约沟通」会在本页打开预约表单。必填：称呼、手机号、公司名称、主营产品。选填：沟通方式、方便的日期和时段、微信号、官网或店铺链接、目标海外市场、海外社媒现状。您提交的内容保存在 touchigh.com 位于中国大陆的服务器上，并通过企业微信通知负责跟进的同事。我们只用这些信息联系您、安排和准备沟通。表单暂时无法提交时，您可以选择改用腾讯问卷填写。不填必填项就无法预约，但不影响您浏览网站，您也可以改用邮件联系我们。
+5. 跑 `tools/check_site.py` 和 `tools/browser_check.cjs`，都要是 0。
+6. 上线后自己填一次真实预约，确认三件事：商务同事收到企业微信消息、记录存下来了、统计后台有一次 `generate_lead`。
+
+想先看表单的样子：在本机或预览站的网址后面加 `?booking=demo`，这时不会发送任何内容。

@@ -12,8 +12,13 @@
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
+<<<<<<< HEAD
  *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab
  *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
+=======
+ *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab.
+ *     Once lead-form.js has a SUBMIT_URL, Chinese pages have to open our own form instead, on phones too
+>>>>>>> f04d69fde (Chinese pages: our own booking form, ready but switched off)
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
  */
@@ -28,6 +33,7 @@ const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
 const SURVEY = (/WEB_FORM_URL = '([^']*)'/.exec(fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8')) || [])[1] || '';
+const OWN_FORM = /SUBMIT_URL = '[^']+'/.test(fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8'));
 const failures = [];
 
 const server = http.createServer((req, res) => {
@@ -186,13 +192,17 @@ async function checkClicks(page, base, url) {
   return out.length;
 }
 
-// A phone browser leaves the page for the questionnaire in the same tab.
+// A phone browser leaves the page for the questionnaire in the same tab; our own form opens on the page.
 async function checkPhoneBooking(browser, base, url) {
   const page = await newPage(browser, base, 390, { isMobile: true, hasTouch: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' });
   const left = page.waitForRequest(r => r.isNavigationRequest() && !r.url().startsWith(base + url), { timeout: 5000 }).then(r => r.url(), () => 'nothing');
   await page.goto(base + url);
   await page.waitForTimeout(150);
   await page.evaluate(() => document.querySelector('a[href*="calendly.com/a-touchigh"]').click());
+  if (OWN_FORM) {
+    if (!await page.waitForSelector('.thbf form', { timeout: 3000 }).then(() => true, () => false)) failures.push(`${url}: our own booking form does not open in a phone browser`);
+    return;
+  }
   const got = await left;
   if (got !== SURVEY) failures.push(`${url}: booking from a phone browser opens ${got}, expected ${SURVEY}`);
 }
