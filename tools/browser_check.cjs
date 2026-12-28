@@ -13,6 +13,7 @@
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
  *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab
+ *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
  */
@@ -196,6 +197,22 @@ async function checkPhoneBooking(browser, base, url) {
   if (got !== SURVEY) failures.push(`${url}: booking from a phone browser opens ${got}, expected ${SURVEY}`);
 }
 
+// On touchigh.com every event must reach both the China team's tracker and Baidu Tongji (the page is served under that name, both are stubs).
+async function checkChinaEvents(browser, base) {
+  const page = await newPage(browser, base, 1280), fail = m => failures.push(`touchigh.com: ${m}`);
+  await page.context().route('https://touchigh.com/**', async r => r.fulfill({ response: await page.request.get(base + new URL(r.request().url()).pathname) }));
+  await page.goto('https://touchigh.com/');
+  await page.waitForFunction(() => window._hmt && window.thTrack && document.readyState === 'complete', null, { timeout: 5000 }).catch(() => {});
+  const got = await page.evaluate(() => {
+    window.open = () => null;
+    [...document.querySelectorAll('header a[href*="calendly.com/a-touchigh"]')].find(a => a.checkVisibility()).click();
+    gtag('event', 'generate_lead', { location: 'test' });
+    return { baidu: [...(window._hmt || [])].map(a => [...a].join(' ')), own: [...(window.thTrackQ || [])].map(a => a[1] && a[1].cta) };
+  });
+  for (const e of ['booking book_call_click nav', 'booking generate_lead test']) if (got.baidu.filter(x => x === '_trackEvent ' + e).length !== 1) fail(`Baidu does not get "${e}" once`);
+  for (const e of ['book-call-click-nav', 'generate-lead-test']) if (got.own.filter(x => x === e).length !== 1) fail(`track.js does not get "${e}" once`);
+}
+
 server.listen(0, '127.0.0.1', async () => {
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome' });
@@ -204,6 +221,7 @@ server.listen(0, '127.0.0.1', async () => {
     await Promise.all([
       ...WIDTHS.map(async w => { const p = await newPage(browser, base, w); for (const u of [...HOMES, ...OTHERS]) await checkLayout(p, base, u, w); }),
       (async () => { const p = await newPage(browser, base, 1280); for (const u of [...HOMES, ...OTHERS]) clicks += await checkClicks(p, base, u); })(),
+      checkChinaEvents(browser, base),
       ...(SURVEY ? ['/', '/zh-hant/', '/blog/', '/zh/privacy/'] : []).map(u => checkPhoneBooking(browser, base, u)),
     ]);
   } catch (e) { failures.push('check stopped: ' + e.message); }
