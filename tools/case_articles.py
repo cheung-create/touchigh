@@ -58,7 +58,7 @@ def source(hl, case, ix):
         b.append("<h3>%s</h3><p>%s</p>" % (E(w["h_launch"]), E(x["ship"])))
         figs = "".join('<figure><img src="/assets/game/img/c/%s.webp" alt="%s" width="%d" height="%d" loading="lazy"><figcaption><b>%s</b> %s</figcaption></figure>' % (
             a["i"], html.escape(a["t"], quote=True), a["w"], a["h"], E(u[s.lower()]), E(a["t"])) for s in ("TOFU", "MOFU", "BOFU") for a in x["ads"][s][:1])
-        b.append('<h3>%s</h3><div class="case-ads">%s</div>' % (E(w["h_cre"]), figs))
+        b.append('<h3>%s</h3><div class="case-ads">%s</div><p class="case-note">%s</p>' % (E(w["h_cre"]), figs, E(w["cre_note"])))
     b.append("<h2>%s</h2><dl class=\"case-figs\">%s</dl>" % (E(w["h_scope"]), "".join("<div><dd>%s</dd><dt>%s</dt></div>" % (n, E(u["d_" + k])) for k, n in d["fig"])))
     b.append("<h2>%s</h2><ol>%s</ol>" % (E(w["h_copy"]), "".join("<li>%s</li>" % E(w[k]) for k in ("c1", "c2", "c3"))))
     title = w["title"].format(c=c)
