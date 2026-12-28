@@ -7,6 +7,8 @@
  *                 (tools/china_config.json), and Baidu Tongji loads once BAIDU_ID is filled in.
  * Wherever track.js is used, bridge() hands it the site's gtag('event', ...) calls, because it
  * only accepts its own event names (cta_click with an id, demo_switch, blog_filter, language_switch).
+ * On touchigh.com the same calls also go to Baidu Tongji as _trackEvent: category "booking" (button, form,
+ * booked meeting) or "site", action = the event name, label = where on the page. Without this Baidu only counts page views.
  * A meeting booked in the Calendly popup is sent as generate_lead (see below), on every host.
  * Any other host (previews, localhost, a temporary IP) -> nothing loads.
  *
@@ -52,12 +54,18 @@
   });
 
   // gtag('event', name, params) -> thTrack: 'game_start' {case:'pepsi'} becomes the click id 'game-start-pepsi'
-  function bridge() {
+  // and, with baidu set, _hmt.push(['_trackEvent', 'site', 'game_start', 'pepsi'])
+  function bridge(baidu) {
+    if (baidu) window._hmt = window._hmt || [];
     window.thTrack = window.thTrack || function () { (window.thTrackQ = window.thTrackQ || []).push(arguments); };
     var dl = window.dataLayer = window.dataLayer || [], push = dl.push;
     function send(a) {
       if (!a || a[0] !== 'event') return;
       var n = String(a[1] || ''), p = a[2] || {};
+      if (baidu && n && (n !== 'language_switch' || p.location === 'menu')) try {
+        window._hmt.push(['_trackEvent', /^(book_|lead_form_|generate_lead)/.test(n) ? 'booking' : 'site', n,
+          [p.location, p['case'], p.step, p.language, p.demo || p.to, p.value || p.filter].filter(Boolean).join('-') || 'page']);
+      } catch (e) {}
       try {
         if (n === 'play_game_click' && p.location !== 'link') return;   // counted from the button's data-track
         if (n === 'game_case_study_click') return;                      // same
@@ -74,7 +82,7 @@
   function mainland() { bridge(); load('https://touchigh.com/assets/js/track.js'); }
 
   // China edition: the team's tracker (already on the page) and Baidu.
-  if (host === 'touchigh.com') { bridge(); loadBaidu(); return; }
+  if (host === 'touchigh.com') { bridge(true); loadBaidu(); return; }
   if (host !== 'touchigh.ai') return;
 
   // 1) Mainland China device clock -> no GA, no network call needed.

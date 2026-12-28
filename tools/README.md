@@ -34,6 +34,8 @@ GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing patter
 `game_complete`, `game_replay`, each with `case` = the factory id. Campaign builder (now only in the blog's brand case studies; engine `assets/js/campaign-game.js`,
 wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
+On touchigh.com `ta.js` passes the same events to the China team's `track.js` and to Baidu Tongji (`_trackEvent`: category
+`booking` for the booking button, form and booked meeting, `site` for the rest; label = location), so a new event needs only the `gtag` call.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
 `book_call_click`, then `lead_form_go` as the questionnaire (`WEB_FORM_URL` in that file) opens. `lead_form_open` belongs to
 the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. After changing `lead-form.js`, raise its `?v=` in
