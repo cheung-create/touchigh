@@ -340,7 +340,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
 <a href="#engine" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span>Dikuasakan oleh enjin AI kami sendiri</span></a>
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">Diiktiraf oleh ACM SIGIR, persidangan antarabangsa terkemuka ↗</a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">Diiktiraf oleh ACM SIGIR, persidangan akademik antarabangsa terkemuka ↗</a>
 </div>
 </div>
 
@@ -678,7 +678,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Gartner Cool Vendor dalam AI Pemasaran</span></span>
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Program Google AI First</span></span>
 
-<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Diiktiraf oleh ACM SIGIR, persidangan antarabangsa terkemuka ↗</span></a>
+<a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #FF934D; font-size: 13px; font-weight: 600; color: #FFFFFF" onclick="try{gtag('event','paper_click',{location:'engine'})}catch(e){}"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span>Diiktiraf oleh ACM SIGIR, persidangan akademik antarabangsa terkemuka ↗</span></a>
 </div>
 </div>
 </div>
@@ -1231,9 +1231,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </nav>
 </div>
 <div style="margin-top: 48px; padding-top: 24px; border-top: 1px solid #413A36; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; font-size: 13px; color: #B4A9A4">
-<span>© 2026 ToucHigh</span>
+<span><bdi dir="ltr">© 2026 ToucHigh · Shenzhen Lianbang Technology Co., Ltd.</bdi></span>
 <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" translate="no" style="color: #B4A9A4">粤ICP备2024295011号-4</a>
-<span>Mendapatkan pelanggan melalui media sosial antarabangsa untuk kilang China.</span>
+<span>Mendapatkan pelanggan melalui media sosial antarabangsa untuk kilang China</span>
 </div>
 </div>
 </footer>
@@ -1250,6 +1250,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 (function(){
   var CAL='https://calendly.com/a-touchigh/30min';
 
+  var opened=false;   // opening the page in English is not a language switch, so no event for it
   window.setLang=function(l){
     document.documentElement.lang=(l==='zh'?'zh-Hans':'en');
     document.title=l==='zh'?'ToucHigh-专注于中国工厂海外社媒获客':'ToucHigh — Overseas social media lead generation for Chinese factories';
@@ -1263,7 +1264,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
       b.classList.toggle('active', b.getAttribute('data-lang')===l);
     });
     try{ localStorage.setItem('tl',l); }catch(e){}
-    try{ gtag('event','language_switch',{language:l}); }catch(e){}
+    if(opened||l!=='en') try{ gtag('event','language_switch',{language:l}); }catch(e){}
     loadCalendly();
   };
 
@@ -1291,6 +1292,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static ms page: no client-side language switch */
+  opened=true;
   loadCalendly();
 
   var y=document.getElementById('yr'); if(y) y.textContent=(new Date()).getFullYear();
