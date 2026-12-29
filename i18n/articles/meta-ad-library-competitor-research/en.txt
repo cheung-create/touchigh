@@ -1,0 +1,121 @@
+== title ==
+Meta Ad Library: Study Your US Competitors' Ads in 45 Minutes
+== seo_title ==
+Meta Ad Library: Competitor Ad Research in 45 Minutes | ToucHigh
+== desc ==
+How to use the free Meta Ad Library to study competitors' Facebook and Instagram ads: which filters to use, what EU ads reveal, and a 45-minute worksheet.
+== dek ==
+Every active ad your competitors run on Facebook and Instagram is public. The hard part isn't finding the ads; it's knowing what they do and don't prove.
+== section ==
+Ads for SMEs
+== tags ==
+Meta Ad Library | Competitor research | Facebook ads | Instagram ads | Cross-border sellers
+== keywords ==
+meta ad library, facebook ad library, competitor ads, competitor ad research, instagram ads library, eu ad transparency
+== read ==
+6
+== q ==
+We're about to spend our first real budget on Facebook and Instagram ads in the US. Can we see what our competitors are already running, and what can we safely learn from it?
+== a ==
+Yes. The Meta Ad Library at facebook.com/ads/library shows every ad currently active on Meta's platforms, free and without a login. You can read the copy, watch the video and open the landing page. For most ads you can't see spend or results. Ads delivered in the EU are the exception: they also show reach and targeting. Use the library to map offers and angles, not to copy a "winner".
+== takeaways ==
+- The Ad Library covers all ads currently active across Meta's apps, and basic search needs no Facebook account.
+- Ordinary ads disappear from the library when they stop running, so save what matters on the day you see it.
+- Ads that reached people in the EU stay visible for one year after their last impression and show reach by country, age and gender.
+- A long run is a hint that an ad works, not proof. The library shows no sales, cost or return for ordinary ads.
+- Forty-five minutes, five competitors and one worksheet are enough to plan a first round of tests.
+== body ==
+<p>New exporters used to guess what their rivals were telling US shoppers. That research is now open to anyone, because Meta publishes the ads. This guide shows how to read them without drawing the wrong lesson.</p>
+
+<h2>What does the Meta Ad Library show?</h2>
+
+<p>It shows the ad as people see it, and very little about how it performs. Meta describes it as a searchable database of <a href="https://transparency.meta.com/en-us/researchtools/ad-library-tools">all active ads running across its products</a>. What you get on top of that depends on the kind of ad.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Type of ad</th><th>What you can see</th><th>How long it stays</th></tr></thead>
+<tbody>
+<tr><td>Ordinary ads, such as US consumer products</td><td>Copy, image or video, start date, platforms, landing page</td><td>Only while the ad is active</td></tr>
+<tr><td>Ads delivered in the EU</td><td>The same, plus who paid, targeting by location, age and gender, and reach by country, age and gender</td><td>One year after the last impression</td></tr>
+<tr><td>Ads about social issues, elections or politics</td><td>The same, plus spend, reach and who funded them</td><td>Seven years</td></tr>
+</tbody>
+</table></div>
+
+<p>The first row is the one that matters for most sellers. If a competitor's ad vanishes tomorrow, the library won't keep it for you.</p>
+
+<h2>How do you search for a competitor's ads?</h2>
+
+<p>Search by advertiser first, then by product. Go to facebook.com/ads/library, choose the country, choose "All ads", and type the brand name. Shopify's <a href="https://www.shopify.com/blog/ad-library-facebook">guide to the library</a> lists the filters worth using:</p>
+
+<ul>
+<li><strong>Platform:</strong> separate Instagram from Facebook, because many brands run different creative on each.</li>
+<li><strong>Media type:</strong> see whether the brand relies on video, images or both.</li>
+<li><strong>Active status and impressions by date:</strong> find ads that have been running for weeks.</li>
+<li><strong>Language:</strong> spot brands that already advertise to Spanish speakers in the US.</li>
+</ul>
+
+<p>Then search for the problem you solve instead of a brand, such as "camping lantern" or "no-drill shelf". That finds competitors you didn't know you had. A separate branded content search shows posts that creators published with a paid partnership label.</p>
+
+<h2>Why should US sellers look at EU ads too?</h2>
+
+<p>Because EU rules make Meta show numbers that it hides elsewhere. If your competitor also sells in Germany, France or Ireland, switch the country and open the ad details. Ad consultant Jon Loomer's <a href="https://www.jonloomer.com/meta-ad-library/">walkthrough of the library</a> lists what appears there: location, age and gender targeting, and reach split by country, gender and age.</p>
+
+<p>Compare the reach of the same brand's ads with one another. An ad that reached many times more people than its neighbours got most of the budget. That tells you which message the brand itself believes in, at least in that market.</p>
+
+<h2>What can you conclude, and what can't you?</h2>
+
+<p>You can learn what competitors say. You can't learn what earns them money. Keep these limits in mind before you brief a designer:</p>
+
+<ul>
+<li><strong>A long run is only a hint.</strong> Most companies stop ads that lose money, but some simply forget them.</li>
+<li><strong>Many versions mean testing, not success.</strong> Ten variations of one video show that a brand is still looking for an answer.</li>
+<li><strong>A big brand's ad may not suit you.</strong> It can lean on a name that people already trust. A new brand has to explain and prove more.</li>
+<li><strong>The landing page is half the ad.</strong> Always click through. The offer, the price and the reviews often do more work than the video.</li>
+</ul>
+
+<h2>What does a 45-minute research session look like?</h2>
+
+<p>Pick five competitors: two leaders, two brands of your size and one newcomer. Open a sheet with one row per ad and work through these steps.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Minutes</th><th>Step</th><th>Write down</th></tr></thead>
+<tbody>
+<tr><td>0–10</td><td>Search each brand in the US and count active ads</td><td>Number of ads, video or image, platforms</td></tr>
+<tr><td>10–25</td><td>Open the three longest-running ads of each brand</td><td>First sentence, problem named, proof shown, offer</td></tr>
+<tr><td>25–35</td><td>Click through to the landing pages</td><td>Price, shipping promise, reviews, main button</td></tr>
+<tr><td>35–40</td><td>Check the same brands in one EU country</td><td>Ad with the highest reach, age group</td></tr>
+<tr><td>40–45</td><td>Read your sheet from top to bottom</td><td>What everyone says, and what nobody says</td></tr>
+</tbody>
+</table></div>
+
+<p>The last step is the reason for the other four. If all five brands promise "ultra bright", brightness won't set you apart. If nobody mentions how long the lamp takes to charge, and buyers ask about it in reviews, you've found your first angle.</p>
+
+<h2>How do you turn the research into your own ads?</h2>
+
+<p>Write three angles in your own words and test them against each other. Take one that competitors use, because it's probably what the market expects. Take one from the gap you found. Take one from your own customers' reviews. Don't copy scripts, footage or layouts: that work belongs to someone else, and a near-copy makes a new brand look like a fake.</p>
+
+<p>Keep the first round small. Our guides to <a href="/blog/en/ad-creatives-at-scale-prescore/">scoring ad creatives before you spend</a> and to <a href="/blog/en/meta-advantage-plus-targeting-smb/">Advantage+ targeting for small brands</a> cover the next two steps. Repeat the library session once a month, and before every major shopping season, using the same sheet. The changes between two months tell you more than any single visit.</p>
+== insight_quote ==
+The library shows you what competitors say. Your customers' reviews tell you what they leave out.
+== insight ==
+When every brand studies the same public ads, copying pushes a whole category towards the same message. The value of competitor research is in finding the claim that nobody makes and that buyers still ask about.
+== prop_eyebrow ==
+Ads Autopilot · GEO Autopilot · Social Autopilot
+== prop_intro ==
+Reading competitors' ads is a good habit. ToucHigh's Ads Autopilot helps with what comes after it:
+== prop_items ==
+- it reads your store and your competitors' ads and organic content, then drafts a market-entry strategy for the US;
+- it scores every creative concept for predicted performance before it goes live, as an estimate rather than a guarantee;
+- it runs your spend across Amazon, Meta and Google from one strategy, adjusted to ROAS.
+== prop_outro ==
+Book a 30-minute strategy call with your store URL and one competitor, and we'll look at both together.
+== faq ==
+Q: Is the Meta Ad Library free?
+A: Yes. Anyone can search it at facebook.com/ads/library, and a basic search doesn't require a Facebook login.
+Q: Can I see how much a competitor spends on Facebook ads?
+A: Not for ordinary ads. Meta publishes spend for ads about social issues, elections or politics. For ads delivered in the EU it shows reach and targeting, but for most US product ads you see only the ad itself and when it started.
+Q: Can competitors tell that I looked at their ads?
+A: The library is a public search page and you can use it without logging in. Clicking through to a competitor's website is an ordinary visit that their analytics will count, like any other visitor.
+Q: How do I save an ad from the library?
+A: The library has no save button. Take a screenshot and note the date, the advertiser and the landing page in your sheet, because an ordinary ad disappears when it stops running.
+== note ==
+We wrote this because it's easy to brief a first US ad from memory, while the ads it will compete with are open for anyone to read.

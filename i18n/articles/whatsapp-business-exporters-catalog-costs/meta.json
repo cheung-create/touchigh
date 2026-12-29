@@ -1,0 +1,40 @@
+{
+ "num": "t130",
+ "original": "en",
+ "cat": "cross-border",
+ "hero": "t82",
+ "published": "2026-12-29T10:05:00+08:00",
+ "related": [
+  "trade-show-to-search-social-assets",
+  "social-media-response-routine-small-team",
+  "chatgpt-supplier-shortlist-audit"
+ ],
+ "sources": [
+  {
+   "name": "Pricing on the WhatsApp Business Platform",
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+   "publisher": "Meta for Developers"
+  },
+  {
+   "name": "WhatsApp Business Catalog",
+   "url": "https://whatsappbusiness.com/resources/resource-library/whatsapp-business-app-resources-whatsapp-business-catalog/",
+   "publisher": "WhatsApp Business"
+  },
+  {
+   "name": "WhatsApp Business app features",
+   "url": "https://whatsappbusiness.com/products/business-app-features/",
+   "publisher": "WhatsApp Business"
+  },
+  {
+   "name": "Updated pricing rules for WhatsApp Business",
+   "url": "https://support.kommo.com/docs/updated-pricing-rules-for-whatsapp-business.md",
+   "publisher": "Kommo"
+  },
+  {
+   "name": "WhatsApp Business Platform (API) pricing changes",
+   "url": "https://support.wati.io/en/articles/16954666-whatsapp-business-platform-api-pricing-changes-service-messages-and-click-to-message-ads",
+   "publisher": "Wati"
+  }
+ ],
+ "landing": "supplier"
+}

@@ -1,0 +1,121 @@
+== title ==
+亚马逊标题限75字符：标题和Item Highlights该怎么改写
+== seo_title ==
+亚马逊标题75字符限制与Item Highlights | ToucHigh
+== desc ==
+2026年7月27日起，亚马逊标题限75个字符。标题留什么，哪些移到Item Highlights，附改写示例和AI改写自查方法。
+== dek ==
+堆满关键词的长标题已经成为过去。如果你还没改，亚马逊的AI可能已经替你改了。下面教你怎样把决定权拿回来。
+== section ==
+SEO
+== tags ==
+亚马逊SEO | 商品标题 | Item Highlights | listing优化 | 亚马逊卖家
+== keywords ==
+亚马逊标题字符限制, 亚马逊标题75字符, Item Highlights, 亚马逊SEO, 亚马逊listing优化, 亚马逊标题要求, amazon title character limit
+== read ==
+5
+== q ==
+我们的亚马逊标题以前将近200个字符，塞满了关键词。现在上限是75。该保留什么？其余内容放到哪里？还没动过的标题又会怎样？
+== a ==
+保留买家认出产品所需的信息：品牌、产品类型、决定购买的那一个卖点，以及尺寸或颜色。材质、兼容性和用途移到Item Highlights（商品亮点），这是一个可被搜索的独立字段，最多125个字符。从2026年7月27日起，亚马逊会逐步把超过75个字符的标题替换成AI建议的版本，所以即使你什么都没改，也要去检查listing。图书等媒体类商品不受此限制。
+== takeaways ==
+- 从2026年7月27日起，除媒体类以外，所有类目的标题都不得超过75个字符，空格也算在内。
+- Item Highlights最多可再写125个字符。亚马逊表示，这个字段可被搜索，会显示在搜索结果和商品页上。
+- 仍然超长的标题，会分步替换成亚马逊的AI版本，listing保持在售状态。
+- AI改写的标题上线前，品牌所有者有14天时间审核。
+- 原有规则继续有效：同一个词最多出现两次，不得使用装饰性符号。
+== alt ==
+一条由词块组成的长搜索框沿虚线通向手机落地页，页面顶部重复着同样的词块，下方是价签、星级评分和一个醒目的橙色按钮，一个小机器人正把弹窗扫走。
+== body ==
+<p>多年来，卖家习惯把能塞的关键词全塞进标题。现在这样做已经违规，何况用手机购物的买家本来就只看第一行。写短标题是个文字问题，不是技术问题。</p>
+
+<h2>亚马逊到底改了什么？</h2>
+
+<p>亚马逊缩短了标题，同时新增了一个字段。<a href="https://sellercentral.amazon.com/seller-forums/discussions/t/145b6d0f-999c-4555-896c-c694bda2e470">2026年6月10日的公告</a>说明，从7月27日起，除媒体类以外的所有类目，标题连同空格不得超过75个字符。新属性Item Highlights可另写125个字符，用来放材质、推荐用途等细节。</p>
+
+<p>改写时，<a href="https://sellercentral.amazon.com/seller-forums/discussions/t/533f9cf7-3b5e-4974-b523-02e4a1a42c5f">2025年1月</a>出台的两条规则依然适用。同一个词最多出现两次，“and”“for”这类小词除外。!、$、?、{ }等符号不能使用，除非它们本来就是品牌名的一部分。</p>
+
+<h2>如果什么都没做，会怎样？</h2>
+
+<p>亚马逊会替你改写标题。7月27日之后，超长标题会逐步改成AI推荐的版本，其间listing保持在售。品牌所有者有14天时间，在Review Listings Changes里审核、修改或批准建议。不是品牌所有者的卖家，应该直接去看前台页面，因为标题可能已经变了。</p>
+
+<p>自动生成的标题，英语通常没有问题。但它不知道你的产品靠哪个卖点与众不同，也不可能知道哪个词带来了你最好的客户。你的广告数据知道。</p>
+
+<h2>哪些词放标题，哪些词放Item Highlights？</h2>
+
+<p>标题说清“这是什么”，亮点说明“为什么买”。按下面的顺序写，写满75个字符就停：</p>
+
+<div class="tw"><table>
+<thead><tr><th>信息</th><th>标题</th><th>Item Highlights</th><th>五点描述或图片</th></tr></thead>
+<tbody>
+<tr><td>品牌</td><td>是，放在最前面</td><td>否</td><td>否</td></tr>
+<tr><td>产品类型，用买家自己会用的说法</td><td>是</td><td>否</td><td>是</td></tr>
+<tr><td>决定购买的卖点</td><td>一个</td><td>再放一两个</td><td>全部</td></tr>
+<tr><td>该变体的尺寸、数量或颜色</td><td>是</td><td>否</td><td>是</td></tr>
+<tr><td>材质和兼容性</td><td>仅在它决定购买时</td><td>是</td><td>是</td></tr>
+<tr><td>用途和使用场景</td><td>否</td><td>是</td><td>是</td></tr>
+<tr><td>同义词和不同拼写</td><td>否</td><td>否</td><td>后台搜索词</td></tr>
+</tbody>
+</table></div>
+
+<h2>改写后的标题长什么样？</h2>
+
+<p>下面是一个虚构的保温水杯，品牌名用BRAND代替。旧标题的英文原文有193个字符：</p>
+
+<p><code>BRAND Stainless Steel Water Bottle 32 oz with Straw Lid and Handle, Double Wall Vacuum Insulated Leakproof Metal Sports Flask, Keeps Drinks Cold 24 Hours, BPA Free, for Gym Hiking Travel, Black</code></p>
+
+<p>新标题的英文原文是70个字符：</p>
+
+<p><code>BRAND Insulated Water Bottle, 32 oz, Stainless Steel, Straw Lid, Black</code></p>
+
+<p>其余内容放进Item Highlights，英文原文共124个字符：</p>
+
+<p><code>Double-wall vacuum insulation, leakproof lid with carry handle, BPA-free, keeps drinks cold for 24 hours, for gym and hiking</code></p>
+
+<p>重要信息一点没丢。“Metal sports flask”被删掉，是因为它重复了前面说过的内容。只写你能证明的卖点：如果从没实测过保冷24小时，就别写。</p>
+
+<h2>标题里只能放一个卖点，怎么选？</h2>
+
+<p>看买家下单前搜了什么，而不是看你自己最得意什么。打开搜索词报告，按订单量排序。如果带来成交的搜索里有“straw lid”（吸管盖）而没有“double wall”（双层），那就该把位置留给吸管盖。我们的<a href="/blog/en/amazon-search-term-report-negative-keywords/">搜索词报告例行检查</a>会教你怎样每周花二十分钟读懂这份报表。</p>
+
+<p>还没有销售数据？那就去读三款竞品的评论，数一数大家最先提到哪个特点。那就是他们真正注意到的卖点。</p>
+
+<h2>批量更新listing，按什么顺序最稳妥？</h2>
+
+<p>从最赚钱的listing开始，每次只改一处，这样才看得出效果。</p>
+
+<ol>
+<li>导出listing，在表格里统计每个标题的字符数。</li>
+<li>打开十款最畅销产品的前台页面。标题和你的文件对不上的，都记下来：可能已经被改写了。</li>
+<li>手动为这十款产品写新的标题和亮点。</li>
+<li>在Manage All Inventory里点击Edit，再点View enhancements，把自己的文案和亚马逊的建议对照一下。</li>
+<li>记录修改前后各两周的点击量、转化率和广告花费。</li>
+<li>沿用有效的写法，继续改下一批。</li>
+</ol>
+
+<p>变体要逐个检查。适合黑色款的父体标题，放到40 oz款上可能就说错了。如果在投广告，改完后也要再看一遍，因为在广告位里，买家最先读到的就是标题。基础知识可以看我们的<a href="/blog/en/amazon-sponsored-products-first-campaign/">第一个Sponsored Products广告活动</a>指南。</p>
+== insight_quote ==
+200个字符的标题，让你可以回避取舍；75个字符，逼你做出取舍。
+== insight ==
+有限制，才会分轻重。能说出客户选择产品的唯一理由的卖家，标题、广告和图片都会做得更好，因为这三样靠的是同一个答案。
+== prop_eyebrow ==
+Ads Autopilot · GEO Autopilot · Social Autopilot
+== prop_intro ==
+listing写得清楚，每次点击都更划算。ToucHigh的Ads Autopilot在此基础上继续发力：
+== prop_items ==
+- 用同一套策略管理你在亚马逊、Meta和Google上的投放，并根据ROAS调整；
+- 每个创意概念上线前都会预测表现并打分，这是估计值，不是保证；
+- 处理创意疲劳和预算调整，让你把时间花在产品上。
+== prop_outro ==
+预约30分钟策略通话，带上店铺链接和一个竞争对手，我们一起过一遍你的畅销款。
+== faq ==
+Q: 现在亚马逊商品标题最多可以写多长？
+A: 从2026年7月27日起，除媒体类以外的所有类目，标题上限是75个字符，包括空格。Item Highlights是另一个字段，最多还能写125个字符。
+Q: 标题太长，亚马逊会下架我的listing吗？
+A: 亚马逊表示listing会保持在售。超长的标题会逐步更新为AI推荐的版本。
+Q: Item Highlights会被搜索到吗？
+A: 会。亚马逊说明这个字段可被搜索，并会显示在搜索结果和商品详情页上。
+Q: 亚马逊AI写的标题，我能改吗？
+A: 能。只要新文案符合规则，卖家随时可以修改标题和Item Highlights。
+== note ==
+我们写这篇文章，是因为标题如今考验的是取舍，不再是罗列关键词，而这个取舍最好由卖家自己来做，不要交给自动改写。

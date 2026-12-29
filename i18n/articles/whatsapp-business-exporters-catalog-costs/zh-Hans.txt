@@ -1,0 +1,129 @@
+== title ==
+外贸企业用WhatsApp Business：商品目录、快捷回复和最新消息收费
+== seo_title ==
+外贸WhatsApp Business：商品目录与费用 | ToucHigh
+== desc ==
+外贸企业WhatsApp Business指南：搭建让买家看得明白的商品目录和快捷回复，了解2026年10月1日Meta开始对回复收费后有哪些变化。
+== dek ==
+App依然免费，但聊天机器人和CRM接入的那个版本，不像以前那么免费了。本文帮你判断该用哪一个，以及怎样让两者在海外买家眼里都显得专业。
+== section ==
+跨境出海
+== tags ==
+WhatsApp Business | 外贸企业 | 商品目录 | 客户回复 | B2B询盘
+== keywords ==
+WhatsApp Business, WhatsApp商品目录, 外贸WhatsApp, WhatsApp API收费, WhatsApp服务消息收费, WhatsApp快捷回复, whatsapp business api pricing
+== read ==
+6
+== q ==
+中东、拉美和东南亚的买家总问我们要WhatsApp。是用免费App就好，还是该花钱接入系统？怎样才能不漏掉询盘？
+== a ==
+先用免费的WhatsApp Business App：完整的企业资料、最多500个商品的目录、保存好的快捷回复和标签，够一两个业务员用了。等到几个人或一套CRM必须共用一个号码时，再升级到WhatsApp Business Platform（即API）。从2026年10月1日起，在Platform上，每个号码每月前1,000条回复免费，超出部分由Meta收费。用普通App发消息不受影响。
+== takeaways ==
+- WhatsApp Business App和WhatsApp Business Platform是两个不同的产品，只有Platform会对回复收费。
+- 从2026年10月1日起，Platform上的回复（即“service messages”，服务消息）每个号码每月免费1,000条，超出后收费。
+- 客户发给你的消息，永远不收费。
+- 商品目录最多可放500个商品，每个商品最多10张照片或视频。
+- 拿下询盘，靠的是速度和完整的回答。八条预存回复，就能应付经销商的大部分首次提问。
+== alt ==
+一个黏土邮箱里塞满了聊天气泡，气泡被分进三个小托盘，分别标着问题、投诉和感谢，旁边的时钟上标出两个时段。
+== body ==
+<p>对许多海外买家来说，生意是从WhatsApp上聊起来的。一家没有头像、没有商品目录、两天后才回复的公司，工厂再好，看起来也有风险。花一个下午就能改过来。</p>
+
+<h2>你需要哪个WhatsApp，App还是Platform？</h2>
+
+<p>大多数外贸企业应该先用App。两个产品共用名称和图标，运作方式却不一样。</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>WhatsApp Business App</th><th>WhatsApp Business Platform（API）</th></tr></thead>
+<tbody>
+<tr><td>适合谁</td><td>一个到几个业务员</td><td>团队、CRM或聊天机器人共用一个号码</td></tr>
+<tr><td>费用</td><td>免费使用</td><td>按消息收费，另加软件服务商的费用</td></tr>
+<tr><td>开通方式</td><td>在手机上安装</td><td>通过服务商或开发人员接入</td></tr>
+<tr><td>首次联系</td><td>买家给了你号码，你就可以给对方发消息</td><td>先用审核通过的消息模板；客户每次发来消息后的24小时内，可以自由回复</td></tr>
+</tbody>
+</table></div>
+
+<p>只有在能说清问题时才升级：两个人同时回复同一个买家，询盘没人负责，或者需要在CRM里把WhatsApp聊天和订单放在一起看。</p>
+
+<h2>2026年10月1日，WhatsApp收费有哪些变化？</h2>
+
+<p>Platform上的回复不再无限免费。在此之前，企业在24小时窗口内回复客户不收费。现在，Meta的<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">价格页面</a>列出了以下规则：</p>
+
+<ul>
+<li>每个企业号码每月有1,000条免费服务消息，没用完的不会结转到下个月。</li>
+<li>超出之后，每条送达的回复都要收费，费率取决于买家号码的国家区号。</li>
+<li>订单更新等Utility（通知类）模板，即使在24小时窗口内发送，现在也重新开始收费。</li>
+<li>客户发给你的消息不收费。</li>
+<li>通过click-to-WhatsApp广告发起的对话，有一段免费窗口期。软件服务商Kommo称，Meta已在2026年9月28日把它<a href="https://support.kommo.com/docs/updated-pricing-rules-for-whatsapp-business.md">从72小时延长到最多七天</a>。</li>
+</ul>
+
+<p>据服务商Wati说明，不接API、只用普通WhatsApp Business App的，<a href="https://support.wati.io/en/articles/16954666-whatsapp-business-platform-api-pricing-changes-service-messages-and-click-to-message-ads">不受影响</a>。费率每季度都可能调整，和服务商签约前，先查看最新价格表。</p>
+
+<h2>一家工厂到底要发多少条消息？</h2>
+
+<p>先算账，再担心。假设你每月处理60条新询盘，每条回复12次，总共720条，在免费额度以内。如果有120条询盘，就是1,440条，其中440条要收费。</p>
+
+<p>两个习惯可以把数量压下来：把内容写进一条完整的消息，不要拆成五条短消息；发一个目录链接，不要连发十二张照片。反正买家也更喜欢这样。</p>
+
+<h2>WhatsApp外贸商品目录里该放什么？</h2>
+
+<p>放二十款最好的产品，不用把500个名额用满。WhatsApp允许你上传<a href="https://whatsappbusiness.com/resources/resource-library/whatsapp-business-app-resources-whatsapp-business-catalog/">最多500个商品，每个最多10张照片或视频</a>，可以按系列分组，也可以在聊天中分享单个商品或整个系列。对采购商来说，每个商品条目都应该提前回答他们接下来要问的问题：</p>
+
+<ul>
+<li>产品名称用简明英语写，并附上你的型号；</li>
+<li>材质、尺寸和可更改的选项；</li>
+<li>起订量和通常的生产周期；</li>
+<li>包装：每箱数量和外箱尺寸；</li>
+<li>这款产品已取得的认证，写明名称；</li>
+<li>网站上完整产品页的链接。</li>
+</ul>
+
+<p>如果价格取决于数量，就不要标价，但要说明：“价格视数量而定，请告诉我们您的目标采购量。”缺货的商品先隐藏。</p>
+
+<h2>先存哪几条快捷回复？</h2>
+
+<p>把你每周都要重复打的八条回答存起来。App会把它们存为<a href="https://whatsappbusiness.com/products/business-app-features/">快捷回复</a>，此外还有给新联系人的问候语、下班时段的离开消息，以及用来整理聊天的标签。</p>
+
+<ol>
+<li>感谢来信，并问三个问题：产品、数量、目的国。</li>
+<li>起订量，以及试单怎么下。</li>
+<li>样品政策：费用、时间、快递费由谁承担。</li>
+<li>生产周期，以及哪些情况会拉长周期。</li>
+<li>认证和检测报告，附链接。</li>
+<li>你接受的付款方式。</li>
+<li>包装和外箱数据。</li>
+<li>工厂放假的日期。</li>
+</ol>
+
+<p>把标签当成一条简单的销售流程来用：新询盘、待补充信息、已报价、样品已寄、已下单、不合适。每周五查看“已报价”，给没了下文的客户发条消息。团队休息的时段，一条写明下次回复时间的离开消息，总比没有回音好；我们的<a href="/blog/social-media-response-routine-small-team/">两个时段回复法</a>在这里同样适用。</p>
+
+<h2>买家一开始怎么找到你的WhatsApp？</h2>
+
+<p>放在他们本来就会看的地方：英文网站的页眉和联系页、领英主页、产品页，还有展位和名片上的二维码。再加一句话，写明什么时间回复、能用哪些语言。只有一个号码，没有头像也没有营业时间，来问的人就会少。</p>
+
+<p>公司信息在各处要完全一致。WhatsApp资料里的名称、地址和产品范围，应该和网站、平台店铺上的一样，因为买家会互相核对。如果你参展，可以看我们的<a href="/blog/en/trade-show-to-search-social-assets/">把展会变成搜索和社媒素材</a>指南，把WhatsApp纳入参展计划。</p>
+== insight_quote ==
+买家不会因为功能多少来评价你的WhatsApp，他们看的是第一次回答够不够完整。
+== insight ==
+渠道免费时，企业习惯发很多零碎的消息。每条回复都有价格之后，第一次就答完整，省钱也省时间，这也正是认真的买家想收到的。
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+WhatsApp要发挥作用，前提是买家知道有你这家公司。ToucHigh做的就是前面这一步：
+== prop_items ==
+- GEO Autopilot检查你的工厂在ChatGPT、Perplexity、Google AI和Gemini的哪些回答里缺席，然后撰写并上线改进内容；
+- Social Autopilot用你的品牌语气撰写并排期帖子，你可以逐条审批，也可以让它自动发布；
+- ToucHigh PRO按策略通过邮件、电话、领英和即时通讯主动开发客户，由AI起草、真人专家把关。
+== prop_outro ==
+预约30分钟策略通话，带上最近十条海外询盘，我们一起看看它们从哪里来，其他询盘又是在哪一步流失的。
+== faq ==
+Q: WhatsApp Business免费吗？
+A: WhatsApp Business App免费使用。WhatsApp Business Platform用于把WhatsApp接入CRM和聊天机器人，按消息收费，软件服务商通常还会另收一笔费用。
+Q: 客户给我发消息，我要付费吗？
+A: 不用。Meta只对企业通过Platform发出的消息收费。从2026年10月1日起，收费范围包括每个号码每月前1,000条之后的回复。
+Q: WhatsApp商品目录最多能放多少产品？
+A: 最多500个商品，每个最多10张照片或视频。对外贸买家来说，精选二十款左右、信息完整的产品，比整个产品线更好用。
+Q: 每个业务员应该用自己的私人号码吗？
+A: 用公司号码。业务员如果带着私人号码离职，客户关系和聊天记录也会一起带走。
+== note ==
+我们写这篇文章，是因为2026年10月的收费调整听起来好像影响所有用WhatsApp的企业，其实只用免费App的外贸企业，回复根本不用付费。

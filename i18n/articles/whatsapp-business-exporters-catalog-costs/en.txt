@@ -1,0 +1,127 @@
+== title ==
+WhatsApp Business for Exporters: Catalog, Replies and What Messages Cost Now
+== seo_title ==
+WhatsApp Business for Exporters: Catalog and Costs | ToucHigh
+== desc ==
+WhatsApp Business for exporters: set up a buyer-ready catalog and quick replies, and see what changed on 1 October 2026, when Meta began charging for replies.
+== dek ==
+The app is still free. The connected version that chatbots and CRMs use isn't quite as free as it was. Here's how to tell which one you need, and how to make either look professional to an overseas buyer.
+== section ==
+Cross-border
+== tags ==
+WhatsApp Business | Exporters | Product catalog | Customer response | B2B inquiries
+== keywords ==
+whatsapp business, whatsapp business catalog, whatsapp for exporters, whatsapp business api pricing, whatsapp service message charges, quick replies
+== read ==
+6
+== q ==
+Buyers from the Middle East, Latin America and Southeast Asia keep asking for our WhatsApp. Should we use the free app or pay for a connected system, and how do we stop inquiries from getting lost?
+== a ==
+Start with the free WhatsApp Business app: a complete profile, a catalog of up to 500 items, saved quick replies and labels are enough for one or two salespeople. Move to the WhatsApp Business Platform (the API) when several people or a CRM must share one number. Since 1 October 2026, Meta charges for replies on the Platform after the first 1,000 a month per number. Messages sent from the ordinary app aren't affected.
+== takeaways ==
+- The WhatsApp Business app and the WhatsApp Business Platform are two different products, and only the Platform charges for replies.
+- Since 1 October 2026, replies on the Platform ("service messages") are charged after 1,000 free ones a month for each phone number.
+- Messages that customers send you are never charged.
+- A catalog holds up to 500 items, with up to 10 photos or videos for each.
+- Speed and complete answers win inquiries. Eight saved replies cover most first questions from a distributor.
+== body ==
+<p>For many overseas buyers, WhatsApp is where a business conversation starts. A company with no profile picture, no catalog and a reply that arrives two days later looks risky, however good the factory is. The fix takes an afternoon.</p>
+
+<h2>Which WhatsApp do you need, the app or the Platform?</h2>
+
+<p>Most exporters should begin with the app. The two products share a name and a logo, but they work differently.</p>
+
+<div class="tw"><table>
+<thead><tr><th></th><th>WhatsApp Business app</th><th>WhatsApp Business Platform (API)</th></tr></thead>
+<tbody>
+<tr><td>Best for</td><td>One to a few salespeople</td><td>A team, a CRM or a chatbot on one number</td></tr>
+<tr><td>Cost</td><td>Free to use</td><td>Per-message charges, plus your software provider's fee</td></tr>
+<tr><td>Setup</td><td>Install it on a phone</td><td>Through a provider or a developer</td></tr>
+<tr><td>First contact</td><td>You write to a buyer who gave you the number</td><td>Approved message templates, then free-form replies for 24 hours after each customer message</td></tr>
+</tbody>
+</table></div>
+
+<p>Move up only when you can name the problem: two people answering the same buyer, inquiries that nobody owns, or a need to see WhatsApp chats next to orders in your CRM.</p>
+
+<h2>What changed in WhatsApp pricing on 1 October 2026?</h2>
+
+<p>Replies on the Platform are no longer unlimited and free. Before that date, a business could answer a customer within the 24-hour window at no charge. Meta's <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">pricing page</a> now sets out these rules:</p>
+
+<ul>
+<li>Each business phone number gets 1,000 free service messages a month. Unused ones don't roll over.</li>
+<li>After that, every delivered reply is charged at a rate that depends on the buyer's country code.</li>
+<li>Utility templates, such as an order update, are charged again even inside the 24-hour window.</li>
+<li>Messages from customers to you cost nothing.</li>
+<li>Conversations that start from a click-to-WhatsApp ad get a free window. Software provider Kommo reports that Meta <a href="https://support.kommo.com/docs/updated-pricing-rules-for-whatsapp-business.md">extended it from 72 hours to up to seven days</a> on 28 September 2026.</li>
+</ul>
+
+<p>The ordinary WhatsApp Business app, used without the API, <a href="https://support.wati.io/en/articles/16954666-whatsapp-business-platform-api-pricing-changes-service-messages-and-click-to-message-ads">isn't affected</a>, according to provider Wati. Rates can change every quarter, so check the current table before you sign with a provider.</p>
+
+<h2>How many messages does a factory really send?</h2>
+
+<p>Do the sum before you worry about it. Suppose you handle 60 new inquiries a month and send 12 replies to each: that's 720 messages, inside the free allowance. At 120 inquiries it's 1,440, and 440 of them are charged.</p>
+
+<p>Two habits keep the number low. Put everything into one complete message instead of five short ones, and send a catalog link instead of twelve separate photos. Buyers prefer both anyway.</p>
+
+<h2>What should an export catalog on WhatsApp contain?</h2>
+
+<p>Your twenty best products, not all 500. WhatsApp lets you upload <a href="https://whatsappbusiness.com/resources/resource-library/whatsapp-business-app-resources-whatsapp-business-catalog/">up to 500 items with up to 10 photos or videos each</a>, group them in collections and share a single item or a whole collection in a chat. For a trade buyer, each entry should answer the questions that come next:</p>
+
+<ul>
+<li>product name in plain English, with your model number;</li>
+<li>material, size and the options you can change;</li>
+<li>minimum order quantity and usual production time;</li>
+<li>packing: pieces per carton and carton size;</li>
+<li>certificates you hold for this product, by name;</li>
+<li>a link to the full page on your website.</li>
+</ul>
+
+<p>Leave the price out if it depends on quantity, but say so: "Price depends on quantity. Send us your target volume." Hide items that are out of stock.</p>
+
+<h2>Which quick replies should you save first?</h2>
+
+<p>Save the eight answers you type every week. The app keeps them as <a href="https://whatsappbusiness.com/products/business-app-features/">quick replies</a>, next to a greeting for new contacts, an away message for closing hours and labels for sorting chats.</p>
+
+<ol>
+<li>Thank you, and three questions: product, quantity, destination country.</li>
+<li>Minimum order quantity, and what a trial order looks like.</li>
+<li>Sample policy: cost, time, who pays the courier.</li>
+<li>Production time, and what can make it longer.</li>
+<li>Certificates and test reports, with a link.</li>
+<li>Payment terms you accept.</li>
+<li>Packing and carton data.</li>
+<li>Holiday dates, when the factory is closed.</li>
+</ol>
+
+<p>Use labels as a simple pipeline: new, waiting for details, quoted, sample sent, order, not a fit. Look at "quoted" every Friday and write to the ones who went quiet. For the hours when your team sleeps, a clear away message with the next reply time beats silence; our <a href="/blog/social-media-response-routine-small-team/">two-slot reply routine</a> works here too.</p>
+
+<h2>How do buyers find your WhatsApp in the first place?</h2>
+
+<p>Put it where they already look: the header and contact page of your English website, your LinkedIn profile, product pages, and a QR code on your trade show booth and business cards. Add one line about when you answer and in which languages. A number without a face or an opening time gets fewer messages.</p>
+
+<p>Keep the company facts identical everywhere. The name, address and product range in your WhatsApp profile should match your website and your marketplace pages, because buyers compare them. If you exhibit, connect WhatsApp to your show plan with our guide to <a href="/blog/en/trade-show-to-search-social-assets/">turning a trade show into search and social assets</a>.</p>
+== insight_quote ==
+A buyer doesn't judge your WhatsApp by its features. They judge it by whether the first answer is complete.
+== insight ==
+When a channel is free, companies send many small messages. When each reply has a price, a complete first answer saves money as well as time, and it's also what a serious buyer hoped to receive.
+== prop_eyebrow ==
+GEO Autopilot · Social Autopilot · Ads
+== prop_intro ==
+WhatsApp works once buyers know you exist. ToucHigh works on the step before that:
+== prop_items ==
+- GEO Autopilot checks where your factory is missing in ChatGPT, Perplexity, Google AI and Gemini, then writes and ships the fixes;
+- Social Autopilot writes and schedules posts in your brand voice, and you approve each one or let it publish by itself;
+- ToucHigh PRO runs strategy-first outreach by email, phone, LinkedIn and messaging, with AI drafts and human experts.
+== prop_outro ==
+Book a 30-minute strategy call and bring your last ten overseas inquiries. We'll look at where they came from and where others got lost.
+== faq ==
+Q: Is WhatsApp Business free?
+A: The WhatsApp Business app is free to use. The WhatsApp Business Platform, which connects WhatsApp to CRMs and chatbots, has per-message charges and usually a fee from your software provider.
+Q: Do I pay when a customer writes to me?
+A: No. Meta charges only for messages a business sends through the Platform. Since 1 October 2026 that includes replies after the first 1,000 a month for each phone number.
+Q: How many products can I put in a WhatsApp catalog?
+A: Up to 500 items, each with up to 10 photos or videos. For export buyers, a clear selection of about twenty products with complete details is easier to use than the full range.
+Q: Should each salesperson use a personal number?
+A: Use a company number. If a salesperson leaves with a personal number, the buyer relationship and the chat history leave too.
+== note ==
+We wrote this because the October 2026 price change sounds as if it affects every business on WhatsApp, while an exporter who uses the free app doesn't pay for replies at all.

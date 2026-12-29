@@ -5,7 +5,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://touchigh.ai/ko/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/ko/supplier-ai-visibility/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/supplier-ai-visibility/"/>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/ko/amazon-ads-autopilot/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/amazon-ads-autopilot/"/>
@@ -97,7 +97,7 @@
   </url>
   <url>
     <loc>https://touchigh.ai/blog/ko/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/"/>
@@ -693,6 +693,32 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t59.jpg</image:loc><image:title>제조업체를 위한 사고 리더십: 미국 바이어가 귀사 창업자를 봐야 하는 이유</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/ko/meta-ad-library-competitor-research/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/meta-ad-library-competitor-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/meta-ad-library-competitor-research/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t41.jpg</image:loc><image:title>Meta 광고 라이브러리 사용법: 미국 경쟁사 광고를 45분 만에 분석하기</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/ko/hybrid-human-ai-video-workflow/</loc>
     <lastmod>2027-06-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -953,6 +979,32 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t21.jpg</image:loc><image:title>TikTok Shop vs SHEIN: 크로스보더 셀러의 채널 선택법</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/ko/reddit-marketing-overseas-brands/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/reddit-marketing-overseas-brands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/reddit-marketing-overseas-brands/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t25.jpg</image:loc><image:title>해외 진출 신생 브랜드를 위한 Reddit 마케팅: 차단당하지 않는 60일 플랜</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/ko/answer-engine-optimization-b2b-distributor-questions/</loc>
     <lastmod>2027-03-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -1029,6 +1081,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/seo-aeo-geo-explained-chinese-exporters/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/seo-aeo-geo-explained-chinese-exporters/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t53.jpg</image:loc><image:title>SEO vs AEO vs GEO: 무엇이 다르고, 수출기업은 세 가지 모두 필요할까요?</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/ko/amazon-75-character-title-item-highlights/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/amazon-75-character-title-item-highlights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/amazon-75-character-title-item-highlights/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t28.jpg</image:loc><image:title>Amazon 상품명 75자 제한: 상품명과 Item Highlights 다시 쓰는 법</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/ko/instagram-trial-reels-small-brands/</loc>
@@ -2721,6 +2799,32 @@
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t114.jpg</image:loc><image:title>제조사를 위한 생성형 엔진 최적화(GEO): 30일 플랜</image:title></image:image>
   </url>
   <url>
+    <loc>https://touchigh.ai/blog/ko/google-ads-b2b-manufacturers-first-campaign/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/google-ads-b2b-manufacturers-first-campaign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/google-ads-b2b-manufacturers-first-campaign/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t123.jpg</image:loc><image:title>제조업체를 위한 Google 광고: 소매 클릭을 걸러 내는 첫 검색 캠페인</image:title></image:image>
+  </url>
+  <url>
     <loc>https://touchigh.ai/blog/ko/factory-website-geo-chatgpt-supplier/</loc>
     <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -3473,6 +3577,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/mcp-marketing-stack-small-team/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/mcp-marketing-stack-small-team/"/>
     <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t90.jpg</image:loc><image:title>마케터를 위한 Model Context Protocol: 2인 팀을 위한 MCP 도구 구성</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://touchigh.ai/blog/ko/whatsapp-business-exporters-catalog-costs/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://touchigh.ai/blog/zh/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://touchigh.ai/blog/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://touchigh.ai/blog/zh-hant/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://touchigh.ai/blog/ja/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://touchigh.ai/blog/ko/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://touchigh.ai/blog/th/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://touchigh.ai/blog/vi/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://touchigh.ai/blog/id/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://touchigh.ai/blog/ms/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://touchigh.ai/blog/hi/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="fil" href="https://touchigh.ai/blog/fil/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://touchigh.ai/blog/es/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://touchigh.ai/blog/fr/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://touchigh.ai/blog/de/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://touchigh.ai/blog/pt/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://touchigh.ai/blog/ar/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://touchigh.ai/blog/ru/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://touchigh.com/blog/zh/whatsapp-business-exporters-catalog-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://touchigh.ai/blog/zh/whatsapp-business-exporters-catalog-costs/"/>
+    <image:image><image:loc>https://touchigh.ai/assets/blog/hero/t82.jpg</image:loc><image:title>수출 기업을 위한 WhatsApp Business: 카탈로그, 답장, 지금의 메시지 비용</image:title></image:image>
   </url>
   <url>
     <loc>https://touchigh.ai/blog/ko/lean-marketing-stack-smes-under-500/</loc>

@@ -1,0 +1,41 @@
+{
+ "num": "t133",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t123",
+ "published": "2027-01-01T10:05:00+08:00",
+ "related": [
+  "google-ads-channel-prioritization-budget",
+  "landing-pages-ai-era-search-traffic",
+  "lead-generation-strategy-first-outbound"
+ ],
+ "sources": [
+  {
+   "name": "B2B buyers still start their research with search",
+   "url": "https://www.emarketer.com/content/b2b-buyers-still-start-their-research-with-search",
+   "publisher": "EMARKETER",
+   "date": "2026-05-15"
+  },
+  {
+   "name": "About keyword matching options",
+   "url": "https://support.google.com/google-ads/answer/7478529",
+   "publisher": "Google Ads Help"
+  },
+  {
+   "name": "About negative keywords",
+   "url": "https://support.google.com/google-ads/answer/2453972",
+   "publisher": "Google Ads Help"
+  },
+  {
+   "name": "About advanced location options",
+   "url": "https://support.google.com/google-ads/answer/1722038",
+   "publisher": "Google Ads Help"
+  },
+  {
+   "name": "About enhanced conversions for leads",
+   "url": "https://support.google.com/google-ads/answer/15713840",
+   "publisher": "Google Ads Help"
+  }
+ ],
+ "landing": "supplier"
+}

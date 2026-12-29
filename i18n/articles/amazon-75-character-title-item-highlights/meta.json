@@ -1,0 +1,31 @@
+{
+ "num": "t131",
+ "original": "en",
+ "cat": "seo",
+ "hero": "t28",
+ "published": "2026-12-30T10:05:00+08:00",
+ "related": [
+  "amazon-search-term-report-negative-keywords",
+  "amazon-sponsored-products-first-campaign",
+  "us-shoppers-ai-shelf-discovery"
+ ],
+ "sources": [
+  {
+   "name": "Updates to improve your product titles begin on July 27",
+   "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/145b6d0f-999c-4555-896c-c694bda2e470",
+   "publisher": "Amazon Seller Central",
+   "date": "2026-06-10"
+  },
+  {
+   "name": "New product title requirements effective January 21, 2025",
+   "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/533f9cf7-3b5e-4974-b523-02e4a1a42c5f",
+   "publisher": "Amazon Seller Central"
+  },
+  {
+   "name": "Amazon Product Title Requirements: 75-Character Update",
+   "url": "https://www.goatconsulting.com/merchandising/amazon-product-title-requirements",
+   "publisher": "Goat Consulting"
+  }
+ ],
+ "landing": "amazon"
+}
