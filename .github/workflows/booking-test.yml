@@ -1,0 +1,39 @@
+name: Booking form test
+
+# Goes the whole way of a booking with made-up data (tools/booking-receiver/test.cjs) and runs the site checks.
+# Nothing is published. If the secret WECOM_WEBHOOK is set, two messages marked as a test also go to that real group.
+on:
+  push:
+    branches: [booking-form-test]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  booking:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install playwright-core (uses the Chrome already on the runner) and a Chinese font
+        run: |
+          npm install --no-save --no-package-lock playwright-core@1.66.1
+          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Fill in the form, send, store, tell the group
+        env:
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          WECOM_MENTION: ${{ secrets.WECOM_MENTION }}
+        run: node tools/booking-receiver/test.cjs "$RUNNER_TEMP/shots" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: ${{ runner.temp }}/shots
+          if-no-files-found: ignore
+
+  site-checks:
+    uses: ./.github/workflows/site-checks.yml

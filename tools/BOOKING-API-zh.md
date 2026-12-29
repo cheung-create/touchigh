@@ -11,7 +11,7 @@
 `POST https://touchigh.com/api/booking`
 
 - 请求头 `Content-Type: text/plain;charset=UTF-8`，正文是 JSON。用 text/plain 是为了不触发浏览器的预检请求，和现有的 `/api/collect` 一样。
-- 只接受来源（Origin）是 `https://touchigh.com` 和 `https://touchigh.ai` 的请求。回应要带 `Access-Control-Allow-Origin: <来源>`，否则 touchigh.ai 的网页读不到结果。
+- 只接受来源（Origin）是 `https://touchigh.com` 和 `https://touchigh.ai`（各自带 `www.` 的也算）的请求。回应要带 `Access-Control-Allow-Origin: <来源>`，否则 touchigh.ai 的网页读不到结果。
 
 | 字段 | 必填 | 说明 |
 | --- | --- | --- |
@@ -48,7 +48,19 @@
     # nginx
     location = /api/booking { proxy_pass http://127.0.0.1:5610; proxy_set_header X-Real-IP $remote_addr; }
 
+## 怎么测试
+
+`tools/booking-receiver/test.cjs` 用编的资料走完整条路：在浏览器里填表、提交、存下来、群里收到消息、统计记一次。
+不会连到真实网站，群也是替身。分支 `booking-form-test` 每次推送，GitHub 都会自动跑一遍（Actions 里的「Booking form test」）。
+
+    npm install --no-save playwright-core && node tools/booking-receiver/test.cjs
+
+想看真实的企业微信群能不能收到：把推送地址存成仓库的 Actions secret，名字叫 `WECOM_WEBHOOK`（要 @ 同事就再加 `WECOM_MENTION`），
+然后在 Actions 里重跑一次。群里会收到两条标着「测试」的消息。地址不要写进代码、网页或评论。
+
 ## 接口做好以后，怎么切换
+
+第 2 到 4 步在分支 `booking-form-test` 上已经做好并测过。
 
 1. 先确认：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.ai' -d '{}'` 应当回 400 和 `{"ok":false}`，并带 `Access-Control-Allow-Origin: https://touchigh.ai`。
 2. `assets/js/lead-form.js`：`SUBMIT_URL = 'https://touchigh.com/api/booking'`。

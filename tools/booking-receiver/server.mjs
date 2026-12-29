@@ -14,7 +14,7 @@ import fs from 'node:fs/promises';
 const FILE = process.env.BOOKING_FILE;
 const WEBHOOK = process.env.WECOM_WEBHOOK || '';
 const MENTION = (process.env.WECOM_MENTION || '').split(',').map(x => x.trim()).filter(Boolean);
-const ORIGINS = (process.env.ORIGINS || 'https://touchigh.com,https://touchigh.ai').split(',');
+const ORIGINS = (process.env.ORIGINS || 'https://touchigh.com,https://www.touchigh.com,https://touchigh.ai,https://www.touchigh.ai').split(',');
 if (!FILE) { console.error('BOOKING_FILE is not set'); process.exit(1); }
 
 const MAX = { name: 30, phone: 20, company: 60, product: 80, way: 10, date: 10, slot: 10, wechat: 40, site: 200, stage: 20, place: 60, lang: 10, page: 200, id: 40 };

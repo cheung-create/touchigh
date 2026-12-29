@@ -29,7 +29,7 @@
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
  */
 (function () {
-  var SUBMIT_URL = '';   // for example 'https://touchigh.com/api/booking'
+  var SUBMIT_URL = 'https://touchigh.com/api/booking';   // '' = the buttons open the questionnaire again
   var WEB_FORM_URL = 'https://wj.qq.com/s2/29178998/5yal/';
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
