@@ -22,7 +22,7 @@
  * What the receiver has to do, and what else to change on the day it is switched on: tools/BOOKING-API-zh.md
  *
  *   SUBMIT_URL   where our own form is sent ('' = not in use, the buttons go to the questionnaire).
- *                To look at the form before that: localhost or the preview site with ?booking=demo (never sends).
+ *                To look at the form without sending: localhost or the preview site with ?booking=demo.
  *   WEB_FORM_URL the questionnaire link ('' = not in use, the buttons then work as described above)
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
  *   FORM_QR_IMG  the form's QR code (exported from 企业微信)
@@ -37,7 +37,7 @@
   if (!FORM_URL && !WEB_FORM_URL && !SUBMIT_URL) return;
 
   var HOST = location.hostname;
-  var DEMO = !SUBMIT_URL && /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(HOST) && /[?&]booking=demo\b/.test(location.search);
+  var DEMO = /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(HOST) && /[?&]booking=demo\b/.test(location.search);
 
   var me = document.currentScript && document.currentScript.src;
   var base = me ? me.replace(/assets\/js\/lead-form\.js.*$/, '') : '/';
@@ -81,7 +81,7 @@
         agree: '我同意 ToucHigh 用以上信息联系我、安排沟通，详见',
         send: '提交预约', sending: '正在提交…',
         eName: '请填写称呼', ePhone: '请填写能联系到您的手机号', eCompany: '请填写公司名称', eProduct: '请填写主营产品', eAgree: '请先勾选同意',
-        fail: '没有提交成功，填的内容还在。请再点一次提交，或换用腾讯问卷填写。',
+        fail: '没有收到确认，填的内容还在。请再点一次提交（不会重复预约），或换用腾讯问卷填写。',
         alt: '换用腾讯问卷填写',
         done: '已收到您的预约', doneText: '1 个工作日内，商务同事会联系您确认时间。',
         demoDone: '预览版：内容没有发出', demoDoneText: '接收接通以后，客户提交完会在这里看到「已收到您的预约。1 个工作日内，商务同事会联系您确认时间。」',
@@ -126,7 +126,7 @@
         agree: '我同意 ToucHigh 用以上資訊聯繫我、安排溝通，詳見',
         send: '提交預約', sending: '正在提交…',
         eName: '請填寫稱呼', ePhone: '請填寫能聯繫到您的手機號碼', eCompany: '請填寫公司名稱', eProduct: '請填寫主營產品', eAgree: '請先勾選同意',
-        fail: '沒有提交成功，填的內容還在。請再點一次提交，或換用騰訊問卷填寫。',
+        fail: '沒有收到確認，填的內容還在。請再點一次提交（不會重複預約），或換用騰訊問卷填寫。',
         alt: '換用騰訊問卷填寫',
         done: '已收到您的預約', doneText: '1 個工作日內，商務同事會聯繫您確認時間。',
         demoDone: '預覽版：內容沒有發出', demoDoneText: '接收接通以後，客戶提交完會在這裡看到「已收到您的預約。1 個工作日內，商務同事會聯繫您確認時間。」',
@@ -143,7 +143,7 @@
   }
 
   var CSS = '' +
-    '.thlf-back{position:fixed;inset:0;z-index:9999;background:rgba(29,29,29,.55);display:flex;align-items:center;justify-content:center;padding:20px;font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}' +
+    '.thlf-back{position:fixed;top:0;right:0;bottom:0;left:0;z-index:9999;background:rgba(29,29,29,.55);display:flex;align-items:center;justify-content:center;padding:20px;font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}' +
     '.thlf-back *{box-sizing:border-box}.thlf-back :focus:not(:focus-visible){outline:none}' +
     '.thlf{position:relative;width:100%;max-width:680px;max-height:calc(100vh - 40px);overflow:auto;background:#FFFFFF;border-radius:24px;box-shadow:0 24px 64px rgba(29,29,29,.25);color:#1D1D1D}' +
     '.thlf-in{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:start;padding:36px 36px 26px}' +
@@ -227,7 +227,7 @@
     '.thbf .cs.eq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.thbf .cs.eq span{padding:0 4px;text-align:center}' +
     '.thbf-foot{padding:12px 20px calc(12px + env(safe-area-inset-bottom))}.thbf-send{margin-top:10px}.thbf-alt{margin-top:6px}' +
     '.thbf-end{margin:auto;padding:32px 24px}}' +
-    '@media (max-width:767px) and (max-height:520px){.thbf-side p{display:none}.thbf-side{padding:10px 72px 10px 20px}.thbf-foot{padding-top:8px}.thbf-alt{display:none}}';
+    '@media (max-width:767px) and (max-height:520px){.thbf-side p{display:none}.thbf-side{padding:10px 72px 10px 20px}.thbf-foot{padding-top:8px}}';
 
   // phones and tablets: the WeChat / WeCom apps are on the same device
   var PHONE = /Android|iPhone|iPad|iPod|HarmonyOS|Mobile/i.test(navigator.userAgent) ||
@@ -255,7 +255,7 @@
   var open = null;
 
   function close() {
-    if (!open) return;
+    if (!open || open.busy) return;   // while a booking is being sent the visitor has to see how it ends
     open.back.remove();
     document.removeEventListener('keydown', open.key);
     document.documentElement.style.overflow = open.ov;
@@ -348,7 +348,7 @@
   function mount(back, from, first) {
     document.body.appendChild(back);
     var key = function (e) {
-      if (e.key === 'Escape') return close();
+      if (e.key === 'Escape') { if (!e.isComposing && e.keyCode !== 229) close(); return; }   // not the Escape that drops unfinished pinyin
       if (e.key !== 'Tab') return;
       var f = [].filter.call(back.querySelectorAll('a[href],button,input,summary'), function (x) { return x.offsetParent && !x.disabled && x.tabIndex >= 0; });
       if (!f.length) return;
@@ -359,7 +359,11 @@
     open = { back: back, key: key, from: from, ov: document.documentElement.style.overflow };
     document.documentElement.style.overflow = 'hidden';
     document.addEventListener('keydown', key);
-    back.addEventListener('click', function (e) { if (e.target === back) close(); });
+    // a click beside the card closes it, but not the second half of a double click on the button,
+    // nor a text selection that started in a field and ended outside
+    var born = Date.now(), down = null;
+    back.addEventListener('mousedown', function (e) { down = e.target; });
+    back.addEventListener('click', function (e) { if (e.target === back && down === back && Date.now() - born > 500) close(); });
     back.querySelector('.thlf-x').addEventListener('click', close);
     (first || back.querySelector('.thlf-x')).focus();
   }
@@ -367,6 +371,10 @@
   function track(name, where) { try { gtag('event', name, { location: where }); } catch (e) {} }
 
   var draft = null;   // what was typed, kept while the page is open so closing the popup loses nothing
+
+  // the id belongs to what is sent: the same content again keeps it, so the server stores it once;
+  // corrected content gets a new one, so a corrected phone number is not dropped as a repeat
+  var tried = '', tryId = '';
 
   function newId() {
     try { return crypto.randomUUID(); } catch (e) { return Date.now().toString(36) + Math.random().toString(36).slice(2, 12); }
@@ -376,16 +384,25 @@
     // on touchigh.com itself the same server is asked without crossing domains
     var url = /(^|\.)touchigh\.com$/.test(HOST) ? SUBMIT_URL.replace(/^https:\/\/touchigh\.com/, '') : SUBMIT_URL;
     var stop = window.AbortController ? new AbortController() : null;
-    var timer = setTimeout(function () { if (stop) stop.abort(); }, 15000);
-    return fetch(url, {
-      method: 'POST', mode: 'cors', credentials: 'omit', signal: stop ? stop.signal : undefined,
-      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },   // no preflight, like the statistics calls
-      body: JSON.stringify(data)
-    }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j || j.ok !== true) throw new Error('refused'); }); })
-      .then(function () { clearTimeout(timer); }, function (e) { clearTimeout(timer); throw e; });
+    return new Promise(function (ok, no) {   // ends after 15 s in every browser, so the visitor is never left waiting
+      var timer = setTimeout(function () { no(new Error('timeout')); if (stop) stop.abort(); }, 15000);
+      fetch(url, {
+        method: 'POST', mode: 'cors', credentials: 'omit', signal: stop ? stop.signal : undefined,
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },   // no preflight, like the statistics calls
+        body: JSON.stringify(data)
+      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j || j.ok !== true) throw new Error('refused'); }); })
+        .then(function () { clearTimeout(timer); ok(); }, function (e) { clearTimeout(timer); no(e); });
+    });
+  }
+
+  // numbers copied from a contacts app carry invisible marks, Chinese keyboards type full-width digits
+  function tidy(v) {
+    v = v.trim();
+    return v.normalize ? v.normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff()]/g, '').trim() : v;
   }
 
   function showForm(from, where) {
+    if (open) return;
     var l = lang(), t = TEXT[l], f = t.form;
     if (!document.getElementById('thbf-css')) {
       var st = document.createElement('style'); st.id = 'thbf-css'; st.textContent = CSS + FORM_CSS;
@@ -424,7 +441,7 @@
               input('wechat', 'text', 'off', 40) + input('site', 'text', 'url', 200) +
               picks('market', 'markets', 'checkbox', 'thbf-w') + picks('stage', 'stages', 'radio', 'thbf-w') +
             '</div></details>' +
-            '<div class="thbf-hp" aria-hidden="true"><label>Fax<input name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>' +
+            '<div class="thbf-hp" aria-hidden="true"><label><input name="hp_x1" type="text" tabindex="-1" autocomplete="off"></label></div>' +
           '</div>' +
           '<div class="thbf-foot">' +
             '<label class="thbf-ok"><input type="checkbox" name="agree" aria-describedby="thbf-e-agree"><span>' + f.agree + ' <a href="' + base + t.privacyUrl + '" target="_blank" rel="noopener">' + t.privacyLink + '</a>。</span></label>' +
@@ -442,7 +459,7 @@
     var checked = function (k) { return [].filter.call(form.querySelectorAll('[name=' + k + ']'), function (x) { return x.checked; }).map(function (x) { return x.value; }); };
     var read = function () {
       var d = {};
-      ['name', 'phone', 'company', 'product', 'date', 'wechat', 'site'].forEach(function (k) { d[k] = el[k].value.trim(); });
+      ['name', 'phone', 'company', 'product', 'date', 'wechat', 'site'].forEach(function (k) { d[k] = k === 'phone' ? tidy(el[k].value) : el[k].value.trim(); });
       d.way = checked('way')[0] || ''; d.slot = checked('slot')[0] || ''; d.stage = checked('stage')[0] || ''; d.market = checked('market');
       return d;
     };
@@ -464,7 +481,7 @@
       agree: function () { return el.agree.checked ? '' : f.eAgree; }
     };
     var mark = function (k) {
-      var msg = RULES[k](k === 'agree' ? '' : el[k].value.trim());
+      var msg = RULES[k](k === 'agree' ? '' : k === 'phone' ? tidy(el[k].value) : el[k].value.trim());
       document.getElementById('thbf-e-' + k).textContent = msg;
       if (msg) el[k].setAttribute('aria-invalid', 'true'); else el[k].removeAttribute('aria-invalid');
       return !msg;
@@ -478,10 +495,10 @@
       if (e.target.name === 'agree' && e.target.getAttribute('aria-invalid')) mark('agree');
     });
 
-    var btn = form.querySelector('.thbf-send'), fail = form.querySelector('.thbf-fail'), id = newId(), busy = false;
+    var btn = form.querySelector('.thbf-send'), fail = form.querySelector('.thbf-fail');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (busy) return;
+      if (open.busy) return;
       var bad = Object.keys(RULES).filter(function (k) { return !mark(k); });
       if (bad.length) { el[bad[0]].focus(); return; }
       var finish = function (demo) {
@@ -494,18 +511,20 @@
         end.focus();
       };
       if (DEMO) { finish(true); return; }
-      busy = true; btn.disabled = true; btn.textContent = f.sending; fail.hidden = true;
-      var data = read();
-      data.id = id;                         // the same on every retry, so the server can drop repeats
+      open.busy = true; btn.disabled = true; btn.textContent = f.sending; fail.hidden = true;
+      var data = read(), now = JSON.stringify(data);
+      if (now !== tried) { tried = now; tryId = newId(); }
+      data.id = tryId;
       data.agree = true;
-      data.fax = el.fax.value;              // hidden from people; filled in = a bot
+      data.fax = el.hp_x1.value;            // hidden from people; filled in = a bot, which the server does not store
       data.place = where; data.lang = l; data.page = HOST + location.pathname;   // which button, on which page
       send(data).then(function () {
-        try { gtag('event', 'generate_lead', { location: where, form: 'booking' }); } catch (_) {}
-        if (open && open.back === back) finish(false); else draft = null;
+        if (!data.fax) try { gtag('event', 'generate_lead', { location: where, form: 'booking' }); } catch (_) {}
+        tried = ''; open.busy = false;
+        finish(false);
       }, function () {
         track('lead_form_error', where);
-        busy = false; btn.disabled = false; btn.textContent = f.send; fail.hidden = false; if (alt) alt.hidden = false;
+        open.busy = false; btn.disabled = false; btn.textContent = f.send; fail.hidden = false; if (alt) alt.hidden = false;
       });
     });
 
