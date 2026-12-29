@@ -1,8 +1,8 @@
 # 官网预约表单的接收接口（/api/booking）
 
 中文页面的「预约沟通」可以在本站直接弹出表单（`assets/js/lead-form.js`），填完由浏览器发到我们自己的接口。
-线上现在没有接口，`SUBMIT_URL` 是空的，按钮仍然打开腾讯问卷。接口做好以后，按本页最后一节切换。
-接口上线前不要填 `SUBMIT_URL`，否则客户提交会失败。
+线上现在没有接口，按钮仍然打开腾讯问卷。接口做好以后，先只在 touchigh.com（中国站）打开，步骤见最后一节；touchigh.ai 不变。
+接口能用之前不要打开，否则客户提交会失败。
 
 为什么要自己接收：表单服务商和企业微信、飞书表格的写入地址都带密钥，写进网页源码，谁都能拿去乱填。
 自己的接口把密钥留在服务器上，并且能明确告诉网页「收到了」，网页才能把「提交成功」记进统计。
@@ -69,21 +69,20 @@
 
 群里收到的消息都以「【测试】」开头。这个文件不要放进代码仓库，地址也不要写进代码、网页或评论。
 
-## 接口做好以后，怎么切换
+## 接口做好以后，怎么在 touchigh.com 打开
 
-第 2 到 4 步已经做好并测过，留在提交 `86bb30b1e` 里。下面这条命令一次改好这三步，之后只要改第 4 步的日期：
+1. 先确认接口能用：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.com' -d '{}'` 应当回 400 和 `{"ok":false}`。现在回的是 404。
+2. 在 `tools/china_config.json` 里填上当天的日期，例如 `"booking_form_since": "2027-01-31"`，提交到 main。
+3. `china` 分支会自动重新生成，这几处一起改好（内容在 `tools/china_edits.json`）：
+   - 中文页面的预约按钮打开我们自己的表单；
+   - 中文和英文隐私政策里预约的那几段，「最后更新」改成这个日期；
+   - `lead-form.js` 换新的 `?v=`，浏览器不会再用缓存里的旧文件。
+4. touchigh.com 的服务器更新到新的 `china` 分支（见 `CHINA-DEPLOY-zh.md`）。
+5. 在 touchigh.com 上自己填一次真实预约，确认三件事：商务同事收到企业微信消息、记录存下来了、统计里有一次提交。
 
-    git diff 753f7a656 86bb30b1e -- '*.html' assets tools/blog_chrome.py tools/make_landings.py | git apply -3
+要关掉：把日期清空，再更新一次，按钮就回到腾讯问卷。
 
-1. 先确认：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.ai' -d '{}'` 应当回 400 和 `{"ok":false}`，并带 `Access-Control-Allow-Origin: https://touchigh.ai`。
-2. `assets/js/lead-form.js`：`SUBMIT_URL = 'https://touchigh.com/api/booking'`。
-3. 把 `lead-form.js?v=` 改成 4：`index.html`、`tools/blog_chrome.py`、`tools/make_landings.py`，再重新生成页面（touchigh.com 的脚本可能缓存 7 天）。`zh/` 和 `zh-hant/` 下的 privacy、terms、data-deletion 共 6 页要手工改，生成脚本不会动它们。
-4. 隐私政策（`zh/`、`zh-hant/`、英文三份）的「预约信息（中文页面）」换成：
-   > 点「预约沟通」会在本页打开预约表单。必填：称呼、手机号、公司名称、主营产品。选填：沟通方式、方便的日期和时段、微信号、官网或店铺链接、目标海外市场、海外社媒现状。您提交的内容保存在 touchigh.com 位于中国大陆的服务器上，并通过企业微信通知负责跟进的同事。同时会记录提交时间、您所在的页面、页面语言和点击的按钮。我们只用这些信息联系您、安排和准备沟通。表单暂时无法提交时，您可以选择改用腾讯问卷填写。不填必填项就无法预约，但不影响您浏览网站，您也可以改用邮件联系我们。
-
-   同时把三份的「最后更新」和结构化数据里的 `dateModified` 改成上线当天的日期。
-5. 跑 `tools/check_site.py` 和 `tools/browser_check.cjs`，都要是 0。
-6. 上线后自己填一次真实预约，确认三件事：商务同事收到企业微信消息、记录存下来了、统计里有一次提交。
+touchigh.ai 以后也要用这个表单的话，全部页面的改法留在提交 `86bb30b1e` 里（和 `753f7a656` 比较），改完要跑 `tools/check_site.py` 和 `tools/browser_check.cjs`。
 
 提交在统计里怎么看：
 

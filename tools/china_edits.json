@@ -1,0 +1,54 @@
+{
+  "_note": "What touchigh.com says or does differently from touchigh.ai; applied by tools/build_china.py when the china branch is rebuilt. 'find' is text as it is in this repo (before touchigh.ai becomes touchigh.com) and must be in the file exactly once, otherwise the build stops. 'only_with' (optional): the edit waits until that setting in china_config.json holds a date, and the page's last-updated date moves to it.",
+  "edits": [
+    {
+      "why": "预约按钮打开我们自己的表单",
+      "only_with": "booking_form_since",
+      "file": "assets/js/lead-form.js",
+      "find": "var SUBMIT_URL = '';",
+      "replace": "var SUBMIT_URL = 'https://touchigh.com/api/booking';"
+    },
+    {
+      "why": "隐私政策（中文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "zh/privacy/index.html",
+      "find": "  <li><strong>预约信息（中文页面）：</strong>点“预约沟通”会打开腾讯问卷。必填：称呼、手机号、公司名称、主营产品。选填：沟通方式、方便的日期和时段、微信号、官网或店铺链接、目标海外市场、海外社媒现状。我们只用这些信息联系您、安排和准备沟通。不填必填项就无法预约，但不影响您浏览网站，您也可以改用邮件联系我们。</li>",
+      "replace": "  <li><strong>预约信息（中文页面）：</strong>点“预约沟通”会在本页打开预约表单。必填：称呼、手机号、公司名称、主营产品。选填：沟通方式、方便的日期和时段、微信号、官网或店铺链接、目标海外市场、海外社媒现状。您提交的内容保存在 touchigh.com 位于中国大陆的服务器上，并通过企业微信通知负责跟进的同事。同时会记录提交时间、您所在的页面、页面语言和点击的按钮。我们只用这些信息联系您、安排和准备沟通。表单暂时无法提交时，您可以选择改用腾讯问卷填写。不填必填项就无法预约，但不影响您浏览网站，您也可以改用邮件联系我们。</li>"
+    },
+    {
+      "why": "隐私政策（中文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "zh/privacy/index.html",
+      "find": "请不要在问卷、",
+      "replace": "请不要在预约表单、问卷、"
+    },
+    {
+      "why": "隐私政策（中文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "zh/privacy/index.html",
+      "find": "  <li><strong>腾讯问卷（腾讯）</strong>，用于中文页面的预约：收集并保存您在问卷里填写的内容。<a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">腾讯隐私保护平台</a></li>",
+      "replace": "  <li><strong>企业微信（腾讯）</strong>，用于中文页面的预约：把您提交的预约信息通知给负责跟进的同事。<a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">腾讯隐私保护平台</a></li>\n  <li><strong>腾讯问卷（腾讯）</strong>，仅在预约表单暂时无法提交、您选择改用问卷时使用：收集并保存您在问卷里填写的内容。<a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">腾讯隐私保护平台</a></li>"
+    },
+    {
+      "why": "隐私政策（英文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "privacy/index.html",
+      "find": "  <li><strong>Booking details (Chinese pages):</strong> the booking button opens a Tencent Survey questionnaire. Required: your name, mobile number, company name and main products. Optional: preferred way to talk, convenient date and time, WeChat ID, website or store link, target markets and where you are with social media. We use these details only to contact you and to arrange and prepare the call. Without the required fields we cannot arrange a call, but you can still browse the Websites or email us instead.</li>",
+      "replace": "  <li><strong>Booking details (Chinese pages):</strong> the booking button opens a booking form on the page itself. Required: your name, mobile number, company name and main products. Optional: preferred way to talk, convenient date and time, WeChat ID, website or store link, target markets and where you are with social media. What you submit is stored on the touchigh.com server in mainland China, and the colleagues who follow up are notified through WeCom. We also record the time, the page and its language, and the button you used. We use these details only to contact you and to arrange and prepare the call. If the form cannot be sent at the moment, you can choose to use a Tencent Survey questionnaire instead. Without the required fields we cannot arrange a call, but you can still browse the Websites or email us instead.</li>"
+    },
+    {
+      "why": "隐私政策（英文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "privacy/index.html",
+      "find": "include it in the questionnaire,",
+      "replace": "include it in the booking form, questionnaire,"
+    },
+    {
+      "why": "隐私政策（英文）：预约表单",
+      "only_with": "booking_form_since",
+      "file": "privacy/index.html",
+      "find": "  <li><strong>Tencent Survey, Tencent</strong> (booking on Chinese pages): Collects and stores what you enter in the questionnaire. <a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">Tencent Privacy Protection Platform</a></li>",
+      "replace": "  <li><strong>WeCom, Tencent</strong> (booking on Chinese pages): Notifies the colleague who follows up about the booking details you submit. <a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">Tencent Privacy Protection Platform</a></li>\n  <li><strong>Tencent Survey, Tencent</strong> (only if the booking form cannot be sent and you choose the questionnaire instead): Collects and stores what you enter in the questionnaire. <a href=\"https://privacy.qq.com/\" target=\"_blank\" rel=\"noopener\">Tencent Privacy Protection Platform</a></li>"
+    }
+  ]
+}

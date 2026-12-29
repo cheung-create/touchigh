@@ -3,9 +3,10 @@
  *
  *   npm install --no-save playwright-core && node tools/booking-receiver/test.cjs [folder for screenshots]
  *
- * The pages are served from this folder under the real addresses https://touchigh.com and https://touchigh.ai (both point to
- * this machine for this browser only), so the address in lead-form.js, the cross-site rules and the event code are the real
- * ones. While SUBMIT_URL there is empty (form switched off) the test puts the address in for itself. Every other host is unreachable. The group is a stand-in, unless WECOM_WEBHOOK is set: then a notice and one booking
+ * The pages are served under the real addresses https://touchigh.com and https://touchigh.ai (both point to this machine for
+ * this browser only), so the address in lead-form.js, the cross-site rules and the event code are the real ones.
+ * touchigh.com is the China edition, built here by tools/build_china.py with the form switched on. touchigh.ai is this
+ * folder; the form is off there, so the test puts the address into lead-form.js for itself. Every other host is unreachable. The group is a stand-in, unless WECOM_WEBHOOK is set: then a notice and one booking
  * marked 「测试」 are also sent to that real 企业微信 group. Needs openssl. CHROME_PATH overrides the browser. Exit code 1 on any failure.
  */
 const { chromium } = require('playwright-core');
@@ -15,6 +16,7 @@ const { spawn, execFileSync } = require('child_process');
 const ROOT = path.join(__dirname, '../..'), SHOTS = process.argv[2] || '', REAL = process.env.WECOM_WEBHOOK || '';
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'booking-')), FILE = path.join(TMP, 'bookings.jsonl');
 const JS = fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8').replace("var SUBMIT_URL = ''", "var SUBMIT_URL = 'https://touchigh.com/api/booking'");   // switched off in the file: on for the test
+const COM = path.join(TMP, 'com'), OFF = path.join(TMP, 'off'), SINCE = '2031-02-03';   // the China edition with the form on, and as it is without it
 const SURVEY = /WEB_FORM_URL = '([^']*)'/.exec(JS)[1];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const PHONE = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
@@ -44,6 +46,9 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
   const robot = http.createServer((q, r) => { let b = ''; q.on('data', d => b += d); q.on('end', () => { if (!errcode) group.push(JSON.parse(b)); r.end(JSON.stringify({ errcode })); }); });
   const hook = `http://127.0.0.1:${await listen(robot)}/send?key=test`;
 
+  const build = (to, since) => execFileSync('python3', ['-c', 'import sys; sys.path.insert(0, sys.argv[1]); import build_china; build_china.main(sys.argv[2], booking_form_since=sys.argv[3])', path.join(ROOT, 'tools'), to, since], { stdio: ['ignore', 'ignore', 'inherit'] });
+  build(COM, SINCE); build(OFF, '');
+
   // the web server: files, and /api/booking passed on to the receiver, like nginx on touchigh.com
   execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-days', '2', '-subj', '/CN=touchigh.com', '-keyout', path.join(TMP, 'k.pem'), '-out', path.join(TMP, 'c.pem')], { stdio: 'ignore' });
   const web = https.createServer({ key: fs.readFileSync(path.join(TMP, 'k.pem')), cert: fs.readFileSync(path.join(TMP, 'c.pem')) }, (q, r) => {
@@ -54,7 +59,8 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
       on.on('error', () => { r.writeHead(502); r.end(); }); q.pipe(on); return;
     }
     if (p.endsWith('/')) p += 'index.html';
-    fs.readFile(path.join(ROOT, p), (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(e ? '' : p === '/assets/js/lead-form.js' ? JS : d); });
+    const com = /touchigh\.com/.test(q.headers.host);
+    fs.readFile(path.join(com ? COM : ROOT, p), (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(e ? '' : !com && p === '/assets/js/lead-form.js' ? JS : d); });
   });
   const at = await listen(web), here = ['touchigh.com', 'www.touchigh.com', 'touchigh.ai', 'localhost'].map(h => `MAP ${h} 127.0.0.1:${at}`).join(', ');
 
@@ -83,7 +89,15 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
   const n = (list, x) => list.filter(y => y === x).length;
 
   try {
-    ok('lead-form.js sends to https://touchigh.com/api/booking', /SUBMIT_URL = 'https:\/\/touchigh\.com\/api\/booking'/.test(JS));
+    // the China edition: one date in china_config.json switches the form on, together with the privacy policy
+    const read = (dir, f) => fs.readFileSync(path.join(dir, f), 'utf8'), LF = 'assets/js/lead-form.js', to = /SUBMIT_URL = 'https:\/\/touchigh\.com\/api\/booking'/;
+    const zh = read(COM, 'zh/privacy/index.html'), en = read(COM, 'privacy/index.html');
+    ok('China edition, form on: lead-form.js sends to https://touchigh.com/api/booking', to.test(read(COM, LF)) && to.test(JS));
+    ok('China edition, form on: the privacy policy describes the form, in Chinese and English', zh.includes('会在本页打开预约表单') && !zh.includes('会打开腾讯问卷') && en.includes('opens a booking form on the page itself') && !en.includes('opens a Tencent Survey questionnaire'));
+    ok('China edition, form on: the policy has the date of that day', zh.includes('最后更新：2031 年 2 月 3 日') && en.includes('Last updated: 3 February 2031') && [zh, en].every(x => x.includes(`"dateModified": "${SINCE}"`)));
+    ok('China edition, form on: no page asks for the old, cached lead-form.js', ['index.html', 'zh/privacy/index.html', 'blog/index.html'].every(f => /lead-form\.js\?v=[\w.-]*cn-[0-9a-f]{8}"/.test(read(COM, f))));
+    ok('China edition, form off: script and pages are as on touchigh.ai', read(OFF, LF) === read(ROOT, LF) && read(OFF, 'zh/privacy/index.html').includes('会打开腾讯问卷') && !/lead-form\.js\?v=[\w.-]*cn-/.test(read(OFF, 'index.html')));
+
     await receiver({ WECOM_WEBHOOK: hook, WECOM_MENTION: '13900000000' });
 
     // touchigh.com, computer
