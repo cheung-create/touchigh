@@ -5,6 +5,7 @@
 //
 //   BOOKING_FILE  where bookings are appended, one JSON per line. Must be OUTSIDE the web root.
 //   WECOM_WEBHOOK the group robot's full webhook address. Keep it on the server only, never in a page or in git.
+//   WECOM_MENTION optional: phone numbers of the colleagues to @ in the group, comma separated, or @all
 //   PORT          default 5610, listens on 127.0.0.1 only (nginx passes /api/booking to it)
 //   ORIGINS       sites allowed to send, comma separated
 import http from 'node:http';
@@ -12,6 +13,7 @@ import fs from 'node:fs/promises';
 
 const FILE = process.env.BOOKING_FILE;
 const WEBHOOK = process.env.WECOM_WEBHOOK || '';
+const MENTION = (process.env.WECOM_MENTION || '').split(',').map(x => x.trim()).filter(Boolean);
 const ORIGINS = (process.env.ORIGINS || 'https://touchigh.com,https://touchigh.ai').split(',');
 if (!FILE) { console.error('BOOKING_FILE is not set'); process.exit(1); }
 
@@ -49,12 +51,14 @@ function tooMany(ip) {
 async function tell(b) {
   if (!WEBHOOK) return;
   const line = (k, v) => (v && v.length ? `${k}：${[].concat(v).join('、')}\n` : '');
-  const content = '官网新预约，请在 1 个工作日内联系\n' + line('称呼', b.name) + line('手机号', b.phone) + line('公司', b.company) +
+  let content = '官网新预约，请在 1 个工作日内联系\n' + line('称呼', b.name) + line('手机号', b.phone) + line('公司', b.company) +
     line('主营产品', b.product) + line('沟通方式', b.way) + line('方便时间', [b.date, b.slot].filter(Boolean).join(' ')) + line('微信号', b.wechat) +
     line('官网或店铺', b.site) + line('目标市场', b.market) + line('海外社媒', b.stage) + line('来自页面', b.page);
+  while (Buffer.byteLength(content) > 2000) content = content.slice(0, -10);   // 企业微信 takes 2048 bytes at most; the file has it all
+  const msg = MENTION.length ? { content, mentioned_mobile_list: MENTION } : { content };
   for (let i = 0; i < 3; i++) {
     try {
-      const r = await fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ msgtype: 'text', text: { content } }), signal: AbortSignal.timeout(8000) });
+      const r = await fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ msgtype: 'text', text: msg }), signal: AbortSignal.timeout(8000) });
       const j = await r.json();
       if (j.errcode === 0) return;
       console.error('wecom refused', j.errcode);
