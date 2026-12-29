@@ -38,7 +38,9 @@ On touchigh.com `ta.js` passes the same events to the China team's `track.js` an
 `booking` for the booking button, form and booked meeting, `site` for the rest; label = location), so a new event needs only the `gtag` call.
 On Chinese pages `lead-form.js` takes over the booking links and sends the same
 `book_call_click`, then `lead_form_go` as the questionnaire (`WEB_FORM_URL` in that file) opens. `lead_form_open` belongs to
-the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. After changing `lead-form.js`, raise its `?v=` in
+the old WeCom popup and is sent only while `WEB_FORM_URL` is empty. Once `SUBMIT_URL` is set there, Chinese pages open our
+own form instead: `lead_form_open` when it opens, `generate_lead` (`form: 'booking'`) when the receiver has stored the booking,
+`lead_form_error` when it could not. The receiver and the switch-on steps: `tools/BOOKING-API-zh.md`. After changing `lead-form.js`, raise its `?v=` in
 `index.html`, `tools/blog_chrome.py` and `tools/make_landings.py`: touchigh.com may cache scripts for 7 days.
 
 Before replacing a page's HTML (a redesign, an export from a design tool), run both checks on the result:
