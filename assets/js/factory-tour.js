@@ -830,7 +830,11 @@
         function act(cls, label, fn) { var b = btn(cls, label); b.setAttribute('aria-describedby', 'ft-rv'); b.addEventListener('click', fn); acts.appendChild(b); return b; }
         if (v === 'wait' || v === 'back') {
           act('ft-b is-main', U.approve, function () { set(i, 'ok'); sparks(cells[i]); done(); });
-          act('ft-b', U.change, function () { arrived = Date.now(); set(i, 'ask'); });
+          act('ft-b', U.change, function () {
+            arrived = Date.now(); set(i, 'ask');
+            var q = card.querySelector('.ft-rv-a');
+            if (small() && q.getBoundingClientRect().bottom > innerHeight - 90) show(q, 'center');   /* clear of the bot */
+          });
         } else if (v === 'ask') {
           acts.appendChild(el('p', '', U.change_q));
           U.changes.forEach(function (label, j) {
