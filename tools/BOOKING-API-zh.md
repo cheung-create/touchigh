@@ -62,7 +62,7 @@
 
     npm install --no-save playwright-core && node tools/booking-receiver/test.cjs
 
-想在自己电脑上填一次、看真实的企业微信群能不能收到：把推送地址存进一个文本文件，然后运行
+想在自己电脑上填一次、看真实的企业微信群能不能收到：先切到分支 `booking-form-test`，把推送地址存进一个文本文件，然后运行
 
     node tools/booking-receiver/try.mjs <存地址的文件>            # 打开 http://localhost:8123/ 填表
     node tools/booking-receiver/try.mjs <存地址的文件> --check    # 不用填表，直接发一条说明和一条编的预约
