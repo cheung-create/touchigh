@@ -11,7 +11,7 @@
 .ft.ic--intro .ic-shell::before,.ft.ic--intro .ic-shell::after{position:fixed}
 .ft.ic--intro .ic-shell{padding-bottom:clamp(12px,2.6vh,40px)}
 .ft.ic--intro .ic-introbar{position:static}
-.ft .ic-introbar .ic-langsel{margin-left:0;margin-right:0;margin-inline:auto 0;padding-right:30px;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF934D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center/12px}
+.ft .ic-introbar .ic-langsel{margin-left:0;margin-right:0;margin-inline:auto 0;padding-right:30px;text-overflow:ellipsis;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF934D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center/12px}
 .ft .ft-i{display:inline-flex;flex:none}
 .ft .ft-i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ft .ic-skip .ft-i svg{width:14px;height:14px;stroke-width:2}
@@ -468,7 +468,7 @@
 /* phones: one column, tap instead of wires */
 @media (max-width:700px){
 .ft.ic--intro .ic-shell{padding:12px 12px 76px}
-.ft .ic-introbar .ic-langsel{margin:0}
+.ft .ic-introbar .ic-langsel{margin:0;padding-left:10px;padding-right:23px;background-position:right 9px center}
 .ft .ic-steps li{font-size:0}.ft .ic-steps li.is-on{font-size:10.5px}
 .ft .ic-steps li.is-on .ft-step{white-space:nowrap;transform:translateX(var(--dx,0))}
 .ft .ic-stage{padding:18px 14px 16px;border-radius:18px}
