@@ -158,6 +158,8 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     ok('the group refuses: the visitor is still told it was received, and the log says so', rows().at(-1).company === '示例水泵厂' && log.includes('NOT DELIVERED yet') && !told('示例水泵厂'));
     errcode = 0; await until(() => told('示例水泵厂'));
     ok('it is sent again until the group has it', told('示例水泵厂') === 1);
+    // it sends first and notes it right after: stopped in between it would send once more (better twice than never)
+    await until(() => fs.readFileSync(FILE + '.told', 'utf8').includes(rows().at(-1).id));
     const all = group.length; await receiver({ WECOM_WEBHOOK: hook }); await wait(1500);
     ok('after a restart nothing is sent twice', group.length === all && told('示例水泵厂') === 1);
 
