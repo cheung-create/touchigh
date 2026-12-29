@@ -6,6 +6,7 @@
    "topics": [584, 137, 43, 0], "gap": 3,
    "faces": ["jordan-ellis", "vikram-joshi", "fuji-creative-connector"], "asks": 0, "art": "battery-line", "dir": [0, 2, 2], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["battery-product", "battery-coating", "questions"], "alt": ["battery-line", "battery-line", "battery-product"],
+   "pics": {"head": "battery-line", "topics": ["topic-charge", "topic-cables", "battery-cells", "battery-trays"], "dirs": ["battery-product", "battery-fan", "battery-coating"], "lead": "battery-product"},
    "en": {
     "post": "Know the battery before you order it.",
     "video": "This ends up in a phone.",
@@ -28,6 +29,7 @@
    "topics": [648, 123, 89, 13], "gap": 3,
    "faces": ["fuji-creative-explorer", "bda-family-builder", "reva-desai"], "asks": 0, "art": "storage-line", "dir": [0, 1, 0], "concernOrder": [2, 0, 1], "pillarOrder": [1, 2, 0],
    "mats": ["storage-product", "storage-crate", "questions"], "alt": ["storage-line", "storage-crate", "storage-product"],
+   "pics": {"head": "storage-line", "topics": ["topic-solar", "topic-house", "topic-check", "storage-crate"], "dirs": ["storage-product", "storage-line", "storage-candle"], "lead": "storage-product"},
    "en": {
     "post": "6.2 kW is how much it can run at once. 16 kWh is how much it holds.",
     "video": "Packed, crated, ready to ship.",
@@ -50,6 +52,7 @@
    "topics": [31, 22, 0], "gap": 2,
    "faces": ["theo-savory", "clara-wren", "mei-lin-tan"], "asks": 1, "art": "bath-seat", "dir": [1, 1, 0], "concernOrder": [1, 2, 0], "pillarOrder": [2, 0, 1],
    "mats": ["bath-lift", "bath-bar", "questions"], "alt": ["bath-seat", "bath-bar", "bath-lift"],
+   "pics": {"head": "bath-bar", "topics": ["topic-basin", "topic-cane", "bath-seat"], "dirs": ["bath-stool", "bath-lift", "bath-drawing"], "lead": "bath-seat"},
    "en": {
     "post": "Getting up, on your own terms.",
     "video": "No wall beside the toilet? This bar folds up and fixes to the wall behind.",

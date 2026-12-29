@@ -115,6 +115,7 @@
     function later(fn, ms) { wait(fn, REDUCE ? Math.min(ms, 60) : ms); }   /* movement */
     function stop() { timers.forEach(clearTimeout); timers = []; if (raf) cancelAnimationFrame(raf); raf = 0; }
     function img(src, cls) { var i = el('img', cls); i.alt = ''; i.decoding = 'async'; i.src = IMG + src + '.webp'; return i; }
+    function thumb(src) { return img('f/' + src, 'ft-th' + (/-product$/.test(src) ? ' is-cut' : '')); }
     function english(tag, cls, text) { var n = el(tag, cls, text); n.lang = 'en'; n.dir = 'ltr'; n.setAttribute('translate', 'no'); return n; }
     function translated(text, cls) { return text ? add(el('small', 'ft-tr' + (cls ? ' ' + cls : '')), phrases(el('span'), text)) : null; }
     function small() { return window.matchMedia('(max-width: 700px)').matches; }
@@ -372,6 +373,22 @@
       foot.appendChild(end);
       if (!quiet) typeText(t, text);
     }
+    function fits(board, text) {   /* too short a window for the board and its answer together: the board stands closer from the start, so that nothing jumps later */
+      VIEW.fit = function () {
+        board.classList.remove('is-tight');
+        if (small()) return;
+        var was = foot.querySelector('.ft-end') ? null : [].slice.call(foot.childNodes), n = next;
+        if (was) result(text, '', true);
+        board.style.removeProperty('--give');
+        if (shell.scrollHeight > shell.clientHeight + 2) {
+          board.classList.add('is-tight');
+          var room = foot.getBoundingClientRect().top - board.getBoundingClientRect().bottom - 18;   /* what is left over goes back to the picture */
+          if (room > 0) board.style.setProperty('--give', Math.floor(Math.min(room, 110)) + 'px');
+        }
+        if (was) { foot.innerHTML = ''; next = n; was.forEach(function (c) { foot.appendChild(c); }); }
+      };
+      VIEW.fit();
+    }
     function solve(text, sub) {
       st().solved[S.step] = 1;
       answered = Date.now();
@@ -449,11 +466,13 @@
       stage.innerHTML = '';
       stage.appendChild(wrap);
       frame();
+      VIEW.fit = null;
       VIEW[S.step - 1](wrap);
       shell.scrollTop = 0;
       if (s.solved[S.step] || S.step === STEPS) bot.close(); else bot.why(U.why[S.step - 1], S.step);
       if (!quiet) focus(wrap.querySelector('.ic-qt'));
       requestAnimationFrame(function () { if (wires) wires(); });
+      later(function () { var k = C().pics; k.topics.concat(k.dirs, k.lead).forEach(function (n) { new Image().src = IMG + 'f/' + n + '.webp'; }); }, 400);   /* the cards that open later have their pictures ready */
     }
 
     /* ---------- 1. read competitors: where their posts go, and what nobody talks about ---------- */
@@ -467,15 +486,15 @@
         add(stats, add(el('li', i ? '' : 'is-big'), b, el('span', '', d[1])));
         if (!s.solved[1]) count(b, d[0]);
       });
-      add(src, el('b', 'ft-src-n', x.name), el('p', '', x.intro), stats, el('small', '', U.case_note));
-      var c1 = add(column('is-1', U.real), src), c2 = column('is-2', U.topics_h), c3 = column('is-3', U.gap_tag), list = el('div', 'ic-tcl'), out = el('div', 'ic-tcl');
+      add(src, add(el('span', 'ft-src-p'), img('f/' + c.pics.head)), el('b', 'ft-src-n', x.name), el('p', '', x.intro), stats, add(el('small'), el('span', '', U.case_note), el('span', '', U.pics_note)));
+      var c1 = add(column('is-1', U.real), src), c2 = column('is-2', U.topics_h), c3 = column('is-3', U.gap_tag), list = el('div', 'ic-tcl' + (x.topics.length < 4 ? ' is-few' : '')), out = el('div', 'ic-tcl');
       x.topics.forEach(function (name, i) {
-        var b = port(btn('ic-pain ft-topic ic-in'), false), n = el('span', 'ft-n');
+        var b = port(btn('ic-pain ft-topic ic-in'), false), n = el('span', 'ft-n', fmt(U.topic_posts, { n: nf(c.topics[i]) }));   /* hidden until opened: it keeps its place, so that a row does not grow when it shows */
         b.style.setProperty('--i', i);
-        add(b, el('span', 'ic-ptxt', name), n, el('i', 'ft-bar'));
+        add(b, thumb(c.pics.topics[i]), el('span', 'ic-ptxt', name), n, el('i', 'ft-bar'));
         port(b, true);
         b.addEventListener('click', function () { choose(i); });
-        rows.push({ b: b, n: n }); list.appendChild(b);
+        rows.push({ b: b }); list.appendChild(b);
       });
       out.appendChild(ghosts(1, '?'));
       add(board, c1, add(c2, list), add(c3, out));
@@ -487,7 +506,6 @@
         var r = rows[i], v = c.topics[i];
         r.b.classList.add('is-open'); r.b.classList.toggle('is-zero', !v);
         r.b.style.setProperty('--w', Math.max(v / max * 100, v ? 1.5 : 0) + '%');
-        r.n.textContent = fmt(U.topic_posts, { n: nf(v) });
         if (!quiet) fresh = i;
         if (i === c.gap && s.solved[1]) {
           r.b.classList.add('is-linked');
@@ -495,7 +513,7 @@
           out.innerHTML = '';
           var card = port(el('div', 'ic-anode is-pick ft-gap ic-in'), false), b = el('p', 'ft-big');
           add(b, el('b', '', nf(v)), el('span', '', '/ ' + nf(c.stats.posts)));
-          add(card, b, el('span', 'ic-an', x.topics[i]));
+          add(card, img('f/' + c.pics.topics[i], 'ft-gap-p'), b, el('span', 'ic-an', x.topics[i]));
           out.appendChild(card);
         }
         wires();
@@ -526,13 +544,14 @@
       };
       Object.keys(s.topics).forEach(function (k) { reveal(+k, true); });
       if (s.solved[1]) result(x.gap, '', true);
+      fits(board, x.gap);
       VIEW.help = function () { choose(c.gap); };
     }
 
     /* ---------- 2. set the strategy: buyer, worry, content direction on one board, tapped or drawn ---------- */
     function viewStrategy(wrap) {
       var c = C(), x = X(), s = st(), fresh = '', N = { b: [], c: [], p: [] }, shown = s.solved[2] ? 3 : 0;
-      var hint = heading(wrap, 2, U.pick_buyer), board = el('div', 'ic-tree');
+      var hint = heading(wrap, 2, U.pick_buyer), board = el('div', 'ic-tree ft-match');
       var cols = { b: column('is-b', U.buyers), c: column('is-c', U.concerns), p: column('is-p', U.pillars) }, lists = {};
       ['b', 'c', 'p'].forEach(function (k) { lists[k] = el('div', 'ic-tcl'); add(board, add(cols[k], lists[k])); });
       x.buyers.forEach(function (b, i) {
@@ -558,9 +577,10 @@
         if (N.p.length) return;
         lists.p.innerHTML = '';
         c.pillarOrder.forEach(function (i, at) {
-          var n = port(btn('ic-anode ic-in'), false); n.style.setProperty('--i', at);
-          node('p', i, add(n, el('span', 'ic-an', x.pillars[i][0]), el('span', 'ic-ad', x.pillars[i][1])));
+          var n = port(btn('ic-anode ft-pil ic-in'), false); n.style.setProperty('--i', at);
+          node('p', i, add(n, thumb(c.pics.dirs[i]), add(el('span', 'ft-pil-t'), el('span', 'ic-an', x.pillars[i][0]), el('span', 'ic-ad', x.pillars[i][1]))));
         });
+        if (VIEW.fit) VIEW.fit();
       }
       function empty(k, text) { if (!N[k].length) { lists[k].innerHTML = ''; lists[k].appendChild(ghosts(3, text)); } }
       function miss(n, text) { again(n, 'is-miss'); n.classList.add('is-no'); n.setAttribute('aria-disabled', 'true'); bot.miss(text, n); }
@@ -660,6 +680,7 @@
       if (s.solved[2] || s.c > -1) fillP(); else empty('p', s.b > -1 ? U.pick_concern : '');
       if (!s.solved[2] && s.b > -1) phrases(hint, s.c > -1 ? U.pick_pillar : U.pick_concern);
       if (s.solved[2]) { phrases(hint, U.three_done); result(x.why[s.mine], '', true); }
+      fits(board, x.why.reduce(function (a, b) { return b.length > a.length ? b : a; }));
       paint();
       VIEW.help = function () { finish(s.b > -1 ? s.b : c.asks); };
     }
@@ -857,7 +878,9 @@
       var W = wiring(board);
       wrap.appendChild(board);
       footer(wrap);
-      function msg(who, t, i) { var m = el('div', 'ft-msg is-' + who); add(m, el('span', 'ft-sr', (who === 'us' ? U.ours : x.buyers[c.asks][0]) + ': '), english('p', '', c.en.chat[t][i]), translated(x.tr.chat[t][i])); log.appendChild(m); return m; }
+      function msg(who, t, i) { var m = el('div', 'ft-msg is-' + who); add(m, el('span', 'ft-sr', (who === 'us' ? U.ours : x.buyers[c.asks][0]) + ': '), english('p', '', c.en.chat[t][i]), translated(x.tr.chat[t][i]));
+        if (!t && who === 'them') { m.classList.add('has-post'); m.insertBefore(piece(0), m.firstChild); }   /* the post this buyer saw */
+        log.appendChild(m); return m; }
       /* greeted with our first reply, need clear with the buyer's answer, contact with the last message */
       function tick(n) { [].forEach.call(ticks.children, function (li, i) { li.classList.toggle('is-ok', n > i); li.lastChild.textContent = n > i ? ' \u2713' : ''; }); }
       function ask(fresh) {
@@ -865,9 +888,9 @@
         tick([0, 2, 3, 3][s.turn]);
         if (s.turn >= 2) {   /* what the chat came to: a name, a need, a way to reach the buyer */
           s.turn = 3;
-          got = port(el('div', 'ic-anode is-pick ft-got' + (fresh ? ' ic-in' : '')), false);
+          got = port(el('div', 'ic-anode ft-pil is-pick ft-got' + (fresh ? ' ic-in' : '')), false);
           var to = el('bdi', 'ic-ad', c.lead.contact); to.setAttribute('translate', 'no');
-          add(got, el('b', 'ic-an', c.lead.name), el('span', 'ic-ad', x.lead[1]), to);
+          add(got, thumb(c.pics.lead), add(el('span', 'ft-pil-t'), el('b', 'ic-an', c.lead.name), el('span', 'ic-ad', x.lead[1]), to));
           c3.firstChild.textContent = U.lead;
           opts.appendChild(got); opts.classList.add('is-over');
           if (fresh) { solve(U.chat_done); later(function () { wires(); }, 700); }
@@ -943,7 +966,7 @@
         add(dl, add(el('div'), el('dt', '', U.lead_fields[i]), dd));
       });
       port(card, true);
-      add(card, add(el('div', 'ft-lead-h'), img('p/' + c.faces[c.asks]), add(el('div'), el('b', '', c.lead.name), el('small', '', x.buyers[c.asks][0]))), dl);
+      add(card, add(el('div', 'ft-lead-h'), img('p/' + c.faces[c.asks]), add(el('div'), el('b', '', c.lead.name), el('small', '', x.buyers[c.asks][0])), thumb(c.pics.lead)), dl);
       U.sales_steps.forEach(function (t) { add(ul, el('li', '', t)); });
       add(sales, img('p/caltex-automotive-innovator', 'ic-ava'), add(el('span', 'ic-pt'), el('b', '', U.sales)));
       add(board, add(c1, card, add(el('div', 'ft-note'), el('span', '', U.lead_note), el('small', '', U.sim))), add(c3, sales, ul, el('small', 'ft-sim', U.sales_note)));
@@ -1137,7 +1160,7 @@
       if (from && from.focus) focus(from);
     }
     var rz = 0;
-    window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (!root.isConnected) return; frame(); if (wires) wires(); }, 80); });
+    window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (!root.isConnected) return; frame(); if (VIEW.fit) VIEW.fit(); if (wires) wires(); }, 80); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (wires) wires(); });
 
     return {
