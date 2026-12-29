@@ -247,7 +247,8 @@
       return {
         why: function (text, id) {   /* once per step; later the bot only shows that it has something to say */
           cur = { text: text };
-          if (muted || seen[id] || small()) { close(!seen[id]); seen[id] = 1; return; }
+          /* on a low window, or a zoomed page, the tip would cover the choices */
+          if (muted || seen[id] || small() || innerHeight < 600) { close(!seen[id]); seen[id] = 1; return; }
           seen[id] = 1; hush();
           wrap.classList.remove('is-open');
           shutT = setTimeout(function () { open(cur); }, REDUCE ? 0 : 900);

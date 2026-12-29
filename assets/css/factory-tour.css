@@ -11,7 +11,7 @@
 .ft.ic--intro .ic-shell::before,.ft.ic--intro .ic-shell::after{position:fixed}
 .ft.ic--intro .ic-shell{padding-bottom:clamp(12px,2.6vh,40px)}
 .ft.ic--intro .ic-introbar{position:static}
-.ft .ic-introbar .ic-langsel{margin-left:0;margin-right:0;margin-inline:auto 0}
+.ft .ic-introbar .ic-langsel{margin-left:0;margin-right:0;margin-inline:auto 0;padding-right:30px;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF934D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center/12px}
 .ft .ft-i{display:inline-flex;flex:none}
 .ft .ft-i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ft .ic-skip .ft-i svg{width:14px;height:14px;stroke-width:2}
@@ -63,10 +63,10 @@
 .ft .ic-tree .ic-persona:not(button):hover{transform:none}
 .ft .ic-tree .ic-pain.is-dim,.ft .ic-tree .ic-persona.is-dim{opacity:.36}
 .ft .ic-tree .ic-pain.is-linked{cursor:default}
-.ft .ic-tree .is-faint{opacity:.5}
+.ft .ic-tree .is-faint{opacity:.78}
 .ft .ic-tree .is-faint.ic-pain.is-linked{border-color:var(--ic-line);background:rgba(29,29,29,.86)}
 .ft .ic-tree .is-faint.ic-pain.is-linked .ic-port{background:var(--ic-deep);border-color:rgba(255,255,255,.35)}
-.ft .ic-tree button.is-faint:hover{opacity:.85}
+.ft .ic-tree button.is-faint:hover{opacity:.95}
 .ft .ic-wire{stroke-width:2.5}
 .ft .ic-wire.is-faint{stroke:rgba(255,255,255,.16);stroke-width:1.5;filter:none}
 .ft .ic-tree .ic-anode.is-pick{box-shadow:0 0 0 1px rgba(var(--ic-mint-rgb),.35),0 20px 44px -24px var(--ic-glow)}
@@ -378,7 +378,7 @@
 .ft .ic-dl b{font-weight:800;font-size:28px}
 .ft .ic-dl span{font-size:12px}
 .ft .ic-real .ft-sim{margin-top:12px}
-.ft .ic-next{padding:18px 20px;border-color:rgba(var(--ic-mint-rgb),.4)}
+.ft .ic-next{--dl:0s;padding:18px 20px;border-color:rgba(var(--ic-mint-rgb),.4)}
 .ft .ic-next-txt h3{font-weight:800}
 .ft .ic-next-txt small{display:block;margin-top:5px;font-size:12.5px;line-height:1.5;color:var(--ic-w2)}
 .ft .ic-next-cta{margin-top:18px;gap:16px 8px !important}
@@ -482,7 +482,7 @@
 .ft .ft-src{padding:0 18px 16px}.ft .ft-src-p{flex:none;height:112px;min-height:0;margin:0 -18px -12px}
 .ft .ic-tree .ic-pain{padding:12px 16px}
 .ft .ic-tree .ic-anode{padding:12px 16px}
-.ft .ic-tree .is-faint,.ft .ic-tree .ic-persona.is-dim{opacity:.45}
+.ft .ic-tree .is-faint{opacity:.82}.ft .ic-tree .ic-persona.is-dim{opacity:.45}
 .ft .ft-end{padding:16px}
 .ft .ft-end-t{grid-template-columns:minmax(0,1fr)}
 .ft .ft-end .ic-cta{justify-content:center;width:100%}
