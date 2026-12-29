@@ -12,13 +12,9 @@
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
-<<<<<<< HEAD
- *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab
- *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
-=======
  *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab.
  *     Once lead-form.js has a SUBMIT_URL, Chinese pages have to open our own form instead, on phones too
->>>>>>> f04d69fde (Chinese pages: our own booking form, ready but switched off)
+ *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
  */
