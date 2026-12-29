@@ -26,7 +26,7 @@ Hãy bắt đầu với ứng dụng WhatsApp Business miễn phí: hồ sơ đ�
 - Một danh mục chứa tối đa 500 sản phẩm, mỗi sản phẩm tối đa 10 ảnh hoặc video.
 - Tốc độ và câu trả lời đầy đủ giúp bạn giành được khách. Tám câu trả lời lưu sẵn đáp ứng phần lớn câu hỏi đầu tiên của một nhà phân phối.
 == alt ==
-Một hộp thư đất sét tràn ngập bong bóng trò chuyện được phân vào ba khay nhỏ ghi câu hỏi, khiếu nại và cảm ơn, bên cạnh là chiếc đồng hồ đánh dấu hai khung giờ.
+Điện thoại thông minh hiển thị danh mục sáu sản phẩm, các bong bóng trò chuyện đi theo đường chấm đến một container màu cam bên cạnh chồng đồng xu màu cam.
 == body ==
 <p>Với nhiều người mua nước ngoài, WhatsApp là nơi một cuộc trò chuyện làm ăn bắt đầu. Một công ty không ảnh đại diện, không danh mục và hai ngày sau mới trả lời trông thật rủi ro, dù nhà máy có tốt đến đâu. Khắc phục chỉ mất một buổi chiều.</p>
 

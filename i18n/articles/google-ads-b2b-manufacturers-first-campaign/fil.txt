@@ -26,7 +26,7 @@ Mag-bid sa mga salitang trade buyers lang ang gumagamit, gaya ng "manufacturer",
 - Inaabot din ng default location setting ng Google ang mga taong interesado lang sa isang bansa. I-check ito bago ka mag-launch.
 - Sabihin sa Google kung aling leads ang qualified. Kung hindi, hahanapan ka lang nito ng mas marami pang mahilig mag-fill up ng form.
 == alt ==
-Isang clay na embudo na hinuhulugan ng maliliit na sobre at chat bubbles, may orange na arrow mula sa ilalim nito papunta sa isang maayos na folder, katabi ng archery target na may isang orange na dart sa gitna.
+Bumubuhos ang mga abong bola mula sa blangkong search bar papunta sa imbudong may salaan; iilang kahel na bola lang ang lumalabas sa ibaba at gumugulong papunta sa maliit na pabrikang may kahel na sobre sa pinto.
 == body ==
 <p>Ginagamit ng consumer brands ang Google Ads para maabot ang maraming tao. Kabaligtaran ang trabaho ng manufacturer: ilang daang kumpanya lang sa isang taon ang mahalaga, at gastos na ang lahat ng iba pa. Binabago nito ang pagpili mo ng mga salita, ang laman ng page mo at ang itinuturing mong tagumpay.</p>
 

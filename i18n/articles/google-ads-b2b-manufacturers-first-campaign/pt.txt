@@ -26,7 +26,7 @@ Dê lances em palavras que só compradores profissionais usam, como "manufacture
 - A configuração padrão de local do Google também alcança pessoas que só têm interesse em um país. Confira antes de lançar.
 - Diga ao Google quais leads eram qualificados. Do contrário, ele vai encontrar mais gente que gosta de preencher formulários.
 == alt ==
-Um funil de massinha em que caem pequenos envelopes e balões de conversa, com uma seta laranja que sai da base até uma única pasta organizada, ao lado de um alvo de arco e flecha com um dardo laranja no centro.
+Uma barra de pesquisa vazia despeja bolas cinza em um funil com peneira; só algumas bolas laranja saem por baixo e rolam por uma pista até uma pequena fábrica com um envelope laranja na porta.
 == body ==
 <p>Marcas de consumo usam o Google Ads para alcançar muita gente. A tarefa de uma indústria é a oposta: algumas centenas de empresas por ano importam, e todo o resto custa dinheiro. Isso muda a escolha das palavras, o que a sua página diz e o que você conta como sucesso.</p>
 

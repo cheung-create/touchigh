@@ -26,7 +26,7 @@ Gardez ce dont l'acheteur a besoin pour reconnaître le produit : la marque, le 
 - Les propriétaires de marque ont 14 jours pour examiner un titre rédigé par l'IA avant sa mise en ligne.
 - Les règles plus anciennes restent valables : aucun mot plus de deux fois et aucun symbole décoratif.
 == alt ==
-Une longue barre de recherche faite de blocs de mots mène, par un chemin en pointillés, à une landing page sur téléphone qui reprend les mêmes blocs au-dessus d'une étiquette de prix, d'une note en étoiles et d'un grand bouton orange, tandis qu'un petit robot balaie des fenêtres pop-up.
+Des ciseaux coupent une longue rangée de blocs de titre au-dessus d'une fiche produit : la courte partie orange reste dans son cadre et les blocs coupés deviennent une rangée de petites étiquettes.
 == body ==
 <p>Pendant des années, les vendeurs ont rempli le titre avec tous les mots-clés qui y tenaient. Cette habitude est désormais contraire aux règles et, de toute façon, les acheteurs sur mobile ne lisent jamais au-delà de la première ligne. Un titre court est un problème de rédaction, pas un problème technique.</p>
 

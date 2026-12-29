@@ -26,7 +26,7 @@ Itira ang kailangan ng shopper para makilala ang produkto: brand, uri ng produkt
 - May 14 araw ang brand owners para i-review ang title na isinulat ng AI bago ito mag-live.
 - May bisa pa rin ang mga dating rule: walang salitang lampas sa dalawang beses, at walang pandekorasyong symbols.
 == alt ==
-Humahantong ang isang mahabang search bar ng word blocks sa isang tuldok-tuldok na daan patungo sa isang phone landing page na inuulit ang parehong blocks sa itaas ng price tag, star rating at isang malaking orange na button, habang winawalis ng isang maliit na robot ang mga pop-up window.
+Pinuputol ng gunting ang mahabang hanay ng mga bloke ng pamagat sa itaas ng product page: naiiwan sa frame ang maikling kahel na bahagi, at nagiging hanay ng maliliit na tag ang mga naputol.
 == body ==
 <p>Sa loob ng maraming taon, pinuno ng sellers ang title ng bawat keyword na kasya. Labag na ngayon sa rules ang ugaling iyon, at hindi rin naman lumalampas sa unang linya ang binabasa ng shoppers sa phone. Problema sa pagsusulat ang maikling title, hindi technical na problema.</p>
 

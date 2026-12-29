@@ -26,7 +26,7 @@ Oo. Ipinapakita ng Meta Ad Library sa facebook.com/ads/library ang bawat ad na k
 - Hint lang na gumagana ang isang ad kapag matagal na itong tumatakbo, hindi patunay. Walang ipinapakitang sales, gastos o return ang library para sa mga ordinaryong ad.
 - Sapat na ang apatnapu't limang minuto, limang kakumpitensya at isang worksheet para planuhin ang unang round ng tests.
 == alt ==
-Isang puting pegboard na may tatlong orange na tool lang, isang magnifying glass, isang bar-chart gauge at isang maliit na radar dish na may AI chat bubble, sa ibabaw ng kulay-abong basurahang puno ng sobrang dobleng gadget.
+Kremang filing cabinet na may tatlong bukas na drawer na puno ng blangkong ad card; tatlong kahel na card ang nasa likod ng malaking magnifying glass, katabi ng maliit na bilog na timer.
 == body ==
 <p>Dati, hinuhulaan lang ng mga bagong exporter kung ano ang sinasabi ng mga karibal nila sa US shoppers. Bukas na ngayon sa kahit sino ang research na iyon, dahil inilalathala ng Meta ang ads. Ipinapakita ng guide na ito kung paano basahin ang mga iyon nang hindi nakakakuha ng maling aral.</p>
 

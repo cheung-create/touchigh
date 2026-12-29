@@ -24,6 +24,8 @@ Yes. The Meta Ad Library at facebook.com/ads/library shows every ad currently ac
 - Ads that reached people in the EU stay visible for one year after their last impression and show reach by country, age and gender.
 - A long run is a hint that an ad works, not proof. The library shows no sales, cost or return for ordinary ads.
 - Forty-five minutes, five competitors and one worksheet are enough to plan a first round of tests.
+== alt ==
+A cream filing cabinet with three open drawers full of blank ad cards, three of them orange under a large magnifying glass, next to a small round timer.
 == body ==
 <p>New exporters used to guess what their rivals were telling US shoppers. That research is now open to anyone, because Meta publishes the ads. This guide shows how to read them without drawing the wrong lesson.</p>
 

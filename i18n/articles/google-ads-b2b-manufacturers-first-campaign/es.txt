@@ -26,7 +26,7 @@ Puja por palabras que solo usan los compradores profesionales, como "manufacture
 - La configuración de ubicación predeterminada de Google también llega a personas que solo muestran interés por un país. Revísala antes de lanzar.
 - Dile a Google qué leads eran cualificados. Si no, te buscará más gente a la que le gusta rellenar formularios.
 == alt ==
-Un embudo de plastilina en el que caen pequeños sobres y burbujas de chat, con una flecha naranja que va de su base a una única carpeta ordenada, junto a una diana de tiro con arco con un dardo naranja en el centro.
+Una barra de búsqueda vacía vierte bolas grises en un embudo con tamiz; solo unas pocas bolas naranjas salen por abajo y ruedan por una pista hasta una pequeña fábrica con un sobre naranja en la puerta.
 == body ==
 <p>Las marcas de consumo usan Google Ads para llegar a mucha gente. Un fabricante tiene la tarea contraria: le importan unos cientos de empresas al año, y todos los demás le cuestan dinero. Eso cambia cómo eliges las palabras, qué dice tu página y qué cuentas como éxito.</p>
 

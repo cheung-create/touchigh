@@ -26,7 +26,7 @@ Pasang bid pada kata yang hanya dipakai pembeli bisnis, seperti "manufacturer", 
 - Setelan lokasi bawaan Google juga menjangkau orang yang sekadar tertarik pada suatu negara. Periksa dulu sebelum kampanye tayang.
 - Beri tahu Google prospek mana yang memenuhi syarat. Kalau tidak, Google akan mencarikan lebih banyak orang yang gemar mengisi formulir.
 == alt ==
-Corong dari tanah liat yang dimasuki amplop kecil dan gelembung chat, dengan panah oranye dari bagian bawahnya menuju satu map yang rapi, di samping papan sasaran dengan satu anak panah oranye di tengahnya.
+Bilah pencarian kosong menuangkan bola-bola abu-abu ke corong bersaringan; hanya beberapa bola oranye keluar di bawah dan menggelinding di jalur ke pabrik kecil dengan amplop oranye di pintunya.
 == body ==
 <p>Brand konsumen memakai Google Ads untuk menjangkau banyak orang. Tugas pabrik justru sebaliknya: hanya beberapa ratus perusahaan per tahun yang penting, dan sisanya cuma menghabiskan biaya. Ini mengubah cara Anda memilih kata, isi halaman Anda, dan apa yang Anda hitung sebagai keberhasilan.</p>
 

@@ -26,7 +26,7 @@ Comece com o app gratuito WhatsApp Business: um perfil completo, um catálogo de
 - Um catálogo comporta até 500 itens, com até 10 fotos ou vídeos cada.
 - Rapidez e respostas completas conquistam consultas. Oito respostas salvas cobrem a maioria das primeiras perguntas de um distribuidor.
 == alt ==
-Uma caixa de correio de massinha transbordando de balões de conversa, separados em três bandejas pequenas com as etiquetas pergunta, reclamação e agradecimento, e um relógio que mostra duas faixas de horário.
+Um smartphone mostra um catálogo de seis produtos, com balões de conversa seguindo uma linha pontilhada até um contêiner de transporte laranja, ao lado de uma pilha de moedas laranja.
 == body ==
 <p>Para muitos compradores estrangeiros, é no WhatsApp que a conversa de negócios começa. Uma empresa sem foto de perfil, sem catálogo e com uma resposta que chega dois dias depois parece um risco, por melhor que seja a fábrica. Resolver isso leva uma tarde.</p>
 

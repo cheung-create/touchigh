@@ -26,7 +26,7 @@ Enchérissez sur des mots que seuls les professionnels emploient, comme « manuf
 - Le réglage de zone géographique par défaut de Google touche aussi des personnes qui s'intéressent simplement à un pays. Vérifiez-le avant le lancement.
 - Dites à Google quels prospects étaient qualifiés. Sinon, il vous trouvera encore plus de gens qui aiment remplir des formulaires.
 == alt ==
-Un entonnoir en pâte à modeler dans lequel tombent de petites enveloppes et des bulles de discussion, une flèche orange menant de sa base à un unique dossier bien rangé, à côté d'une cible de tir à l'arc avec une fléchette orange en plein centre.
+Une barre de recherche vide déverse des billes grises dans un entonnoir muni d'un tamis ; seules quelques billes orange en sortent et roulent sur une piste jusqu'à une petite usine, une enveloppe orange devant la porte.
 == body ==
 <p>Les marques grand public utilisent Google Ads pour toucher beaucoup de monde. Un fabricant a la mission inverse : quelques centaines d'entreprises comptent chaque année, et toutes les autres visites coûtent de l'argent. Cela change votre façon de choisir les mots, le contenu de votre page et ce que vous considérez comme un succès.</p>
 

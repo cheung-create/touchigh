@@ -26,7 +26,7 @@ Sim. A Biblioteca de Anúncios da Meta (Meta Ad Library), em facebook.com/ads/li
 - Muito tempo no ar é um indício de que o anúncio funciona, não uma prova. Para anúncios comuns, a biblioteca não mostra vendas, custo nem retorno.
 - Quarenta e cinco minutos, cinco concorrentes e uma planilha bastam para planejar uma primeira rodada de testes.
 == alt ==
-Um painel perfurado branco segura apenas três ferramentas laranja, uma lupa, um medidor com gráfico de barras e uma pequena antena de radar com um balão de chat de IA, acima de uma caixa cinza cheia de aparelhos duplicados e redundantes.
+Um arquivo de cor creme com três gavetas abertas cheias de cartões de anúncio em branco, três deles laranja atrás de uma grande lupa, ao lado de um pequeno temporizador redondo.
 == body ==
 <p>Quem começava a exportar precisava adivinhar o que os rivais diziam aos consumidores dos EUA. Hoje essa pesquisa está aberta a qualquer um, porque a Meta publica os anúncios. Este guia mostra como lê-los sem tirar a lição errada.</p>
 

@@ -24,6 +24,8 @@ Keep what a shopper needs to recognise the product: brand, product type, the one
 - Titles that are still too long are replaced step by step with Amazon's AI version. The listing stays active.
 - Brand owners get 14 days to review an AI-written title before it goes live.
 - Older rules still apply: no word more than twice, and no decorative symbols.
+== alt ==
+Scissors cut a long row of title blocks above a product page: the short orange part stays in its frame, and the cut blocks become a row of small tags.
 == body ==
 <p>For years, sellers filled the title with every keyword that fitted. That habit is now against the rules, and shoppers on phones never read past the first line anyway. A short title is a writing problem, not a technical one.</p>
 

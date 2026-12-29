@@ -26,7 +26,7 @@ Bisa. Meta Ad Library di facebook.com/ads/library menampilkan setiap iklan yang 
 - Masa tayang yang panjang adalah petunjuk bahwa iklan berhasil, bukan bukti. Untuk iklan biasa, perpustakaan tidak menampilkan penjualan, biaya, atau imbal hasil.
 - Empat puluh lima menit, lima kompetitor, dan satu lembar kerja sudah cukup untuk merencanakan putaran uji pertama.
 == alt ==
-Sebuah papan pasak putih hanya memuat tiga alat oranye, yaitu kaca pembesar, pengukur grafik batang, dan piringan radar kecil dengan balon chat AI, di atas tempat sampah abu-abu penuh gawai duplikat yang berlebihan.
+Lemari arsip warna krem dengan tiga laci terbuka penuh kartu iklan kosong, tiga di antaranya oranye di balik kaca pembesar besar, di samping pengatur waktu bundar kecil.
 == body ==
 <p>Dulu eksportir baru hanya bisa menebak apa yang disampaikan pesaingnya kepada pembeli AS. Kini riset itu terbuka bagi siapa saja, karena Meta memublikasikan iklannya. Panduan ini menunjukkan cara membacanya tanpa menarik kesimpulan yang keliru.</p>
 

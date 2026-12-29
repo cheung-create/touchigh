@@ -24,6 +24,8 @@ Bid on words that only trade buyers use, such as "manufacturer", "OEM" or "whole
 - Negative keywords don't cover plurals or synonyms, so you have to add those yourself.
 - Google's default location setting also reaches people who are only interested in a country. Check it before you launch.
 - Tell Google which leads were qualified. Otherwise it will find you more people who like to fill in forms.
+== alt ==
+A blank search bar pours grey balls into a funnel with a sieve; a few orange balls come out below and roll along a track to a small factory with an orange envelope at the door.
 == body ==
 <p>Consumer brands use Google Ads to reach many people. A manufacturer has the opposite task: a few hundred companies a year matter, and everybody else costs money. That changes how you choose words, what your page says and what you count as success.</p>
 

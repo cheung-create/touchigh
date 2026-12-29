@@ -26,7 +26,7 @@ Mantenha o que o comprador precisa para reconhecer o produto: marca, tipo de pro
 - Donos de marca têm 14 dias para revisar um título escrito por IA antes de ele ir ao ar.
 - As regras antigas continuam valendo: nenhuma palavra mais de duas vezes e nada de símbolos decorativos.
 == alt ==
-Uma longa barra de busca feita de blocos de palavras leva, por um caminho pontilhado, a uma landing page no celular que repete os mesmos blocos acima de uma etiqueta de preço, uma avaliação em estrelas e um grande botão laranja, enquanto um pequeno robô varre janelas de pop-up.
+Uma tesoura corta uma longa fila de blocos de título acima de uma página de produto: a parte laranja, curta, fica na moldura, e os blocos cortados viram uma fila de pequenas etiquetas.
 == body ==
 <p>Durante anos, os vendedores encheram o título com todas as palavras-chave que coubessem. Agora esse hábito é contra as regras, e quem compra pelo celular nunca passava mesmo da primeira linha. Um título curto é um problema de redação, não técnico.</p>
 

@@ -26,7 +26,7 @@ Pertahankan yang dibutuhkan pembeli untuk mengenali produk: brand, jenis produk,
 - Pemilik brand mendapat 14 hari untuk meninjau judul buatan AI sebelum tayang.
 - Aturan lama tetap berlaku: tidak boleh ada kata yang muncul lebih dari dua kali, dan tidak boleh ada simbol hiasan.
 == alt ==
-Bilah pencarian panjang berisi balok-balok kata mengarah melalui jalur bertitik ke landing page di ponsel yang mengulang balok yang sama di atas label harga, peringkat bintang, dan satu tombol oranye besar, sementara robot kecil menyapu jendela pop-up.
+Gunting memotong deretan panjang balok judul di atas halaman produk: bagian oranye yang pendek tetap di dalam bingkai, dan balok yang terpotong menjadi sebaris label kecil.
 == body ==
 <p>Bertahun-tahun penjual menjejalkan semua kata kunci yang muat ke dalam judul. Kebiasaan itu sekarang melanggar aturan, dan pembeli di ponsel toh tidak pernah membaca lebih dari baris pertama. Judul pendek adalah soal menulis, bukan soal teknis.</p>
 

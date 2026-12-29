@@ -26,7 +26,7 @@ Bieten Sie auf Wörter, die nur gewerbliche Einkäufer verwenden, etwa „manufa
 - Googles Standardeinstellung für Standorte erreicht auch Menschen, die sich nur für ein Land interessieren. Prüfen Sie das vor dem Start.
 - Sagen Sie Google, welche Leads qualifiziert waren. Sonst findet es für Sie noch mehr Leute, die gern Formulare ausfüllen.
 == alt ==
-Ein Trichter aus Knetmasse, in den kleine Briefumschläge und Sprechblasen fallen, ein orangefarbener Pfeil führt von seinem unteren Ende zu einem einzelnen ordentlichen Ordner, daneben eine Zielscheibe mit einem orangefarbenen Pfeil in der Mitte.
+Aus einer leeren Suchleiste fallen graue Kugeln in einen Trichter mit Sieb; nur wenige orangefarbene Kugeln kommen unten heraus und rollen auf einer Bahn zu einer kleinen Fabrik mit einem orangefarbenen Umschlag an der Tür.
 == body ==
 <p>Konsumgütermarken nutzen Google Ads, um viele Menschen zu erreichen. Ein Hersteller hat die umgekehrte Aufgabe: Ein paar Hundert Firmen im Jahr zählen, alle anderen kosten Geld. Das verändert, welche Wörter Sie wählen, was auf Ihrer Seite steht und was Sie als Erfolg werten.</p>
 

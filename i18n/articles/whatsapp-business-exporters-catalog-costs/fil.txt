@@ -26,7 +26,7 @@ Magsimula sa libreng WhatsApp Business app: sapat na ang kumpletong profile, cat
 - Hanggang 500 items ang kasya sa isang catalog, na may hanggang 10 photos o videos bawat isa.
 - Bilis at kumpletong sagot ang nagpapanalo ng inquiries. Walong naka-save na reply ang sumasagot sa karamihan ng unang tanong ng distributor.
 == alt ==
-Isang clay na mailbox na umaapaw sa chat bubbles na nakaayos sa tatlong maliit na tray na may label na tanong, reklamo at pasasalamat, may orasang nagpapakita ng dalawang time slot.
+Smartphone na nagpapakita ng catalog ng anim na produkto, na may mga chat bubble na sumusunod sa tuldok-tuldok na linya papunta sa kahel na shipping container sa tabi ng salansan ng kahel na barya.
 == body ==
 <p>Para sa maraming overseas buyer, sa WhatsApp nagsisimula ang usapang negosyo. Mukhang delikado ang kumpanyang walang profile picture, walang catalog at dalawang araw bago sumagot, gaano man kahusay ang pabrika. Isang hapon lang ang kailangan para ayusin ito.</p>
 

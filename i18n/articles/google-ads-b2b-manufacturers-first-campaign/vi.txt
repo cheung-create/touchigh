@@ -26,7 +26,7 @@ Hãy đấu giá những từ chỉ khách mua sỉ mới dùng, như "manufactu
 - Cài đặt vị trí mặc định của Google còn tiếp cận cả những người chỉ quan tâm đến một quốc gia. Hãy kiểm tra trước khi chạy.
 - Hãy cho Google biết lead nào đạt chuẩn. Nếu không, hệ thống sẽ tìm thêm cho bạn những người thích điền biểu mẫu.
 == alt ==
-Một chiếc phễu đất sét với những phong bì nhỏ và bong bóng trò chuyện rơi vào, mũi tên màu cam dẫn từ đáy phễu đến một tập hồ sơ gọn gàng, bên cạnh là tấm bia bắn cung có một phi tiêu màu cam ở chính giữa.
+Thanh tìm kiếm trống đổ các viên bi xám vào chiếc phễu có lưới lọc; chỉ vài viên bi cam lọt ra bên dưới và lăn theo đường ray đến một nhà máy nhỏ có phong bì màu cam trước cửa.
 == body ==
 <p>Thương hiệu tiêu dùng dùng Google Ads để tiếp cận thật nhiều người. Nhà sản xuất có bài toán ngược lại: mỗi năm chỉ vài trăm công ty là quan trọng, còn lại ai cũng tốn tiền. Điều đó thay đổi cách bạn chọn từ khóa, nội dung trên trang và thứ bạn coi là thành công.</p>
 

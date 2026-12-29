@@ -26,7 +26,7 @@ Hãy giữ những gì người mua cần để nhận ra sản phẩm: thương
 - Chủ thương hiệu có 14 ngày để xem lại tiêu đề do AI viết trước khi nó hiển thị.
 - Các luật cũ vẫn áp dụng: không từ nào xuất hiện quá hai lần và không dùng ký hiệu trang trí.
 == alt ==
-Một thanh tìm kiếm dài gồm các khối chữ dẫn theo đường chấm đến một landing page trên điện thoại lặp lại đúng các khối đó phía trên nhãn giá, điểm đánh giá sao và một nút lớn màu cam, trong khi một robot nhỏ quét sạch các cửa sổ bật lên.
+Chiếc kéo cắt dãy khối tiêu đề dài phía trên trang sản phẩm: phần ngắn màu cam nằm lại trong khung, các khối bị cắt trở thành một hàng thẻ nhỏ bên dưới.
 == body ==
 <p>Suốt nhiều năm, người bán nhét vào tiêu đề mọi từ khóa còn vừa chỗ. Thói quen đó giờ là trái luật, mà người mua trên điện thoại vốn cũng chẳng bao giờ đọc quá dòng đầu. Tiêu đề ngắn là bài toán viết, không phải bài toán kỹ thuật.</p>
 

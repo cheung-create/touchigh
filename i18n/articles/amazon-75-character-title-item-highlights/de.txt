@@ -26,7 +26,7 @@ Behalten Sie, was Käufer brauchen, um das Produkt zu erkennen: Marke, Produktar
 - Markeninhaber haben 14 Tage Zeit, einen KI-Titel zu prüfen, bevor er live geht.
 - Ältere Regeln gelten weiter: kein Wort öfter als zweimal und keine dekorativen Symbole.
 == alt ==
-Eine lange Suchleiste aus Wortblöcken führt über einen gepunkteten Pfad zu einer Smartphone-Landingpage, die dieselben Blöcke über einem Preisschild, einer Sternebewertung und einem großen orangefarbenen Button wiederholt, während ein kleiner Roboter Pop-up-Fenster wegfegt.
+Eine Schere kürzt eine lange Reihe von Titelblöcken über einer Produktseite: Der kurze orangefarbene Teil bleibt im Rahmen, die abgeschnittenen Blöcke werden zu einer Reihe kleiner Etiketten.
 == body ==
 <p>Jahrelang haben Verkäufer jedes Keyword in den Titel gepackt, das hineinpasste. Diese Gewohnheit verstößt jetzt gegen die Regeln, und am Smartphone hat ohnehin nie jemand über die erste Zeile hinaus gelesen. Ein kurzer Titel ist eine Schreibaufgabe, keine technische.</p>
 

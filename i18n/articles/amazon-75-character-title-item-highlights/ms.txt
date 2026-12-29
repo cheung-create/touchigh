@@ -26,7 +26,7 @@ Kekalkan apa yang diperlukan pembeli untuk mengenali produk: jenama, jenis produ
 - Pemilik jenama mendapat 14 hari untuk menyemak tajuk tulisan AI sebelum ia disiarkan.
 - Peraturan lama masih terpakai: tiada perkataan boleh muncul lebih daripada dua kali, dan simbol hiasan tidak dibenarkan.
 == alt ==
-Bar carian panjang yang terdiri daripada blok perkataan membawa sepanjang laluan bertitik ke halaman pendaratan telefon yang mengulangi blok yang sama di atas tanda harga, penarafan bintang dan satu butang oren yang besar, manakala robot kecil menyapu tetingkap pop-up.
+Gunting memotong barisan panjang blok tajuk di atas halaman produk: bahagian oren yang pendek kekal dalam bingkai, dan blok yang dipotong menjadi sebaris tag kecil.
 == body ==
 <p>Bertahun-tahun lamanya penjual menyumbat setiap kata kunci yang muat ke dalam tajuk. Tabiat itu kini melanggar peraturan, dan pembeli yang menggunakan telefon pun tidak pernah membaca melepasi baris pertama. Tajuk pendek ialah soal penulisan, bukan soal teknikal.</p>
 
