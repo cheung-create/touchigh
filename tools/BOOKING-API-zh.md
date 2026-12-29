@@ -60,8 +60,12 @@
 
     npm install --no-save playwright-core && node tools/booking-receiver/test.cjs
 
-想看真实的企业微信群能不能收到：把推送地址存成仓库的 Actions secret，名字叫 `WECOM_WEBHOOK`（要 @ 同事就再加 `WECOM_MENTION`），
-然后在 Actions 里重跑一次。群里会收到两条标着「测试」的消息。地址不要写进代码、网页或评论。
+想在自己电脑上填一次、看真实的企业微信群能不能收到：把推送地址存进一个文本文件，然后运行
+
+    node tools/booking-receiver/try.mjs <存地址的文件>            # 打开 http://localhost:8123/ 填表
+    node tools/booking-receiver/try.mjs <存地址的文件> --check    # 不用填表，直接发一条说明和一条编的预约
+
+群里收到的消息都以「【测试】」开头。这个文件不要放进代码仓库，地址也不要写进代码、网页或评论。
 
 ## 接口做好以后，怎么切换
 
