@@ -216,6 +216,7 @@ async function checkChinaEvents(browser, base) {
     return { baidu: [...(window._hmt || [])].map(a => [...a].join(' ')), own: [...(window.thTrackQ || [])].map(a => a[1] && a[1].cta) };
   });
   for (const e of ['booking book_call_click nav', 'booking generate_lead test']) if (got.baidu.filter(x => x === '_trackEvent ' + e).length !== 1) fail(`Baidu does not get "${e}" once`);
+  for (const e of ['/booking/opened/', '/booking/sent/']) if (got.baidu.filter(x => x === '_trackPageview ' + e).length !== 1) fail(`Baidu does not get the page view ${e} once`);
   for (const e of ['book-call-click-nav', 'generate-lead-test']) if (got.own.filter(x => x === e).length !== 1) fail(`track.js does not get "${e}" once`);
 }
 
