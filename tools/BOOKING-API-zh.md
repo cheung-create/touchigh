@@ -2,7 +2,7 @@
 
 中文页面的「预约沟通」可以在本站直接弹出表单（`assets/js/lead-form.js`），填完由浏览器发到我们自己的接口。
 线上现在没有接口，`SUBMIT_URL` 是空的，按钮仍然打开腾讯问卷。接口做好以后，按本页最后一节切换。
-分支 `booking-form-test` 已经打开了表单，只用来测试，接口上线前不要合并。
+接口上线前不要填 `SUBMIT_URL`，否则客户提交会失败。
 
 为什么要自己接收：表单服务商和企业微信、飞书表格的写入地址都带密钥，写进网页源码，谁都能拿去乱填。
 自己的接口把密钥留在服务器上，并且能明确告诉网页「收到了」，网页才能把「提交成功」记进统计。
@@ -57,12 +57,12 @@
 
 ## 怎么测试
 
-分支 `booking-form-test` 里的 `tools/booking-receiver/test.cjs` 用编的资料走完整条路：在浏览器里填表、提交、存下来、群里收到消息、统计记一次。
-不会连到真实网站，群也是替身。这个分支每次推送，GitHub 都会自动跑一遍（Actions 里的「Booking form test」）。
+`tools/booking-receiver/test.cjs` 用编的资料走完整条路：在浏览器里填表、提交、存下来、群里收到消息、统计记一次。
+不会连到真实网站，群也是替身。main 上的表单、统计代码或接收程序有改动时，GitHub 会自动跑一遍（Actions 里的「Booking form test」）。
 
     npm install --no-save playwright-core && node tools/booking-receiver/test.cjs
 
-想在自己电脑上填一次、看真实的企业微信群能不能收到：先切到分支 `booking-form-test`，把推送地址存进一个文本文件，然后运行
+想在自己电脑上填一次、看真实的企业微信群能不能收到：把推送地址存进一个文本文件，然后运行
 
     node tools/booking-receiver/try.mjs <存地址的文件>            # 打开 http://localhost:8123/ 填表
     node tools/booking-receiver/try.mjs <存地址的文件> --check    # 不用填表，直接发一条说明和一条编的预约
@@ -71,7 +71,9 @@
 
 ## 接口做好以后，怎么切换
 
-第 2 到 4 步在分支 `booking-form-test` 上已经做好并测过。
+第 2 到 4 步已经做好并测过，留在提交 `86bb30b1e` 里。下面这条命令一次改好这三步，之后只要改第 4 步的日期：
+
+    git diff 753f7a656 86bb30b1e -- '*.html' assets tools/blog_chrome.py tools/make_landings.py | git apply -3
 
 1. 先确认：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.ai' -d '{}'` 应当回 400 和 `{"ok":false}`，并带 `Access-Control-Allow-Origin: https://touchigh.ai`。
 2. `assets/js/lead-form.js`：`SUBMIT_URL = 'https://touchigh.com/api/booking'`。
