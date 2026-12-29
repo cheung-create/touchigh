@@ -17,7 +17,7 @@
  *
  * GA4 events (same names as the brand builder, so reports keep working): play_game_click {location}, game_start {case},
  * game_step {case, step}, game_autofill {case, step}, game_preview {case, location}, game_complete {case, seconds},
- * game_replay {case}, language_switch. "Book a call" sends the site's normal book_call_click with location 'game'.
+ * game_replay {case}, game_price_click {case}, language_switch. "Book a call" sends the site's normal book_call_click with location 'game'.
  */
 (function () {
   var me = document.currentScript && document.currentScript.src;
@@ -1050,6 +1050,7 @@
       price.href = '#pricing';
       price.addEventListener('click', function (e) {
         e.preventDefault();
+        track('game_price_click', { 'case': S.id });
         from = null; pushed = false; close(true);
         try { history.replaceState(null, '', '#pricing'); } catch (err) {}
         var p = document.getElementById('pricing');

@@ -30,7 +30,7 @@ GA4 (G-XCXZPEFP94) events used by the generated pages follow the existing patter
 (`try{gtag('event',…)}catch(e){}`): `book_call_click` (via `book(event,'<location>')`), `login_click`,
 `blog_click`, `paper_click`, `pro_click` (links to pro.touchigh.ai), `landing_click`
 (article → landing page), `language_switch`, and `generate_lead` (a meeting was booked in the Calendly popup; sent by
-`assets/js/ta.js` with the button's location: count this one as the conversion). Factory tour on the home page (never called a game to visitors): `play_game_click`, `game_start`, `game_step`, `game_autofill`,
+`assets/js/ta.js` with the button's location: count this one as the conversion). Factory tour on the home page (never called a game to visitors): `play_game_click`, `game_start`, `game_step`, `game_autofill`, `game_preview`, `game_price_click`,
 `game_complete`, `game_replay`, each with `case` = the factory id. Campaign builder (now only in the blog's brand case studies; engine `assets/js/campaign-game.js`,
 wording and cases per language in `assets/game/play/<lang>/`): `game_ship` (ad put into a channel), `game_autofill`, `game_preview`, `play_game_click` (button, with location), `game_start`,
 `game_step`, `game_complete`, `game_case_study_click`, `game_replay`.
