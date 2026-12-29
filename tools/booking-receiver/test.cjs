@@ -105,7 +105,7 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     ok('the group gets one message with name, phone, company and product', group.length === 1 && ['测试', '138 0000 0000', '示例五金厂', '卫浴扶手'].every(x => m.content.includes(x)));
     ok('the colleague in charge is @-ed', m && m.mentioned_mobile_list.join() === '13900000000');
     let e = await sent(p);
-    ok('Baidu Tongji gets the submission once', n(e.baidu, '_trackEvent booking generate_lead nav') === 1);
+    ok('Baidu Tongji gets the submission once, as an event and as a page view', n(e.baidu, '_trackEvent booking generate_lead nav') === 1 && n(e.baidu, '_trackPageview /booking/sent/') === 1);
     ok('the own tracker gets the submission once', n(e.own, 'generate-lead-nav') === 1);
     ok('nothing the visitor typed is in any event', !/138|测试|示例|扶手/.test(JSON.stringify(e)));
 
@@ -167,7 +167,7 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     ok('the questionnaire is not offered before a failure', !(await p.isVisible('.thbf-alt')));
     await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 20000 });
     e = await sent(p);
-    ok('server down: what was typed stays, no submission is counted', (await p.inputValue('#thbf-company')) === '示例包装厂' && !e.all.some(x => x.startsWith('generate_lead')));
+    ok('server down: what was typed stays, no submission is counted', (await p.inputValue('#thbf-company')) === '示例包装厂' && !e.all.some(x => x.startsWith('generate_lead')) && !e.baidu.some(x => x.includes('/booking/sent/')));
     await shot(p, '5-phone-server-down');
     const gone = p.waitForRequest(r => r.isNavigationRequest(), { timeout: 5000 }).then(r => r.url(), () => '');
     await p.click('.thbf-alt'); ok('server down: the questionnaire is offered and opens', (await gone) === SURVEY);
