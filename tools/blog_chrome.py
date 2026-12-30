@@ -32,7 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAL = "https://calendly.com/a-touchigh/30min"
 E = html.escape
 CJK = ("zh-Hans", "zh-Hant", "ja")
-LEAD_FORM = '<script src="/assets/js/lead-form.js?v=3" defer></script>'   # raise v when the script changes: touchigh.com may cache it for 7 days
+LEAD_FORM = '<script src="/assets/js/lead-form.js?v=4" defer></script>'   # raise v when the script changes: touchigh.com may cache it for 7 days
 GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=2">', '<script src="/assets/js/campaign-game.js?v=2" defer></script>')
 CSS_ID = "th-blog-chrome"
 # Width (px) below which the nav links fold into the menu button, per language: header width the language needs

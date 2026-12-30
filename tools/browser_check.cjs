@@ -12,7 +12,8 @@
  *     the menu button is there, opens a menu with every link and Log in, and Escape closes it
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
- *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab
+ *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab.
+ *     When the receiver (SUBMIT_URL in lead-form.js) answers, Chinese pages open our own form instead
  *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
@@ -186,13 +187,18 @@ async function checkClicks(page, base, url) {
   return out.length;
 }
 
-// A phone browser leaves the page for the questionnaire in the same tab.
-async function checkPhoneBooking(browser, base, url) {
+// A phone browser leaves the page for the questionnaire in the same tab. With `up` the receiver answers: our own form opens on the page.
+async function checkPhoneBooking(browser, base, url, up) {
   const page = await newPage(browser, base, 390, { isMobile: true, hasTouch: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' });
+  if (up) await page.context().route('https://touchigh.com/api/booking', r => r.fulfill({ json: { ok: true }, headers: { 'access-control-allow-origin': '*' } }));
   const left = page.waitForRequest(r => r.isNavigationRequest() && !r.url().startsWith(base + url), { timeout: 5000 }).then(r => r.url(), () => 'nothing');
   await page.goto(base + url);
-  await page.waitForTimeout(150);
+  await page.waitForTimeout(up ? 500 : 150);
   await page.evaluate(() => document.querySelector('a[href*="calendly.com/a-touchigh"]').click());
+  if (up) {
+    if (!await page.waitForSelector('.thbf form', { timeout: 3000 }).then(() => true, () => false)) failures.push(`${url}: our own booking form does not open in a phone browser`);
+    return;
+  }
   const got = await left;
   if (got !== SURVEY) failures.push(`${url}: booking from a phone browser opens ${got}, expected ${SURVEY}`);
 }
@@ -210,6 +216,7 @@ async function checkChinaEvents(browser, base) {
     return { baidu: [...(window._hmt || [])].map(a => [...a].join(' ')), own: [...(window.thTrackQ || [])].map(a => a[1] && a[1].cta) };
   });
   for (const e of ['booking book_call_click nav', 'booking generate_lead test']) if (got.baidu.filter(x => x === '_trackEvent ' + e).length !== 1) fail(`Baidu does not get "${e}" once`);
+  for (const e of ['/booking/opened/', '/booking/sent/']) if (got.baidu.filter(x => x === '_trackPageview ' + e).length !== 1) fail(`Baidu does not get the page view ${e} once`);
   for (const e of ['book-call-click-nav', 'generate-lead-test']) if (got.own.filter(x => x === e).length !== 1) fail(`track.js does not get "${e}" once`);
 }
 
@@ -222,7 +229,7 @@ server.listen(0, '127.0.0.1', async () => {
       ...WIDTHS.map(async w => { const p = await newPage(browser, base, w); for (const u of [...HOMES, ...OTHERS]) await checkLayout(p, base, u, w); }),
       (async () => { const p = await newPage(browser, base, 1280); for (const u of [...HOMES, ...OTHERS]) clicks += await checkClicks(p, base, u); })(),
       checkChinaEvents(browser, base),
-      ...(SURVEY ? ['/', '/zh-hant/', '/blog/', '/zh/privacy/'] : []).map(u => checkPhoneBooking(browser, base, u)),
+      ...(SURVEY ? ['/', '/zh-hant/', '/blog/', '/zh/privacy/'] : []).flatMap(u => [checkPhoneBooking(browser, base, u), checkPhoneBooking(browser, base, u, true)]),
     ]);
   } catch (e) { failures.push('check stopped: ' + e.message); }
   await browser.close();
