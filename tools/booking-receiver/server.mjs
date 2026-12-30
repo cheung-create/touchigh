@@ -114,7 +114,9 @@ http.createServer(async (req, res) => {
     if (ORIGINS.includes(origin)) h['Access-Control-Allow-Origin'] = origin;
     res.writeHead(code, h); res.end(JSON.stringify(body));
   };
-  if (req.method !== 'POST' || req.url.split('?')[0] !== '/api/booking') return say(404, { ok: false });
+  const here = req.url.split('?')[0] === '/api/booking';
+  if (here && req.method === 'GET') return say(WEBHOOK ? 200 : 503, { ok: !!WEBHOOK });   // the site asks before it offers the form
+  if (!here || req.method !== 'POST') return say(404, { ok: false });
   if (!ORIGINS.includes(origin)) return say(403, { ok: false });
   if (tooMany(String(req.headers['x-real-ip'] || req.socket.remoteAddress))) return say(429, { ok: false });
   try {

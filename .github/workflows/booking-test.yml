@@ -6,7 +6,7 @@ name: Booking form test
 on:
   push:
     branches: [main]
-    paths: [assets/js/lead-form.js, assets/js/ta.js, 'tools/booking-receiver/**', tools/build_china.py, tools/china_config.json, tools/china_edits.json, privacy/index.html, zh/privacy/index.html, .github/workflows/booking-test.yml]
+    paths: [assets/js/lead-form.js, assets/js/ta.js, 'tools/booking-receiver/**', tools/build_china.py, tools/china_edits.json, privacy/index.html, zh/privacy/index.html, zh-hant/privacy/index.html, .github/workflows/booking-test.yml]
   workflow_dispatch:
 
 permissions:

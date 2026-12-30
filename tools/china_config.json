@@ -5,8 +5,6 @@
   "psb_code": "",
   "head_snippet": "<!-- ToucHigh track -->\n<script>window.thTrack=window.thTrack||function(){(window.thTrackQ=window.thTrackQ||[]).push(arguments)};</script>\n<script defer src=\"/assets/js/track.js\"></script>",
   "_head_snippet_note": "Added to every page on touchigh.com (except /login/). /assets/js/track.js is the China team's first-party tracking SDK; it lives only on the touchigh.com server, not in this repo.",
-  "booking_form_since": "",
-  "_booking_form_since_note": "Empty: Chinese booking buttons open the questionnaire, as on touchigh.ai. A date (2027-01-31): touchigh.com opens its own booking form, and its privacy policy says so, last updated on that date. Fill it in only when https://touchigh.com/api/booking answers, see tools/BOOKING-API-zh.md.",
   "baidu_site_verification": "codeva-c4wkp9ok5Y",
   "google_site_verification": "IkvleXGhioZimxl4S4ln3vwdauDiTWWnwyqRtfhcLQk",
   "bing_site_verification": "",

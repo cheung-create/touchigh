@@ -5,8 +5,7 @@
  *
  * The pages are served under the real addresses https://touchigh.com and https://touchigh.ai (both point to this machine for
  * this browser only), so the address in lead-form.js, the cross-site rules and the event code are the real ones.
- * touchigh.com is the China edition, built here by tools/build_china.py with the form switched on. touchigh.ai is this
- * folder; the form is off there, so the test puts the address into lead-form.js for itself. Every other host is unreachable. The group is a stand-in, unless WECOM_WEBHOOK is set: then a notice and one booking
+ * touchigh.com is the China edition, built here by tools/build_china.py, touchigh.ai is this folder. Every other host is unreachable. The group is a stand-in, unless WECOM_WEBHOOK is set: then a notice and one booking
  * marked 「测试」 are also sent to that real 企业微信 group. Needs openssl. CHROME_PATH overrides the browser. Exit code 1 on any failure.
  */
 const { chromium } = require('playwright-core');
@@ -15,8 +14,8 @@ const { spawn, execFileSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '../..'), SHOTS = process.argv[2] || '', REAL = process.env.WECOM_WEBHOOK || '';
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'booking-')), FILE = path.join(TMP, 'bookings.jsonl');
-const JS = fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8').replace("var SUBMIT_URL = ''", "var SUBMIT_URL = 'https://touchigh.com/api/booking'");   // switched off in the file: on for the test
-const COM = path.join(TMP, 'com'), OFF = path.join(TMP, 'off'), SINCE = '2031-02-03';   // the China edition with the form on, and as it is without it
+const JS = fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8');
+const COM = path.join(TMP, 'com');   // the China edition
 const SURVEY = /WEB_FORM_URL = '([^']*)'/.exec(JS)[1];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const PHONE = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
@@ -46,8 +45,8 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
   const robot = http.createServer((q, r) => { let b = ''; q.on('data', d => b += d); q.on('end', () => { if (!errcode) group.push(JSON.parse(b)); r.end(JSON.stringify({ errcode })); }); });
   const hook = `http://127.0.0.1:${await listen(robot)}/send?key=test`;
 
-  const build = (to, since) => execFileSync('python3', ['-c', 'import sys; sys.path.insert(0, sys.argv[1]); import build_china; build_china.main(sys.argv[2], booking_form_since=sys.argv[3])', path.join(ROOT, 'tools'), to, since], { stdio: ['ignore', 'ignore', 'inherit'] });
-  build(COM, SINCE); build(OFF, '');
+  const build = (to, edits) => execFileSync('python3', ['-c', 'import sys; sys.path.insert(0, sys.argv[1]); import build_china as b; b.EDITS_FILE = sys.argv[3] or b.EDITS_FILE; b.main(sys.argv[2])', path.join(ROOT, 'tools'), to, edits || ''], { stdio: ['ignore', 'ignore', 'pipe'] });
+  build(COM);
 
   // the web server: files, and /api/booking passed on to the receiver, like nginx on touchigh.com
   execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-days', '2', '-subj', '/CN=touchigh.com', '-keyout', path.join(TMP, 'k.pem'), '-out', path.join(TMP, 'c.pem')], { stdio: 'ignore' });
@@ -59,8 +58,7 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
       on.on('error', () => { r.writeHead(502); r.end(); }); q.pipe(on); return;
     }
     if (p.endsWith('/')) p += 'index.html';
-    const com = /touchigh\.com/.test(q.headers.host);
-    fs.readFile(path.join(com ? COM : ROOT, p), (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(e ? '' : !com && p === '/assets/js/lead-form.js' ? JS : d); });
+    fs.readFile(path.join(/touchigh\.com/.test(q.headers.host) ? COM : ROOT, p), (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(e ? '' : d); });
   });
   const at = await listen(web), here = ['touchigh.com', 'www.touchigh.com', 'touchigh.ai', 'localhost'].map(h => `MAP ${h} 127.0.0.1:${at}`).join(', ');
 
@@ -68,14 +66,22 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' }),
     args: ['--no-sandbox', '--no-proxy-server', `--host-resolver-rules=${here}, MAP * ~NOTFOUND`],
   });
-  const visit = async (url, more, tap = l => l.click()) => {
+  const visit = async (url, more, tap = l => l.click(), form = true, zh = true) => {
     const c = await browser.newContext({ ignoreHTTPSErrors: true, locale: 'zh-CN', timezoneId: 'Asia/Shanghai', deviceScaleFactor: SHOTS ? 2 : 1, ...more });
     const p = await c.newPage();
     p.on('pageerror', e => ok(`${url}: no script error (${e.message})`, false));
+    const asked = p.waitForResponse(r => r.url().endsWith('/api/booking') && r.request().method() === 'GET', { timeout: 5000 }).catch(() => {});
     await p.goto(url, { waitUntil: 'load' });
+    if (zh && !url.includes('demo')) await asked;   // the page asks whether the receiver is there
+    await wait(100);
     await tap(p.locator('a[href*="calendly.com/a-touchigh"]:visible').first(), p);
+    if (!form) return p;
     await p.waitForSelector('.thbf form', { timeout: 5000 });
     return p;
+  };
+  const opens = async (url, more) => {   // what the booking button opens when the form is not offered
+    let gone = ''; const p = await visit(url, more, async (l, q) => { q.context().on('request', r => { if (r.isNavigationRequest() && !/touchigh/.test(new URL(r.url()).host)) gone = r.url(); }); await l.click(); }, false);
+    await until(() => gone); return gone + (await p.locator('.thbf').count().catch(() => 0) ? ' and the form' : '');
   };
   const fill = async (p, company) => {
     await p.fill('#thbf-name', '测试'); await p.fill('#thbf-phone', '138 0000 0000');
@@ -89,15 +95,21 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
   const n = (list, x) => list.filter(y => y === x).length;
 
   try {
-    // the China edition: one date in china_config.json switches the form on, together with the privacy policy
-    const read = (dir, f) => fs.readFileSync(path.join(dir, f), 'utf8'), LF = 'assets/js/lead-form.js', to = /SUBMIT_URL = 'https:\/\/touchigh\.com\/api\/booking'/;
-    const zh = read(COM, 'zh/privacy/index.html'), en = read(COM, 'privacy/index.html');
-    ok('China edition, form on: lead-form.js sends to https://touchigh.com/api/booking', to.test(read(COM, LF)) && to.test(JS));
-    ok('China edition, form on: the privacy policy describes the form, in Chinese and English', zh.includes('会在本页打开预约表单') && !zh.includes('会打开腾讯问卷') && en.includes('opens a booking form on the page itself') && !en.includes('opens a Tencent Survey questionnaire'));
-    ok('China edition, form on: the policy has the date of that day', zh.includes('最后更新：2031 年 2 月 3 日') && en.includes('Last updated: 3 February 2031') && [zh, en].every(x => x.includes(`"dateModified": "${SINCE}"`)));
-    ok('China edition, form on: no page asks for the old, cached lead-form.js', ['index.html', 'zh/privacy/index.html', 'blog/index.html'].every(f => /lead-form\.js\?v=[\w.-]*cn-[0-9a-f]{8}"/.test(read(COM, f))));
-    ok('China edition, form off: script and pages are as on touchigh.ai', read(OFF, LF) === read(ROOT, LF) && read(OFF, 'zh/privacy/index.html').includes('会打开腾讯问卷') && !/lead-form\.js\?v=[\w.-]*cn-/.test(read(OFF, 'index.html')));
+    // both editions carry the same form and say so in the privacy policy; what is for touchigh.com alone stays there
+    const read = (dir, f) => fs.readFileSync(path.join(dir, f), 'utf8'), LF = 'assets/js/lead-form.js';
+    ok('touchigh.ai and touchigh.com have the same lead-form.js, and it sends to https://touchigh.com/api/booking', read(COM, LF) === JS && /SUBMIT_URL = 'https:\/\/touchigh\.com\/api\/booking'/.test(JS));
+    ok('the privacy policy describes the form, on both sites', [ROOT, COM].every(d => read(d, 'zh/privacy/index.html').includes('会在本页打开预约表单') && read(d, 'privacy/index.html').includes('opens a booking form on the page itself')) && read(ROOT, 'zh-hant/privacy/index.html').includes('會在本頁打開預約表單'));
+    const EDITS = path.join(TMP, 'edits.json'), CN = path.join(TMP, 'cn'), put = (file, find, replace) => fs.writeFileSync(EDITS, JSON.stringify({ edits: [{ file, find, replace }] }));
+    put(LF, "var BIZ_QR_IMG = '';", "var BIZ_QR_IMG = 'x';"); build(CN, EDITS);
+    ok('an edit in china_edits.json is only on touchigh.com, with a new ?v= so that no cached copy is used', read(CN, LF).includes("BIZ_QR_IMG = 'x'") && /lead-form\.js\?v=\d+-cn-[0-9a-f]{8}"/.test(read(CN, 'zh/privacy/index.html')));
+    put('zh/privacy/index.html', '没有这句话', ''); let stopped = false; try { build(CN, EDITS); } catch (x) { stopped = /0 times instead of once/.test(x.stderr); }
+    ok('an edit whose text is no longer there stops the build', stopped);
 
+    // before the receiver runs, and while it could not tell anybody: the questionnaire, as before
+    ok('no receiver: touchigh.com opens the questionnaire', (await opens('https://touchigh.com/', DESK)) === SURVEY);
+    ok('no receiver: touchigh.ai opens the questionnaire, on phones too', (await opens('https://touchigh.ai/', IPHONE)) === SURVEY);
+    await receiver({ WECOM_WEBHOOK: '' });
+    ok('receiver without the address of the group: the questionnaire', (await opens('https://touchigh.com/', DESK)) === SURVEY);
     await receiver({ WECOM_WEBHOOK: hook, WECOM_MENTION: '13900000000' });
 
     // touchigh.com, computer
@@ -136,6 +148,10 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     ok('www.touchigh.com: received', rows().length === 4);
     await until(() => group.length === 4); ok('one message per booking', group.length === 4);
 
+    // only Chinese pages use the form
+    const cal = async url => { const q = await visit(url, DESK, async (l, x) => { await x.evaluate(() => { window.__cal = []; window.Calendly = { initPopupWidget: o => window.__cal.push(o.url) }; }); await l.click(); }, false, false); return (await q.evaluate(() => window.__cal.length)) === 1 && !(await q.locator('.thbf').count()); };
+    ok('English, Japanese and Arabic pages still open Calendly, with the receiver running', (await Promise.all(['https://touchigh.ai/ja/', 'https://touchigh.ai/ar/', 'https://touchigh.ai/blog/en/', 'https://touchigh.com/blog/en/', 'https://touchigh.com/?lang=en'].map(cal))).every(Boolean));
+
     // things visitors do: double click, select text past the edge, paste a number from the contacts, correct a typo
     await receiver({ WECOM_WEBHOOK: hook });
     p = await visit('https://touchigh.com/', DESK, l => l.dblclick()); await wait(200);
@@ -145,12 +161,12 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     await p.mouse.move(box.x + 40, box.y + 10); await p.mouse.down(); await p.mouse.move(1270, box.y + 10, { steps: 5 }); await p.mouse.up(); await wait(100);
     ok('selecting text past the edge of the card leaves the form open', await p.isVisible('.thbf form'));
     await p.fill('#thbf-name', '测试'); await p.fill('#thbf-company', '示例工具厂'); await p.fill('#thbf-product', '螺丝刀'); await p.check('[name=agree]');
-    let had = rows().length; lose = 1;
-    await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 5000 });
+    let had = rows().length; lose = 9;   // a browser may send once more by itself, so lose those too
+    await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 5000 }); lose = 0;
     ok('a number pasted with invisible marks and full-width digits is taken', rows().length === had + 1 && rows()[had].phone === '13800000000');
     await p.keyboard.press('Escape'); await p.locator('a[href*="calendly.com/a-touchigh"]:visible').first().click();   // close, open again
-    await p.check('[name=agree]'); lose = 1;
-    await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 5000 });
+    await p.check('[name=agree]'); lose = 9;
+    await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 5000 }); lose = 0;
     ok('the reply got lost and the same is sent again: stored once', rows().length === had + 1);
     await p.fill('#thbf-phone', '13900000001'); await p.click('.thbf-send'); await p.waitForSelector('.thbf-end');
     ok('a corrected number after a lost reply is stored, not dropped', rows().length === had + 2 && rows()[had + 1].phone === '13900000001');
@@ -177,9 +193,14 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     const all = group.length; await receiver({ WECOM_WEBHOOK: hook }); await wait(1500);
     ok('after a restart nothing is sent twice', group.length === all && told('示例水泵厂') === 1);
 
-    // the receiver is down
-    await receiver(null);
+    // the receiver goes down while the form is open
     p = await visit('https://touchigh.com/', IPHONE); await fill(p, '示例包装厂');
+    const side = await visit('https://touchigh.com/', { ...IPHONE, viewport: { width: 667, height: 375 } });
+    const old = await visit('https://touchigh.com/', IPHONE, async (l, q) => {   // an old browser, and a server that never answers
+      await q.evaluate(() => { delete window.AbortController; window.fetch = () => new Promise(() => {}); const t = window.setTimeout; window.setTimeout = (f, ms) => t(f, ms === 15000 ? 300 : ms); });
+      await l.click();
+    });
+    await receiver(null);
     ok('the questionnaire is not offered before a failure', !(await p.isVisible('.thbf-alt')));
     await p.click('.thbf-send'); await p.waitForSelector('.thbf-fail:visible', { timeout: 20000 });
     e = await sent(p);
@@ -188,13 +209,10 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     const gone = p.waitForRequest(r => r.isNavigationRequest(), { timeout: 5000 }).then(r => r.url(), () => '');
     await p.click('.thbf-alt'); ok('server down: the questionnaire is offered and opens', (await gone) === SURVEY);
 
-    p = await visit('https://touchigh.com/', { ...IPHONE, viewport: { width: 667, height: 375 } }); await fill(p, '示例包装厂'); await p.click('.thbf-send');
+    p = side; await fill(p, '示例包装厂'); await p.click('.thbf-send');
     await p.waitForSelector('.thbf-fail:visible', { timeout: 20000 });
     ok('server down, phone held sideways: the questionnaire button can be seen', await p.isVisible('.thbf-alt'));
-    p = await visit('https://touchigh.com/', IPHONE, async (l, q) => {   // an old browser, and a server that never answers
-      await q.evaluate(() => { delete window.AbortController; window.fetch = () => new Promise(() => {}); const t = window.setTimeout; window.setTimeout = (f, ms) => t(f, ms === 15000 ? 300 : ms); });
-      await l.click();
-    });
+    p = old;
     await fill(p, '示例包装厂'); await p.click('.thbf-send');
     ok('no answer: the wait ends, in old browsers too', await p.waitForSelector('.thbf-fail:visible', { timeout: 3000 }).then(() => true, () => false));
 

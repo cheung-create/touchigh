@@ -22,7 +22,6 @@ The repo is the single source: touchigh.ai is served from main by GitHub Pages, 
 .github/workflows/china-edition.yml runs this script on every push and publishes the result to the
 `china` branch (download: https://github.com/farseev/touchigh/archive/refs/heads/china.zip).
 """
-import datetime
 import hashlib
 import json
 import os
@@ -56,7 +55,6 @@ HREFLANG_LINE = re.compile(r"[ \t]*<link rel=\"alternate\" hreflang=\"([^\"]+)\"
 KEEP_HREFLANG = {"zh-Hans", "zh-CN", "en", "x-default"}
 ALANGS = re.compile(r'<div class="a-langs">.*?</div>', re.S)
 ALANGS_LINK = re.compile(r'<a [^>]*\bhreflang="([^"]+)"[^>]*>.*?</a>', re.S)
-MONTHS = ("January February March April May June July August September October November December").split()
 
 
 def tracked_files():
@@ -119,47 +117,26 @@ def trim_language_blocks(s):
     return s
 
 
-def china_edits(cfg):
-    """tools/china_edits.json -> {file: [(find, replace, date or None)]}. An edit with "only_with" waits until that setting
-    in china_config.json holds a date."""
+def china_edits():
+    """tools/china_edits.json -> {file: [(find, replace)]}"""
     out = {}
     for e in json.load(open(EDITS_FILE, encoding="utf-8"))["edits"] if os.path.exists(EDITS_FILE) else []:
-        day = None
-        if e.get("only_with"):
-            if not cfg.get(e["only_with"]):
-                continue
-            try:
-                day = datetime.date.fromisoformat(cfg[e["only_with"]])
-            except ValueError:
-                sys.exit('china_config.json: "%s" must be a date like 2027-01-31' % e["only_with"])
-        out.setdefault(e["file"], []).append((e["find"], e["replace"], day))
+        out.setdefault(e["file"], []).append((e["find"], e["replace"]))
     return out
 
 
 def edit(s, rel, edits):
     """Apply the edits of one file. Each text must be there exactly once, so an edit can't get lost without notice."""
-    for find, replace, day in edits:
+    for find, replace in edits:
         if s.count(find) != 1:
             sys.exit("china_edits.json: this text is in %s %d times instead of once: %s" % (rel, s.count(find), find[:80]))
         s = s.replace(find, replace)
-    days = [d for _, _, d in edits if d]
-    return stamp(s, max(days)) if days and rel.endswith(".html") else s
+    return s
 
 
-def stamp(s, day):
-    """Move a page's "last updated" date (shown and in the structured data) up to `day`; a later date stays."""
-    m = re.search(r'"dateModified": "(\d{4}-\d\d-\d\d)"', s)
-    if not m or m.group(1) >= day.isoformat():
-        return s
-    s = s.replace(m.group(0), '"dateModified": "%s"' % day.isoformat())
-    s = re.sub(r"最后更新：\d+ 年 \d+ 月 \d+ 日", "最后更新：%d 年 %d 月 %d 日" % (day.year, day.month, day.day), s)
-    return re.sub(r"Last updated: \d+ \w+ \d{4}", "Last updated: %d %s %d" % (day.day, MONTHS[day.month - 1], day.year), s)
-
-
-def main(out, **settings):   # settings: used instead of the ones in china_config.json (tests)
+def main(out):
     cfg = json.load(open(CFG_FILE, encoding="utf-8")) if os.path.exists(CFG_FILE) else {}
-    cfg.update(settings)
-    edits = china_edits(cfg)
+    edits = china_edits()
     files = [f for f in tracked_files() if f.split("/")[0] not in SKIP_TOP and os.path.exists(os.path.join(ROOT, f))]
     if os.path.exists(out):
         shutil.rmtree(out)

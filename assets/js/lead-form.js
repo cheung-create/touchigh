@@ -15,11 +15,13 @@
  * WEB_FORM_URL is a questionnaire that opens in any browser without a login (腾讯问卷). Once it is set, the
  * booking buttons go straight to it on every device, and nothing of the above is used any more.
  *
- * SUBMIT_URL is our own receiver. Once it is set, the buttons open a form on the page itself, filled in and sent
- * right there (phones, desktops, inside WeChat). Only then can the site know that a booking was SENT, and it says so
+ * SUBMIT_URL is our own receiver. Every Chinese page asks it once, after loading, whether it is there (GET, {"ok":true}).
+ * If so, the buttons open a form on the page itself, filled in and sent right there (phones, desktops, inside WeChat).
+ * If not, or not yet, they open the questionnaire. So the site can go live before the receiver, the form appears by itself
+ * once the receiver runs, and nobody meets a form that can't be sent while it is down. Only with our own form can the site know that a booking was SENT, and it says so
  * with generate_lead {location, form: 'booking'}, the event name a booked Calendly meeting uses. Nothing the visitor
  * typed goes into an event. If sending fails, what was typed stays and the questionnaire is offered instead.
- * What the receiver has to do, and what else to change on the day it is switched on: tools/BOOKING-API-zh.md
+ * What the receiver has to do: tools/BOOKING-API-zh.md
  *
  *   SUBMIT_URL   where our own form is sent ('' = not in use, the buttons go to the questionnaire).
  *                To look at the form without sending: localhost or the preview site with ?booking=demo.
@@ -29,7 +31,7 @@
  *   BIZ_QR_IMG   optional: the business team's「联系我」QR code, shown next to the form QR
  */
 (function () {
-  var SUBMIT_URL = '';   // for example 'https://touchigh.com/api/booking'
+  var SUBMIT_URL = 'https://touchigh.com/api/booking';
   var WEB_FORM_URL = 'https://wj.qq.com/s2/29178998/5yal/';
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
@@ -380,13 +382,26 @@
     try { return crypto.randomUUID(); } catch (e) { return Date.now().toString(36) + Math.random().toString(36).slice(2, 12); }
   }
 
+  // on touchigh.com itself the same server is asked without crossing domains
+  var RECEIVER = /(^|\.)touchigh\.com$/.test(HOST) ? SUBMIT_URL.replace(/^https:\/\/touchigh\.com/, '') : SUBMIT_URL;
+
+  var ready = DEMO, asked = DEMO;   // ready: the receiver has answered, so the buttons open our own form
+  function ask() {
+    if (asked || !RECEIVER || !window.fetch || !lang()) return;
+    asked = true;
+    fetch(RECEIVER, { credentials: 'omit', cache: 'no-store' }).then(function (r) {
+      return r.json().then(function (j) { ready = r.ok && !!j && j.ok === true; });
+    }).then(null, function () {});
+  }
+  if (document.readyState === 'complete') ask(); else window.addEventListener('load', ask);
+  // the home page changes its language in place
+  if (window.MutationObserver) new MutationObserver(ask).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
   function send(data) {
-    // on touchigh.com itself the same server is asked without crossing domains
-    var url = /(^|\.)touchigh\.com$/.test(HOST) ? SUBMIT_URL.replace(/^https:\/\/touchigh\.com/, '') : SUBMIT_URL;
     var stop = window.AbortController ? new AbortController() : null;
     return new Promise(function (ok, no) {   // ends after 15 s in every browser, so the visitor is never left waiting
       var timer = setTimeout(function () { no(new Error('timeout')); if (stop) stop.abort(); }, 15000);
-      fetch(url, {
+      fetch(RECEIVER, {
         method: 'POST', mode: 'cors', credentials: 'omit', signal: stop ? stop.signal : undefined,
         headers: { 'Content-Type': 'text/plain;charset=UTF-8' },   // no preflight, like the statistics calls
         body: JSON.stringify(data)
@@ -559,7 +574,7 @@
     var on = /book\(event,\s*'([^']+)'/.exec(a.getAttribute('onclick') || '');
     var where = on ? on[1] : (a.closest('footer') ? 'footer' : (a.closest('header,nav') ? 'nav' : 'page'));
     try { gtag('event', 'book_call_click', { location: where }); } catch (_) {}
-    if (SUBMIT_URL || DEMO) { showForm(a, where); return; }
+    if (ready) { showForm(a, where); return; }
     if (WEB_FORM_URL) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       goSurvey();

@@ -1,15 +1,18 @@
 # 官网预约表单的接收接口（/api/booking）
 
 中文页面的「预约沟通」可以在本站直接弹出表单（`assets/js/lead-form.js`），填完由浏览器发到我们自己的接口。
-线上现在没有接口，按钮仍然打开腾讯问卷。接口做好以后，先只在 touchigh.com（中国站）打开，步骤见最后一节；touchigh.ai 不变。
-接口能用之前不要打开，否则客户提交会失败。
+touchigh.com 和 touchigh.ai 的中文页面（简体和繁体）都用它，其他语言的页面仍然用 Calendly。
+网页打开后会先问一次接口在不在：接口有回应，按钮就打开表单；没有回应，按钮照旧打开腾讯问卷。
+所以网站和接口谁先上线都可以，不用改开关，接口停了客户也还能预约。
 
 为什么要自己接收：表单服务商和企业微信、飞书表格的写入地址都带密钥，写进网页源码，谁都能拿去乱填。
 自己的接口把密钥留在服务器上，并且能明确告诉网页「收到了」，网页才能把「提交成功」记进统计。
 
 ## 接口要做什么
 
-`POST https://touchigh.com/api/booking`
+`GET https://touchigh.com/api/booking`：网页用它问接口在不在。能收预约时回 HTTP 200 和 `{"ok":true}`；还不能通知同事时（没有填群机器人地址）回 503 和 `{"ok":false}`。来源的规则和下面一样，不计入每小时的次数。
+
+`POST https://touchigh.com/api/booking`：提交一次预约。
 
 - 请求头 `Content-Type: text/plain;charset=UTF-8`，正文是 JSON。用 text/plain 是为了不触发浏览器的预检请求，和现有的 `/api/collect` 一样。
 - 只接受来源（Origin）是 `https://touchigh.com` 和 `https://touchigh.ai`（各自带 `www.` 的也算）的请求。回应要带 `Access-Control-Allow-Origin: <来源>`，否则 touchigh.ai 的网页读不到结果。
@@ -69,20 +72,16 @@
 
 群里收到的消息都以「【测试】」开头。这个文件不要放进代码仓库，地址也不要写进代码、网页或评论。
 
-## 接口做好以后，怎么在 touchigh.com 打开
+## 接口装好以后
 
-1. 先确认接口能用：`curl -i -X POST https://touchigh.com/api/booking -H 'Origin: https://touchigh.com' -d '{}'` 应当回 400 和 `{"ok":false}`。现在回的是 404。
-2. 在 `tools/china_config.json` 里填上当天的日期，例如 `"booking_form_since": "2027-01-31"`，提交到 main。
-3. `china` 分支会自动重新生成，这几处一起改好（内容在 `tools/china_edits.json`）：
-   - 中文页面的预约按钮打开我们自己的表单；
-   - 中文和英文隐私政策里预约的那几段，「最后更新」改成这个日期；
-   - `lead-form.js` 换新的 `?v=`，浏览器不会再用缓存里的旧文件。
-4. touchigh.com 的服务器更新到新的 `china` 分支（见 `CHINA-DEPLOY-zh.md`）。
-5. 在 touchigh.com 上自己填一次真实预约，确认三件事：商务同事收到企业微信消息、记录存下来了、统计里有一次提交。
+网页这边不用再改，两件事做完表单就会自己出现，先后都可以：
 
-要关掉：把日期清空，再更新一次，按钮就回到腾讯问卷。
+- 接口在运行。确认方法：`curl -i https://touchigh.com/api/booking -H 'Origin: https://touchigh.ai'` 应当回 200、`{"ok":true}` 和 `Access-Control-Allow-Origin: https://touchigh.ai`。
+- touchigh.com 的服务器更新到新的 `china` 分支（见 `CHINA-DEPLOY-zh.md`）。
 
-touchigh.ai 以后也要用这个表单的话，全部页面的改法留在提交 `86bb30b1e` 里（和 `753f7a656` 比较），改完要跑 `tools/check_site.py` 和 `tools/browser_check.cjs`。
+然后在 touchigh.com 和 touchigh.ai 的中文页面上各填一次真实预约，确认三件事：商务同事收到企业微信消息、记录存下来了、统计里有一次提交。
+
+要暂时关掉：停掉接口，按钮就回到腾讯问卷。
 
 提交在统计里怎么看：
 
