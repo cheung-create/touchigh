@@ -1,0 +1,38 @@
+{
+ "num": "t129",
+ "original": "en",
+ "cat": "ads-for-smes",
+ "hero": "t129",
+ "published": "2026-12-28T10:05:00+08:00",
+ "related": [
+  "ai-ad-tools-small-business-compared",
+  "meta-advantage-plus-targeting-smb",
+  "ad-creatives-at-scale-prescore"
+ ],
+ "sources": [
+  {
+   "name": "Meta Ad Library tools",
+   "url": "https://transparency.meta.com/en-us/researchtools/ad-library-tools",
+   "publisher": "Meta Transparency Center"
+  },
+  {
+   "name": "How To Use Facebook Ad Library",
+   "url": "https://www.shopify.com/blog/ad-library-facebook",
+   "publisher": "Shopify",
+   "date": "2026-11-04"
+  },
+  {
+   "name": "Meta Ad Library",
+   "url": "https://www.jonloomer.com/meta-ad-library/",
+   "publisher": "Jon Loomer Digital",
+   "date": "2025-03-06"
+  },
+  {
+   "name": "New Features and Additional Transparency Measures as the Digital Services Act Comes Into Effect",
+   "url": "https://about.fb.com/news/2023/08/new-features-and-additional-transparency-measures-as-the-digital-services-act-comes-into-effect/",
+   "publisher": "Meta",
+   "date": "2023-08-22"
+  }
+ ],
+ "landing": "amazon"
+}

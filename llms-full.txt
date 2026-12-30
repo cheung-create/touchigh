@@ -123,6 +123,31 @@ ToucHigh (touchigh.ai) is an AI-search visibility and social autopilot for Chine
 
 ## Blog — questions answered (English)
 
+### Meta Ad Library: Study Your US Competitors' Ads in 45 Minutes
+URL: https://touchigh.ai/blog/meta-ad-library-competitor-research/ · 中文版: https://touchigh.ai/blog/zh/meta-ad-library-competitor-research/ · Other languages: https://touchigh.ai/blog/<lang>/meta-ad-library-competitor-research/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
+Q: We're about to spend our first real budget on Facebook and Instagram ads in the US. Can we see what our competitors are already running, and what can we safely learn from it?
+A: Yes. The Meta Ad Library at facebook.com/ads/library shows every ad currently active on Meta's platforms, free and without a login. You can read the copy, watch the video and open the landing page. For most ads you can't see spend or results. Ads delivered in the EU are the exception: they also show reach and targeting. Use the library to map offers and angles, not to copy a "winner".
+
+### WhatsApp Business for Exporters: Catalog, Replies and What Messages Cost Now
+URL: https://touchigh.ai/blog/whatsapp-business-exporters-catalog-costs/ · 中文版: https://touchigh.ai/blog/zh/whatsapp-business-exporters-catalog-costs/ · Other languages: https://touchigh.ai/blog/<lang>/whatsapp-business-exporters-catalog-costs/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
+Q: Buyers from the Middle East, Latin America and Southeast Asia keep asking for our WhatsApp. Should we use the free app or pay for a connected system, and how do we stop inquiries from getting lost?
+A: Start with the free WhatsApp Business app: a complete profile, a catalog of up to 500 items, saved quick replies and labels are enough for one or two salespeople. Move to the WhatsApp Business Platform (the API) when several people or a CRM must share one number. Since 1 October 2026, Meta charges for replies on the Platform after the first 1,000 a month per number. Messages sent from the ordinary app aren't affected.
+
+### Amazon's 75-Character Title Limit: How to Rewrite Titles and Item Highlights
+URL: https://touchigh.ai/blog/amazon-75-character-title-item-highlights/ · 中文版: https://touchigh.ai/blog/zh/amazon-75-character-title-item-highlights/ · Other languages: https://touchigh.ai/blog/<lang>/amazon-75-character-title-item-highlights/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
+Q: Our Amazon titles used to be almost 200 characters long and full of keywords. Now the limit is 75. What do we keep, where does the rest go, and what happens to titles we haven't touched?
+A: Keep what a shopper needs to recognise the product: brand, product type, the one feature that decides the purchase, and size or colour. Move materials, compatibility and uses to Item Highlights, a separate searchable field of up to 125 characters. Since 27 July 2026, Amazon gradually replaces titles over 75 characters with a version its AI suggests, so check your listings even if you changed nothing. Media products such as books are exempt.
+
+### Reddit Marketing for New Overseas Brands: A 60-Day Plan That Won't Get You Banned
+URL: https://touchigh.ai/blog/reddit-marketing-overseas-brands/ · 中文版: https://touchigh.ai/blog/zh/reddit-marketing-overseas-brands/ · Other languages: https://touchigh.ai/blog/<lang>/reddit-marketing-overseas-brands/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
+Q: Everyone tells us that American buyers read Reddit before they order. We're a new brand from overseas with no reputation there. How do we take part without being banned or laughed at?
+A: Listen for two weeks, answer questions for four, and mention your product only when it honestly solves the problem in the thread, always saying that you work for the brand. Reddit allows self-promotion, but each community sets its own limits, and moderators remove accounts that only advertise. Aim for roughly nine helpful contributions for every promotional one. Use the free Reddit Pro tools to find the conversations, and never use fake accounts.
+
+### Google Ads for Manufacturers: A First Search Campaign That Filters Out Retail Clicks
+URL: https://touchigh.ai/blog/google-ads-b2b-manufacturers-first-campaign/ · 中文版: https://touchigh.ai/blog/zh/google-ads-b2b-manufacturers-first-campaign/ · Other languages: https://touchigh.ai/blog/<lang>/google-ads-b2b-manufacturers-first-campaign/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
+Q: We tried Google Ads for our factory. We paid for hundreds of clicks and got messages from people who wanted one piece. How do we build a campaign that reaches importers and brand owners instead?
+A: Bid on words that only trade buyers use, such as "manufacturer", "OEM" or "wholesale" next to your product, in exact and phrase match. Block retail searches with a list of negative keywords, including plural forms. Send clicks to a page that states your minimum order. Then report back to Google which inquiries were real, using enhanced conversions for leads, so that its bidding learns from qualified buyers and not from every form.
+
 ### Marketing for Manufacturers: Why Factory Owners Never Have Time, and a 3-Hour Week That Works
 URL: https://touchigh.ai/blog/marketing-for-manufacturers-owner-time/ · 中文版: https://touchigh.ai/blog/zh/marketing-for-manufacturers-owner-time/ · Other languages: https://touchigh.ai/blog/<lang>/marketing-for-manufacturers-owner-time/ (zh-hant, ja, ko, th, vi, id, ms, hi, fil, es, fr, de, pt, ar, ru)
 Q: How can a factory owner who is buried in orders, quality issues and payroll find time for marketing, and why does it matter for selling abroad?
@@ -615,6 +640,31 @@ Q: Now that low prices and duty-free shipping aren't enough, how do I get US sho
 A: Build a brand US shoppers can find and verify on your terms. SEO gets your site ranked, AEO makes your content the direct answer, and GEO gets AI tools like ChatGPT and Google's AI Overviews to cite you. Start with a clear About page, honest FAQs on shipping and duties, and steady social content that answers real questions.
 
 ## 博客——问题与解答（中文）
+
+### Meta广告资料库：45分钟看懂美国竞争对手的广告
+URL: https://touchigh.ai/blog/zh/meta-ad-library-competitor-research/
+问：我们马上要在美国的Facebook和Instagram上投第一笔真正的广告预算。能看到竞争对手正在投什么吗？从中能得出哪些靠得住的结论？
+答：能。Meta广告资料库（Meta Ad Library）的网址是facebook.com/ads/library，里面有Meta各平台上当前在投的每一条广告，免费，也不用登录。你可以读文案、看视频、打开落地页。大多数广告看不到花费和效果，在欧盟投放的广告是例外：它们还会显示覆盖人数和定向条件。用它来梳理对手的优惠和切入角度，不要拿它来抄“爆款”。
+
+### 外贸企业用WhatsApp Business：商品目录、快捷回复和最新消息收费
+URL: https://touchigh.ai/blog/zh/whatsapp-business-exporters-catalog-costs/
+问：中东、拉美和东南亚的买家总问我们要WhatsApp。是用免费App就好，还是该花钱接入系统？怎样才能不漏掉询盘？
+答：先用免费的WhatsApp Business App：完整的企业资料、最多500个商品的目录、保存好的快捷回复和标签，够一两个业务员用了。等到几个人或一套CRM必须共用一个号码时，再升级到WhatsApp Business Platform（即API）。从2026年10月1日起，在Platform上，每个号码每月前1,000条回复免费，超出部分由Meta收费。用普通App发消息不受影响。
+
+### 亚马逊标题限75字符：标题和Item Highlights该怎么改写
+URL: https://touchigh.ai/blog/zh/amazon-75-character-title-item-highlights/
+问：我们的亚马逊标题以前将近200个字符，塞满了关键词。现在上限是75。该保留什么？其余内容放到哪里？还没动过的标题又会怎样？
+答：保留买家认出产品所需的信息：品牌、产品类型、决定购买的那一个卖点，以及尺寸或颜色。材质、兼容性和用途移到Item Highlights（商品亮点），这是一个可被搜索的独立字段，最多125个字符。从2026年7月27日起，亚马逊会逐步把超过75个字符的标题替换成AI建议的版本，所以即使你什么都没改，也要去检查listing。图书等媒体类商品不受此限制。
+
+### 出海新品牌怎么做Reddit营销：不会被封号的60天计划
+URL: https://touchigh.ai/blog/zh/reddit-marketing-overseas-brands/
+问：大家都说美国买家下单前会先看Reddit。我们是刚出海的新品牌，在那边毫无口碑。怎样参与进去，才不会被封号或被嘲笑？
+答：先听两周，再答四周问题；只有当产品确实能解决帖子里的问题时才提它，而且每次都说明自己是品牌方的人。Reddit允许自我推广，但尺度由各个社区自己定，只会打广告的账号会被版主清理。大致按九次有用的发言配一次推广的比例来做。用免费的Reddit Pro工具寻找相关讨论，绝对不要用假账号。
+
+### 工厂怎么投Google Ads：第一个能过滤零售点击的搜索广告系列
+URL: https://touchigh.ai/blog/zh/google-ads-b2b-manufacturers-first-campaign/
+问：我们工厂试过投Google Ads，花钱买了几百个点击，来问的却都是只想买一件的人。怎样搭建广告系列，才能触达进口商和品牌方？
+答：只竞价专业采购商才会用的词，也就是在产品名旁边加上“manufacturer”“OEM”或“wholesale”，并使用完全匹配和词组匹配。用一份否定关键词清单挡掉零售搜索，复数形式也要加进去。把点击引到写明起订量的页面。然后通过“潜在客户增强型转化”告诉Google哪些询盘是真的，让它的出价系统向合格买家学习，而不是把每一张表单都当成好线索。
 
 ### 独立站SEO流量下降怎么办？AI概览已覆盖八成品牌词
 URL: https://touchigh.ai/blog/ai-overviews-branded-queries-seo-traffic/

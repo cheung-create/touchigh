@@ -1,0 +1,121 @@
+== title ==
+Amazon's 75-Character Title Limit: How to Rewrite Titles and Item Highlights
+== seo_title ==
+Amazon Title Limit: 75 Characters and Item Highlights | ToucHigh
+== desc ==
+Amazon titles are limited to 75 characters since 27 July 2026: what stays in the title, what moves to Item Highlights, and a worked example.
+== dek ==
+The long keyword title is gone. If you haven't rewritten yours, Amazon's AI may already have done it for you. Here's how to take the decision back.
+== section ==
+SEO
+== tags ==
+Amazon SEO | Product titles | Item Highlights | Listing optimization | Amazon sellers
+== keywords ==
+amazon title character limit, amazon 75 character title, amazon item highlights, amazon seo, amazon listing optimization, amazon product title requirements
+== read ==
+5
+== q ==
+Our Amazon titles used to be almost 200 characters long and full of keywords. Now the limit is 75. What do we keep, where does the rest go, and what happens to titles we haven't touched?
+== a ==
+Keep what a shopper needs to recognise the product: brand, product type, the one feature that decides the purchase, and size or colour. Move materials, compatibility and uses to Item Highlights, a separate searchable field of up to 125 characters. Since 27 July 2026, Amazon gradually replaces titles over 75 characters with a version its AI suggests, so check your listings even if you changed nothing. Media products such as books are exempt.
+== takeaways ==
+- Titles in every category except media must be 75 characters or fewer, including spaces, since 27 July 2026.
+- Item Highlights adds up to 125 characters. Amazon says the field is searchable and appears in search results and on product pages.
+- Titles that are still too long are replaced step by step with Amazon's AI version. The listing stays active.
+- Brand owners get 14 days to review an AI-written title before it goes live.
+- Older rules still apply: no word more than twice, and no decorative symbols.
+== alt ==
+Scissors cut a long row of title blocks above a product page: the short orange part stays in its frame, and the cut blocks become a row of small tags.
+== body ==
+<p>For years, sellers filled the title with every keyword that fitted. That habit is now against the rules, and shoppers on phones never read past the first line anyway. A short title is a writing problem, not a technical one.</p>
+
+<h2>What exactly did Amazon change?</h2>
+
+<p>Amazon cut the title and added a second field. Its <a href="https://sellercentral.amazon.com/seller-forums/discussions/t/145b6d0f-999c-4555-896c-c694bda2e470">announcement of 10 June 2026</a> says that from 27 July titles must be 75 characters or less, spaces included, in all categories except media. A new attribute, Item Highlights, holds another 125 characters for details such as materials or recommended uses.</p>
+
+<p>Two rules from <a href="https://sellercentral.amazon.com/seller-forums/discussions/t/533f9cf7-3b5e-4974-b523-02e4a1a42c5f">January 2025</a> continue to matter when you rewrite. The same word may appear no more than twice, apart from small words such as "and" or "for". Symbols such as !, $, ? and { } aren't allowed unless they belong to the brand name.</p>
+
+<h2>What happens if you did nothing?</h2>
+
+<p>Amazon rewrites the title for you. After 27 July, titles over the limit are gradually changed to the version its AI recommends, and the listing stays active meanwhile. Brand owners get 14 days to review, edit or approve the suggestion under Review Listings Changes. Sellers who aren't the brand owner should look at their live pages, because the change may already be there.</p>
+
+<p>An automatic title is usually correct English. It doesn't know which feature makes your product different, and it can't know which word brings your best customers. Your advertising data does.</p>
+
+<h2>Which words belong in the title and which in Item Highlights?</h2>
+
+<p>Put identity in the title and reasons in the highlights. Use this order and stop when you reach 75 characters:</p>
+
+<div class="tw"><table>
+<thead><tr><th>Information</th><th>Title</th><th>Item Highlights</th><th>Bullets or images</th></tr></thead>
+<tbody>
+<tr><td>Brand</td><td>Yes, first</td><td>No</td><td>No</td></tr>
+<tr><td>Product type, in the words shoppers use</td><td>Yes</td><td>No</td><td>Yes</td></tr>
+<tr><td>The feature that decides the purchase</td><td>One</td><td>One or two more</td><td>All</td></tr>
+<tr><td>Size, count or colour of this variation</td><td>Yes</td><td>No</td><td>Yes</td></tr>
+<tr><td>Material and compatibility</td><td>Only if it decides the purchase</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Uses and occasions</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Synonyms and spelling variants</td><td>No</td><td>No</td><td>Backend search terms</td></tr>
+</tbody>
+</table></div>
+
+<h2>What does a rewritten title look like?</h2>
+
+<p>Here is an invented water bottle, with BRAND in place of a real name. The old title has 193 characters:</p>
+
+<p><code>BRAND Stainless Steel Water Bottle 32 oz with Straw Lid and Handle, Double Wall Vacuum Insulated Leakproof Metal Sports Flask, Keeps Drinks Cold 24 Hours, BPA Free, for Gym Hiking Travel, Black</code></p>
+
+<p>The new title has 70:</p>
+
+<p><code>BRAND Insulated Water Bottle, 32 oz, Stainless Steel, Straw Lid, Black</code></p>
+
+<p>The Item Highlights field takes the rest, in 124 characters:</p>
+
+<p><code>Double-wall vacuum insulation, leakproof lid with carry handle, BPA-free, keeps drinks cold for 24 hours, for gym and hiking</code></p>
+
+<p>Nothing important was lost. "Metal sports flask" went away because it repeated what was already said. Only claim what you can prove: if you've never tested the 24 hours, leave them out.</p>
+
+<h2>How do you choose the one feature for the title?</h2>
+
+<p>Look at what buyers type before they buy, not at what you're proud of. Open your search term report and sort by orders. If "straw lid" appears in the searches that sell and "double wall" doesn't, the lid earns the place. Our <a href="/blog/en/amazon-search-term-report-negative-keywords/">search term report routine</a> shows how to read that file in twenty minutes a week.</p>
+
+<p>No sales data yet? Read the reviews of three competing products and count which feature people mention first. That's the feature they noticed.</p>
+
+<h2>What is a safe order for updating a catalog?</h2>
+
+<p>Work from the listings that earn the most, and change one thing at a time so that you can see its effect.</p>
+
+<ol>
+<li>Export your listings and count the characters of every title in a spreadsheet.</li>
+<li>Open the live page of your ten best sellers. Note any title that no longer matches your file: it may have been rewritten.</li>
+<li>Write new titles and highlights for those ten by hand.</li>
+<li>In Manage All Inventory, choose Edit and then View enhancements to compare your text with Amazon's suggestion.</li>
+<li>Write down clicks, conversion rate and ad cost for two weeks before and after.</li>
+<li>Continue with the next group, using the pattern that worked.</li>
+</ol>
+
+<p>Check variations one by one. A parent title that suits the black bottle may say the wrong thing about the 40 oz version. If you run ads, look at them again after the change, because the title is the first thing people read in a sponsored result. Our guide to a <a href="/blog/en/amazon-sponsored-products-first-campaign/">first Sponsored Products campaign</a> covers the basics.</p>
+== insight_quote ==
+A 200-character title let you avoid a decision. Seventy-five characters make you take it.
+== insight ==
+Limits force priorities. A seller who can name the single reason people choose the product will write a better title, better ads and better images, because all three depend on the same answer.
+== prop_eyebrow ==
+Ads Autopilot · GEO Autopilot · Social Autopilot
+== prop_intro ==
+A clear listing makes every click cheaper. ToucHigh's Ads Autopilot builds on it:
+== prop_items ==
+- it runs your spend across Amazon, Meta and Google from one strategy, adjusted to ROAS;
+- it scores every creative concept for predicted performance before it goes live, as an estimate rather than a guarantee;
+- it handles creative fatigue and budget calls, so you can spend your time on the product.
+== prop_outro ==
+Book a 30-minute strategy call with your store URL and one competitor, and we'll go through your best sellers together.
+== faq ==
+Q: How long can an Amazon product title be now?
+A: Seventy-five characters including spaces, in all categories except media, since 27 July 2026. Item Highlights gives you up to 125 more characters in a separate field.
+Q: Will Amazon remove my listing if the title is too long?
+A: Amazon says listings stay active. Titles over the limit are gradually updated to a version its AI recommends.
+Q: Is Item Highlights searchable?
+A: Yes. Amazon describes it as searchable and says it's visible in search results and on product detail pages.
+Q: Can I change a title that Amazon's AI wrote?
+A: Yes. Sellers can edit titles and Item Highlights at any time, as long as the new text follows the rules.
+== note ==
+We wrote this because a title is now a decision instead of a keyword list, and it's better when the seller takes that decision, not an automatic rewrite.
