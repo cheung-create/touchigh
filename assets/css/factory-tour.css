@@ -10,8 +10,31 @@
 /* shell: the background stays put while a step scrolls */
 .ft.ic--intro .ic-shell::before,.ft.ic--intro .ic-shell::after{position:fixed}
 .ft.ic--intro .ic-shell{padding-bottom:clamp(12px,2.6vh,40px)}
-.ft.ic--intro .ic-introbar{position:static}
-.ft .ic-introbar .ic-langsel{margin-left:0;margin-right:0;margin-inline:auto 0;padding-right:30px;text-overflow:ellipsis;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF934D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center/12px}
+.ft.ic--intro .ic-introbar{position:static;background:none;gap:12px}
+/* top bar: it stands on the page's own ground, and its three controls are one kind of button */
+.ft .ic-introbar :is(.ic-langsel,.ic-skip,.ic-case select){height:40px;padding-block:0;border:1px solid rgba(255,255,255,.16);border-radius:999px;background-color:transparent;font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.9);box-shadow:none;transition:border-color .2s,background-color .2s,color .2s}
+.ft .ic-introbar :is(.ic-langsel,.ic-skip,.ic-case select):is(:hover,:open){border-color:rgba(255,255,255,.4);background-color:rgba(255,255,255,.05);color:#fff}
+.ft .ic-introbar :is(.ic-langsel,.ic-case select){field-sizing:content;padding-inline:16px 34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B4A9A4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:13px;text-overflow:ellipsis}
+.ft[dir="rtl"] .ic-introbar :is(.ic-langsel,.ic-case select),[dir="rtl"] .ft .ic-introbar :is(.ic-langsel,.ic-case select){background-position:left 13px center}
+.ft .ic-introbar .ic-langsel{margin:0;margin-inline-start:auto;max-width:190px}
+.ft .ic-introbar .ic-skip{padding-inline:16px 14px}
+.ft .ic-introbar .ic-case{gap:12px;margin-inline-start:8px;font-family:inherit;font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ic-w3)}
+.ft .ic-introbar .ic-case::before{content:"";width:1px;height:18px;margin-inline-end:8px;background:rgba(255,255,255,.18)}
+/* the open lists: dark like the page. The options carry their own colours: a browser's own list has a white ground, on which white text cannot be read */
+.ft .ic-introbar select{color-scheme:dark}
+.ft .ic-introbar select option{font-weight:500;color:#fff;background-color:#241E1B}
+@supports (appearance:base-select){@media (min-width:701px) and (hover:hover){
+.ft .ic-introbar :is(.ic-langsel,.ic-case select),.ft .ic-introbar :is(.ic-langsel,.ic-case select)::picker(select){appearance:base-select}
+.ft .ic-introbar :is(.ic-langsel,.ic-case select){display:inline-flex;align-items:center;min-width:0;min-height:0}
+.ft .ic-introbar select::picker-icon{display:none}
+.ft .ic-introbar select::picker(select){margin-block-start:8px;padding:6px;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:#241E1B;box-shadow:0 24px 60px rgba(0,0,0,.5);color:#fff}
+.ft .ic-introbar .ic-langsel::picker(select){position-area:block-end span-inline-start}
+.ft .ic-introbar .ic-langsel:open::picker(select){display:grid;grid:repeat(9,auto)/auto-flow minmax(132px,1fr)}
+.ft .ic-introbar select option{display:flex;align-items:center;gap:10px;min-height:36px;padding:0 14px;border-radius:10px;font-size:13.5px;background-color:transparent;color:rgba(255,255,255,.8);cursor:pointer}
+.ft .ic-introbar select option:is(:hover,:focus-visible){background-color:rgba(255,255,255,.08);color:#fff;outline:none}
+.ft .ic-introbar select option:checked{color:var(--ic-mint);font-weight:700}
+.ft .ic-introbar select option::checkmark{display:none}
+}}
 .ft .ft-i{display:inline-flex;flex:none}
 .ft .ft-i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ft .ic-skip .ft-i svg{width:14px;height:14px;stroke-width:2}
@@ -468,7 +491,8 @@
 /* phones: one column, tap instead of wires */
 @media (max-width:700px){
 .ft.ic--intro .ic-shell{padding:12px 12px 76px}
-.ft .ic-introbar .ic-langsel{margin:0;padding-left:10px;padding-right:23px;background-position:right 9px center}
+.ft .ic-introbar .ic-case{margin:0}.ft .ic-introbar .ic-case::before{content:none}
+.ft .ic-introbar .ic-case select{padding-inline:14px 30px}.ft .ic-introbar .ic-langsel{width:auto;max-width:128px;margin:0;padding-inline:12px 26px;background-position:right 10px center}.ft[dir="rtl"] .ic-introbar .ic-langsel,[dir="rtl"] .ft .ic-introbar .ic-langsel{background-position:left 10px center}
 .ft .ic-steps li{font-size:0}.ft .ic-steps li.is-on{font-size:10.5px}
 .ft .ic-steps li.is-on .ft-step{white-space:nowrap;transform:translateX(var(--dx,0))}
 .ft .ic-stage{padding:18px 14px 16px;border-radius:18px}

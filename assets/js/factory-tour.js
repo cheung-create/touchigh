@@ -1122,12 +1122,16 @@
     var VIEW = [viewPeers, viewStrategy, viewContent, viewCalendar, viewChat, viewLead];
 
     /* ---------- controls ---------- */
-    choice(sel, function () { S.id = sel.value; delete S.by[S.id]; go(1); });   /* chosen again = played again */
+    choice(sel, function () {
+      S.id = sel.value; delete S.by[S.id]; go(1);
+      later(function () { if (document.activeElement === sel) focus(stage.querySelector('.ic-qt')); }, 60);   /* a closing list takes the focus back: the arrow keys turn steps again */
+    });   /* chosen again = played again */
     stage.addEventListener('click', function (e) { if (e.detail && Date.now() - arrived < 350) { e.preventDefault(); e.stopPropagation(); } }, true);   /* the second half of a double click */
     shut.addEventListener('click', function () { close(); });
 
     function onKey(e) {
       if (document.querySelector('.thlf-back, .calendly-overlay')) return;
+      if (e.target.tagName === 'OPTION') return;   /* an open list in the top bar: Escape and the arrows are its own */
       if (e.key === 'Escape') { if (drop && layer.classList.contains('is-drag')) drop(); else close(); return; }
       if (e.key === 'Tab' && !('inert' in HTMLElement.prototype)) {   /* older browsers: keep Tab inside */
         var f = [].filter.call(document.querySelectorAll('.ft button:not(:disabled),.ft select,.ft a[href]'), function (n) { return n.offsetParent; });
