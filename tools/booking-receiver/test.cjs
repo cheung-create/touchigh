@@ -23,7 +23,7 @@ const IPHONE = { ...PHONE, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 l
 const WECHAT = { ...PHONE, userAgent: 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36 MicroMessenger/8.0' };
 const DESK = { viewport: { width: 1280, height: 800 } };
 
-let failed = 0, port = 0, rx = null, log = '', lose = 0, errcode = 0;   // lose: replies that get lost on the way; errcode: what the group answers
+let failed = 0, port = 0, rx = null, log = '', lose = 0, errcode = 0, wecom = true; const straight = [];   // lose: replies that get lost on the way; errcode: what the group answers
 const group = [];
 const ok = (what, yes) => { if (!yes) failed++; console.log(yes ? 'ok   ' : 'FAIL ', what); };
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -52,6 +52,10 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
   execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-days', '2', '-subj', '/CN=touchigh.com', '-keyout', path.join(TMP, 'k.pem'), '-out', path.join(TMP, 'c.pem')], { stdio: 'ignore' });
   const web = https.createServer({ key: fs.readFileSync(path.join(TMP, 'k.pem')), cert: fs.readFileSync(path.join(TMP, 'c.pem')) }, (q, r) => {
     let p = decodeURIComponent(q.url.split('?')[0]);
+    if (q.headers.host === 'qyapi.weixin.qq.com') {   // stands in for the real group: takes what a page posts straight to it, and like the real one lets no page read the answer
+      if (!wecom) { q.socket.destroy(); return; }
+      let b = ''; q.on('data', d => b += d); q.on('end', () => { straight.push({ url: q.url, method: q.method, type: q.headers['content-type'], ...JSON.parse(b) }); r.writeHead(200, { 'content-type': 'application/json' }); r.end('{"errcode":0}'); }); return;
+    }
     if (p === '/api/booking') {
       if (/touchigh\.ai/.test(q.headers.host)) { r.writeHead(405); r.end(); return; }   // GitHub Pages takes no form
       const on = http.request({ port, host: '127.0.0.1', path: q.url, method: q.method, headers: { ...q.headers, 'x-real-ip': q.socket.remoteAddress } }, a => { if (lose > 0) { lose--; a.resume(); q.socket.destroy(); return; } r.writeHead(a.statusCode, a.headers); a.pipe(r); });
@@ -60,7 +64,7 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     if (p.endsWith('/')) p += 'index.html';
     fs.readFile(path.join(/touchigh\.com/.test(q.headers.host) ? COM : ROOT, p), (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(p)] || 'application/octet-stream' }); r.end(e ? '' : d); });
   });
-  const at = await listen(web), here = ['touchigh.com', 'www.touchigh.com', 'touchigh.ai', 'localhost'].map(h => `MAP ${h} 127.0.0.1:${at}`).join(', ');
+  const at = await listen(web), here = ['touchigh.com', 'www.touchigh.com', 'touchigh.ai', 'localhost', 'qyapi.weixin.qq.com'].map(h => `MAP ${h} 127.0.0.1:${at}`).join(', ');
 
   const browser = await chromium.launch({
     ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' }),
@@ -78,10 +82,6 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     if (!form) return p;
     await p.waitForSelector('.thbf form', { timeout: 5000 });
     return p;
-  };
-  const opens = async (url, more) => {   // what the booking button opens when the form is not offered
-    let gone = ''; const p = await visit(url, more, async (l, q) => { q.context().on('request', r => { if (r.isNavigationRequest() && !/touchigh/.test(new URL(r.url()).host)) gone = r.url(); }); await l.click(); }, false);
-    await until(() => gone); return gone + (await p.locator('.thbf').count().catch(() => 0) ? ' and the form' : '');
   };
   const fill = async (p, company) => {
     await p.fill('#thbf-name', '测试'); await p.fill('#thbf-phone', '138 0000 0000');
@@ -105,11 +105,29 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     put('zh/privacy/index.html', '没有这句话', ''); let stopped = false; try { build(CN, EDITS); } catch (x) { stopped = /0 times instead of once/.test(x.stderr); }
     ok('an edit whose text is no longer there stops the build', stopped);
 
-    // before the receiver runs, and while it could not tell anybody: the questionnaire, as before
-    ok('no receiver: touchigh.com opens the questionnaire', (await opens('https://touchigh.com/', DESK)) === SURVEY);
-    ok('no receiver: touchigh.ai opens the questionnaire, on phones too', (await opens('https://touchigh.ai/', IPHONE)) === SURVEY);
+    // no receiver yet: the page posts to the group itself
+    const direct = async (url, more, company) => { const q = await visit(url, more); await fill(q, company); await q.click('.thbf-send'); await q.waitForSelector('.thbf-end, .thbf-fail:visible', { timeout: 5000 }); return q; };
+    const thanked = async q => (await q.locator('.thbf-end h2').count()) === 1;
+    let d = await direct('https://touchigh.com/', DESK, '示例五金厂'), g = straight[0], s = await sent(d);
+    ok('no receiver, touchigh.com: the group gets the booking from the page, once', await thanked(d) && straight.length === 1 && g.method === 'POST' && g.msgtype === 'text' && /^\/cgi-bin\/webhook\/send\?key=[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(g.url));
+    ok('in words the colleagues can use', /^官网新预约，请在 1 个工作日内联系\n称呼：测试\n手机号：138 0000 0000\n公司：示例五金厂\n主营产品：卫浴扶手\n(.+\n)*提交时间：\d\d\/\d\d \d\d:\d\d\n来自页面：touchigh\.com\/$/.test(g.text.content));
+    ok('and Baidu Tongji and the own tracker count it once', n(s.baidu, '_trackPageview /booking/sent/') === 1 && n(s.baidu, '_trackEvent booking generate_lead nav') === 1 && n(s.own, 'generate-lead-nav') === 1 && !/138|测试|示例|扶手/.test(JSON.stringify(s)));
+    d = await direct('https://touchigh.ai/', IPHONE, '示例灯具厂'); s = await sent(d);
+    ok('no receiver, touchigh.ai on a phone in the mainland: sent, and counted by the own tracker', await thanked(d) && straight.length === 2 && s.own.filter(x => /^generate-lead-/.test(x)).length === 1);
+    const abroad = await visit('https://touchigh.ai/zh-hant/', { ...DESK, timezoneId: 'Asia/Singapore' });
+    const ga = await abroad.waitForSelector('script[src^="https://www.googletagmanager.com/gtag/js?id=G-"]', { state: 'attached', timeout: 8000 }).then(() => true, () => false);
+    await fill(abroad, '示例家具廠'); await abroad.click('.thbf-send'); await abroad.waitForSelector('.thbf-end');
+    ok('no receiver, touchigh.ai from abroad: sent, and Google Analytics gets generate_lead once', straight.length === 3 && ga && (await sent(abroad)).all.filter(x => x === 'generate_lead {"location":"nav","form":"booking"}').length === 1);
+    d = await direct('https://localhost/', DESK, '示例'); ok('from any other host the message is marked 【测试】', straight.length === 4 && straight[3].text.content.startsWith('【测试】官网新预约'));
+    d = await visit('https://touchigh.com/', DESK); await fill(d, '机器人'); await d.evaluate(() => { document.querySelector('.thbf-hp input').value = 'x'; }); await d.click('.thbf-send'); await d.waitForSelector('.thbf-end');
+    ok('a robot that fills the hidden field is not sent and not counted', straight.length === 4 && !(await sent(d)).all.some(x => x.startsWith('generate_lead')));
+    d = await visit('https://touchigh.com/', DESK); await fill(d, '长'.repeat(60)); await d.fill('#thbf-product', '长'.repeat(80)); await d.click('.thbf-more, summary').catch(() => {}); await d.click('.thbf-send'); await d.waitForSelector('.thbf-end');
+    ok('a long booking stays under the 2048 bytes 企业微信 takes', Buffer.byteLength(straight[4].text.content) <= 2048);
+    wecom = false; d = await direct('https://touchigh.com/', DESK, '示例泵厂'); s = await sent(d);
+    ok('企业微信 not reachable: not counted, what was typed stays, the questionnaire is offered', !(await thanked(d)) && straight.length === 5 && !s.all.some(x => x.startsWith('generate_lead')) && (await d.inputValue('#thbf-company')) === '示例泵厂' && await d.isVisible('.thbf-alt'));
+    wecom = true; await d.click('.thbf-send'); await d.waitForSelector('.thbf-end'); ok('and a second try goes through', straight.length === 6);
     await receiver({ WECOM_WEBHOOK: '' });
-    ok('receiver without the address of the group: the questionnaire', (await opens('https://touchigh.com/', DESK)) === SURVEY);
+    d = await direct('https://touchigh.com/', DESK, '示例'); ok('receiver without the address of the group: the page posts itself', await thanked(d) && straight.length === 7 && rows().length === 0);
     await receiver({ WECOM_WEBHOOK: hook, WECOM_MENTION: '13900000000' });
 
     // touchigh.com, computer
@@ -151,6 +169,8 @@ async function receiver(env) {   // null = stopped; started the way BOOKING-API-
     // only Chinese pages use the form
     const cal = async url => { const q = await visit(url, DESK, async (l, x) => { await x.evaluate(() => { window.__cal = []; window.Calendly = { initPopupWidget: o => window.__cal.push(o.url) }; }); await l.click(); }, false, false); return (await q.evaluate(() => window.__cal.length)) === 1 && !(await q.locator('.thbf').count()); };
     ok('English, Japanese and Arabic pages still open Calendly, with the receiver running', (await Promise.all(['https://touchigh.ai/ja/', 'https://touchigh.ai/ar/', 'https://touchigh.ai/blog/en/', 'https://touchigh.com/blog/en/', 'https://touchigh.com/?lang=en'].map(cal))).every(Boolean));
+
+    ok('with the receiver running the page posts nothing to the group itself', straight.length === 7);
 
     // things visitors do: double click, select text past the edge, paste a number from the contacts, correct a typo
     await receiver({ WECOM_WEBHOOK: hook });

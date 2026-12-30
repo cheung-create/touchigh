@@ -13,7 +13,7 @@
  *   - every booking, Log in, blog and paper link: one tap sends exactly one GA event, with a location
  *   - booking opens the questionnaire named in lead-form.js (or, when it names none, the WeCom form popup) on Chinese
  *     pages and the Calendly popup on all other pages; from a phone browser the questionnaire opens in the same tab.
- *     When the receiver (SUBMIT_URL in lead-form.js) answers, Chinese pages open our own form instead
+ *     With PUSH set in lead-form.js, or when the receiver (SUBMIT_URL) answers, Chinese pages open our own form instead
  *   - on touchigh.com the booking events reach both the China team's tracker and Baidu Tongji
  * Nothing leaves the machine: other hosts are blocked and Calendly is a stub. Exit code 1 on any failure.
  * CHROME_PATH overrides the browser (default: the installed Google Chrome).
@@ -28,7 +28,8 @@ const OTHERS = ['/supplier-ai-visibility/', '/amazon-ads-autopilot/?lang=en', '/
 const WIDTHS = [360, 390, 430, 768, 1024, 1280];
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const CALENDLY = 'window.Calendly={initPopupWidget:function(o){(window.__cal=window.__cal||[]).push(o.url)}};';
-const SURVEY = (/WEB_FORM_URL = '([^']*)'/.exec(fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8')) || [])[1] || '';
+const LF = fs.readFileSync(path.join(ROOT, 'assets/js/lead-form.js'), 'utf8'), OWN = /var PUSH = '[^']+'/.test(LF);
+const SURVEY = (/WEB_FORM_URL = '([^']*)'/.exec(LF) || [])[1] || '';
 const failures = [];
 
 const server = http.createServer((req, res) => {
@@ -182,7 +183,7 @@ async function checkClicks(page, base, url) {
   if (!out.some(r => r.want === 'book_call_click')) failures.push(`${url}: no booking link found`);
   for (const r of out) {
     if (r.bad) failures.push(`${url}: "${r.text}" ${r.bad}`);
-    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the questionnaire' : 'Calendly'}`);
+    if (r.popup && r.popup !== (zh ? 'form' : 'calendly')) failures.push(`${url}: "${r.text}" opens ${r.popup}, expected ${zh ? 'the form or questionnaire' : 'Calendly'}`);
   }
   return out.length;
 }
@@ -193,9 +194,9 @@ async function checkPhoneBooking(browser, base, url, up) {
   if (up) await page.context().route('https://touchigh.com/api/booking', r => r.fulfill({ json: { ok: true }, headers: { 'access-control-allow-origin': '*' } }));
   const left = page.waitForRequest(r => r.isNavigationRequest() && !r.url().startsWith(base + url), { timeout: 5000 }).then(r => r.url(), () => 'nothing');
   await page.goto(base + url);
-  await page.waitForTimeout(up ? 500 : 150);
+  await page.waitForTimeout(up ? 500 : 150);   // a visitor may tap before the receiver has answered
   await page.evaluate(() => document.querySelector('a[href*="calendly.com/a-touchigh"]').click());
-  if (up) {
+  if (up || OWN) {
     if (!await page.waitForSelector('.thbf form', { timeout: 3000 }).then(() => true, () => false)) failures.push(`${url}: our own booking form does not open in a phone browser`);
     return;
   }

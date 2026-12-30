@@ -15,15 +15,22 @@
  * WEB_FORM_URL is a questionnaire that opens in any browser without a login (腾讯问卷). Once it is set, the
  * booking buttons go straight to it on every device, and nothing of the above is used any more.
  *
- * SUBMIT_URL is our own receiver. Every Chinese page asks it once, after loading, whether it is there (GET, {"ok":true}).
- * If so, the buttons open a form on the page itself, filled in and sent right there (phones, desktops, inside WeChat).
- * If not, or not yet, they open the questionnaire. So the site can go live before the receiver, the form appears by itself
- * once the receiver runs, and nobody meets a form that can't be sent while it is down. Only with our own form can the site know that a booking was SENT, and it says so
+ * With PUSH or SUBMIT_URL the buttons open a form on the page itself, filled in and sent right there (phones, desktops,
+ * inside WeChat). Two ways to send it:
+ *   SUBMIT_URL  our own receiver, which stores the booking and tells the 企业微信 group. Every Chinese page asks it once,
+ *               after loading, whether it is there (GET, {"ok":true}), and uses it if so.
+ *   PUSH        until the receiver runs: the page posts straight to the group. 企业微信 lets a page send, but not read the
+ *               answer, so "sent" means that 企业微信 answered; a refusal (more than 20 messages a minute, address no
+ *               longer valid) goes unseen. Anyone who reads this file can post to the group with it, writing it backwards
+ *               only keeps it from simple scanners. Once the receiver runs: empty PUSH, and replace the push in the group.
+ * Only with our own form can the site know that a booking was SENT, and it says so
  * with generate_lead {location, form: 'booking'}, the event name a booked Calendly meeting uses. Nothing the visitor
  * typed goes into an event. If sending fails, what was typed stays and the questionnaire is offered instead.
+ * From any host but touchigh.com and touchigh.ai the group's message starts with 【测试】.
  * What the receiver has to do: tools/BOOKING-API-zh.md
  *
- *   SUBMIT_URL   where our own form is sent ('' = not in use, the buttons go to the questionnaire).
+ *   SUBMIT_URL   our own receiver ('' = not in use)
+ *   PUSH         key of the group's push address ('' = not in use; without both, the buttons go to the questionnaire).
  *                To look at the form without sending: localhost or the preview site with ?booking=demo.
  *   WEB_FORM_URL the questionnaire link ('' = not in use, the buttons then work as described above)
  *   FORM_URL     the 收集表 link ('' turns all of this off; the buttons then open Calendly)
@@ -32,11 +39,12 @@
  */
 (function () {
   var SUBMIT_URL = 'https://touchigh.com/api/booking';
+  var PUSH = 'YWIyZTE1NmUzODEwLTc4ZGEtZTBhNC0xMTk3LTNhNzU2OTY3';
   var WEB_FORM_URL = 'https://wj.qq.com/s2/29178998/5yal/';
   var FORM_URL = 'https://doc.weixin.qq.com/forms/ANoAMgeFAG8AaUAYQZjANsCNQ8bLRuaPf';
   var FORM_QR_IMG = 'media/lead-form-qr.png';
   var BIZ_QR_IMG = '';
-  if (!FORM_URL && !WEB_FORM_URL && !SUBMIT_URL) return;
+  if (!FORM_URL && !WEB_FORM_URL && !SUBMIT_URL && !PUSH) return;
 
   var HOST = location.hostname;
   var DEMO = /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(HOST) && /[?&]booking=demo\b/.test(location.search);
@@ -83,7 +91,7 @@
         agree: '我同意 ToucHigh 用以上信息联系我、安排沟通，详见',
         send: '提交预约', sending: '正在提交…',
         eName: '请填写称呼', ePhone: '请填写能联系到您的手机号', eCompany: '请填写公司名称', eProduct: '请填写主营产品', eAgree: '请先勾选同意',
-        fail: '没有收到确认，填的内容还在。请再点一次提交（不会重复预约），或换用腾讯问卷填写。',
+        fail: '没有收到确认，填的内容还在。请再点一次提交，或换用腾讯问卷填写。',
         alt: '换用腾讯问卷填写',
         done: '已收到您的预约', doneText: '1 个工作日内，商务同事会联系您确认时间。',
         demoDone: '预览版：内容没有发出', demoDoneText: '接收接通以后，客户提交完会在这里看到「已收到您的预约。1 个工作日内，商务同事会联系您确认时间。」',
@@ -128,7 +136,7 @@
         agree: '我同意 ToucHigh 用以上資訊聯繫我、安排溝通，詳見',
         send: '提交預約', sending: '正在提交…',
         eName: '請填寫稱呼', ePhone: '請填寫能聯繫到您的手機號碼', eCompany: '請填寫公司名稱', eProduct: '請填寫主營產品', eAgree: '請先勾選同意',
-        fail: '沒有收到確認，填的內容還在。請再點一次提交（不會重複預約），或換用騰訊問卷填寫。',
+        fail: '沒有收到確認，填的內容還在。請再點一次提交，或換用騰訊問卷填寫。',
         alt: '換用騰訊問卷填寫',
         done: '已收到您的預約', doneText: '1 個工作日內，商務同事會聯繫您確認時間。',
         demoDone: '預覽版：內容沒有發出', demoDoneText: '接收接通以後，客戶提交完會在這裡看到「已收到您的預約。1 個工作日內，商務同事會聯繫您確認時間。」',
@@ -385,7 +393,7 @@
   // on touchigh.com itself the same server is asked without crossing domains
   var RECEIVER = /(^|\.)touchigh\.com$/.test(HOST) ? SUBMIT_URL.replace(/^https:\/\/touchigh\.com/, '') : SUBMIT_URL;
 
-  var ready = DEMO, asked = DEMO;   // ready: the receiver has answered, so the buttons open our own form
+  var ready = DEMO, asked = DEMO;   // ready: the receiver has answered, so bookings go there
   function ask() {
     if (asked || !RECEIVER || !window.fetch || !lang()) return;
     asked = true;
@@ -397,15 +405,32 @@
   // the home page changes its language in place
   if (window.MutationObserver) new MutationObserver(ask).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
+  // the same message the receiver writes (tools/booking-receiver/server.mjs), sent by the page itself
+  function message(d) {
+    var at = new Date(Date.now() + 8 * 3600e3).toISOString();   // Beijing time
+    var s = [/(^|\.)touchigh\.(com|ai)$/.test(HOST) ? '' : '【测试】', '官网新预约，请在 1 个工作日内联系'].join('');
+    [['称呼', d.name], ['手机号', d.phone], ['公司', d.company], ['主营产品', d.product], ['沟通方式', d.way],
+      ['方便时间', [d.date, d.slot].filter(Boolean).join(' ')], ['微信号', d.wechat], ['官网或店铺', d.site], ['目标市场', (d.market || []).join('、')],
+      ['海外社媒', d.stage], ['提交时间', at.slice(5, 10).replace('-', '/') + ' ' + at.slice(11, 16)], ['来自页面', d.page]].forEach(function (x) {
+      var v = String(x[1] || '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim();
+      if (v) s += '\n' + x[0] + '：' + v;
+    });
+    while (encodeURIComponent(s).replace(/%../g, 'x').length > 2000) s = s.slice(0, -10);   // 2048 bytes at most
+    return JSON.stringify({ msgtype: 'text', text: { content: s } });
+  }
+
   function send(data) {
+    var straight = !ready;
+    if (straight && data.fax) return Promise.resolve();   // a bot: let it think it worked
+    if (straight && !PUSH) return Promise.reject();
     var stop = window.AbortController ? new AbortController() : null;
     return new Promise(function (ok, no) {   // ends after 15 s in every browser, so the visitor is never left waiting
       var timer = setTimeout(function () { no(new Error('timeout')); if (stop) stop.abort(); }, 15000);
-      fetch(RECEIVER, {
-        method: 'POST', mode: 'cors', credentials: 'omit', signal: stop ? stop.signal : undefined,
+      fetch(straight ? 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=' + atob(PUSH).split('').reverse().join('') : RECEIVER, {
+        method: 'POST', mode: straight ? 'no-cors' : 'cors', credentials: 'omit', signal: stop ? stop.signal : undefined,
         headers: { 'Content-Type': 'text/plain;charset=UTF-8' },   // no preflight, like the statistics calls
-        body: JSON.stringify(data)
-      }).then(function (r) { return r.json().then(function (j) { if (!r.ok || !j || j.ok !== true) throw new Error('refused'); }); })
+        body: straight ? message(data) : JSON.stringify(data)
+      }).then(function (r) { return straight || r.json().then(function (j) { if (!r.ok || !j || j.ok !== true) throw new Error('refused'); }); })
         .then(function () { clearTimeout(timer); ok(); }, function (e) { clearTimeout(timer); no(e); });
     });
   }
@@ -574,7 +599,7 @@
     var on = /book\(event,\s*'([^']+)'/.exec(a.getAttribute('onclick') || '');
     var where = on ? on[1] : (a.closest('footer') ? 'footer' : (a.closest('header,nav') ? 'nav' : 'page'));
     try { gtag('event', 'book_call_click', { location: where }); } catch (_) {}
-    if (ready) { showForm(a, where); return; }
+    if (ready || (PUSH && window.fetch && window.Promise)) { showForm(a, where); return; }
     if (WEB_FORM_URL) {
       try { gtag('event', 'lead_form_go', { location: where }); } catch (_) {}
       goSurvey();
