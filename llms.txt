@@ -19,6 +19,12 @@ Positioning: "Go global on social. Get leads with ToucHigh." Evidence before you
 - [Supplier visibility in ChatGPT and AI search](https://touchigh.ai/supplier-ai-visibility/) (English: https://touchigh.ai/supplier-ai-visibility/?lang=en): for Chinese factories and B2B suppliers. GEO Autopilot audits where a factory is invisible across ChatGPT, Perplexity, Google AI Overviews, Gemini and Copilot, writes and ships the fixes (pages, answers, entity data) and GEO articles, scores concepts before publishing and tracks AI-citation share; ToucHigh PRO turns the visibility into outbound conversations.
 - [Amazon ads autopilot](https://touchigh.ai/amazon-ads-autopilot/) (English: https://touchigh.ai/amazon-ads-autopilot/?lang=en): for Amazon sellers selling into the US. Ads Autopilot runs spend across Amazon, Meta and Google from one strategy, auto-adjusted to ROAS, handles creative-fatigue and budget calls, and scores creative concepts before they go live (predicted scores are a proxy, not a guarantee).
 
+## Chinese pages (the Chinese home page is short; these hold the detail that other languages keep on the home page)
+
+- [服务内容](https://touchigh.ai/services/): what the monthly service covers, how each platform is used, and the team behind the account manager
+- [AI 引擎](https://touchigh.ai/ai-engine/): how the engine plans each month, with product screenshots and recordings
+- [为什么工厂要做海外社媒](https://touchigh.ai/why-social/): why factories need overseas social media, and the cost of doing it in-house
+
 ## Who it is for
 
 Chinese SMEs and cross-border e-commerce sellers who have the product and the price but lack trusted US visibility. ToucHigh gives them a native-English AI-search and social presence that reads like a local US brand, driven by data rather than guesswork.

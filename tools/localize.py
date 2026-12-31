@@ -18,7 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from site_config import L, ORDER, NEW_LANGS, SITE, STATIC_PAGES, page_url, CODE2HL  # noqa: E402
+from site_config import L, ORDER, NEW_LANGS, SITE, STATIC_PAGES, ZH_PAGES, page_url, CODE2HL  # noqa: E402
 import langmenu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -134,6 +134,9 @@ def map_path(path, hl):
     for page, p in STATIC_PAGES.items():
         if base == p:
             return page_url(page, hl) + frag
+    for page, p in ZH_PAGES.items():
+        if base == p:
+            return page_url(page, hl) + frag if hl.startswith("zh") else page_url("home", hl) + (frag or "#" + page)
     for lp in ("privacy", "terms", "data-deletion"):
         if base in ("/%s/" % lp, "/zh/%s/" % lp, "/zh-hant/%s/" % lp):
             if hl == "zh-Hans":
@@ -162,12 +165,18 @@ def tr(tm, text):
 
 
 def side(body, hl):
-    """Take out the parts this language does not show: data-no-zh is not on Chinese pages, data-zh-only is only there."""
-    rx = re.compile(r"<([a-zA-Z][a-zA-Z0-9]*)\b[^<>]*\s%s(?=[\s>])[^<>]*>" % ("data-no-zh" if hl.startswith("zh") else "data-zh-only"))
+    """Take out the parts this language does not show: data-no-zh is not on Chinese pages, data-zh-only is only there,
+    data-zh-page is on Chinese pages of its own (zh_pages.py) and not on the Chinese home page."""
+    return cut(body, "(?:data-no-zh|data-zh-page)" if hl.startswith("zh") else "data-zh-only")
+
+
+def cut(body, marks):
+    """The page without the elements that carry one of these marks, and without the marks themselves."""
+    rx = re.compile(r"<([a-zA-Z][a-zA-Z0-9]*)\b[^<>]*\s%s(?=[\s>])[^<>]*>" % marks)
     while True:
         m = rx.search(body)
         if not m:
-            return re.sub(r"(<[^<>]*?)\sdata-(?:no-zh|zh-only)(?=[\s>])", r"\1", body)
+            return re.sub(r"<[a-zA-Z][^<>]*>", lambda t: re.sub(r"\sdata-(?:no-zh|zh-only|zh-page)(?=[\s>])", "", t.group(0)), body)
         body = body[:m.start()] + body[find_close(body, m.group(1), m.end())[1]:].lstrip("\n")
 
 

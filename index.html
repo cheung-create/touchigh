@@ -175,8 +175,9 @@ a:hover{color:#9A4600}
 }
 </style>
 <style id="th-zh">
-/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
-html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. data-zh-page: Chinese visitors find it on a page of its own, not on the home page
+   (tools/zh_pages.py). tools/localize.py leaves out of the pages it writes what does not belong there */
+html[lang^="zh"] :is([data-no-zh],[data-zh-page]):not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
 html[lang^="zh"] .m-nosub{margin-bottom:28px}
 html[lang^="zh"] #leadership h2{word-break:keep-all}
 html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
@@ -223,23 +224,30 @@ html[lang^="zh"].mjs .th-faq:not(.m-allq){display:none}
 html[lang^="zh"].mjs .th-faq:not(.m-allq)+.m-more{display:block;margin:24px auto 0;min-height:48px;padding:8px 28px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 }
 html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:2px}
-.th .z-fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.z-fs>div{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:14px 16px;align-items:center;padding:24px;border-radius:24px;background:#1D1D1D;color:#FFFFFF}
-.z-fs img{width:84px;height:84px;border-radius:18px;object-fit:cover}.z-fs h3{font-size:19px;font-weight:700;line-height:1.3}.z-fs h3 span{font-size:16px;font-weight:600}.z-fs h3+p{margin-top:4px;font-size:14px;font-weight:600;color:#FF934D}
-.z-fs .z-bio{grid-column:1/-1;align-self:start;font-size:15px;line-height:1.7;color:#E9DFDA}.z-fs a{grid-column:1/-1;justify-self:start;align-self:end;border-bottom:1px solid #8A7F7A;font-size:14px;font-weight:600;color:#FFFFFF}.z-fs a:hover{color:#FF934D}
 .th .z-badges{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;line-height:1.55;font-weight:500}
 .z-badges li{position:relative;padding-inline-start:18px}.z-badges li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FF934D}
+/* a link from a part of the short page to the page that tells all of it */
+.th .z-go{margin-top:22px;font-size:16px;font-weight:600;line-height:1.5}.z-go a{border-bottom:2px solid #FF934D;padding-bottom:2px}#engine .z-go a{color:#FFFFFF}#engine .z-go a:hover{color:#FF934D}
+.z-lead .z-go{margin-top:10px}
+/* the pages that hold the rest (tools/zh_pages.py) */
+.zs-top{order:-1;display:flex;gap:8px;width:100%;max-width:1200px;margin:0 auto;padding:18px clamp(20px,4vw,40px);font-size:14px;color:#726965}.zs-top a{color:#726965}.zs-top a:hover{color:#9A4600}
+.zs-more{order:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%;max-width:1200px;margin:0 auto;padding:clamp(32px,4vw,48px) clamp(20px,4vw,40px);font-size:15px}
+.zs-more b{margin-inline-end:8px;font-weight:700}.zs-more a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid #D0C4BF;border-radius:999px;font-weight:600}.zs-more a:hover{border-color:#1D1D1D}
+.th .zs-lead{max-width:44em;margin:18px auto 0;font-size:15px;line-height:1.75;color:#D0C4BF}
+.th-navlinks a[aria-current]{font-weight:700}
+html[lang^="zh"] .zs>section{order:0!important}
+html[lang^="zh"] .zs>.m-final{order:2!important}
 @media (min-width:768px){
   html[lang^="zh"] #main>section{scroll-margin-top:24px}
   html[lang^="zh"] #main>section{padding-block:clamp(56px,6vw,84px)!important}
   html[lang^="zh"] #main>#top{padding-block:clamp(40px,4vw,60px) clamp(48px,5vw,72px)!important}
   html[lang^="zh"] #main>#leadership{padding-top:0!important}html[lang^="zh"] #main>.m-final{padding-top:0!important}
   html[lang^="zh"] #main .m-head,.z-dark{margin-bottom:clamp(28px,3vw,40px)!important}
-  html[lang^="zh"] #main h2{font-size:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #main h2,html[lang^="zh"] #main.zs h1{font-size:clamp(28px,3vw,40px)!important}
   html[lang^="zh"] #top .z-h{margin-top:clamp(44px,5vw,68px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px}
   html[lang^="zh"] #top .z-h p{margin:0}
   html[lang^="zh"] #top .m-steps{margin-top:24px!important}html[lang^="zh"] #top .m-steps li>span:not(:last-child){text-wrap:balance}
-  html[lang^="zh"] #engine .m-case{margin:0!important}
+  html[lang^="zh"] #main:not(.zs) #engine .m-case{margin:0!important}
   html[lang^="zh"] #pricing .m-mods{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%!important}
   html[lang^="zh"] #pricing .m-mods>div>div{grid-template-columns:154px minmax(0,1fr) 22px!important}
   html[lang^="zh"] #faq>div{display:block!important}
@@ -249,7 +257,6 @@ html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:
 @media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
 @media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
-@media (min-width:768px) and (max-width:959px){.z-fs>div{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;padding:20px}}
 @media (max-width:959px){html[lang^="zh"] #pricing .m-mods{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
 </style>
@@ -355,8 +362,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 /* .tight: the folded header is still too wide for the screen, so the booking button moves into the menu */
 .th-head.tight .th-headcta{display:none!important}
 @media (max-width:900px){.th-menu{display:inline-flex}.th-demo{grid-template-columns:minmax(0,1fr)}.th-game{min-height:0}}
-@media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head a[href="#top"] img{height:21px!important}.th-menu{width:38px;height:38px}}
-@media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head a[href="#top"] img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
+@media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head .th-logo img{height:21px!important}.th-menu{width:38px;height:38px}}
+@media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head .th-logo img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
 .th-game[aria-busy="true"] .th-game-b svg{animation:th-busy .7s ease-in-out infinite alternate}@keyframes th-busy{from{translate:-3px}to{translate:7px}}
 @media (prefers-reduced-motion:reduce){.th-game{transition:none}.th-game[aria-busy="true"]{opacity:.7}}
 </style>
@@ -366,7 +373,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=8" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=9" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 </head>
 <body>
@@ -377,10 +384,11 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- NAV -->
 <header class="th-head" style="position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.9); backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px); border-bottom: 1px solid #F2E6E0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); height: 68px; display: flex; align-items: center; gap: 44px">
-<a href="#top" aria-label="ToucHigh home" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
+<a class="th-logo" href="#top" aria-label="ToucHigh home" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
 <nav class="th-navlinks" id="th-nav" aria-label="Primary" style="align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
-<a href="#steps" data-href-zh="#steps" data-href-en="#services" style="color: #4D4541" data-zh="服务" data-en="Services">服务</a>
-<a href="#engine" style="color: #4D4541" data-zh="AI 引擎" data-en="AI engine">AI 引擎</a>
+<a href="/services/" data-href-zh="/services/" data-href-en="#services" style="color: #4D4541" data-zh="服务" data-en="Services">服务</a>
+<a href="/ai-engine/" data-href-zh="/ai-engine/" data-href-en="#engine" style="color: #4D4541" data-zh="AI 引擎" data-en="AI engine">AI 引擎</a>
+<a href="/why-social/" style="color: #4D4541" data-zh="为什么做社媒" data-zh-hant="為什麼做社媒" data-zh-only>为什么做社媒</a>
 <a href="#path" style="color: #4D4541" data-zh="" data-en="How we work" data-no-zh></a>
 <a href="#pricing" style="color: #4D4541" data-zh="价格" data-en="Price">价格</a>
 <a href="#faq" style="color: #4D4541" data-zh="常见问题" data-en="FAQ">常见问题</a>
@@ -416,8 +424,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <a class="th-btn" href="#pricing" style="display: inline-flex; align-items: center; height: 54px; padding: 0 26px; border-radius: 999px; border: 1px solid #D0C4BF; background: #FFFFFF; color: #1D1D1D; font-size: 16px; font-weight: 600" data-zh="看服务包和价格" data-en="See the package and price">看服务包和价格</a>
 </div>
 <div class="m-links" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; color: #726965">
-<a href="#demo" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600" data-no-zh><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><span data-zh="观看平台工作实景" data-en="Watch it work">观看平台工作实景</span></a>
-<span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF" data-no-zh></span>
+<a href="/ai-engine/#demo" data-href-zh="/ai-engine/#demo" data-href-en="#demo" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><span data-zh="观看平台工作实景" data-en="Watch it work">观看平台工作实景</span></a>
+<span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
 <a href="#engine" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span data-zh="自研 AI 引擎驱动" data-en="Powered by our own AI engine">自研 AI 引擎驱动</span></a>
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
 <a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" data-zh="得到国际顶级学术会议认可 ↗" data-en="Recognised by ACM SIGIR, a top international academic conference ↗" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">得到国际顶级学术会议认可 ↗</a>
@@ -503,6 +511,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <span style="margin-top: auto; padding-top: 14px; display: flex"><span style="display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; background: #FFC9AB; color: #1D1D1D; font-size: 12px; font-weight: 700; white-space: nowrap" data-zh="您的业务员" data-en="Your sales team">您的业务员</span></span>
 </li>
 </ol>
+<p class="z-go" data-zh-only><a href="/services/" data-zh-hant="服務全景、各平台打法和團隊配置 →">服务全景、各平台打法和团队配置 →</a></p>
 </div>
 </section>
 
@@ -536,7 +545,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 2 WHY -->
-<section id="why" aria-label="Why overseas social media" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
+<section id="why" aria-label="Why overseas social media" style="padding: clamp(80px, 9vw, 128px) 0" data-zh-page>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -648,7 +657,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <section id="engine" aria-label="Our own AI engine" style="background: #1D1D1D; color: #FFFFFF; padding: clamp(80px, 9vw, 128px) 0 clamp(64px, 7vw, 96px)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="z-h z-dark" data-zh-only><p class="z-eb" data-zh-hant="自研 AI 引擎">自研 AI 引擎</p><h2 data-zh-hant="每一帖都有來由，不是想到什麼發什麼。">每一帖都有来由，不是想到什么发什么。</h2></div>
-<div class="m-head" data-no-zh style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
+<div class="m-head" data-zh-page style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #D0C4BF"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="自研 AI 引擎" data-en="Our own AI engine">自研 AI 引擎</span></div>
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em; color: #FFFFFF" data-zh="策略是大脑，内容是手脚" data-en="Strategy is the brain, content is the hands">策略是大脑，内容是手脚</h2>
@@ -656,7 +665,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <p style="flex: 0 1 420px; font-size: 18px; line-height: 1.7; color: #D0C4BF" data-zh="" data-en="The engine handles data and strategy; people handle content and quality checks. We read competitors and buyers first, then decide what to post next month." data-no-zh></p>
 </div>
 
-<ol class="m-flow" data-no-zh aria-label="How each month is planned, in four steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
+<ol class="m-flow" data-zh-page aria-label="How each month is planned, in four steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
 <li style="position: relative; display: flex; flex-direction: column; padding: 28px; border-radius: 24px; background: #241E1B; border: 1px solid #413A36; min-width: 0">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FF934D; color: #1D1D1D; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800">1</span><span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 12px; font-weight: 700; white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span data-zh="AI 引擎" data-en="AI engine">AI 引擎</span></span></div>
 <h3 style="margin-top: 22px; font-size: 20px; font-weight: 700; color: #FFFFFF" data-zh="看同行" data-en="Reading competitors">看同行</h3>
@@ -682,7 +691,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <p style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #413A36; font-size: 13px; line-height: 1.6; color: #B4A9A4" data-zh="设计和运营人员逐条把关后再发" data-en="Designers and account managers check every post before it goes out">设计和运营人员逐条把关后再发</p>
 </li>
 </ol>
-<p class="m-quote" data-no-zh style="margin-top: 32px; font-size: clamp(20px, 2vw, 24px); font-weight: 700; line-height: 1.5; text-align: center; color: #FFFFFF" data-zh="每一帖都有来由，不是想到什么发什么。" data-en="Every post has a reason behind it. Nothing is posted on a whim.">每一帖都有来由，不是想到什么发什么。</p>
+<p class="m-quote" data-zh-page style="margin-top: 32px; font-size: clamp(20px, 2vw, 24px); font-weight: 700; line-height: 1.5; text-align: center; color: #FFFFFF" data-zh="每一帖都有来由，不是想到什么发什么。" data-en="Every post has a reason behind it. Nothing is posted on a whim.">每一帖都有来由，不是想到什么发什么。</p>
 
 <div class="m-case" style="margin-top: clamp(48px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px; padding: clamp(28px, 3.4vw, 44px); border-radius: 28px; background: #FF934D; color: #1D1D1D">
 <div style="flex: 1 1 420px; min-width: 0">
@@ -695,8 +704,9 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">0</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF" data-zh="条讲批发电池" data-en="about wholesale batteries">条讲批发电池</p></div>
 </div>
 </div>
+<p class="z-go" data-zh-only><a href="/ai-engine/" data-zh-hant="AI 引擎每月怎麼工作，看平台實景 →">AI 引擎每月怎么工作，看平台实景 →</a></p>
 
-<div class="m-shots m-snap" data-no-zh>
+<div class="m-shots m-snap" data-zh-page>
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <figure>
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #413A36; box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.7)">
@@ -763,8 +773,9 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 
 <!-- engine / trust strip -->
-<div class="m-trust" data-no-zh style="margin-top: clamp(56px, 6vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid #3A3330; text-align: center">
+<div class="m-trust" data-zh-page style="margin-top: clamp(56px, 6vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid #3A3330; text-align: center">
 <p style="max-width: 40em; margin: 0 auto; font-size: 15px; line-height: 1.7; color: #D0C4BF" data-zh="ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。" data-en="The AI engine behind ToucHigh already runs marketing for leading global brands and agencies.">ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。</p>
+<p data-zh-page data-zh-only class="zs-lead" data-zh-hant="ToucHigh 的三位創始人十餘年來一直在為全球最大的品牌，打造他們願意付費的 AI 行銷技術，並在該領域的權威學術會議上發表其背後的研究成果。ToucHigh，正是這些積澱與中國工廠出海需求的碰撞之作。">ToucHigh 的三位创始人十余年来一直在为全球最大的品牌，打造他们愿意付费的 AI 营销技术，并在该领域的权威学术会议上发表其背后的研究成果。ToucHigh，正是这些积淀与中国工厂出海需求的碰撞之作。</p>
 <div class="m-badges" style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span data-zh="在 AI 市场营销领域入选 Gartner Cool Vendor" data-en="Gartner Cool Vendor in Marketing AI">在 AI 市场营销领域入选 Gartner Cool Vendor</span></span>
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span data-zh="Google AI First 项目成员" data-en="Google AI First programme">Google AI First 项目成员</span></span>
@@ -776,7 +787,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 4b DEMO -->
-<section id="demo" aria-label="See it work" style="padding: clamp(64px, 8vw, 112px) 0; background: #1D1D1D; color: #FFFFFF" data-no-zh>
+<section id="demo" aria-label="See it work" style="padding: clamp(64px, 8vw, 112px) 0; background: #1D1D1D; color: #FFFFFF" data-zh-page>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <span id="products"></span>
 <p class="th-dk" data-zh="平台实景" data-en="Inside the platform">平台实景</p>
@@ -804,7 +815,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 3 SERVICES -->
-<section id="services" aria-label="What ToucHigh does for you" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
+<section id="services" aria-label="What ToucHigh does for you" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0" data-zh-page>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -866,7 +877,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 4 PLATFORMS -->
-<section id="platforms" aria-label="Each platform, its own playbook" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
+<section id="platforms" aria-label="Each platform, its own playbook" style="padding: clamp(80px, 9vw, 128px) 0" data-zh-page>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -1045,7 +1056,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em" data-zh="一个服务包，¥&nbsp;4,980 元/月" data-en="One package, US$750 a month">一个服务包，¥&nbsp;4,980 元/月</h2>
 </div>
 <p style="flex: 0 1 380px; font-size: 18px; line-height: 1.7; color: #4D4541" data-zh="按月付、按月续。不满意就退款。" data-en="Paid and renewed monthly. Not satisfied? Get a refund." data-no-zh>按月付、按月续。不满意就退款。</p>
-<p class="z-lead" data-zh-only data-zh-hant="工廠自己做，要招一名海外社媒運營，再買社媒管理工具（3 個平台，最便宜一檔），每月合計 US$915&#8288;–&#8288;1,790。">工厂自己做，要招一名海外社媒运营，再买社媒管理工具（3 个平台，最便宜一档），每月合计 6,134&#8288;–&#8288;12,005&nbsp;元。</p>
+<div class="z-lead" data-zh-only><p data-zh-hant="工廠自己做，要招一名海外社媒運營，再買社媒管理工具（3 個平台，最便宜一檔），每月合計 US$915&#8288;–&#8288;1,790。">工厂自己做，要招一名海外社媒运营，再买社媒管理工具（3 个平台，最便宜一档），每月合计 6,134&#8288;–&#8288;12,005&nbsp;元。</p><p class="z-go"><a href="/why-social/" data-zh-hant="為什麼工廠要做海外社媒 →">为什么工厂要做海外社媒 →</a></p></div>
 </div>
 
 <div class="m-price" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px">
@@ -1112,7 +1123,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 
 
 <!-- 9 TEAM -->
-<section id="team" aria-label="Your team" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
+<section id="team" aria-label="Your team" style="padding: clamp(80px, 9vw, 128px) 0" data-zh-page>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="团队配置" data-en="Your team">团队配置</span></div>
@@ -1166,12 +1177,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <p class="z-lead" data-zh-only data-zh-hant="ToucHigh 背後的 AI 引擎，已經在為全球品牌和代理機構做行銷。">ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。</p>
 </div>
 
-<div class="z-fs" data-zh-only>
-<div class="z-fa"><img loading="lazy" decoding="async" src="media/m/aleks.jpg" alt="" width="84" height="84"><div><h3>Prof. Aleks Farseev</h3><p data-zh-hant="首席科學官（CRO）">首席科学官（CRO）</p></div><p class="z-bio" data-zh-hant="新加坡國立大學 AI 博士，歐洲工商管理學院教授。">新加坡国立大学 AI 博士，欧洲工商管理学院教授。</p><a href="https://farseev.com" target="_blank" rel="noopener" data-zh-hant="farseev.com ↗">farseev.com ↗</a></div>
-<div class="z-fz"><img loading="lazy" decoding="async" src="media/m/zhao-kui.jpg" alt="" width="84" height="84"><div><h3>Zhao Kui <span data-zh-hant="趙奎">赵奎</span></h3><p data-zh-hant="執行長（CEO）">首席执行官（CEO）</p></div><p class="z-bio" data-zh-hant="AI 研究者與連續創業者，兼具前沿 AI 研究實力與千人以上跨國團隊領導經驗。">AI 研究者与连续创业者，兼具前沿 AI 研究实力与千人以上跨国团队领导经验。</p><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" data-zh-hant="ACM MM 2026 論文 ↗">ACM MM 2026 论文 ↗</a></div>
-<div class="z-fk"><img loading="lazy" decoding="async" src="media/m/kirill.jpg" alt="" width="84" height="84"><div><h3>Kirill Lepikhin</h3><p data-zh-hant="技術長（CTO）">首席技术官（CTO）</p></div><p class="z-bio" data-zh-hant="AI 行銷技術專家，主導 ToucHigh 全部自動化工程。">AI 营销技术专家，主导 ToucHigh 全部自动化工程。</p><a href="https://www.semanticscholar.org/author/81215966" target="_blank" rel="noopener" data-zh-hant="論文列表 ↗">论文列表 ↗</a></div>
-</div>
-<div class="th-fpanel" data-no-zh style="position: relative; overflow: hidden; border-radius: 28px; background: #1D1D1D">
+<div class="th-fpanel" style="position: relative; overflow: hidden; border-radius: 28px; background: #1D1D1D">
 <img loading="lazy" decoding="async" src="media/founders.jpg" alt="The three founders of ToucHigh: Prof. Aleks Farseev, Zhao Kui and Kirill Lepikhin." class="th-fimg">
 <div class="th-scrim" aria-hidden="true"></div>
 <div class="m-founders" style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 28px; padding: clamp(24px, 3vw, 40px); color: #FFFFFF">
@@ -1327,9 +1333,10 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
 </div>
 <nav aria-label="Services" style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF" data-zh="服务" data-en="Services">服务</h4>
-<a href="#steps" data-href-zh="#steps" data-href-en="#services" style="color: #D0C4BF" data-zh="服务全景" data-en="What we do">服务全景</a>
-<a href="#demo" style="color: #D0C4BF" data-zh="平台实景" data-en="See it work" data-no-zh>平台实景</a>
-<a href="#platforms" style="color: #D0C4BF" data-zh="不同平台不同打法" data-en="Platform playbooks" data-no-zh>不同平台不同打法</a>
+<a href="/services/" data-href-zh="/services/" data-href-en="#services" style="color: #D0C4BF" data-zh="服务全景" data-en="What we do">服务全景</a>
+<a href="/ai-engine/#demo" data-href-zh="/ai-engine/#demo" data-href-en="#demo" style="color: #D0C4BF" data-zh="平台实景" data-en="See it work">平台实景</a>
+<a href="/services/#platforms" data-href-zh="/services/#platforms" data-href-en="#platforms" style="color: #D0C4BF" data-zh="不同平台不同打法" data-en="Platform playbooks">不同平台不同打法</a>
+<a href="/why-social/" style="color: #D0C4BF" data-zh="为什么工厂要做海外社媒" data-zh-hant="為什麼工廠要做海外社媒" data-zh-only>为什么工厂要做海外社媒</a>
 <a href="#path" style="color: #D0C4BF" data-zh="" data-en="How it unfolds" data-no-zh></a>
 <a href="#pricing" style="color: #D0C4BF" data-zh="服务包与价格" data-en="Package and price">服务包与价格</a>
 <a href="https://pro.touchigh.ai/" style="color: #D0C4BF" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}" data-zh="ToucHigh PRO——外拓与获客" data-en="ToucHigh PRO — outbound &amp; lead gen">ToucHigh PRO——外拓与获客</a>
@@ -1445,15 +1452,18 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
   function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
-  // links and bookmarks to a part of the page this language does without (#geo, #services …): what we do is the nearest thing
+  // links and bookmarks to a part of the page this language does without (#geo, #services …)
   function land(){
     var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
     var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
-    t=document.getElementById(/^zh/.test(document.documentElement.lang)?'steps':'services');if(t)t.scrollIntoView();
+    var zh=/^zh/.test(document.documentElement.lang),own=/^(products|geo|social|demo)$/.test(id)?'ai-engine/':/^(services|platforms|team)$/.test(id)?'services/':id==='why'?'why-social/':'';
+    if(zh&&own){location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+'#'+id);return;}   // Chinese visitors: that part has its own page
+    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();
   }
   // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
-  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr.nextElementSibling,fqn=fq.nextElementSibling,pa=en.parentNode;
+  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr&&pr.nextElementSibling,fqn=fq&&fq.nextElementSibling,pa=en&&en.parentNode;
   function order(){
+    if(!pr||!fq)return;
     var zh=/^zh/.test(document.documentElement.lang),first=!!(en.compareDocumentPosition(pr)&2);
     if(zh===first)return;
     pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
@@ -1482,7 +1492,7 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.2}).observe(sec);else{seen=true;run();}
 })();
 </script>
-<script src="/assets/js/mobile.js?v=3" defer onerror="document.documentElement.classList.remove('mjs')"></script>
+<script src="/assets/js/mobile.js?v=4" defer onerror="document.documentElement.classList.remove('mjs')"></script>
 <script src="/assets/js/factory-tour.js?v=10" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>

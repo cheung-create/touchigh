@@ -11,7 +11,7 @@ import sys
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
-from site_config import L, ORDER, SITE, STATIC_PAGES, page_url, CN_SITE, CN_HL  # noqa: E402
+from site_config import L, ORDER, SITE, STATIC_PAGES, ZH_PAGES, page_url, CN_SITE, CN_HL  # noqa: E402
 from registry import registry  # noqa: E402
 from localize import static_versions  # noqa: E402
 from hub_i18n import hub_versions  # noqa: E402
@@ -69,6 +69,10 @@ def main():
         for hl, p in vers.items():
             extra = HOME_MEDIA if page == "home" else (PRO_MEDIA if page == "pro" else "")
             per[hl].append(url_entry(p, vers, "1.0" if page == "home" else "0.9", extra))
+    for page in ZH_PAGES:
+        vers = {hl: page_url(page, hl) for hl in ("zh-Hans", "zh-Hant")}
+        for hl, p in vers.items():
+            per[hl].append(url_entry(p, vers, "0.9"))
     hv = hub_versions()
     for hl, p in hv.items():
         per[hl].append(url_entry(p, hv, "0.9"))

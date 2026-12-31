@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One command to rebuild every generated language artefact:
-static language pages, language hubs, articles, language menus + hreflang on every page, sitemaps.
+static language pages, the Chinese pages cut from the home page, language hubs, articles, language menus + hreflang on every page, sitemaps.
   python3 tools/build_i18n.py            # all languages with >= 97% coverage
 """
 import subprocess
@@ -15,6 +15,7 @@ import hub_i18n  # noqa: E402
 import articles  # noqa: E402
 import langmenu  # noqa: E402
 import sitemaps  # noqa: E402
+import zh_pages  # noqa: E402
 from registry import registry  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -54,6 +55,7 @@ def main():
         hl = localize.CODE2HL[c]
         if localize.coverage(c)[0] >= localize.MIN_COVERAGE and "cats" in hub_i18n.UI.get(hl, {}):
             hub_i18n.render(hl)
+    zh_pages.main()
     sitemaps.main()
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "track_links.py")], check=True)
 

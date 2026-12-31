@@ -86,8 +86,8 @@
   var first = main.querySelector('.th-faq details[open]');
   if (first && phone.matches) first.open = false;
 
-  // booking bar: from the hero button's exit until the closing call to action
-  var bar = document.getElementById('m-bar'), top = main.querySelector('.m-cta'), end = main.querySelector('.m-final');
+  // booking bar: from the hero button's exit (on a page without one: the line above the title) until the closing call to action
+  var bar = document.getElementById('m-bar'), top = main.querySelector('.m-cta,.zs-top'), end = main.querySelector('.m-final');
   if (bar && top && end && 'IntersectionObserver' in window) {
     var past = false, done = false;
     // the watched area has no end below (hero button) or above (closing part), so a jump cannot skip over it

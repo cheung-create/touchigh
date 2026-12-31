@@ -37,7 +37,7 @@ GAME = ('<link rel="stylesheet" href="/assets/css/campaign-game.css?v=3">', '<sc
 CSS_ID = "th-blog-chrome"
 # Width (px) below which the nav links fold into the menu button, per language: header width the language needs
 # with 14 px links (measured in Chromium, 2026-12-16) plus 10 px; never below the stylesheet's own 900 px.
-NAV_FOLD = {"zh-Hans": 990, "en": 1070, "zh-Hant": 990, "ja": 1150, "ko": 1050, "th": 1190, "vi": 1265, "id": 1170, "ms": 1270,
+NAV_FOLD = {"zh-Hans": 1000, "en": 1070, "zh-Hant": 1015, "ja": 1150, "ko": 1050, "th": 1190, "vi": 1265, "id": 1170, "ms": 1270,
             "hi": 1105, "fil": 1290, "es": 1335, "fr": 1185, "de": 1115, "pt": 1295, "ar": 1225, "ru": 1295}
 
 
@@ -141,6 +141,7 @@ def home_parts():
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),
         "cta_h": (_attr(h2, "data-zh-html"), _attr(h2, "data-en-html")),
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
+        "zh_only": {_attr(t, "data-zh"): _attr(t, "data-zh-hant") for t in re.findall(r"<a\s[^>]*\sdata-zh-only[^>]*>", nav + foot)},   # links only they have
         "no_zh": {_attr(t, "data-en") for t in re.findall(r"<a\s[^>]*\sdata-no-zh[^>]*>", nav + foot)},   # links the Chinese pages leave out
         "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]*)" data-en="([^"]*)"', s)},
     }
@@ -154,6 +155,8 @@ def T(hl, pair, is_html=False):
         t = zh
     elif hl == "en":
         t = en
+    elif en is None:   # a link only the Chinese pages have
+        t = home_parts()["zh_only"][zh]
     else:
         code = L[hl]["code"]
         if code not in _TM:
@@ -183,7 +186,7 @@ def nav_html(hl):
     H = home_parts()
     items = []
     for path, z, e in H["nav"]:
-        if hl.startswith("zh") and e in H["no_zh"]:
+        if (e in H["no_zh"]) if hl.startswith("zh") else (z in H["zh_only"]):
             continue
         on = ' class="on"' if path[:6] == "/blog/" else ""
         if path == PRO_URL:
@@ -198,7 +201,7 @@ def footer_html(hl):
     for head, links in H["cols"]:
         a = []
         for path, z, e, blank in links:
-            if hl.startswith("zh") and e in H["no_zh"]:
+            if (e in H["no_zh"]) if hl.startswith("zh") else (z in H["zh_only"]):
                 continue
             href = href_for(path, hl)
             attrs = ""

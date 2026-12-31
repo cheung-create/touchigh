@@ -158,8 +158,9 @@ a:hover{color:#9A4600}
 }
 </style>
 <style id="th-zh">
-/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
-html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. data-zh-page: Chinese visitors find it on a page of its own, not on the home page
+   (tools/zh_pages.py). tools/localize.py leaves out of the pages it writes what does not belong there */
+html[lang^="zh"] :is([data-no-zh],[data-zh-page]):not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
 html[lang^="zh"] .m-nosub{margin-bottom:28px}
 html[lang^="zh"] #leadership h2{word-break:keep-all}
 html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
@@ -206,23 +207,30 @@ html[lang^="zh"].mjs .th-faq:not(.m-allq){display:none}
 html[lang^="zh"].mjs .th-faq:not(.m-allq)+.m-more{display:block;margin:24px auto 0;min-height:48px;padding:8px 28px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 }
 html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:2px}
-.th .z-fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.z-fs>div{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:14px 16px;align-items:center;padding:24px;border-radius:24px;background:#1D1D1D;color:#FFFFFF}
-.z-fs img{width:84px;height:84px;border-radius:18px;object-fit:cover}.z-fs h3{font-size:19px;font-weight:700;line-height:1.3}.z-fs h3 span{font-size:16px;font-weight:600}.z-fs h3+p{margin-top:4px;font-size:14px;font-weight:600;color:#FF934D}
-.z-fs .z-bio{grid-column:1/-1;align-self:start;font-size:15px;line-height:1.7;color:#E9DFDA}.z-fs a{grid-column:1/-1;justify-self:start;align-self:end;border-bottom:1px solid #8A7F7A;font-size:14px;font-weight:600;color:#FFFFFF}.z-fs a:hover{color:#FF934D}
 .th .z-badges{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;line-height:1.55;font-weight:500}
 .z-badges li{position:relative;padding-inline-start:18px}.z-badges li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FF934D}
+/* a link from a part of the short page to the page that tells all of it */
+.th .z-go{margin-top:22px;font-size:16px;font-weight:600;line-height:1.5}.z-go a{border-bottom:2px solid #FF934D;padding-bottom:2px}#engine .z-go a{color:#FFFFFF}#engine .z-go a:hover{color:#FF934D}
+.z-lead .z-go{margin-top:10px}
+/* the pages that hold the rest (tools/zh_pages.py) */
+.zs-top{order:-1;display:flex;gap:8px;width:100%;max-width:1200px;margin:0 auto;padding:18px clamp(20px,4vw,40px);font-size:14px;color:#726965}.zs-top a{color:#726965}.zs-top a:hover{color:#9A4600}
+.zs-more{order:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%;max-width:1200px;margin:0 auto;padding:clamp(32px,4vw,48px) clamp(20px,4vw,40px);font-size:15px}
+.zs-more b{margin-inline-end:8px;font-weight:700}.zs-more a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid #D0C4BF;border-radius:999px;font-weight:600}.zs-more a:hover{border-color:#1D1D1D}
+.th .zs-lead{max-width:44em;margin:18px auto 0;font-size:15px;line-height:1.75;color:#D0C4BF}
+.th-navlinks a[aria-current]{font-weight:700}
+html[lang^="zh"] .zs>section{order:0!important}
+html[lang^="zh"] .zs>.m-final{order:2!important}
 @media (min-width:768px){
   html[lang^="zh"] #main>section{scroll-margin-top:24px}
   html[lang^="zh"] #main>section{padding-block:clamp(56px,6vw,84px)!important}
   html[lang^="zh"] #main>#top{padding-block:clamp(40px,4vw,60px) clamp(48px,5vw,72px)!important}
   html[lang^="zh"] #main>#leadership{padding-top:0!important}html[lang^="zh"] #main>.m-final{padding-top:0!important}
   html[lang^="zh"] #main .m-head,.z-dark{margin-bottom:clamp(28px,3vw,40px)!important}
-  html[lang^="zh"] #main h2{font-size:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #main h2,html[lang^="zh"] #main.zs h1{font-size:clamp(28px,3vw,40px)!important}
   html[lang^="zh"] #top .z-h{margin-top:clamp(44px,5vw,68px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px}
   html[lang^="zh"] #top .z-h p{margin:0}
   html[lang^="zh"] #top .m-steps{margin-top:24px!important}html[lang^="zh"] #top .m-steps li>span:not(:last-child){text-wrap:balance}
-  html[lang^="zh"] #engine .m-case{margin:0!important}
+  html[lang^="zh"] #main:not(.zs) #engine .m-case{margin:0!important}
   html[lang^="zh"] #pricing .m-mods{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%!important}
   html[lang^="zh"] #pricing .m-mods>div>div{grid-template-columns:154px minmax(0,1fr) 22px!important}
   html[lang^="zh"] #faq>div{display:block!important}
@@ -232,7 +240,6 @@ html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:
 @media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
 @media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
-@media (min-width:768px) and (max-width:959px){.z-fs>div{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;padding:20px}}
 @media (max-width:959px){html[lang^="zh"] #pricing .m-mods{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
 </style>
@@ -338,8 +345,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 /* .tight: the folded header is still too wide for the screen, so the booking button moves into the menu */
 .th-head.tight .th-headcta{display:none!important}
 @media (max-width:900px){.th-menu{display:inline-flex}.th-demo{grid-template-columns:minmax(0,1fr)}.th-game{min-height:0}}
-@media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head a[href="#top"] img{height:21px!important}.th-menu{width:38px;height:38px}}
-@media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head a[href="#top"] img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
+@media (max-width:480px){.th-head>div{gap:12px!important}.th-head>div>div{gap:7px!important}.th-head .th-logo img{height:21px!important}.th-menu{width:38px;height:38px}}
+@media (max-width:380px){.th-head>div{padding:0 14px!important}.th-head>div>div{gap:5px!important}.th-head a.th-btn{padding:0 10px!important;font-size:13px!important}.th-head .th-logo img{height:19px!important}html:is([lang="de"],[lang="ru"]) .th-head a.th-btn{padding:0 8px!important;font-size:12px!important}}
 .th-game[aria-busy="true"] .th-game-b svg{animation:th-busy .7s ease-in-out infinite alternate}@keyframes th-busy{from{translate:-3px}to{translate:7px}}
 @media (prefers-reduced-motion:reduce){.th-game{transition:none}.th-game[aria-busy="true"]{opacity:.7}}
 </style>
@@ -349,7 +356,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=8" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=9" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/vi/#webpage","url":"https://touchigh.ai/vi/","name":"ToucHigh — Tìm khách hàng qua mạng xã hội quốc tế cho nhà máy Trung Quốc","description":"ToucHigh vận hành mạng xã hội quốc tế cho các nhà máy Trung Quốc: phân tích đối thủ, chiến lược hằng tháng, 15 bài đăng và 15 video ngắn mỗi tháng, trả lời yêu cầu và chuyển khách tiềm năng cho đội bán hàng của bạn. Cam kết 200 khách tiềm năng trong ba tháng, không hài lòng thì hoàn tiền. US$750 mỗi tháng.","inLanguage":"vi","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/vi/#faq","inLanguage":"vi","mainEntity":[{"@type":"Question","name":"ToucHigh là gì?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh giúp các nhà máy Trung Quốc có khách hàng quốc tế qua mạng xã hội. Chúng tôi vận hành Facebook, Instagram và các tài khoản quốc tế khác của nhà máy: nghiên cứu đối thủ, định chiến lược, làm 15 bài đăng và 15 video ngắn mỗi tháng, đăng theo kế hoạch và trả lời yêu cầu, rồi chuyển những người mua quốc tế hỏi báo giá cho đội bán hàng của nhà máy. Chúng tôi cam kết 200 khách tiềm năng trong ba tháng, hoàn tiền nếu bạn không hài lòng. Đứng sau là công cụ AI do ToucHigh tự phát triển và đội chiến lược. Giá US$750 mỗi tháng, thanh toán theo tháng."}},{"@type":"Question","name":"Nếu không hài lòng tôi có được hoàn tiền không?","acceptedAnswer":{"@type":"Answer","text":"Có. Nếu bạn không hài lòng, chúng tôi hoàn tiền; điều kiện được ghi trong hợp đồng. Chất lượng sản phẩm và dịch vụ là điều giúp chúng tôi dám cam kết hoàn tiền."}},{"@type":"Question","name":"ToucHigh có bảo đảm đơn hàng không?","acceptedAnswer":{"@type":"Answer","text":"Không. Điều chúng tôi cam kết là khách tiềm năng: 200 trong ba tháng, tức là người mua quốc tế để lại thông tin liên hệ và được chuyển cho đội bán hàng của bạn. Báo giá, đàm phán và chốt đơn do bạn đảm nhận."}},{"@type":"Question","name":"Nội dung có do AI tạo ra không?","acceptedAnswer":{"@type":"Answer","text":"Ảnh sản phẩm là ảnh thật của nhà máy bạn. Chúng tôi không dùng AI để tạo ra sản phẩm, thiết bị, con người hay logo. AI được dùng để phân tích đối thủ và lên kế hoạch nội dung, và mỗi bài đăng đều được người thật kiểm tra trước khi đăng."}},{"@type":"Question","name":"Tôi cần làm gì?","acceptedAnswer":{"@type":"Answer","text":"Khi bắt đầu, hãy gửi tư liệu cho chúng tôi và thêm chúng tôi làm quản trị viên tài khoản mạng xã hội của bạn, không cần trao mật khẩu. Sau đó, mỗi tháng một lần, trong khoảng ngày 16–21, duyệt lịch đăng của tháng sau và quay một lô cảnh theo danh sách của chúng tôi. Khi có người mua hỏi báo giá, đội bán hàng của bạn tiếp nhận."}},{"@type":"Question","name":"Nếu nhà máy không ai nói được tiếng Anh thì sao?","acceptedAnswer":{"@type":"Answer","text":"Chúng tôi trả lời bình luận và tin nhắn, và chỉ làm ba việc: chào người mua, tìm hiểu nhu cầu và lấy thông tin liên hệ. Các câu hỏi về giá, số lượng đặt tối thiểu và thời gian giao hàng sẽ được chuyển cho bạn trả lời."}},{"@type":"Question","name":"Điều này có xung đột với Alibaba.com hay Made-in-China.com không?","acceptedAnswer":{"@type":"Answer","text":"Không. Các sàn đó lo phần bên trong trang của họ. Chúng tôi lo mạng xã hội và tìm kiếm bên ngoài, và bạn có thể dùng cả hai."}},{"@type":"Question","name":"Bao lâu thì thấy kết quả?","acceptedAnswer":{"@type":"Answer","text":"Khoảng ngày 15 hằng tháng, bạn nhận báo cáo chiến lược kèm đánh giá dữ liệu tháng trước: đã đăng bao nhiêu, bao nhiêu người xem, tương tác bao nhiêu và có bao nhiêu khách tiềm năng. Chúng tôi cam kết 200 khách tiềm năng trong ba tháng."}},{"@type":"Question","name":"Các bạn có làm tìm kiếm bằng AI (GEO) không?","acceptedAnswer":{"@type":"Answer","text":"Có. GEO là làm sao để các trợ lý AI như ChatGPT và Gemini nhắc đến bạn khi trả lời câu hỏi của người mua. Chúng tôi viết website và nội dung của bạn để AI đọc được, nhằm tăng khả năng và trọng số để AI giới thiệu bạn. Có giới thiệu hay không là do nền tảng AI quyết định."}},{"@type":"Question","name":"Các bạn làm những mạng xã hội quốc tế nào?","acceptedAnswer":{"@type":"Answer","text":"Chúng tôi hỗ trợ sáu nền tảng: Facebook, Instagram, LinkedIn, X, Pinterest và YouTube. Chọn theo nơi người mua của bạn có mặt, thường bắt đầu với Facebook và Instagram; trên LinkedIn chúng tôi chỉ vận hành trang công ty."}},{"@type":"Question","name":"Công cụ AI cụ thể làm gì?","acceptedAnswer":{"@type":"Answer","text":"Nó đọc bài đăng và quảng cáo của đối thủ quốc tế, xem nội dung nào được tương tác và người mua đang hỏi gì, tìm các chủ đề đối thủ chưa nói rõ, rồi cùng đội chiến lược của chúng tôi định hướng nội dung và lịch đăng cho từng tháng. Sau đó đội ngũ của chúng tôi làm nội dung bằng tư liệu thật của nhà máy bạn."}},{"@type":"Question","name":"Trước khi ký tôi được xem gì?","acceptedAnswer":{"@type":"Answer","text":"Hãy đặt một cuộc gọi miễn phí 30 phút: chúng tôi tìm hiểu sản phẩm và thị trường mục tiêu của bạn, giải thích dịch vụ, giá và cách hợp tác. Trong tháng đầu sau khi ký, chúng tôi bắt đầu bằng phân tích đối thủ và chiến lược đầu tiên."}},{"@type":"Question","name":"Thanh toán thế nào, và tôi có thể không gia hạn không?","acceptedAnswer":{"@type":"Answer","text":"Thanh toán theo tháng, US$750 mỗi tháng. Sau tháng đầu, dịch vụ gia hạn theo từng tháng; nếu muốn dừng, hãy báo bằng văn bản 3 ngày làm việc trước khi hết hạn. Theo đúng hợp đồng."}},{"@type":"Question","name":"Chi phí quảng cáo có nằm trong US$750 không?","acceptedAnswer":{"@type":"Answer","text":"Không. US$750 là phí dịch vụ nội dung và vận hành tài khoản. Có chạy quảng cáo hay không và ngân sách bao nhiêu là do bạn quyết định."}},{"@type":"Question","name":"Ai đứng sau ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh được xây dựng bởi đội ngũ AI hàng đầu thế giới. Tổng Giám đốc (CEO) Zhao Kui là nhà nghiên cứu AI và doanh nhân khởi nghiệp nhiều lần, kết hợp nghiên cứu AI tiên tiến với kinh nghiệm dẫn dắt những đội ngũ đa quốc gia hơn một nghìn người. Nghiên cứu của ông được công bố tại các hội nghị quốc tế hàng đầu như ACM SIGIR và ACM MM, và ông là diễn giả ngành được mời tại ACM MM 2026. Giám đốc Nghiên cứu (CRO) GS. Aleks Farseev có bằng Tiến sĩ AI tại Đại học Quốc gia Singapore, là giáo sư tại INSEAD, cây bút của Forbes Technology Council và Gartner Cool Vendor, với nghiên cứu chuyên sâu về AI và hơn 30 bài báo tại các diễn đàn học thuật hàng đầu. Giám đốc Công nghệ (CTO) Kirill Lepikhin là chuyên gia công nghệ marketing AI, phụ trách toàn bộ kỹ thuật tự động hóa của ToucHigh và đã công bố sáu bài báo tại các hội nghị marketing AI hàng đầu. Từ năm 2017, ông dẫn dắt phát triển các nền tảng marketing AI cho những thương hiệu như McDonald's, P&G và Puma. Giải pháp marketing AI của họ đã chạy cho các thương hiệu như P&G, Nestlé, Audi và McDonald's, và nghiên cứu của họ được bình duyệt tại ACM SIGIR và AAAI."}}]}</script>
@@ -379,7 +386,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <!-- NAV -->
 <header class="th-head" style="position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.9); backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px); border-bottom: 1px solid #F2E6E0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); height: 68px; display: flex; align-items: center; gap: 44px">
-<a href="#top" aria-label="Trang chủ ToucHigh" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="/touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
+<a class="th-logo" href="#top" aria-label="Trang chủ ToucHigh" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="/touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
 <nav class="th-navlinks" id="th-nav" aria-label="Primary" style="align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #4D4541">Dịch vụ</a>
 <a href="#engine" style="color: #4D4541">Công cụ AI</a>
@@ -684,7 +691,6 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="padding: 18px 16px; border-radius: 18px; background: #1D1D1D; color: #FFFFFF"><p style="font-size: clamp(28px, 2.6vw, 36px); font-weight: 700; line-height: 1; color: #FF934D">0</p><p style="margin-top: 10px; font-size: 13px; color: #D0C4BF">về pin bán sỉ</p></div>
 </div>
 </div>
-
 <div class="m-shots m-snap">
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <figure>
@@ -1385,15 +1391,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
   function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
-  // links and bookmarks to a part of the page this language does without (#geo, #services …): what we do is the nearest thing
+  // links and bookmarks to a part of the page this language does without (#geo, #services …)
   function land(){
     var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
     var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
-    t=document.getElementById(/^zh/.test(document.documentElement.lang)?'steps':'services');if(t)t.scrollIntoView();
+    var zh=/^zh/.test(document.documentElement.lang),own=/^(products|geo|social|demo)$/.test(id)?'ai-engine/':/^(services|platforms|team)$/.test(id)?'services/':id==='why'?'why-social/':'';
+    if(zh&&own){location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+'#'+id);return;}   // Chinese visitors: that part has its own page
+    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();
   }
   // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
-  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr.nextElementSibling,fqn=fq.nextElementSibling,pa=en.parentNode;
+  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr&&pr.nextElementSibling,fqn=fq&&fq.nextElementSibling,pa=en&&en.parentNode;
   function order(){
+    if(!pr||!fq)return;
     var zh=/^zh/.test(document.documentElement.lang),first=!!(en.compareDocumentPosition(pr)&2);
     if(zh===first)return;
     pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
@@ -1422,7 +1431,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.2}).observe(sec);else{seen=true;run();}
 })();
 </script>
-<script src="/assets/js/mobile.js?v=3" defer onerror="document.documentElement.classList.remove('mjs')"></script>
+<script src="/assets/js/mobile.js?v=4" defer onerror="document.documentElement.classList.remove('mjs')"></script>
 <script src="/assets/js/factory-tour.js?v=10" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>

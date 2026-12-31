@@ -51,8 +51,19 @@ STATIC_PAGES = {
 }
 
 
+# Parts of the home page that Chinese visitors find on a page of their own (tools/zh_pages.py):
+# home section -> path. In every other language they are parts of the home page.
+ZH_PAGES = {
+    "services": "/services/",
+    "engine": "/ai-engine/",
+    "why": "/why-social/",
+}
+
+
 def page_url(page, hl):
     """Path for a static page (home/pro/landing) or blog hub in language hl."""
+    if page in ZH_PAGES:
+        return (("" if hl == "zh-Hans" else "/zh-hant") + ZH_PAGES[page]) if hl.startswith("zh") else page_url("home", hl) + "#" + page
     if page == "pro":
         return PRO_URL
     if page == "hub":
