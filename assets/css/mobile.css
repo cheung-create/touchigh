@@ -99,7 +99,8 @@ html:not([lang^="zh"]) #main #top .m-steps>li>div{align-self:start}
 #main .m-nums>div>div>div{padding:16px 0 18px!important;border:0!important}
 #main .m-nums>div>div>div:nth-child(even){padding-inline-start:20px!important;border-inline-start:1px solid #413A36!important}
 #main .m-nums>div>div>div:nth-child(-n+2){border-bottom:1px solid #413A36!important}
-#main .m-nums>div>div>div>p:first-child{font-size:clamp(36px,10.2vw,40px)!important}
+#main .m-nums>div>div>div>p:first-child{font-size:40px!important}
+html[lang^="zh"] #main .m-nums>div>div>div>p:first-child{font-size:clamp(28px,8.7vw,40px)!important}   /* ¥ 4,980 元/月 in half a phone, also with a wider font */
 html[lang^="zh"] #main .m-nums>div>div>div:last-child>p:first-child>span:last-child{font-size:.32em!important;margin-inline-start:4px!important}
 #main .m-nums>div>div>div>p:nth-child(2){margin-top:10px!important;font-size:15px!important}
 #main .m-nums>div>div>div>p:nth-child(3){margin-top:2px!important;font-size:13px!important;line-height:1.55!important}
