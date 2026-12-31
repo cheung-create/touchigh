@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/ru/#webpage","url":"https://touchigh.ai/ru/","name":"ToucHigh — привлечение клиентов через зарубежные соцсети для китайских фабрик","description":"ToucHigh ведёт зарубежные соцсети китайских фабрик: анализ конкурентов, ежемесячная стратегия, 15 постов и 15 коротких видео в месяц, ответы на запросы и передача лидов вашему отделу продаж. 200 лидов за три месяца по договору; если вы недовольны — вернём деньги. US$750 в месяц.","inLanguage":"ru","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ru/#faq","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Что такое ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh помогает китайским фабрикам находить зарубежных клиентов через соцсети. Мы ведём аккаунты фабрики в Facebook, Instagram и других зарубежных соцсетях: изучаем конкурентов, задаём стратегию, делаем 15 постов и 15 коротких видео в месяц, публикуем по плану и отвечаем на запросы, а зарубежных покупателей, запросивших цену, передаём отделу продаж фабрики. Мы гарантируем 200 лидов за три месяца и возвращаем деньги, если вы недовольны. За этим стоят собственный ИИ-движок ToucHigh и команда стратегов. Стоимость — US$750 в месяц, оплата помесячно."}},{"@type":"Question","name":"Можно ли вернуть деньги, если я недоволен?","acceptedAnswer":{"@type":"Answer","text":"Да. Если вы недовольны, мы вернём деньги; условия прописаны в договоре. Мы можем обещать возврат денег, потому что уверены в качестве продукта и сервиса."}},{"@type":"Question","name":"Может ли ToucHigh гарантировать заказы?","acceptedAnswer":{"@type":"Answer","text":"Нет. Мы гарантируем лиды: 200 за три месяца, то есть зарубежных покупателей, которые оставили контакты и переданы вашему отделу продаж. Расчёт цены, переговоры и сделка остаются за вами."}},{"@type":"Question","name":"Контент создаёт ИИ?","acceptedAnswer":{"@type":"Answer","text":"Фото продукции — это реальные фото вашей фабрики. Мы не придумываем с помощью ИИ продукцию, оборудование, людей или логотипы. ИИ используется для анализа конкурентов и планирования контента, а каждый пост перед публикацией проверяет человек."}},{"@type":"Question","name":"Что нужно делать мне?","acceptedAnswer":{"@type":"Answer","text":"На старте пришлите материалы и добавьте нас администраторами ваших аккаунтов в соцсетях — пароли передавать не нужно. Дальше раз в месяц, с 16 по 21 число, одобряйте календарь публикаций на следующий месяц и снимайте материалы по нашему списку. Когда покупатель запрашивает цену, к делу подключается ваш отдел продаж."}},{"@type":"Question","name":"А если на фабрике никто не говорит по-английски?","acceptedAnswer":{"@type":"Answer","text":"На комментарии и сообщения отвечаем мы и делаем только три вещи: приветствуем покупателя, выясняем потребность и получаем контакты. Вопросы о цене, минимальной партии и сроках поставки передаём вам."}},{"@type":"Question","name":"Не конфликтует ли это с Alibaba.com или Made-in-China.com?","acceptedAnswer":{"@type":"Answer","text":"Нет. Эти площадки отвечают за то, что происходит внутри них. Мы отвечаем за соцсети и поиск вне их — можно пользоваться и тем, и другим."}},{"@type":"Question","name":"Как быстро будут результаты?","acceptedAnswer":{"@type":"Answer","text":"Около 15-го числа каждого месяца вы получаете отчёт со стратегией вместе с разбором данных за прошлый месяц: сколько опубликовано, сколько людей увидели, сколько было вовлечённости и сколько пришло лидов. Мы гарантируем 200 лидов за три месяца."}},{"@type":"Question","name":"Вы занимаетесь ИИ-поиском (GEO)?","acceptedAnswer":{"@type":"Answer","text":"Да. GEO — это когда ИИ-ассистенты вроде ChatGPT и Gemini упоминают вас, отвечая на вопрос покупателя. Мы пишем ваш сайт и контент так, чтобы ИИ мог их прочитать, и повышаем вероятность и вес рекомендаций ИИ в вашу пользу. Рекомендовать вас или нет, решает сама ИИ-платформа."}},{"@type":"Question","name":"Какие зарубежные соцсети вы ведёте?","acceptedAnswer":{"@type":"Answer","text":"Мы работаем с семью площадками: Facebook, Instagram, TikTok, LinkedIn, X, Pinterest и YouTube. Выбираем по тому, где ваши покупатели, обычно начиная с Facebook и Instagram; в LinkedIn ведём только страницу компании."}},{"@type":"Question","name":"Что конкретно делает ИИ-движок?","acceptedAnswer":{"@type":"Answer","text":"Он читает посты и рекламу зарубежных конкурентов, смотрит, какой контент получает отклик и о чём спрашивают покупатели, находит темы, которые конкуренты плохо раскрыли, и вместе с нашей командой стратегов задаёт направление контента и календарь публикаций на каждый месяц. Затем наша команда создаёт контент на реальных материалах вашей фабрики."}},{"@type":"Question","name":"Что я увижу до подписания договора?","acceptedAnswer":{"@type":"Answer","text":"Запишитесь на бесплатный 30-минутный звонок: мы узнаём о ваших товарах и целевых рынках и объясняем услугу, цену и порядок работы. В первый месяц после подписания договора мы начинаем с анализа конкурентов и вашей первой стратегии."}},{"@type":"Question","name":"Как платить и можно ли не продлевать?","acceptedAnswer":{"@type":"Answer","text":"Оплата помесячно, US$750 в месяц. После первого месяца услуга продлевается от месяца к месяцу; чтобы прекратить, предупредите письменно за 3 рабочих дня до окончания срока. Действуют условия договора."}},{"@type":"Question","name":"Входит ли рекламный бюджет в US$750?","acceptedAnswer":{"@type":"Answer","text":"Нет. US$750 — это оплата контента и ведения аккаунтов. Запускать ли рекламу и с каким бюджетом, решаете вы."}},{"@type":"Question","name":"Кто стоит за ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh создан ведущей ИИ-командой мира. Генеральный директор (CEO) Чжао Куй — ИИ-исследователь и серийный предприниматель, сочетающий передовые исследования ИИ с опытом руководства многонациональными командами из более чем тысячи человек. Его работы опубликованы на ведущих международных конференциях, включая ACM SIGIR и ACM MM, и он приглашённый отраслевой спикер ACM MM 2026. Директор по исследованиям (CRO) проф. Алекс Фарсеев — PhD в области ИИ (Национальный университет Сингапура), профессор INSEAD, автор Forbes Technology Council и Gartner Cool Vendor, с глубокими исследованиями в ИИ и более чем 30 статьями на ведущих научных площадках. Технический директор (CTO) Кирилл Лепихин — эксперт по технологиям ИИ-маркетинга, отвечает за всю инженерию автоматизации ToucHigh и опубликовал шесть статей на ведущих конференциях по ИИ-маркетингу. С 2017 года он руководил разработкой платформ ИИ-маркетинга для таких брендов, как McDonald's, P&G и Puma. Их ИИ-маркетинг работал для таких брендов, как P&G, Nestlé, Audi и McDonald's, а исследования рецензированы на ACM SIGIR и AAAI."}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Самостоятельно: US$915–1 790 в месяц. ToucHigh: US$750.</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Самостоятельно: US$915–1 790 в месяц. ToucHigh: US$750.</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">Делать самим — значит нанимать людей, покупать инструменты и выстраивать стратегию в одиночку. Всё это уже входит в ежемесячную оплату ToucHigh.</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="Платформа ToucHigh: контент-календарь" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">Контент-календарь: весь месяц распланирован по контентным направлениям, и вы одобряете его на платформе до публикации. Экран платформы; название клиента скрыто.</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Зарубежная витрина вашей фабрики и вход для запросов</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Создание и настройка страницы</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Посты и короткие видео</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Создание и настройка страницы</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Ответы на комментарии и в Messenger</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Настоящие видео из цеха, которые охватывают больше людей</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Короткие видео, снятые в цеху</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Нативный вертикальный контент</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Короткие видео, снятые в цеху</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Ответы на комментарии</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Страница компании для закупщиков и владельцев</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Только страница компании</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Сертификаты, выставки и кейсы</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Новости компании и команда</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Только страница компании</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Фото продукции, которые находят снова и снова</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Изображения под формат площадки</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Фото продукции</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Фото в использовании</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Изображения под формат площадки</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Показать покупателям, как устанавливать и использовать ваш продукт</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Более длинные горизонтальные видео</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Инструкции по установке и использованию</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Как выбрать и заменить продукт</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Более длинные горизонтальные видео</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Рецензированные исследования на ACM SIGIR и AAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Читать научные статьи ToucHigh →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Читать научные статьи ToucHigh →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">О профессоре Фарсееве ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">Рецензированные исследования команды ToucHigh</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

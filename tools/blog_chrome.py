@@ -66,6 +66,7 @@ def css(hl):
 BOX_EYEBROW = "Overseas social media lead generation for Chinese factories"
 BOX_INTRO = ("Our own AI engine reads your overseas competitors and buyers. Then we run the factory's overseas social media: "
              "we make the content, publish on plan, reply to enquiries, and hand buyers who ask for a quote to your sales team.")
+BOX_INTRO_ZH = "我们用自研 AI 引擎看懂海外同行和买家，再替工厂运营海外社媒：做内容、按计划发布、回复询盘，把来询价的海外买家交给您的业务员。"   # the Chinese home page leaves this sentence out
 BOX_ITEMS = ("AI engine analyses competitors; a strategy report every month", "15 posts and 15 short videos a month",
              "Publishing on plan, replies to comments and messages", "Monthly data review; topics adjusted from the data",
              "200 leads committed in three months; refund if not satisfied")
@@ -134,6 +135,7 @@ def home_parts():
         "bot": (_attr(bot, "data-zh"), _attr(bot, "data-en")),
         "cta_h": (_attr(h2, "data-zh-html"), _attr(h2, "data-en-html")),
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
+        "no_zh": {_attr(t, "data-en") for t in re.findall(r"<a\s[^>]*\sdata-no-zh[^>]*>", nav + foot)},   # links the Chinese pages leave out
         "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]*)" data-en="([^"]*)"', s)},
     }
     return _HOME
@@ -173,6 +175,8 @@ def nav_html(hl):
     H = home_parts()
     items = []
     for path, z, e in H["nav"]:
+        if hl.startswith("zh") and e in H["no_zh"]:
+            continue
         on = ' class="on"' if path.startswith("/blog/") else ""
         if path == PRO_URL:
             on = ' rel="noopener"' + click("pro_click", "blog_nav")
@@ -186,6 +190,8 @@ def footer_html(hl):
     for head, links in H["cols"]:
         a = []
         for path, z, e, blank in links:
+            if hl.startswith("zh") and e in H["no_zh"]:
+                continue
             href = href_for(path, hl)
             attrs = ""
             if href == CAL:
@@ -226,7 +232,7 @@ def help_box(hl):
     """(eyebrow, inner HTML of the box body) in language hl."""
     items = "".join("<li>%s</li>" % T(hl, home_pair(x)) for x in BOX_ITEMS)
     sep = "" if hl in CJK else " "
-    body = "<p>%s</p><ul>%s</ul><p>%s%s%s</p>" % (T(hl, home_pair(BOX_INTRO)), items, E(BOX_PRICE[hl], quote=False), sep, cta(hl)[2])
+    body = "<p>%s</p><ul>%s</ul><p>%s%s%s</p>" % (T(hl, (BOX_INTRO_ZH, BOX_INTRO)), items, E(BOX_PRICE[hl], quote=False), sep, cta(hl)[2])
     return T(hl, home_pair(BOX_EYEBROW)), body
 
 

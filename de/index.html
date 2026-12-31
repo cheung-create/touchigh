@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/de/#webpage","url":"https://touchigh.ai/de/","name":"ToucHigh — Kundengewinnung über internationale soziale Medien für chinesische Fabriken","description":"ToucHigh betreut die internationalen Social-Media-Kanäle chinesischer Fabriken: Wettbewerbsanalyse, monatliche Strategie, 15 Beiträge und 15 Kurzvideos pro Monat, Antworten auf Anfragen und Übergabe der Leads an Ihr Vertriebsteam. 200 Leads in drei Monaten zugesagt, Geld zurück bei Unzufriedenheit. US$750 pro Monat.","inLanguage":"de","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/de/#faq","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was ist ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh hilft chinesischen Fabriken, über soziale Medien internationale Kunden zu gewinnen. Wir betreuen die Facebook-, Instagram- und weiteren internationalen Accounts der Fabrik: Wir analysieren Wettbewerber, legen die Strategie fest, erstellen 15 Beiträge und 15 Kurzvideos pro Monat, veröffentlichen nach Plan und beantworten Anfragen und übergeben internationale Einkäufer, die ein Angebot wollen, an das Vertriebsteam der Fabrik. Wir sagen 200 Leads in drei Monaten zu, mit Geld zurück bei Unzufriedenheit. Dahinter stehen die eigene KI-Engine und das Strategieteam von ToucHigh. Der Preis beträgt US$750 pro Monat bei monatlicher Zahlung."}},{"@type":"Question","name":"Bekomme ich mein Geld zurück, wenn ich nicht zufrieden bin?","acceptedAnswer":{"@type":"Answer","text":"Ja. Wenn Sie nicht zufrieden sind, erhalten Sie Ihr Geld zurück; die Bedingungen stehen im Vertrag. Die Qualität unseres Produkts und Service ist der Grund, warum wir eine Rückerstattung versprechen können."}},{"@type":"Question","name":"Kann ToucHigh Aufträge garantieren?","acceptedAnswer":{"@type":"Answer","text":"Nein. Wir sagen Leads zu: 200 in drei Monaten, also internationale Einkäufer, die Kontaktdaten hinterlassen und an Ihr Vertriebsteam übergeben werden. Angebot, Verhandlung und Abschluss bleiben bei Ihnen."}},{"@type":"Question","name":"Werden die Inhalte von KI erstellt?","acceptedAnswer":{"@type":"Answer","text":"Produktfotos sind echte Fotos Ihrer Fabrik. Wir erfinden mit KI keine Produkte, Anlagen, Personen oder Logos. KI dient zur Wettbewerbsanalyse und Inhaltsplanung, und ein Mensch prüft jeden Beitrag vor der Veröffentlichung."}},{"@type":"Question","name":"Was muss ich tun?","acceptedAnswer":{"@type":"Answer","text":"Zum Start schicken Sie uns Material und fügen uns als Administratoren Ihrer Social-Media-Accounts hinzu, ohne Passwörter weiterzugeben. Danach geben Sie einmal im Monat, zwischen dem 16. und 21., den Veröffentlichungskalender für den nächsten Monat frei und drehen nach unserer Liste eine Ladung Videomaterial. Fragt ein Einkäufer ein Angebot an, übernimmt Ihr Vertriebsteam."}},{"@type":"Question","name":"Was, wenn in der Fabrik niemand Englisch spricht?","acceptedAnswer":{"@type":"Answer","text":"Wir beantworten Kommentare und Nachrichten und tun nur drei Dinge: den Einkäufer begrüßen, den Bedarf klären und Kontaktdaten einholen. Fragen zu Preis, Mindestmenge und Lieferzeit geben wir zur Beantwortung an Sie weiter."}},{"@type":"Question","name":"Kollidiert das mit Alibaba.com oder Made-in-China.com?","acceptedAnswer":{"@type":"Answer","text":"Nein. Diese Plattformen decken ab, was auf ihren Seiten passiert. Wir decken soziale Medien und Suche außerhalb davon ab – Sie können beides nutzen."}},{"@type":"Question","name":"Wie schnell sehe ich Ergebnisse?","acceptedAnswer":{"@type":"Answer","text":"Um den 15. jedes Monats erhalten Sie den Strategiebericht zusammen mit der Datenauswertung des Vormonats: wie viel veröffentlicht wurde, wie viele Menschen es gesehen haben, wie viel Engagement es gab und wie viele Leads eingegangen sind. Wir sagen 200 Leads in drei Monaten zu."}},{"@type":"Question","name":"Machen Sie auch KI-Suche (GEO)?","acceptedAnswer":{"@type":"Answer","text":"Ja. GEO bedeutet, dass KI-Assistenten wie ChatGPT und Gemini Sie nennen, wenn sie die Frage eines Einkäufers beantworten. Wir gestalten Ihre Website und Ihre Inhalte so, dass KI sie lesen kann, um Wahrscheinlichkeit und Gewicht einer Empfehlung zu erhöhen. Ob eine KI Sie empfiehlt, entscheidet die KI-Plattform."}},{"@type":"Question","name":"Welche internationalen Social-Media-Plattformen betreuen Sie?","acceptedAnswer":{"@type":"Answer","text":"Wir betreuen sieben Plattformen: Facebook, Instagram, TikTok, LinkedIn, X, Pinterest und YouTube. Die Wahl richtet sich danach, wo Ihre Einkäufer sind, meist beginnend mit Facebook und Instagram; auf LinkedIn betreuen wir nur die Unternehmensseite."}},{"@type":"Question","name":"Was genau macht die KI-Engine?","acceptedAnswer":{"@type":"Answer","text":"Sie liest Beiträge und Anzeigen internationaler Wettbewerber, erkennt, welche Inhalte Reaktionen bekommen und was Einkäufer fragen, findet die Themen, die Wettbewerber nicht gut abdecken, und legt mit unserem Strategieteam die Inhaltsrichtung und den Veröffentlichungskalender jedes Monats fest. Unser Team erstellt die Inhalte dann aus dem echten Material Ihrer Fabrik."}},{"@type":"Question","name":"Was sehe ich vor Vertragsabschluss?","acceptedAnswer":{"@type":"Answer","text":"Buchen Sie ein kostenloses 30-Minuten-Gespräch: Wir lernen Ihre Produkte und Zielmärkte kennen und erklären Leistung, Preis und Zusammenarbeit. Im ersten Monat nach Vertragsabschluss beginnen wir mit einer Wettbewerbsanalyse und Ihrer ersten Strategie."}},{"@type":"Question","name":"Wie bezahle ich, und kann ich auf eine Verlängerung verzichten?","acceptedAnswer":{"@type":"Answer","text":"Sie zahlen monatlich, US$750 pro Monat. Nach dem ersten Monat verlängert sich der Service von Monat zu Monat; wenn Sie aufhören möchten, kündigen Sie schriftlich 3 Werktage vor Ende der Laufzeit. Maßgeblich ist der Vertrag."}},{"@type":"Question","name":"Ist das Werbebudget in den US$750 enthalten?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die US$750 sind die Gebühr für Inhalte und Account-Betreuung. Ob Sie Werbung schalten und mit welchem Budget, entscheiden Sie."}},{"@type":"Question","name":"Wer steckt hinter ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh wird von einem weltweit führenden KI-Team entwickelt. Chief Executive Officer (CEO) Zhao Kui ist KI-Forscher und Serienunternehmer und verbindet Spitzenforschung in KI mit der Erfahrung, multinationale Teams mit mehr als tausend Menschen zu führen. Seine Forschung erscheint auf führenden internationalen Konferenzen wie ACM SIGIR und ACM MM, und auf der ACM MM 2026 ist er eingeladener Industrie-Speaker. Chief Research Officer (CRO) Prof. Aleks Farseev wurde an der National University of Singapore in KI promoviert, ist Professor an der INSEAD, Kolumnist im Forbes Technology Council und Gartner Cool Vendor, mit tiefer KI-Forschung und über 30 Publikationen in führenden wissenschaftlichen Foren. Chief Technology Officer (CTO) Kirill Lepikhin ist Experte für KI-Marketingtechnologie, leitet die gesamte Automatisierungstechnik von ToucHigh und hat sechs Paper auf Top-Konferenzen für KI-Marketing veröffentlicht. Seit 2017 leitet er die Entwicklung von KI-Marketingplattformen für Marken wie McDonald's, P&G und Puma. Ihr KI-Marketing lief für Marken wie P&G, Nestlé, Audi und McDonald's, und ihre Forschung ist bei ACM SIGIR und AAAI peer-reviewed."}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Selbst machen: US$915–1.790 pro Monat. ToucHigh: US$750.</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Selbst machen: US$915–1.790 pro Monat. ToucHigh: US$750.</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">Selbst machen heißt: einstellen, Tools kaufen und allein eine Strategie entwickeln. All das ist in der Monatsgebühr von ToucHigh enthalten.</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="ToucHigh-Plattform: Inhaltskalender" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">Inhaltskalender: der ganze Monat nach Inhaltssäulen geplant, und Sie geben ihn auf der Plattform frei, bevor etwas veröffentlicht wird. Plattform-Screen; Kundenname ausgeblendet.</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Das internationale Schaufenster Ihrer Fabrik und der Eingang für Anfragen</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Einrichtung und Pflege der Seite</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Beiträge und Kurzvideos</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Einrichtung und Pflege der Seite</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Antworten auf Kommentare und im Messenger</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Echte Werkstattvideos, die mehr Menschen erreichen</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>In der Werkstatt gedrehte Kurzvideos</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Native Hochformat-Inhalte</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>In der Werkstatt gedrehte Kurzvideos</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Antworten auf Kommentare</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Eine Unternehmensseite für Einkäufer und Inhaber</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Nur Unternehmensseite</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Zertifikate, Messen und Referenzen</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Unternehmensnews und Team</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Nur Unternehmensseite</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Produktbilder, die immer wieder gefunden werden</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Bilder im Format der jeweiligen Plattform</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Produktbilder</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Anwendungsbilder</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Bilder im Format der jeweiligen Plattform</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Einkäufern zeigen, wie Ihr Produkt montiert und benutzt wird</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Längere Videos im Querformat</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Anleitungen zu Montage und Nutzung</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Erklärt: Produkte auswählen und austauschen</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Längere Videos im Querformat</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Forschung peer-reviewed bei ACM SIGIR und AAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Die Forschungsarbeiten von ToucHigh lesen →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Die Forschungsarbeiten von ToucHigh lesen →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">Über Prof. Farseev ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">Peer-reviewte Forschung des ToucHigh-Teams</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

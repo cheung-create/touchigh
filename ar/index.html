@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/ar/#webpage","url":"https://touchigh.ai/ar/","name":"ToucHigh — جذب العملاء عبر وسائل التواصل الاجتماعي الدولية للمصانع الصينية","description":"تدير ToucHigh حسابات التواصل الاجتماعي الدولية للمصانع الصينية: تحليل المنافسين، واستراتيجية شهرية، و15 منشورًا و15 فيديو قصيرًا كل شهر، والرد على الاستفسارات، وتسليم العملاء المحتملين إلى فريق مبيعاتك. نلتزم بـ 200 عميل محتمل خلال ثلاثة أشهر، ونرد المبلغ إن لم تكن راضيًا. US$750 شهريًا.","inLanguage":"ar","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ar/#faq","inLanguage":"ar","mainEntity":[{"@type":"Question","name":"ما هو ToucHigh؟","acceptedAnswer":{"@type":"Answer","text":"تساعد ToucHigh المصانع الصينية على كسب عملاء دوليين عبر وسائل التواصل الاجتماعي. ندير حسابات المصنع على Facebook وInstagram وغيرها من المنصات الدولية: ندرس المنافسين، ونحدد الاستراتيجية، ونُعدّ 15 منشورًا و15 فيديو قصيرًا كل شهر، وننشر وفق الخطة ونرد على الاستفسارات، ثم نسلّم المشترين الدوليين الذين يطلبون عرض سعر إلى فريق مبيعات المصنع. نلتزم بـ 200 عميل محتمل خلال ثلاثة أشهر، مع استرداد المبلغ إن لم تكن راضيًا. ويقف خلف ذلك محرك الذكاء الاصطناعي الخاص بـ ToucHigh وفريق الاستراتيجية. التكلفة US$750 شهريًا، بالدفع الشهري."}},{"@type":"Question","name":"هل يمكنني استرداد المبلغ إن لم أكن راضيًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم. إن لم تكن راضيًا نرد لك المبلغ؛ والشروط مكتوبة في العقد. جودة منتجنا وخدمتنا هي ما يتيح لنا أن نعد باسترداد المبلغ."}},{"@type":"Question","name":"هل تضمن ToucHigh الطلبات؟","acceptedAnswer":{"@type":"Answer","text":"لا. ما نلتزم به هو العملاء المحتملون: 200 خلال ثلاثة أشهر، أي مشترون دوليون يتركون بيانات تواصلهم ويُسلَّمون إلى فريق مبيعاتك. التسعير والتفاوض وإتمام الصفقة تبقى لك."}},{"@type":"Question","name":"هل المحتوى مُنتَج بالذكاء الاصطناعي؟","acceptedAnswer":{"@type":"Answer","text":"صور المنتجات صور حقيقية لمصنعك. لا نستخدم الذكاء الاصطناعي لاختلاق منتجات أو معدات أو أشخاص أو شعارات. نستخدم الذكاء الاصطناعي لتحليل المنافسين وتخطيط المحتوى، ويراجع شخص كل منشور قبل نشره."}},{"@type":"Question","name":"ما الذي عليّ فعله؟","acceptedAnswer":{"@type":"Answer","text":"في البداية، أرسل لنا المواد وأضفنا مشرفين على حساباتك في وسائل التواصل، دون تبادل كلمات المرور. بعد ذلك، وافق مرة واحدة شهريًا، بين يومي 16 و21، على تقويم نشر الشهر التالي، وصوّر دفعة من اللقطات وفق قائمتنا. وحين يطلب مشترٍ عرض سعر، يتسلّم فريق مبيعاتك الأمر."}},{"@type":"Question","name":"ماذا لو لم يكن في المصنع من يتحدث الإنجليزية؟","acceptedAnswer":{"@type":"Answer","text":"نحن نرد على التعليقات والرسائل، ونقوم بثلاثة أمور فقط: الترحيب بالمشتري، ومعرفة احتياجه، والحصول على بيانات تواصله. أما أسئلة السعر والحد الأدنى للطلب ومدة التسليم فنحيلها إليك للإجابة عنها."}},{"@type":"Question","name":"هل يتعارض ذلك مع Alibaba.com أو Made-in-China.com؟","acceptedAnswer":{"@type":"Answer","text":"لا. تغطي تلك المنصات ما يحدث داخل مواقعها، ونحن نغطي وسائل التواصل الاجتماعي والبحث خارجها، ويمكنك استخدام الاثنين معًا."}},{"@type":"Question","name":"متى سأرى النتائج؟","acceptedAnswer":{"@type":"Answer","text":"نحو يوم 15 من كل شهر، تتلقى تقرير الاستراتيجية مع مراجعة بيانات الشهر الماضي: كم نُشر، وكم شخصًا شاهد، وحجم التفاعل، وعدد العملاء المحتملين الذين وصلوا. نلتزم بـ 200 عميل محتمل خلال ثلاثة أشهر."}},{"@type":"Question","name":"هل تعملون على البحث بالذكاء الاصطناعي (GEO)؟","acceptedAnswer":{"@type":"Answer","text":"نعم. يعني GEO أن تذكرك مساعدات الذكاء الاصطناعي مثل ChatGPT وGemini حين تجيب عن سؤال مشترٍ. نكتب موقعك ومحتواك بطريقة يستطيع الذكاء الاصطناعي قراءتها، لرفع احتمال توصيته بك ووزن هذه التوصية. أما قرار التوصية بك فتتخذه منصة الذكاء الاصطناعي نفسها."}},{"@type":"Question","name":"ما منصات التواصل الاجتماعي الدولية التي تغطونها؟","acceptedAnswer":{"@type":"Answer","text":"ندعم سبع منصات: Facebook وInstagram وTikTok وLinkedIn وX وPinterest وYouTube. نختار بحسب مكان وجود مشتريك، ونبدأ عادةً بـ Facebook وInstagram؛ وعلى LinkedIn ندير صفحة الشركة فقط."}},{"@type":"Question","name":"ما الذي يفعله محرك الذكاء الاصطناعي تحديدًا؟","acceptedAnswer":{"@type":"Answer","text":"يقرأ منشورات المنافسين الدوليين وإعلاناتهم، ويرى أي محتوى يلقى تفاعلًا وما الذي يسأل عنه المشترون، ويجد المواضيع التي لم يتناولها المنافسون جيدًا، ثم يحدد مع فريق الاستراتيجية لدينا اتجاه المحتوى وتقويم النشر لكل شهر. بعدها يُعدّ فريقنا المحتوى من مواد مصنعك الحقيقية."}},{"@type":"Question","name":"ماذا يمكنني أن أرى قبل التعاقد؟","acceptedAnswer":{"@type":"Answer","text":"احجز مكالمة مجانية مدتها 30 دقيقة: نتعرّف على منتجاتك وأسواقك المستهدفة، ونشرح الخدمة والسعر وطريقة العمل معًا. وفي الشهر الأول بعد التوقيع نبدأ بتحليل المنافسين وأول استراتيجية لك."}},{"@type":"Question","name":"كيف أدفع، وهل يمكنني عدم التجديد؟","acceptedAnswer":{"@type":"Answer","text":"الدفع شهري، US$750 شهريًا. بعد الشهر الأول تتجدد الخدمة شهرًا بشهر؛ وإذا أردت التوقف، أخطرنا كتابيًا قبل 3 أيام عمل من نهاية المدة. ويُعمل بما ينص عليه العقد."}},{"@type":"Question","name":"هل ميزانية الإعلانات مشمولة في US$750؟","acceptedAnswer":{"@type":"Answer","text":"لا. مبلغ US$750 هو رسوم المحتوى وإدارة الحسابات. أما تشغيل الإعلانات وحجم ميزانيتها فقرار يعود إليك."}},{"@type":"Question","name":"من يقف خلف ToucHigh؟","acceptedAnswer":{"@type":"Answer","text":"بنى ToucHigh فريق ذكاء اصطناعي من الطراز العالمي. الرئيس التنفيذي (CEO) تشاو كوي باحث في الذكاء الاصطناعي ورائد أعمال متسلسل، يجمع بين أبحاث الذكاء الاصطناعي المتقدمة وخبرة قيادة فرق متعددة الجنسيات تضم أكثر من ألف شخص. نُشرت أعماله في مؤتمرات دولية رائدة منها ACM SIGIR وACM MM، وهو متحدث صناعي مدعو في ACM MM 2026. مدير الأبحاث (CRO) البروفيسور أليكس فارسيف حاصل على دكتوراه في الذكاء الاصطناعي من جامعة سنغافورة الوطنية، وأستاذ في INSEAD، وكاتب في Forbes Technology Council وGartner Cool Vendor، مع أبحاث معمّقة في الذكاء الاصطناعي وأكثر من 30 ورقة في أبرز المنابر الأكاديمية. المدير التقني (CTO) كيريل ليبيخين خبير في تقنيات التسويق بالذكاء الاصطناعي، يقود كل هندسة الأتمتة في ToucHigh ونشر ست أوراق في أبرز مؤتمرات التسويق بالذكاء الاصطناعي. منذ 2017 يقود تطوير منصات التسويق بالذكاء الاصطناعي لعلامات مثل McDonald's وP&G وPuma. عمل تسويقهم بالذكاء الاصطناعي لصالح علامات مثل P&G وNestlé وAudi وMcDonald's، وأبحاثهم محكَّمة في ACM SIGIR وAAAI."}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">العمل بنفسك: US$915–1,790 شهريًا. مع ToucHigh: US$750.</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">العمل بنفسك: US$915–1,790 شهريًا. مع ToucHigh: US$750.</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">العمل بنفسك يعني التوظيف وشراء الأدوات ووضع الاستراتيجية وحدك. وكل ذلك مشمول في الرسوم الشهرية لـ ToucHigh.</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="منصة ToucHigh: تقويم المحتوى" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">تقويم المحتوى: الشهر كله مخطط حسب محاور المحتوى، وتوافق عليه على المنصة قبل نشر أي شيء. شاشة من المنصة؛ اسم العميل مخفي.</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">واجهة مصنعك في الخارج، ومدخل الاستفسارات</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>إنشاء الصفحة وإعدادها</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>منشورات وفيديوهات قصيرة</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>إنشاء الصفحة وإعدادها</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>الرد على التعليقات وعبر Messenger</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">فيديوهات حقيقية من الورشة تصل إلى عدد أكبر من الناس</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>فيديوهات قصيرة مصوّرة في الورشة</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>محتوى عمودي أصيل للمنصة</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>فيديوهات قصيرة مصوّرة في الورشة</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>الرد على التعليقات</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">صفحة شركة للمشترين وأصحاب الأعمال</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صفحة الشركة فقط</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>الشهادات والمعارض والحالات</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>أخبار الشركة والفريق</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صفحة الشركة فقط</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">صور منتجات يُعثر عليها باستمرار</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صور بمقاسات كل منصة</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صور المنتجات</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صور الاستخدام</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>صور بمقاسات كل منصة</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">ليفهم المشترون كيف يُركَّب منتجك وكيف يُستخدم</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>فيديوهات أفقية أطول</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>شروحات التركيب والاستخدام</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>شرح اختيار المنتجات واستبدالها</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>فيديوهات أفقية أطول</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>أبحاث محكَّمة في ACM SIGIR وAAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">اقرأ الأوراق البحثية لـ ToucHigh ←</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">اقرأ الأوراق البحثية لـ ToucHigh ←</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">نبذة عن البروفيسور Farseev ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">أبحاث محكَّمة لفريق ToucHigh</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

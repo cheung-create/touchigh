@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/id/#webpage","url":"https://touchigh.ai/id/","name":"ToucHigh — Mendapatkan pelanggan lewat media sosial internasional untuk pabrik Tiongkok","description":"ToucHigh mengelola media sosial internasional pabrik-pabrik Tiongkok: analisis pesaing, strategi bulanan, 15 postingan dan 15 video pendek per bulan, membalas pertanyaan, dan menyerahkan prospek ke tim penjualan Anda. 200 prospek dijamin dalam tiga bulan; jika tidak puas, uang kembali. US$750 per bulan.","inLanguage":"id","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/id/#faq","inLanguage":"id","mainEntity":[{"@type":"Question","name":"Apa itu ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh membantu pabrik Tiongkok mendapatkan pelanggan internasional lewat media sosial. Kami mengelola akun Facebook, Instagram, dan media sosial internasional lain milik pabrik: mempelajari pesaing, menetapkan strategi, membuat 15 postingan dan 15 video pendek per bulan, posting sesuai rencana dan membalas pertanyaan, lalu menyerahkan pembeli internasional yang meminta penawaran ke tim penjualan pabrik. Kami menjamin 200 prospek dalam tiga bulan, dengan uang kembali jika Anda tidak puas. Di baliknya ada mesin AI milik ToucHigh sendiri dan tim strateginya. Biayanya US$750 per bulan, dibayar bulanan."}},{"@type":"Question","name":"Bisakah uang saya kembali jika saya tidak puas?","acceptedAnswer":{"@type":"Answer","text":"Bisa. Jika Anda tidak puas, uang Anda kembali; ketentuannya tertulis dalam kontrak. Kualitas produk dan layanan kami yang membuat kami berani menjanjikan uang kembali."}},{"@type":"Question","name":"Bisakah ToucHigh menjamin pesanan?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Yang kami jamin adalah prospek: 200 dalam tiga bulan, yaitu pembeli internasional yang meninggalkan kontak dan diserahkan ke tim penjualan Anda. Penawaran harga, negosiasi, dan penutupan tetap di tangan Anda."}},{"@type":"Question","name":"Apakah kontennya dibuat oleh AI?","acceptedAnswer":{"@type":"Answer","text":"Foto produk adalah foto asli pabrik Anda. Kami tidak memakai AI untuk mengarang produk, peralatan, orang, atau logo. AI dipakai untuk menganalisis pesaing dan merencanakan konten, dan setiap postingan diperiksa manusia sebelum tayang."}},{"@type":"Question","name":"Apa yang perlu saya lakukan?","acceptedAnswer":{"@type":"Answer","text":"Di awal, kirimkan materi dan tambahkan kami sebagai admin akun media sosial Anda, tanpa bertukar kata sandi. Setelah itu, setujui kalender publikasi bulan depan sebulan sekali, antara tanggal 16 dan 21, dan rekam satu set materi sesuai daftar kami. Saat ada pembeli meminta penawaran, tim penjualan Anda yang mengambil alih."}},{"@type":"Question","name":"Bagaimana jika tidak ada yang bisa berbahasa Inggris di pabrik?","acceptedAnswer":{"@type":"Answer","text":"Kami yang membalas komentar dan pesan, dan hanya melakukan tiga hal: menyapa pembeli, menggali kebutuhannya, dan mendapatkan kontaknya. Pertanyaan soal harga, jumlah pesanan minimum, dan waktu pengiriman kami teruskan kepada Anda untuk dijawab."}},{"@type":"Question","name":"Apakah ini bertabrakan dengan Alibaba.com atau Made-in-China.com?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Platform itu menangani apa yang terjadi di dalam situsnya. Kami menangani media sosial dan pencarian di luarnya, dan Anda bisa memakai keduanya."}},{"@type":"Question","name":"Seberapa cepat hasilnya terlihat?","acceptedAnswer":{"@type":"Answer","text":"Sekitar tanggal 15 setiap bulan, Anda menerima laporan strategi bersama tinjauan data bulan lalu: berapa yang diposting, berapa orang yang melihat, berapa interaksinya, dan berapa prospek yang masuk. Kami menjamin 200 prospek dalam tiga bulan."}},{"@type":"Question","name":"Apakah Anda menangani pencarian AI (GEO)?","acceptedAnswer":{"@type":"Answer","text":"Ya. GEO berarti membuat asisten AI seperti ChatGPT dan Gemini menyebut Anda saat menjawab pertanyaan pembeli. Kami menulis situs web dan konten Anda agar bisa dibaca AI, untuk meningkatkan peluang dan bobot AI merekomendasikan Anda. Apakah AI merekomendasikan Anda atau tidak, platform AI-lah yang memutuskan."}},{"@type":"Question","name":"Media sosial internasional apa saja yang Anda tangani?","acceptedAnswer":{"@type":"Answer","text":"Kami mendukung tujuh platform: Facebook, Instagram, TikTok, LinkedIn, X, Pinterest, dan YouTube. Pilihannya mengikuti di mana pembeli Anda berada, biasanya dimulai dari Facebook dan Instagram; di LinkedIn kami hanya mengelola halaman perusahaan."}},{"@type":"Question","name":"Apa tepatnya yang dikerjakan mesin AI?","acceptedAnswer":{"@type":"Answer","text":"Mesin ini membaca postingan dan iklan pesaing internasional, melihat konten mana yang mendapat interaksi dan apa yang ditanyakan pembeli, menemukan topik yang belum dibahas dengan baik oleh pesaing, lalu bersama tim strategi kami menetapkan arah konten dan kalender publikasi setiap bulan. Setelah itu tim kami membuat konten dari materi asli pabrik Anda."}},{"@type":"Question","name":"Apa yang bisa saya lihat sebelum kontrak?","acceptedAnswer":{"@type":"Answer","text":"Pesan panggilan gratis 30 menit: kami mempelajari produk dan pasar sasaran Anda, lalu menjelaskan layanan, harga, dan cara kerja sama. Di bulan pertama setelah kontrak, kami mulai dengan analisis pesaing dan strategi pertama Anda."}},{"@type":"Question","name":"Bagaimana cara membayar, dan bisakah saya tidak memperpanjang?","acceptedAnswer":{"@type":"Answer","text":"Pembayaran bulanan, US$750 per bulan. Setelah bulan pertama, layanan diperpanjang dari bulan ke bulan; jika ingin berhenti, beri tahu secara tertulis 3 hari kerja sebelum masa berakhir. Ketentuan kontrak yang berlaku."}},{"@type":"Question","name":"Apakah biaya iklan termasuk dalam US$750?","acceptedAnswer":{"@type":"Answer","text":"Tidak. US$750 adalah biaya untuk konten dan pengelolaan akun. Mau beriklan atau tidak, dan berapa anggarannya, Anda yang memutuskan."}},{"@type":"Question","name":"Siapa di balik ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh dibangun oleh tim AI kelas dunia. Chief Executive Officer (CEO) Zhao Kui adalah peneliti AI dan wirausahawan berantai yang memadukan riset AI terdepan dengan pengalaman memimpin tim multinasional berisi lebih dari seribu orang. Risetnya diterbitkan di konferensi internasional teratas termasuk ACM SIGIR dan ACM MM, dan ia menjadi pembicara industri undangan di ACM MM 2026. Chief Research Officer (CRO) Prof. Aleks Farseev meraih PhD bidang AI dari National University of Singapore dan merupakan profesor di INSEAD, kolumnis Forbes Technology Council, dan Gartner Cool Vendor, dengan riset mendalam di bidang AI dan lebih dari 30 makalah di forum akademik terkemuka. Chief Technology Officer (CTO) Kirill Lepikhin adalah pakar teknologi pemasaran AI yang memimpin seluruh rekayasa otomatisasi ToucHigh dan telah menerbitkan enam makalah di konferensi pemasaran AI teratas. Sejak 2017 ia memimpin pengembangan platform pemasaran AI untuk merek seperti McDonald's, P&G, dan Puma. Pemasaran AI mereka telah berjalan untuk merek seperti P&G, Nestlé, Audi, dan McDonald's, dan riset mereka ditelaah sejawat di ACM SIGIR dan AAAI."}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Dikerjakan sendiri: US$915–1.790 per bulan. ToucHigh: US$750.</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">Dikerjakan sendiri: US$915–1.790 per bulan. ToucHigh: US$750.</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">Mengerjakan sendiri berarti merekrut, membeli alat, dan menyusun strategi sendiri. Semua itu sudah termasuk dalam biaya bulanan ToucHigh.</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="Platform ToucHigh: kalender konten" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">Kalender konten: sebulan penuh direncanakan per pilar konten, dan Anda menyetujuinya di platform sebelum apa pun diposting. Layar platform; nama klien disembunyikan.</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Etalase internasional pabrik Anda, sekaligus pintu masuk pertanyaan</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Pembuatan dan penataan halaman</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Postingan dan video pendek</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Pembuatan dan penataan halaman</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Membalas komentar dan di Messenger</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Video bengkel asli yang menjangkau lebih banyak orang</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Video pendek yang direkam di bengkel</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Konten vertikal khas platform</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Video pendek yang direkam di bengkel</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Membalas komentar</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Halaman perusahaan untuk staf pengadaan dan pemilik usaha</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Hanya halaman perusahaan</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Sertifikasi, pameran dagang, dan proyek</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Berita perusahaan dan tim</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Hanya halaman perusahaan</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Gambar produk yang terus ditemukan</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Gambar sesuai ukuran setiap platform</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Gambar produk</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Gambar penggunaan</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Gambar sesuai ukuran setiap platform</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">Memperlihatkan kepada pembeli cara memasang dan memakai produk Anda</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Video lanskap yang lebih panjang</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Tutorial pemasangan dan penggunaan</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Cara memilih dan mengganti produk</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>Video lanskap yang lebih panjang</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>Riset ditelaah sejawat di ACM SIGIR dan AAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Baca makalah riset ToucHigh →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">Baca makalah riset ToucHigh →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">Tentang Prof. Farseev ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">Riset tim ToucHigh yang ditelaah sejawat</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>
