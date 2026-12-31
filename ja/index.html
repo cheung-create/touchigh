@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/ja/#webpage","url":"https://touchigh.ai/ja/","name":"ToucHigh — 中国工場の海外SNS集客","description":"ToucHighは中国の工場に代わって海外SNSを運用します。競合分析、毎月の戦略、毎月15本の投稿と15本のショート動画、問い合わせへの返信、そして見込み客を貴社の営業担当へ。3か月で200件のリードを約束し、ご満足いただけなければ返金。月額US$750。","inLanguage":"ja","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/ja/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"ToucHighとは？","acceptedAnswer":{"@type":"Answer","text":"ToucHighは中国の工場の海外SNS集客に特化しています。工場のFacebook、Instagramなどの海外アカウントを運用し、競合を調べ、戦略を決め、毎月15本の投稿と15本のショート動画を作り、計画どおりに投稿し、問い合わせに返信して、見積もりを求める海外バイヤーを工場の営業担当へつなぎます。3か月で200件のリードを約束し、ご満足いただけなければ返金します。背後にはToucHigh自社開発のAIエンジンと戦略チームがいます。料金は月額US$750、月払いです。"}},{"@type":"Question","name":"満足できなければ返金してもらえますか？","acceptedAnswer":{"@type":"Answer","text":"はい。ご満足いただけなければ返金します。条件は契約書に記載します。返金をお約束できるのは、製品とサービスの品質に自信があるからです。"}},{"@type":"Question","name":"ToucHighは受注を保証できますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。私たちが約束するのはリードです。3か月で200件、つまり連絡先を残し、貴社の営業担当へ引き渡される海外バイヤーです。見積もり、交渉、成約はお客様が担当します。"}},{"@type":"Question","name":"コンテンツはAIが作るのですか？","acceptedAnswer":{"@type":"Answer","text":"製品写真は貴社工場の実際の写真です。AIで製品、設備、人物、ロゴを作り出すことはありません。AIは競合の分析とコンテンツの計画に使い、すべての投稿は人が確認してから投稿します。"}},{"@type":"Question","name":"こちらは何をすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"導入時に素材をお送りいただき、SNSアカウントの管理者に私たちを追加してください。パスワードの共有は不要です。その後は毎月16〜21日に翌月の配信カレンダーを一度確認し、リストに沿って動画素材を撮影していただきます。見積もりを求めるバイヤーが来たら、貴社の営業担当が引き継ぎます。"}},{"@type":"Question","name":"工場に英語ができる人がいない場合は？","acceptedAnswer":{"@type":"Answer","text":"コメントとメッセージへの返信は私たちが行い、やることは3つだけ：あいさつ、ニーズの確認、連絡先の取得です。価格、最小発注量、納期などの質問は、お客様にお答えいただくようお回しします。"}},{"@type":"Question","name":"Alibaba.comやMade-in-China.comと競合しませんか？","acceptedAnswer":{"@type":"Answer","text":"しません。プラットフォームはそのサイト内を、私たちはサイト外のSNSと検索を担当します。両方を併用できます。"}},{"@type":"Question","name":"どのくらいで成果が見えますか？","acceptedAnswer":{"@type":"Answer","text":"毎月15日ごろ、戦略レポートと前月のデータ振り返りをお届けします：投稿数、閲覧数、エンゲージメント、リード数。3か月で200件のリードをお約束します。"}},{"@type":"Question","name":"AI検索（GEO）にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい。GEOとは、ChatGPTやGeminiなどのAIがバイヤーの質問に答えるときに、貴社に言及させることです。ウェブサイトとコンテンツをAIが読み取りやすい形にし、AIに推薦される確率と重みを高めます。推薦するかどうかは最終的にAIプラットフォームが決めます。"}},{"@type":"Question","name":"どの海外SNSに対応していますか？","acceptedAnswer":{"@type":"Answer","text":"Facebook、Instagram、TikTok、LinkedIn、X、Pinterest、YouTubeの7つに対応しています。バイヤーがいる場所に合わせて選び、通常はFacebookとInstagramから始めます。LinkedInは会社ページのみ運用します。"}},{"@type":"Question","name":"AIエンジンは具体的に何をしますか？","acceptedAnswer":{"@type":"Answer","text":"海外の競合の投稿と広告を読み、どのコンテンツが反応を得ているか、バイヤーが何を尋ねているかを調べ、競合がうまく扱えていないテーマを見つけます。そのうえで戦略チームと一緒に、毎月のコンテンツの方向と配信カレンダーを決めます。コンテンツは私たちのチームが貴社工場の実際の素材で作ります。"}},{"@type":"Question","name":"契約前に何を見られますか？","acceptedAnswer":{"@type":"Answer","text":"まず30分の無料相談をご予約ください。製品とターゲット市場を伺い、サービス内容・料金・進め方をご説明します。ご契約後の最初の1か月で、競合分析と最初の戦略をまとめます。"}},{"@type":"Question","name":"支払い方法は？更新しないこともできますか？","acceptedAnswer":{"@type":"Answer","text":"月払いで、月額US$750です。最初の1か月以降は月ごとに更新され、更新しない場合は期間満了の3営業日前までに書面でお知らせください。詳細は契約書に従います。"}},{"@type":"Question","name":"広告費はUS$750に含まれますか？","acceptedAnswer":{"@type":"Answer","text":"含まれません。US$750はコンテンツと運用のサービス料です。広告を出すかどうか、予算をいくらにするかはお客様が決めます。"}},{"@type":"Question","name":"ToucHighの開発チームは？","acceptedAnswer":{"@type":"Answer","text":"ToucHighは世界トップクラスのAIチームが開発しています。最高経営責任者（CEO）の趙奎はAI研究者で連続起業家。最先端のAI研究と1,000人を超える多国籍チームを率いた経験を兼ね備え、研究はACM SIGIRやACM MMなどのトップ国際会議で発表され、ACM MM 2026では招待産業講演者を務めます。最高研究責任者（CRO）のAleks Farseev教授はシンガポール国立大学でAIの博士号を取得し、INSEADの教授、Forbes Technology Councilのコラムニスト、Gartner Cool Vendorで、主要学術誌・学会に30本以上の論文があります。最高技術責任者（CTO）のKirill LepikhinはToucHighの自動化エンジニアリング全体を率いるAIマーケティング技術の専門家で、AIマーケティングのトップ会議で6本の論文を発表。2017年から、McDonald's、P&G、PumaなどのブランドのためのAIマーケティング基盤の開発を率いています。彼らのAIマーケティングはP&G、Nestlé、Audi、McDonald'sなどで運用され、研究はACM SIGIRとAAAIで査読されています。"}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">自分でやると月US$915〜1,790。ToucHighならUS$750。</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">自分でやると月US$915〜1,790。ToucHighならUS$750。</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">自分でやるなら、採用もツール購入も戦略づくりも自前です。そのすべてがToucHighの月額料金に含まれています。</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="ToucHighプラットフォーム：コンテンツカレンダー" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">コンテンツカレンダー：1か月分の内容をコンテンツの柱ごとに配置し、プラットフォーム上でお客様が承認してから投稿します。プラットフォーム画面、顧客名は伏せています。</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">工場の海外向けの顔、そして問い合わせの入口</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ページの開設と整備</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>投稿とショート動画</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ページの開設と整備</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>コメントとMessengerへの返信</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">本物の工場動画でより多くの人に届く</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>工場で撮影したショート動画</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>プラットフォームに合った縦型コンテンツ</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>工場で撮影したショート動画</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>コメントへの返信</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">購買担当や経営者が見る会社ページ</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>会社ページのみ</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>認証、展示会、事例</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>会社のニュースとチーム</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>会社ページのみ</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">製品画像が長く検索され続ける</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>プラットフォームに合わせたサイズで制作</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>製品画像</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>使用シーンの画像</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>プラットフォームに合わせたサイズで制作</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">製品の取り付け方と使い方をバイヤーに伝える</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>横型の長めの動画</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>取り付けと使い方のチュートリアル</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>製品の選び方と交換方法の解説</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>横型の長めの動画</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>ACM SIGIRとAAAIで査読された研究</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHighの研究論文を読む →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHighの研究論文を読む →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">Farseev教授について ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">ToucHighチームの査読済み研究</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

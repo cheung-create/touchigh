@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/hi/#webpage","url":"https://touchigh.ai/hi/","name":"ToucHigh — चीनी फ़ैक्टरियों के लिए विदेशी सोशल मीडिया से ग्राहक","description":"ToucHigh चीनी फ़ैक्टरियों का विदेशी सोशल मीडिया चलाता है: प्रतिस्पर्धी विश्लेषण, मासिक रणनीति, हर महीने 15 पोस्ट और 15 शॉर्ट वीडियो, पूछताछ का जवाब, और लीड आपकी सेल्स टीम को। तीन महीने में 200 लीड की प्रतिबद्धता, संतुष्ट न हों तो पैसा वापस। US$750 प्रति माह।","inLanguage":"hi","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/hi/#faq","inLanguage":"hi","mainEntity":[{"@type":"Question","name":"ToucHigh क्या है?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh चीनी फ़ैक्टरियों को सोशल मीडिया के ज़रिए विदेशी ग्राहक दिलाने में मदद करता है। हम फ़ैक्टरी के Facebook, Instagram और अन्य विदेशी अकाउंट चलाते हैं: प्रतिस्पर्धियों का अध्ययन करते हैं, रणनीति तय करते हैं, हर महीने 15 पोस्ट और 15 शॉर्ट वीडियो बनाते हैं, योजना के अनुसार पोस्ट करते हैं और पूछताछ का जवाब देते हैं, फिर कोटेशन माँगने वाले विदेशी खरीदारों को फ़ैक्टरी की सेल्स टीम को सौंपते हैं। हम तीन महीने में 200 लीड की प्रतिबद्धता करते हैं, और संतुष्ट न हों तो पैसा वापस। इसके पीछे ToucHigh का अपना AI इंजन और रणनीति टीम है। कीमत US$750 प्रति माह है, मासिक भुगतान।"}},{"@type":"Question","name":"संतुष्ट न होने पर क्या पैसा वापस मिलेगा?","acceptedAnswer":{"@type":"Answer","text":"हाँ। संतुष्ट न हों तो पैसा वापस मिलेगा; शर्तें अनुबंध में लिखी हैं। हमारे उत्पाद और सेवा की गुणवत्ता ही हमें पैसा वापसी का वादा करने का भरोसा देती है।"}},{"@type":"Question","name":"क्या ToucHigh ऑर्डर की गारंटी दे सकता है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। हम लीड की प्रतिबद्धता करते हैं: तीन महीने में 200, यानी ऐसे विदेशी खरीदार जो संपर्क विवरण छोड़ते हैं और आपकी सेल्स टीम को सौंपे जाते हैं। कोटेशन, मोलभाव और सौदा आपके हाथ में रहता है।"}},{"@type":"Question","name":"क्या कंटेंट AI बनाता है?","acceptedAnswer":{"@type":"Answer","text":"उत्पाद तस्वीरें आपकी फ़ैक्टरी की असली तस्वीरें होती हैं। हम AI से उत्पाद, उपकरण, लोग या लोगो नहीं गढ़ते। AI का उपयोग प्रतिस्पर्धियों के विश्लेषण और कंटेंट की योजना में होता है, और हर पोस्ट प्रकाशित होने से पहले कोई व्यक्ति जाँचता है।"}},{"@type":"Question","name":"मुझे क्या करना होगा?","acceptedAnswer":{"@type":"Answer","text":"शुरुआत में हमें सामग्री भेजें और अपने सोशल अकाउंट पर हमें एडमिन बनाएँ, पासवर्ड साझा किए बिना। उसके बाद महीने में एक बार, 16 से 21 तारीख़ के बीच, अगले महीने का पब्लिशिंग कैलेंडर मंज़ूर करें और हमारी सूची के अनुसार फ़ुटेज शूट करें। जब कोई खरीदार कोटेशन माँगे, आपकी सेल्स टीम संभाल लेती है।"}},{"@type":"Question","name":"अगर फ़ैक्टरी में कोई अंग्रेज़ी न बोले तो?","acceptedAnswer":{"@type":"Answer","text":"कमेंट और मैसेज का जवाब हम देते हैं, और सिर्फ़ तीन काम करते हैं: खरीदार का अभिवादन, उसकी ज़रूरत समझना और संपर्क विवरण लेना। कीमत, न्यूनतम ऑर्डर और डिलीवरी समय जैसे सवाल जवाब के लिए आपको भेजे जाते हैं।"}},{"@type":"Question","name":"क्या यह Alibaba.com या Made-in-China.com से टकराता है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। वे प्लेटफ़ॉर्म अपनी साइट के अंदर का काम देखते हैं। हम उनके बाहर सोशल मीडिया और सर्च संभालते हैं, और आप दोनों इस्तेमाल कर सकते हैं।"}},{"@type":"Question","name":"परिणाम कितनी जल्दी दिखेंगे?","acceptedAnswer":{"@type":"Answer","text":"हर महीने लगभग 15 तारीख़ को आपको रणनीति रिपोर्ट मिलती है, साथ में पिछले महीने की डेटा समीक्षा: कितना पोस्ट हुआ, कितने लोगों ने देखा, कितना एंगेजमेंट हुआ और कितनी लीड आईं। हम तीन महीने में 200 लीड की प्रतिबद्धता करते हैं।"}},{"@type":"Question","name":"क्या आप AI सर्च (GEO) भी करते हैं?","acceptedAnswer":{"@type":"Answer","text":"हाँ। GEO का मतलब है कि ChatGPT और Gemini जैसे AI सहायक खरीदार के सवाल का जवाब देते समय आपका ज़िक्र करें। हम आपकी वेबसाइट और कंटेंट इस तरह लिखते हैं कि AI उन्हें पढ़ सके, ताकि AI द्वारा आपकी सिफ़ारिश की संभावना और वज़न बढ़े। सिफ़ारिश करनी है या नहीं, यह अंततः AI प्लेटफ़ॉर्म तय करता है।"}},{"@type":"Question","name":"आप कौन-से विदेशी सोशल मीडिया प्लेटफ़ॉर्म संभालते हैं?","acceptedAnswer":{"@type":"Answer","text":"हम सात प्लेटफ़ॉर्म संभालते हैं: Facebook, Instagram, TikTok, LinkedIn, X, Pinterest और YouTube। चुनाव इस पर निर्भर है कि आपके खरीदार कहाँ हैं, आमतौर पर Facebook और Instagram से शुरुआत; LinkedIn पर हम सिर्फ़ कंपनी पेज चलाते हैं।"}},{"@type":"Question","name":"AI इंजन ठीक-ठीक क्या करता है?","acceptedAnswer":{"@type":"Answer","text":"यह विदेशी प्रतिस्पर्धियों की पोस्ट और विज्ञापन पढ़ता है, देखता है कि किस कंटेंट पर प्रतिक्रिया मिलती है और खरीदार क्या पूछते हैं, वे विषय खोजता है जिन्हें प्रतिस्पर्धियों ने ठीक से नहीं उठाया, और हमारी रणनीति टीम के साथ हर महीने की कंटेंट दिशा और पब्लिशिंग कैलेंडर तय करता है। फिर हमारी टीम आपकी फ़ैक्टरी की असली सामग्री से कंटेंट बनाती है।"}},{"@type":"Question","name":"अनुबंध से पहले मैं क्या देख सकता हूँ?","acceptedAnswer":{"@type":"Answer","text":"पहले 30 मिनट की मुफ़्त कॉल बुक करें: हम आपके उत्पाद और लक्षित बाज़ार समझते हैं, और सेवा, कीमत और साथ काम करने का तरीका बताते हैं। अनुबंध के बाद पहले महीने में हम प्रतिस्पर्धी विश्लेषण और आपकी पहली रणनीति से शुरुआत करते हैं।"}},{"@type":"Question","name":"भुगतान कैसे करें, और क्या मैं नवीनीकरण रोक सकता हूँ?","acceptedAnswer":{"@type":"Answer","text":"भुगतान मासिक है, US$750 प्रति माह। पहले महीने के बाद सेवा हर महीने नवीनीकृत होती है; रोकना हो तो अवधि ख़त्म होने से 3 कार्य दिवस पहले लिखित सूचना दें। अनुबंध की शर्तें मान्य होंगी।"}},{"@type":"Question","name":"क्या विज्ञापन खर्च US$750 में शामिल है?","acceptedAnswer":{"@type":"Answer","text":"नहीं। US$750 कंटेंट और अकाउंट प्रबंधन की फ़ीस है। विज्ञापन चलाना है या नहीं, और बजट कितना हो, यह आप तय करते हैं।"}},{"@type":"Question","name":"ToucHigh के पीछे कौन है?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh एक विश्वस्तरीय AI टीम ने बनाया है। मुख्य कार्यकारी अधिकारी (CEO) झाओ कुई AI शोधकर्ता और सीरियल उद्यमी हैं, जो अत्याधुनिक AI शोध को एक हज़ार से अधिक लोगों की बहुराष्ट्रीय टीमों का नेतृत्व करने के अनुभव से जोड़ते हैं। उनका काम ACM SIGIR और ACM MM सहित प्रमुख अंतरराष्ट्रीय सम्मेलनों में प्रकाशित हुआ है, और वे ACM MM 2026 में आमंत्रित इंडस्ट्री वक्ता हैं। मुख्य अनुसंधान अधिकारी (CRO) प्रो. एलेक्स फ़ार्सीव के पास नेशनल यूनिवर्सिटी ऑफ़ सिंगापुर से AI में PhD है, वे INSEAD में प्रोफ़ेसर, Forbes Technology Council लेखक और Gartner Cool Vendor हैं, AI में गहन शोध और शीर्ष अकादमिक मंचों पर 30+ पेपर के साथ। मुख्य तकनीकी अधिकारी (CTO) किरिल लेपिखिन AI मार्केटिंग तकनीक विशेषज्ञ हैं, ToucHigh की पूरी ऑटोमेशन इंजीनियरिंग का नेतृत्व करते हैं और शीर्ष AI मार्केटिंग सम्मेलनों में छह पेपर प्रकाशित कर चुके हैं। 2017 से उन्होंने McDonald's, P&G और Puma जैसे ब्रांड्स के लिए AI मार्केटिंग प्लेटफ़ॉर्म के विकास का नेतृत्व किया। उनकी AI मार्केटिंग P&G, Nestlé, Audi और McDonald's जैसे ब्रांड्स के लिए चली है, और उनका शोध ACM SIGIR और AAAI में पीयर-रिव्यू हुआ है।"}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">खुद करें: US$915–1,790 प्रति माह। ToucHigh: US$750।</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">खुद करें: US$915–1,790 प्रति माह। ToucHigh: US$750।</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">खुद करने का मतलब है भर्ती करना, टूल खरीदना और अकेले रणनीति बनाना। यह सब ToucHigh की मासिक फ़ीस में शामिल है।</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="ToucHigh प्लेटफ़ॉर्म: कंटेंट कैलेंडर" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">कंटेंट कैलेंडर: पूरा महीना कंटेंट स्तंभों के अनुसार योजनाबद्ध, और कुछ भी पोस्ट होने से पहले आप प्लेटफ़ॉर्म पर मंज़ूरी देते हैं। प्लेटफ़ॉर्म स्क्रीन; ग्राहक का नाम छिपाया गया है।</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">विदेश में आपकी फ़ैक्टरी की दुकान, और पूछताछ का प्रवेश द्वार</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>पेज बनाना और सँवारना</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>पोस्ट और शॉर्ट वीडियो</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>पेज बनाना और सँवारना</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कमेंट और Messenger पर जवाब</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">वर्कशॉप के असली वीडियो जो ज़्यादा लोगों तक पहुँचते हैं</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>वर्कशॉप में शूट किए शॉर्ट वीडियो</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>प्लेटफ़ॉर्म के हिसाब से वर्टिकल कंटेंट</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>वर्कशॉप में शूट किए शॉर्ट वीडियो</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कमेंट का जवाब</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">खरीद अधिकारियों और मालिकों के लिए कंपनी पेज</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>सिर्फ़ कंपनी पेज</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>प्रमाणपत्र, व्यापार मेले और केस</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>कंपनी समाचार और टीम</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>सिर्फ़ कंपनी पेज</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">उत्पाद तस्वीरें जो बार-बार खोजी जाती हैं</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>हर प्लेटफ़ॉर्म के आकार में तस्वीरें</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>उत्पाद तस्वीरें</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>उपयोग की तस्वीरें</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>हर प्लेटफ़ॉर्म के आकार में तस्वीरें</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">खरीदारों को दिखाना कि आपका उत्पाद कैसे लगता और इस्तेमाल होता है</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>लंबे हॉरिज़ॉन्टल वीडियो</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>इंस्टॉलेशन और उपयोग के ट्यूटोरियल</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>उत्पाद कैसे चुनें और बदलें</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>लंबे हॉरिज़ॉन्टल वीडियो</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>ACM SIGIR और AAAI में पीयर-रिव्यू शोध</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh के शोध पत्र पढ़ें →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">ToucHigh के शोध पत्र पढ़ें →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">प्रो. Farseev के बारे में ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">ToucHigh टीम का पीयर-रिव्यू शोध</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>

@@ -156,6 +156,26 @@ a:hover{color:#9A4600}
   .th-scrim{display:none}
 }
 </style>
+<style id="th-zh">
+/* data-no-zh: not on Chinese pages. data-zh-only: only there. (tools/localize.py leaves them out of the pages it writes) */
+html[lang^="zh"] [data-no-zh]:not(#z#z#z),html:not([lang^="zh"]) [data-zh-only]:not(#z#z#z){display:none!important}   /* #z: stronger than the "#main #section" rules in mobile.css */
+html[lang^="zh"] .m-nosub{margin-bottom:28px}
+html[lang^="zh"] #leadership h2{word-break:keep-all}
+html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
+.th-faq details>p{white-space:pre-line}
+.th-papers{width:min(720px,calc(100vw - 32px));max-height:min(80vh,760px);margin:auto;padding:0;border:0;border-radius:24px;background:#FFFFFF;color:#1D1D1D;overflow:auto;overscroll-behavior:contain}
+.th-papers::backdrop{background:rgba(29,29,29,.6)}
+.th-papers-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 28px 16px;background:#FFFFFF}
+.th-papers-top p{font-size:20px;font-weight:700;line-height:1.4}
+.th-papers-x{flex:none;height:36px;padding:0 16px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.th-papers ul{padding:0 28px 20px}
+.th-papers li{padding:16px 0;border-top:1px solid #ECE0DB}
+.th-papers li span{display:block;font-size:12px;font-weight:700;color:#726965}
+.th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
+.th-papers li a:hover{color:#9A4600}
+html:has(.th-papers[open]){overflow:hidden}
+@media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
+</style>
 <style id="th-i18n-fit">
 html:not([lang^="zh"]) [style*="border-radius: 999px"][style*="white-space: nowrap"]{white-space:normal!important}
 html:not([lang^="zh"]) [style*="translate(-50%, -50%)"][style*="white-space: nowrap"]{white-space:normal!important;max-width:46%;text-align:center;justify-content:center}
@@ -269,7 +289,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=4" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=5" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/th/#webpage","url":"https://touchigh.ai/th/","name":"ToucHigh — หาลูกค้าผ่านโซเชียลมีเดียต่างประเทศสำหรับโรงงานจีน","description":"ToucHigh ดูแลโซเชียลมีเดียต่างประเทศให้โรงงานจีน: วิเคราะห์คู่แข่ง กลยุทธ์รายเดือน โพสต์ 15 ชิ้นและวิดีโอสั้น 15 คลิปต่อเดือน ตอบคำถาม และส่งต่อลีดให้ทีมขายของคุณ รับประกัน 200 ลีดใน 3 เดือน ไม่พอใจคืนเงิน US$750 ต่อเดือน","inLanguage":"th","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/th/#faq","inLanguage":"th","mainEntity":[{"@type":"Question","name":"ToucHigh คืออะไร?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh ช่วยโรงงานจีนหาลูกค้าต่างประเทศผ่านโซเชียลมีเดีย เราดูแลบัญชี Facebook, Instagram และโซเชียลต่างประเทศอื่น ๆ ของโรงงาน: ศึกษาคู่แข่ง กำหนดกลยุทธ์ ทำโพสต์ 15 ชิ้นและวิดีโอสั้น 15 คลิปต่อเดือน โพสต์ตามแผน ตอบคำถาม แล้วส่งผู้ซื้อต่างประเทศที่ขอใบเสนอราคาให้ทีมขายของโรงงาน เรารับประกัน 200 ลีดใน 3 เดือน และคืนเงินหากคุณไม่พอใจ เบื้องหลังคือเอนจิน AI ของ ToucHigh เองและทีมกลยุทธ์ ราคา US$750 ต่อเดือน ชำระรายเดือน"}},{"@type":"Question","name":"ถ้าไม่พอใจ ขอคืนเงินได้ไหม?","acceptedAnswer":{"@type":"Answer","text":"ได้ ถ้าไม่พอใจเราคืนเงิน เงื่อนไขระบุไว้ในสัญญา คุณภาพของผลิตภัณฑ์และบริการคือสิ่งที่ทำให้เรากล้ารับประกันคืนเงิน"}},{"@type":"Question","name":"ToucHigh รับประกันคำสั่งซื้อได้ไหม?","acceptedAnswer":{"@type":"Answer","text":"ไม่ได้ สิ่งที่เรารับประกันคือลีด: 200 รายใน 3 เดือน หมายถึงผู้ซื้อต่างประเทศที่ทิ้งข้อมูลติดต่อและถูกส่งต่อให้ทีมขายของคุณ การเสนอราคา ต่อรอง และปิดการขายเป็นหน้าที่ของคุณ"}},{"@type":"Question","name":"คอนเทนต์สร้างด้วย AI หรือเปล่า?","acceptedAnswer":{"@type":"Answer","text":"ภาพสินค้าเป็นภาพจริงของโรงงานคุณ เราไม่ใช้ AI สร้างสินค้า อุปกรณ์ บุคคล หรือโลโก้ขึ้นมาเอง AI ใช้วิเคราะห์คู่แข่งและวางแผนคอนเทนต์ และมีคนตรวจทุกโพสต์ก่อนเผยแพร่"}},{"@type":"Question","name":"ฉันต้องทำอะไรบ้าง?","acceptedAnswer":{"@type":"Answer","text":"ตอนเริ่ม ส่งวัสดุให้เรา และเพิ่มเราเป็นผู้ดูแลบัญชีโซเชียลของคุณ โดยไม่ต้องให้รหัสผ่าน หลังจากนั้นเดือนละครั้ง ระหว่างวันที่ 16–21 อนุมัติปฏิทินเผยแพร่ของเดือนหน้า และถ่ายฟุตเทจหนึ่งชุดตามรายการของเรา เมื่อมีผู้ซื้อขอใบเสนอราคา ทีมขายของคุณรับช่วงต่อ"}},{"@type":"Question","name":"ถ้าในโรงงานไม่มีใครพูดภาษาอังกฤษได้ล่ะ?","acceptedAnswer":{"@type":"Answer","text":"เราตอบคอมเมนต์และข้อความเอง และทำเพียง 3 อย่าง: ทักทายผู้ซื้อ สอบถามความต้องการ และขอข้อมูลติดต่อ คำถามเรื่องราคา ปริมาณสั่งซื้อขั้นต่ำ และระยะเวลาส่งมอบ เราส่งต่อให้คุณเป็นผู้ตอบ"}},{"@type":"Question","name":"ขัดกับ Alibaba.com หรือ Made-in-China.com ไหม?","acceptedAnswer":{"@type":"Answer","text":"ไม่ขัด แพลตฟอร์มเหล่านั้นดูแลสิ่งที่เกิดขึ้นในเว็บไซต์ของตัวเอง เราดูแลโซเชียลมีเดียและการค้นหานอกแพลตฟอร์ม คุณใช้ทั้งสองอย่างได้"}},{"@type":"Question","name":"จะเห็นผลเร็วแค่ไหน?","acceptedAnswer":{"@type":"Answer","text":"ราววันที่ 15 ของทุกเดือน คุณจะได้รับรายงานกลยุทธ์พร้อมทบทวนข้อมูลของเดือนที่แล้ว: โพสต์ไปเท่าไร มีคนเห็นเท่าไร การมีส่วนร่วมเท่าไร และมีลีดเข้ามากี่ราย เรารับประกัน 200 ลีดใน 3 เดือน"}},{"@type":"Question","name":"ทำการค้นหาด้วย AI (GEO) ด้วยไหม?","acceptedAnswer":{"@type":"Answer","text":"ทำ GEO คือการทำให้ผู้ช่วย AI อย่าง ChatGPT และ Gemini พูดถึงคุณเมื่อตอบคำถามของผู้ซื้อ เราเขียนเว็บไซต์และคอนเทนต์ของคุณให้ AI อ่านได้ เพื่อเพิ่มโอกาสและน้ำหนักที่ AI จะแนะนำคุณ ส่วนจะแนะนำหรือไม่นั้น แพลตฟอร์ม AI เป็นผู้ตัดสิน"}},{"@type":"Question","name":"ดูแลโซเชียลมีเดียต่างประเทศแพลตฟอร์มไหนบ้าง?","acceptedAnswer":{"@type":"Answer","text":"เราดูแล 7 แพลตฟอร์ม: Facebook, Instagram, TikTok, LinkedIn, X, Pinterest และ YouTube เลือกตามที่ที่ผู้ซื้อของคุณอยู่ ปกติเริ่มจาก Facebook และ Instagram ส่วน LinkedIn เราดูแลเฉพาะเพจบริษัท"}},{"@type":"Question","name":"เอนจิน AI ทำอะไรบ้าง?","acceptedAnswer":{"@type":"Answer","text":"อ่านโพสต์และโฆษณาของคู่แข่งต่างประเทศ ดูว่าคอนเทนต์แบบไหนได้รับการตอบรับและผู้ซื้อถามอะไร หาหัวข้อที่คู่แข่งยังพูดไม่ชัด แล้วร่วมกับทีมกลยุทธ์ของเรากำหนดทิศทางคอนเทนต์และปฏิทินเผยแพร่ของแต่ละเดือน จากนั้นทีมของเราสร้างคอนเทนต์ด้วยวัสดุจริงของโรงงานคุณ"}},{"@type":"Question","name":"ก่อนเซ็นสัญญาจะได้เห็นอะไรบ้าง?","acceptedAnswer":{"@type":"Answer","text":"จองคุยฟรี 30 นาทีก่อน: เรารับฟังเรื่องสินค้าและตลาดเป้าหมายของคุณ แล้วอธิบายบริการ ราคา และวิธีการทำงานร่วมกัน ในเดือนแรกหลังเซ็นสัญญา เราเริ่มจากการวิเคราะห์คู่แข่งและกลยุทธ์แรกของคุณ"}},{"@type":"Question","name":"ชำระเงินอย่างไร และเลือกไม่ต่ออายุได้ไหม?","acceptedAnswer":{"@type":"Answer","text":"ชำระรายเดือน เดือนละ US$750 หลังเดือนแรกบริการจะต่ออายุทีละเดือน หากต้องการหยุด แจ้งเป็นลายลักษณ์อักษรก่อนครบกำหนด 3 วันทำการ ทั้งนี้เป็นไปตามสัญญา"}},{"@type":"Question","name":"ค่าโฆษณารวมอยู่ใน US$750 ไหม?","acceptedAnswer":{"@type":"Answer","text":"ไม่รวม US$750 คือค่าบริการคอนเทนต์และดูแลบัญชี จะลงโฆษณาหรือไม่ และใช้งบเท่าไร คุณเป็นผู้ตัดสินใจ"}},{"@type":"Question","name":"ใครอยู่เบื้องหลัง ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh สร้างโดยทีม AI ระดับโลก ประธานเจ้าหน้าที่บริหาร (CEO) Zhao Kui เป็นนักวิจัย AI และผู้ประกอบการต่อเนื่อง ผสานงานวิจัย AI ล้ำสมัยกับประสบการณ์นำทีมข้ามชาติกว่าพันคน ผลงานตีพิมพ์ในการประชุมนานาชาติชั้นนำ รวมถึง ACM SIGIR และ ACM MM และเป็นวิทยากรภาคอุตสาหกรรมรับเชิญที่ ACM MM 2026 ประธานเจ้าหน้าที่ฝ่ายวิจัย (CRO) ศ. Aleks Farseev จบปริญญาเอกด้าน AI จาก National University of Singapore เป็นศาสตราจารย์ที่ INSEAD นักเขียนของ Forbes Technology Council และ Gartner Cool Vendor มีงานวิจัยเชิงลึกด้าน AI และเปเปอร์กว่า 30 ชิ้นในเวทีวิชาการชั้นนำ ประธานเจ้าหน้าที่ฝ่ายเทคโนโลยี (CTO) Kirill Lepikhin เป็นผู้เชี่ยวชาญเทคโนโลยีการตลาดด้วย AI ดูแลวิศวกรรมระบบอัตโนมัติทั้งหมดของ ToucHigh และตีพิมพ์เปเปอร์หกชิ้นในการประชุมการตลาด AI ชั้นนำ ตั้งแต่ปี 2017 เขาเป็นผู้นำการพัฒนาแพลตฟอร์มการตลาด AI สำหรับแบรนด์อย่าง McDonald's, P&G และ Puma การตลาด AI ของพวกเขาเคยทำงานให้แบรนด์อย่าง P&G, Nestlé, Audi และ McDonald's และงานวิจัยผ่านการตรวจทานที่ ACM SIGIR และ AAAI"}}]}</script>
@@ -531,7 +551,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 
 <!-- cost: do it yourself vs ToucHigh -->
-<h3 class="m-h3" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">ทำเอง: US$915–1,790 ต่อเดือน ToucHigh: US$750</h3>
+<h3 class="m-h3 m-nosub" style="margin-top: clamp(64px, 7vw, 96px); font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; line-height: 1.3">ทำเอง: US$915–1,790 ต่อเดือน ToucHigh: US$750</h3>
 <p class="m-sub" style="margin-top: 12px; margin-bottom: 28px; font-size: 16px; line-height: 1.7; color: #4D4541">ทำเองหมายถึงต้องจ้างคน ซื้อเครื่องมือ และคิดกลยุทธ์เอง ทั้งหมดนี้รวมอยู่ในค่าบริการรายเดือนของ ToucHigh แล้ว</p>
 <div class="m-cost" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 20px">
 <div class="m-own m-acc" style="display: flex; flex-direction: column; padding: clamp(28px, 3vw, 36px); border-radius: 24px; border: 1px solid #ECE0DB; background: #FFFFFF; min-width: 0">
@@ -766,7 +786,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 
 <figure class="m-cal" style="margin-top: clamp(40px, 5vw, 64px)">
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #E4D8D2; box-shadow: 0 40px 80px -40px rgba(29, 29, 29, 0.35)">
-<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">cloud.touchigh.ai</span></div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 16px; background: #FFF8F5; border-bottom: 1px solid #F2E6E0"><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #D0C4BF"></span><span style="margin-left: 12px; padding: 3px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #F2E6E0; font-size: 12px; color: #726965">pro.touchigh.ai</span></div>
 <img loading="lazy" decoding="async" src="/media/v2-calendar-en.jpg" alt="แพลตฟอร์ม ToucHigh: ปฏิทินคอนเทนต์" style="display: block; width: 100%; height: auto; aspect-ratio: 1554 / 819">
 </div>
 <figcaption style="margin-top: 16px; font-size: 14px; line-height: 1.6; color: #726965; text-align: center">ปฏิทินคอนเทนต์: วางแผนทั้งเดือนตามเสาหลักคอนเทนต์ และคุณอนุมัติบนแพลตฟอร์มก่อนเผยแพร่ หน้าจอแพลตฟอร์ม ซ่อนชื่อลูกค้าแล้ว</figcaption>
@@ -790,8 +810,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Facebook</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">หน้าร้านของโรงงานในต่างประเทศ และประตูรับคำถาม</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>สร้างและตกแต่งเพจ</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>โพสต์และวิดีโอสั้น</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>สร้างและตกแต่งเพจ</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ตอบคอมเมนต์และใน Messenger</span></li>
 </ul>
 </div>
@@ -808,8 +828,8 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/tiktok.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">TikTok</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">วิดีโอโรงงานจริงที่เข้าถึงคนได้มากขึ้น</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิดีโอสั้นที่ถ่ายในโรงงาน</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>คอนเทนต์แนวตั้งตามแบบของแพลตฟอร์ม</span></li>
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิดีโอสั้นที่ถ่ายในโรงงาน</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ตอบคอมเมนต์</span></li>
 </ul>
 </div>
@@ -817,9 +837,9 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">LinkedIn</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">เพจบริษัทสำหรับฝ่ายจัดซื้อและเจ้าของกิจการ</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>เปิดเฉพาะเพจบริษัท</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ใบรับรอง งานแสดงสินค้า และผลงาน</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ข่าวบริษัทและทีมงาน</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>เปิดเฉพาะเพจบริษัท</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
@@ -835,18 +855,18 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">Pinterest</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">ภาพสินค้าที่ถูกค้นเจอได้นาน</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ภาพตามขนาดของแต่ละแพลตฟอร์ม</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ภาพสินค้า</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ภาพการใช้งาน</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>ภาพตามขนาดของแต่ละแพลตฟอร์ม</span></li>
 </ul>
 </div>
 <div class="th-pc" style="padding: 28px; border-radius: 24px; border: 1px solid #ECE0DB; min-width: 0">
 <div style="display: flex; align-items: center; gap: 14px"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="" width="44" height="44" style="flex: none; display: block; width: 44px; height: 44px"><h3 style="font-size: 21px; font-weight: 700">YouTube</h3></div>
 <p style="margin-top: 20px; font-size: 16px; font-weight: 600; line-height: 1.5">ให้ผู้ซื้อเข้าใจวิธีติดตั้งและใช้งานสินค้า</p>
 <ul style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #F2E6E0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #4D4541">
+<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิดีโอแนวนอนที่ยาวขึ้น</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิดีโอสอนติดตั้งและใช้งาน</span></li>
 <li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิธีเลือกและเปลี่ยนสินค้า</span></li>
-<li style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: #FF934D; flex: none"></span><span>วิดีโอแนวนอนที่ยาวขึ้น</span></li>
 </ul>
 </div>
 <div class="th-pi" style="padding: 28px; border-radius: 24px; background: #FFF1E8; min-width: 0; display: flex; flex-direction: column">
@@ -1108,11 +1128,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>งานวิจัยที่ผ่านการตรวจทานที่ ACM SIGIR และ AAAI</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">อ่านงานวิจัยของ ToucHigh →</a>
+<a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">อ่านงานวิจัยของ ToucHigh →</a>
 <a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600">เกี่ยวกับศาสตราจารย์ Farseev ↗</a>
 </div>
 </div>
 
+<!-- Chinese pages: the paper list opens from the button above, with Chinese titles -->
 <div class="m-plist m-acc" style="margin-top: 32px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FEF1EC">
 <p class="m-acc-h" style="font-size: 14px; font-weight: 700; color: #1D1D1D">งานวิจัยที่ผ่านการตรวจทานของทีม ToucHigh</p>
 <ul style="margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 40px">
@@ -1318,6 +1339,12 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
   addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var f=window.setLang;window.setLang=function(l){f(l);fit();};fit();
+  // Chinese pages: the papers button opens the list (#th-papers); elsewhere, and in browsers without <dialog>, it opens a paper
+  var pb=document.querySelector('[data-papers]'),pl=document.getElementById('th-papers');
+  if(pb&&pl&&pl.showModal){
+    pb.addEventListener('click',function(e){if(/^zh/.test(document.documentElement.lang)){e.preventDefault();pl.showModal();}});
+    pl.addEventListener('click',function(e){if(e.target===pl||e.target.closest('.th-papers-x'))pl.close();});
+  }
   // platform demo tabs
   var tabs=[].slice.call(document.querySelectorAll('.th-dtab')),sec=document.getElementById('demo'),seen=false;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1329,7 +1356,7 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 })();
 </script>
 <script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
-<script src="/assets/js/factory-tour.js?v=8" defer></script>
+<script src="/assets/js/factory-tour.js?v=9" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
 </html>
