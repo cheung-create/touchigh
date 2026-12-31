@@ -74,7 +74,7 @@ def body_segments(src):
                 segs.append(a[k])
         for k in ("alt", "aria-label", "title"):
             if k in a and a[k].strip() and re.search(r"[A-Za-z]{3}", a[k]) and m.group(1).lower() not in ("link", "meta", "html"):
-                if a[k] not in ("ToucHigh", "Menu", "Primary", "Language"):
+                if a[k] not in ("ToucHigh", "Menu", "Primary", "Language", "Facebook", "Instagram", "LinkedIn", "Pinterest", "YouTube"):
                     segs.append(a[k])
     return segs
 
@@ -191,7 +191,9 @@ def localize_body(body, hl, tm, missing):
             if k in a and a[k].startswith("/"):
                 pass
         if "data-href-zh" in a:
-            target = map_path(a["data-href-zh"], hl)
+            en = a.get("data-href-en", "")
+            # a part of the page: the Chinese pages may point to another one than the rest
+            target = en if en.startswith("#") and not hl.startswith("zh") else map_path(a["data-href-zh"], hl)
             newraw = re.sub(r'\shref="[^"]*"', ' href="%s"' % target, newraw, count=1)
             newraw = re.sub(r'\sdata-href-(zh|en)="[^"]*"', "", newraw)
         elif "href" in a and a["href"].startswith("/") and tag.lower() == "a":
@@ -234,7 +236,8 @@ def jsonld_for(page, hl, tm, url, src):
                    "description": P["description"], "inLanguage": hl, "isPartOf": {"@id": SITE + "/#website"},
                    "about": {"@id": SITE + "/#org"}, "primaryImageOfPage": SITE + "/og-cover-en.jpg",
                    "speakable": {"@type": "SpeakableSpecification", "cssSelector": (["#top h1"] if hl == "zh-Hant" else ["#top h1", "#top h1 + p"]) if page == "home" else [".hero h1", ".hero .lead"]}})
-    faq = re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>", src, re.S)
+    faq = re.findall(r'<div class="z-q">\s*<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>', src, re.S)   # the answers Chinese pages show in the open
+    faq += re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>\s*</details>", src, re.S)
     if faq:
         blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": hl, "mainEntity": [
             {"@type": "Question", "name": html.unescape(re.sub(r"<[^>]+>", "", q)).strip(),
@@ -324,6 +327,12 @@ def render(page, hl, tm):
     global seg_set
     seg_set = set(page_segments(page))
     body = side(body, hl)
+    if page == "home" and hl.startswith("zh"):   # the order Chinese pages show: package and questions before the engine
+        for part in ("pricing", "faq"):
+            m = re.search(r'<section id="%s"' % part, body)
+            end = find_close(body, "section", body.index(">", m.start()) + 1)[1]
+            block, body = body[m.start():end], body[:m.start()] + body[end:].lstrip("\n")
+            body = body.replace('<section id="engine"', block + '\n\n<section id="engine"', 1)
     body = localize_body(body, hl, tm, missing)
     # screenshots with a per-language interface: Chinese pages keep the Chinese one, the rest use the English one
     def _src(m):

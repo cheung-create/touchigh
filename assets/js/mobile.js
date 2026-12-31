@@ -74,12 +74,15 @@
   // all questions
   var more = main.querySelector('.m-more');
   if (more) more.addEventListener('click', function () {
-    var list = more.previousElementSibling, next = list.querySelectorAll('details')[6];
+    var list = more.previousElementSibling;
+    if (/^zh/.test(document.documentElement.lang) && first) first.open = false;   // the short page has said it already
+    var seen = all('details', list).filter(function (d) { return d.offsetParent; }).length;
     list.classList.add('m-allq');
+    var next = all('details', list).filter(function (d) { return d.offsetParent; })[seen];   // the first one that was hidden
     if (next) next.querySelector('summary').focus({ preventScroll: true });
   });
 
-  // the first answer starts closed: on a phone it repeats the page the visitor has just read
+  // the first answer starts closed on a phone: there it repeats what the visitor has just read
   var first = main.querySelector('.th-faq details[open]');
   if (first && phone.matches) first.open = false;
 

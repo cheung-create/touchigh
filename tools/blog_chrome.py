@@ -107,6 +107,12 @@ def _attr(tag, name):
     return html.unescape(m.group(1)) if m else None
 
 
+def _target(tag):
+    """A link's address; (Chinese, other languages) where the two point to different parts of the home page."""
+    zh, en = _attr(tag, "data-href-zh") or _attr(tag, "href"), _attr(tag, "data-href-en") or ""
+    return (zh, en) if en.startswith("#") else zh
+
+
 def home_parts():
     """Wording and links of the home page's nav, closing call to action and footer, from index.html."""
     global _HOME
@@ -121,14 +127,14 @@ def home_parts():
     for n in re.finditer(r"<nav\b[^>]*>(.*?)</nav>", foot, re.S):
         h4 = re.search(r"(<h4[^>]*>)", n.group(1)).group(1)
         cols.append(((_attr(h4, "data-zh"), _attr(h4, "data-en")),
-                     [(_attr(t, "data-href-zh") or _attr(t, "href"), z, e, 'target="_blank"' in t) for t, z, e in links(n.group(1))]))
+                     [(_target(t), z, e, 'target="_blank"' in t) for t, z, e in links(n.group(1))]))
     tag = re.search(r"<footer.*?(<p\s[^>]*>)", foot, re.S).group(1)
     copy, bot = re.findall(r"(<(?:span|bdi)\s[^>]*data-zh=[^>]*>)", foot)[-2:]   # © line with the company name, tagline
     ready = s.index('data-en="Ready when you are"')
     h2 = re.search(r"(<h2\s[^>]*>)", s[ready:]).group(1)
     p = re.search(r"(<p\s[^>]*data-zh=[^>]*>)", s[ready + len(h2):]).group(1)
     _HOME = {
-        "nav": [(_attr(t, "href"), z, e) for t, z, e in links(nav)],
+        "nav": [(_target(t), z, e) for t, z, e in links(nav)],
         "cols": cols,
         "tag": (_attr(tag, "data-zh"), _attr(tag, "data-en")),
         "copy": (_attr(copy, "data-zh"), _attr(copy, "data-en")),
@@ -164,6 +170,8 @@ def home_url(hl):
 
 
 def href_for(path, hl):
+    if isinstance(path, tuple):
+        path = path[0 if hl.startswith("zh") else 1]
     if path.startswith("#"):
         return home_url(hl) + path
     if path.startswith("/"):
@@ -177,7 +185,7 @@ def nav_html(hl):
     for path, z, e in H["nav"]:
         if hl.startswith("zh") and e in H["no_zh"]:
             continue
-        on = ' class="on"' if path.startswith("/blog/") else ""
+        on = ' class="on"' if path[:6] == "/blog/" else ""
         if path == PRO_URL:
             on = ' rel="noopener"' + click("pro_click", "blog_nav")
         items.append('\n      <a href="%s"%s>%s</a>' % (href_for(path, hl), on, T(hl, (z, e))))

@@ -192,6 +192,65 @@ html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
 .th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
 .th-papers li a:hover{color:#9A4600}
 html:has(.th-papers[open]){overflow:hidden}
+/* ---- the short Chinese home page: what it costs and brings first, each thing said once ---- */
+:where(.th [class^="z-"]),:where(.th [class^="z-"]) :where(h2,h3,p,ul){margin:0;padding:0}
+html[lang^="zh"] #main{display:flex;flex-direction:column;reading-flow:flex-visual;overflow-anchor:none}   /* no anchoring: the list behind "all questions" would open upwards */
+html[lang^="zh"] #pricing{order:1}html[lang^="zh"] #faq{order:2}html[lang^="zh"] #engine{order:3}html[lang^="zh"] #leadership{order:4}html[lang^="zh"] .m-final{order:5}   /* price and questions before the engine and the founders; order() below does the same to the page itself */
+html[lang^="zh"] #steps{scroll-margin-top:88px}
+.th .z-price{overflow:hidden;border-radius:28px;background:linear-gradient(#FF934D 32px,#1D1D1D 0);color:#FFFFFF}   /* orange behind the top corners */
+.th .z-price-top{display:flex;align-items:center;gap:10px;padding:16px 28px;background:#FF934D;color:#1D1D1D}
+.z-price-top svg{flex:none}.z-price-top b{font-size:20px;font-weight:800;line-height:1.3}.z-price-top span{margin-inline-start:auto;font-size:14px;font-weight:600}
+.th .z-nums{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);padding:8px 28px 0}
+.z-nums li{padding:20px 0;border-top:1px solid #413A36}.z-nums li:nth-child(-n+2){border-top:0}.z-nums li:nth-child(even){padding-inline-start:24px;border-inline-start:1px solid #413A36}
+.z-nums b{display:block;font-size:clamp(30px,2.8vw,42px);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:#FF934D;white-space:nowrap}
+.z-nums i{margin-inline-start:5px;font-size:15px;font-style:normal;font-weight:600;letter-spacing:0}.z-nums li>span{display:block;margin-top:6px;font-size:15px;font-weight:600}
+.z-nums li:nth-child(n+3) b{font-size:28px;color:#FFFFFF}
+.th .z-price-x{padding:16px 28px 22px;border-top:1px solid #413A36;font-size:14px;line-height:1.65;color:#D0C4BF}.z-price-x b{margin-inline-end:4px;color:#FFFFFF}
+html[lang^="zh"] .th-game{flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;min-height:0;padding:16px 20px 16px 28px;border-radius:24px;background:#FFF1EA}
+html[lang^="zh"] .th-game:hover{background:#FFE6D9}
+html[lang^="zh"] .th-game-faces{display:none}html[lang^="zh"] .th-game-t{font-size:20px;letter-spacing:0;line-height:1.35}
+.z-gs{grid-area:2/1;font-size:14px;line-height:1.5;color:#4D4541;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}html[lang^="zh"] .th-game-b{grid-area:1/2/3/3;margin:0;min-height:44px;padding:6px 18px;font-size:15px}
+html[lang^="zh"] #top .z-h{margin-top:32px}
+.z-h h2{font-size:clamp(28px,3vw,40px);font-weight:700;line-height:1.25;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+.z-h p{margin-top:10px;font-size:17px;line-height:1.7;color:#4D4541}
+.th .z-h .z-eb{margin:0 0 12px;font-size:14px;font-weight:700;color:#FF934D}
+.th .z-lead{flex:0 1 440px;font-size:17px;line-height:1.7;color:#4D4541;text-wrap:balance}
+.z-li{word-break:keep-all;overflow-wrap:anywhere}.z-ic{display:flex;gap:12px;margin-bottom:6px}.z-ic img{display:block;width:26px;height:26px;object-fit:contain}
+.th .z-qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.z-q{padding:26px 28px;border:1px solid #ECE0DB;border-radius:24px}.z-q h3{font-size:18px;font-weight:700;line-height:1.4}.z-q p{margin-top:10px;font-size:15px;line-height:1.75;color:#4D4541}
+@media screen{   /* on paper all questions are there */
+html[lang^="zh"].mjs .th-faq:not(.m-allq){display:none}
+html[lang^="zh"].mjs .th-faq:not(.m-allq)+.m-more{display:block;margin:24px auto 0;min-height:48px;padding:8px 28px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+}
+html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:2px}
+.th .z-fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.z-fs>div{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:14px 16px;align-items:center;padding:24px;border-radius:24px;background:#1D1D1D;color:#FFFFFF}
+.z-fs img{width:84px;height:84px;border-radius:18px;object-fit:cover}.z-fs h3{font-size:19px;font-weight:700;line-height:1.3}.z-fs h3 span{font-size:16px;font-weight:600}.z-fs h3+p{margin-top:4px;font-size:14px;font-weight:600;color:#FF934D}
+.z-fs .z-bio{grid-column:1/-1;align-self:start;font-size:15px;line-height:1.7;color:#E9DFDA}.z-fs a{grid-column:1/-1;justify-self:start;align-self:end;border-bottom:1px solid #8A7F7A;font-size:14px;font-weight:600;color:#FFFFFF}.z-fs a:hover{color:#FF934D}
+.th .z-badges{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;line-height:1.55;font-weight:500}
+.z-badges li{position:relative;padding-inline-start:18px}.z-badges li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FF934D}
+@media (min-width:768px){
+  html[lang^="zh"] #main>section{scroll-margin-top:24px}
+  html[lang^="zh"] #main>section{padding-block:clamp(56px,6vw,84px)!important}
+  html[lang^="zh"] #main>#top{padding-block:clamp(40px,4vw,60px) clamp(48px,5vw,72px)!important}
+  html[lang^="zh"] #main>#leadership{padding-top:0!important}html[lang^="zh"] #main>.m-final{padding-top:0!important}
+  html[lang^="zh"] #main .m-head,.z-dark{margin-bottom:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #main h2{font-size:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #top .z-h{margin-top:clamp(44px,5vw,68px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px}
+  html[lang^="zh"] #top .z-h p{margin:0}
+  html[lang^="zh"] #top .m-steps{margin-top:24px!important}html[lang^="zh"] #top .m-steps li>span:not(:last-child){text-wrap:balance}
+  html[lang^="zh"] #engine .m-case{margin:0!important}
+  html[lang^="zh"] #pricing .m-mods{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%!important}
+  html[lang^="zh"] #pricing .m-mods>div>div{grid-template-columns:154px minmax(0,1fr) 22px!important}
+  html[lang^="zh"] #faq>div{display:block!important}
+  html[lang^="zh"] #faq .th-faq{margin-top:24px}
+  html[lang^="zh"] .m-final>div{padding-block:clamp(40px,4.4vw,60px)!important}
+}
+@media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
+@media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
+@media (min-width:768px) and (max-width:959px){.z-fs>div{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;padding:20px}}
+@media (max-width:959px){html[lang^="zh"] #pricing .m-mods{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
 </style>
 <style id="th-i18n-fit">
@@ -307,7 +366,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=7" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=8" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 </head>
 <body>
@@ -320,7 +379,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); height: 68px; display: flex; align-items: center; gap: 44px">
 <a href="#top" aria-label="ToucHigh home" style="display: flex; align-items: center; flex: none; padding: 8px 0"><img src="touchigh-lockup.svg" alt="ToucHigh" style="display: block; height: 26px; width: auto"></a>
 <nav class="th-navlinks" id="th-nav" aria-label="Primary" style="align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
-<a href="#services" style="color: #4D4541" data-zh="服务" data-en="Services">服务</a>
+<a href="#steps" data-href-zh="#steps" data-href-en="#services" style="color: #4D4541" data-zh="服务" data-en="Services">服务</a>
 <a href="#engine" style="color: #4D4541" data-zh="AI 引擎" data-en="AI engine">AI 引擎</a>
 <a href="#path" style="color: #4D4541" data-zh="" data-en="How we work" data-no-zh></a>
 <a href="#pricing" style="color: #4D4541" data-zh="价格" data-en="Price">价格</a>
@@ -357,8 +416,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <a class="th-btn" href="#pricing" style="display: inline-flex; align-items: center; height: 54px; padding: 0 26px; border-radius: 999px; border: 1px solid #D0C4BF; background: #FFFFFF; color: #1D1D1D; font-size: 16px; font-weight: 600" data-zh="看服务包和价格" data-en="See the package and price">看服务包和价格</a>
 </div>
 <div class="m-links" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; color: #726965">
-<a href="#demo" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><span data-zh="观看平台工作实景" data-en="Watch it work">观看平台工作实景</span></a>
-<span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
+<a href="#demo" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600" data-no-zh><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg><span data-zh="观看平台工作实景" data-en="Watch it work">观看平台工作实景</span></a>
+<span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF" data-no-zh></span>
 <a href="#engine" style="display: inline-flex; align-items: center; gap: 8px; color: #1D1D1D; font-weight: 600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span data-zh="自研 AI 引擎驱动" data-en="Powered by our own AI engine">自研 AI 引擎驱动</span></a>
 <span aria-hidden="true" style="width: 1px; height: 14px; background: #D0C4BF"></span>
 <a href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="color: #1D1D1D; font-weight: 600; text-decoration: underline; text-decoration-color: #FF934D; text-underline-offset: 4px; text-decoration-thickness: 2px" data-zh="得到国际顶级学术会议认可 ↗" data-en="Recognised by ACM SIGIR, a top international academic conference ↗" onclick="try{gtag('event','paper_click',{location:'hero'})}catch(e){}">得到国际顶级学术会议认可 ↗</a>
@@ -366,13 +425,24 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 
 <div class="th-hero-side">
+<aside class="z-price" data-zh-only>
+<p class="z-price-top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><b data-zh-hant="不滿意就退款">不满意就退款</b><span data-zh-hant="按月付，不用預付一年">按月付，不用预付一年</span></p>
+<ul class="z-nums">
+<li><b><span data-zh-hant="US$750">¥&nbsp;4,980</span><i data-zh-hant="/月">元/月</i></b><span data-zh-hant="月費">月费</span></li>
+<li><b>200<i data-zh-hant="條">条</i></b><span data-zh-hant="三個月承諾線索">三个月承诺线索</span></li>
+<li><b>15<i data-zh-hant="條/月">条/月</i></b><span data-zh-hant="英文圖文">英文图文</span></li>
+<li><b>15<i data-zh-hant="條/月">条/月</i></b><span data-zh-hant="短影音">短视频</span></li>
+</ul>
+<p class="z-price-x"><b data-zh-hant="另行報價">另行报价</b> <span data-zh-hant="廣告費、上門拍攝和出鏡、建立網站、超過 8 家的同行監測。">广告费、上门拍摄和出镜、建立网站、超过 8 家的同行监测。</span></p>
+</aside>
 <button type="button" class="th-game" data-game="hero" data-track="play-game" aria-haspopup="dialog">
 <span class="th-game-faces" aria-hidden="true"><img src="assets/game/img/p/jordan-ellis.webp" alt="" width="64" height="64"><img src="assets/game/img/p/clara-wren.webp" alt="" width="64" height="64"><img src="assets/game/img/p/vikram-joshi.webp" alt="" width="64" height="64"><img src="assets/game/img/p/fuji-creative-explorer.webp" alt="" width="64" height="64"><img src="assets/game/img/p/mei-lin-tan.webp" alt="" width="64" height="64"></span>
 <span class="th-game-t" data-zh-html="怎么做工厂的&lt;wbr&gt;海外营销" data-en-html="See how a factory markets overseas">怎么做工厂的<wbr>海外营销</span>
-<span class="th-game-s" data-zh="选一家工厂来实操：每一步明确我们会做什么、您应该做什么。" data-en="Pick a factory and walk through all six steps. Each one shows what we do and what you do. Cases come from pilot clients, with names withheld.">选一家工厂来实操：每一步明确我们会做什么、您应该做什么。</span>
+<span class="th-game-s" data-zh="选一家工厂来实操：每一步明确我们会做什么、您应该做什么。" data-en="Pick a factory and walk through all six steps. Each one shows what we do and what you do. Cases come from pilot clients, with names withheld." data-no-zh>选一家工厂来实操：每一步明确我们会做什么、您应该做什么。</span>
+<span class="z-gs" data-zh-only data-zh-hant="每一步明確我們會做什麼、您應該做什麼。">每一步明确我们会做什么、您应该做什么。</span>
 <span class="th-game-b"><span data-zh="尝试一下" data-en="Walk through a case">尝试一下</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </button>
-<aside class="th-refund" aria-label="Refund promise">
+<aside class="th-refund" aria-label="Refund promise" data-no-zh>
 <span class="th-refund-i" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
 <div style="min-width: 0">
 <p class="th-refund-t" data-zh="不满意就退款" data-en="Not satisfied? Get a refund.">不满意就退款</p>
@@ -383,6 +453,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 
 <!-- what we do, in order -->
+<div class="z-h" id="steps" data-zh-only><h2 data-zh-hant="ToucHigh 替您做什麼">ToucHigh 替您做什么</h2><p data-zh-hant="訂單由您來談：我們不替您報價，也不替您議價。">订单由您来谈：我们不替您报价，也不替您议价。</p></div>
 <ol class="m-steps" aria-label="What we do, in order" style="margin-top: clamp(48px, 6vw, 80px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 1px; background: #ECE0DB; border: 1px solid #ECE0DB; border-radius: 24px; overflow: hidden">
 <li style="position: relative; background: #FFFFFF; padding: 28px 22px 30px 26px; display: flex; flex-direction: column; gap: 6px; min-width: 0">
 <div style="display: flex; align-items: center; margin-bottom: 14px"><span style="width: 44px; height: 44px; border-radius: 12px; background: #FFEDE5; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></span></div>
@@ -436,7 +507,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 1b NUMBERS -->
-<section class="m-nums" aria-label="Monthly delivery, lead commitment and price" style="background: #1D1D1D; color: #FFFFFF; padding: clamp(56px, 6vw, 84px) 0">
+<section class="m-nums" aria-label="Monthly delivery, lead commitment and price" style="background: #1D1D1D; color: #FFFFFF; padding: clamp(56px, 6vw, 84px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 36px 0">
 <div style="border-left: 1px solid #413A36; padding: 4px 24px">
@@ -465,7 +536,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 2 WHY -->
-<section id="why" aria-label="Why overseas social media" style="padding: clamp(80px, 9vw, 128px) 0">
+<section id="why" aria-label="Why overseas social media" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -576,7 +647,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- 6 ENGINE (moved up) -->
 <section id="engine" aria-label="Our own AI engine" style="background: #1D1D1D; color: #FFFFFF; padding: clamp(80px, 9vw, 128px) 0 clamp(64px, 7vw, 96px)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
-<div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
+<div class="z-h z-dark" data-zh-only><p class="z-eb" data-zh-hant="自研 AI 引擎">自研 AI 引擎</p><h2 data-zh-hant="每一帖都有來由，不是想到什麼發什麼。">每一帖都有来由，不是想到什么发什么。</h2></div>
+<div class="m-head" data-no-zh style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #D0C4BF"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="自研 AI 引擎" data-en="Our own AI engine">自研 AI 引擎</span></div>
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em; color: #FFFFFF" data-zh="策略是大脑，内容是手脚" data-en="Strategy is the brain, content is the hands">策略是大脑，内容是手脚</h2>
@@ -584,7 +656,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <p style="flex: 0 1 420px; font-size: 18px; line-height: 1.7; color: #D0C4BF" data-zh="" data-en="The engine handles data and strategy; people handle content and quality checks. We read competitors and buyers first, then decide what to post next month." data-no-zh></p>
 </div>
 
-<ol class="m-flow" aria-label="How each month is planned, in four steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
+<ol class="m-flow" data-no-zh aria-label="How each month is planned, in four steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
 <li style="position: relative; display: flex; flex-direction: column; padding: 28px; border-radius: 24px; background: #241E1B; border: 1px solid #413A36; min-width: 0">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FF934D; color: #1D1D1D; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800">1</span><span style="display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: #FF934D; color: #1D1D1D; font-size: 12px; font-weight: 700; white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"></path></svg><span data-zh="AI 引擎" data-en="AI engine">AI 引擎</span></span></div>
 <h3 style="margin-top: 22px; font-size: 20px; font-weight: 700; color: #FFFFFF" data-zh="看同行" data-en="Reading competitors">看同行</h3>
@@ -610,7 +682,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <p style="margin-top: 16px; padding-top: 14px; border-top: 1px solid #413A36; font-size: 13px; line-height: 1.6; color: #B4A9A4" data-zh="设计和运营人员逐条把关后再发" data-en="Designers and account managers check every post before it goes out">设计和运营人员逐条把关后再发</p>
 </li>
 </ol>
-<p class="m-quote" style="margin-top: 32px; font-size: clamp(20px, 2vw, 24px); font-weight: 700; line-height: 1.5; text-align: center; color: #FFFFFF" data-zh="每一帖都有来由，不是想到什么发什么。" data-en="Every post has a reason behind it. Nothing is posted on a whim.">每一帖都有来由，不是想到什么发什么。</p>
+<p class="m-quote" data-no-zh style="margin-top: 32px; font-size: clamp(20px, 2vw, 24px); font-weight: 700; line-height: 1.5; text-align: center; color: #FFFFFF" data-zh="每一帖都有来由，不是想到什么发什么。" data-en="Every post has a reason behind it. Nothing is posted on a whim.">每一帖都有来由，不是想到什么发什么。</p>
 
 <div class="m-case" style="margin-top: clamp(48px, 5vw, 72px); display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px; padding: clamp(28px, 3.4vw, 44px); border-radius: 28px; background: #FF934D; color: #1D1D1D">
 <div style="flex: 1 1 420px; min-width: 0">
@@ -624,7 +696,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 </div>
 
-<div class="m-shots m-snap">
+<div class="m-shots m-snap" data-no-zh>
 <div style="margin-top: clamp(48px, 5vw, 72px)">
 <figure>
 <div style="border-radius: 18px; overflow: hidden; background: #FFFFFF; border: 1px solid #413A36; box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.7)">
@@ -691,7 +763,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 
 <!-- engine / trust strip -->
-<div class="m-trust" style="margin-top: clamp(56px, 6vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid #3A3330; text-align: center">
+<div class="m-trust" data-no-zh style="margin-top: clamp(56px, 6vw, 88px); padding-top: clamp(40px, 5vw, 56px); border-top: 1px solid #3A3330; text-align: center">
 <p style="max-width: 40em; margin: 0 auto; font-size: 15px; line-height: 1.7; color: #D0C4BF" data-zh="ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。" data-en="The AI engine behind ToucHigh already runs marketing for leading global brands and agencies.">ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。</p>
 <div class="m-badges" style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid #413A36; font-size: 13px; font-weight: 500; color: #ECE0DB"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FF934D"></span><span data-zh="在 AI 市场营销领域入选 Gartner Cool Vendor" data-en="Gartner Cool Vendor in Marketing AI">在 AI 市场营销领域入选 Gartner Cool Vendor</span></span>
@@ -704,7 +776,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 4b DEMO -->
-<section id="demo" aria-label="See it work" style="padding: clamp(64px, 8vw, 112px) 0; background: #1D1D1D; color: #FFFFFF">
+<section id="demo" aria-label="See it work" style="padding: clamp(64px, 8vw, 112px) 0; background: #1D1D1D; color: #FFFFFF" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <span id="products"></span>
 <p class="th-dk" data-zh="平台实景" data-en="Inside the platform">平台实景</p>
@@ -732,7 +804,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 3 SERVICES -->
-<section id="services" aria-label="What ToucHigh does for you" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0">
+<section id="services" aria-label="What ToucHigh does for you" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -794,7 +866,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 4 PLATFORMS -->
-<section id="platforms" aria-label="Each platform, its own playbook" style="padding: clamp(80px, 9vw, 128px) 0">
+<section id="platforms" aria-label="Each platform, its own playbook" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="flex: 1 1 520px; min-width: 0">
@@ -972,7 +1044,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="服务包与价格" data-en="Package and price">服务包与价格</span></div>
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em" data-zh="一个服务包，¥&nbsp;4,980 元/月" data-en="One package, US$750 a month">一个服务包，¥&nbsp;4,980 元/月</h2>
 </div>
-<p style="flex: 0 1 380px; font-size: 18px; line-height: 1.7; color: #4D4541" data-zh="按月付、按月续。不满意就退款。" data-en="Paid and renewed monthly. Not satisfied? Get a refund.">按月付、按月续。不满意就退款。</p>
+<p style="flex: 0 1 380px; font-size: 18px; line-height: 1.7; color: #4D4541" data-zh="按月付、按月续。不满意就退款。" data-en="Paid and renewed monthly. Not satisfied? Get a refund." data-no-zh>按月付、按月续。不满意就退款。</p>
+<p class="z-lead" data-zh-only data-zh-hant="工廠自己做，要招一名海外社媒運營，再買社媒管理工具（3 個平台，最便宜一檔），每月合計 US$915&#8288;–&#8288;1,790。">工厂自己做，要招一名海外社媒运营，再买社媒管理工具（3 个平台，最便宜一档），每月合计 6,134&#8288;–&#8288;12,005&nbsp;元。</p>
 </div>
 
 <div class="m-price" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px">
@@ -993,6 +1066,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0" data-zh="模块三：互动与线索" data-en="Module 3: Replies and leads">模块三：互动与线索</h3>
 <div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600" data-zh="评论和私信回复" data-en="Replies to comments and messages">评论和私信回复</b><span style="color: #4D4541" data-zh="打招呼、问清需求、留下联系方式" data-en="Greet the buyer, find out what they need, get their contact details">打招呼、问清需求、留下联系方式</span><span role="img" aria-label="included" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
 <div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; font-size: 15px"><b style="font-weight: 600" data-zh="线索转交" data-en="Lead handover">线索转交</b><span style="color: #4D4541" data-zh="将线索转给您的业务员" data-en="Buyers who leave contact details go to your sales team">将线索转给您的业务员</span><span role="img" aria-label="included" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div class="z-pl" data-zh-only style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600" data-zh-hant="海外社媒平台">海外社媒平台</b><span style="color: #4D4541"><span class="z-ic"><img loading="lazy" decoding="async" src="media/platforms/facebook.png" alt="Facebook" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/instagram.png" alt="Instagram" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/linkedin.png" alt="LinkedIn" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/x.png" alt="X" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/pinterest.png" alt="Pinterest" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/youtube.png" alt="YouTube" width="30" height="30"></span><span data-zh-hant="具體哪個平台，按您的買家在哪裡來選。">具体哪个平台，按您的买家在哪里来选。</span></span><span role="img" aria-label="included" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
 </div>
 <div class="m-acc" style="border-radius: 24px; background: #FFFFFF; padding: 8px 28px 12px">
 <h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0" data-zh="模块四：报告与搜索" data-en="Module 4: Reporting and search">模块四：报告与搜索</h3>
@@ -1002,7 +1076,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 </div>
 
-<aside class="th-sticky" aria-label="Pricing" style="flex: 1 1 340px; min-width: 0; padding: 32px; border-radius: 28px; background: #1D1D1D; color: #FFFFFF">
+<aside class="th-sticky" data-no-zh aria-label="Pricing" style="flex: 1 1 340px; min-width: 0; padding: 32px; border-radius: 28px; background: #1D1D1D; color: #FFFFFF">
 <div style="display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 14px; background: #FF934D; color: #1D1D1D; font-size: 17px; font-weight: 800"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><span data-zh="不满意就退款" data-en="Not satisfied? Get a refund.">不满意就退款</span></div>
 <p style="margin-top: 28px; font-size: 15px; font-weight: 600; color: #D0C4BF" data-zh="工厂海外社媒全托管" data-en="Fully managed overseas social media for factories">工厂海外社媒全托管</p>
 <p style="margin-top: 8px; display: flex; align-items: baseline; gap: 6px"><b style="font-size: clamp(48px, 4.6vw, 60px); font-weight: 700; line-height: 1; letter-spacing: -0.03em" data-zh="¥&nbsp;4,980" data-en="US$750">¥&nbsp;4,980</b><span style="font-size: 16px; font-weight: 600; color: #D0C4BF" data-zh="元/月" data-en=" a month">元/月</span></p>
@@ -1016,7 +1090,12 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </aside>
 </div>
 
-<div class="m-refund" style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FF934D; color: #1D1D1D">
+<dl class="z-foot m-only" data-zh-only>
+<div><dt data-zh-hant="服務包內容">服务包内容</dt><dd class="z-li" data-zh-hant="同行監測&nbsp;· 月度策略報告&nbsp;· 帳號搭建&nbsp;· 圖文&nbsp;15&nbsp;條/&#8288;月&nbsp;· 短影音&nbsp;15&nbsp;條/&#8288;月&nbsp;· 審核修改&nbsp;· 評論和私信回覆&nbsp;· 線索轉交&nbsp;· 月度數據復盤&nbsp;· 官網搜尋優化&nbsp;· AI&nbsp;搜尋優化">同行监测&nbsp;· 月度策略报告&nbsp;· 账号搭建&nbsp;· 图文&nbsp;15&nbsp;条/&#8288;月&nbsp;· 短视频&nbsp;15&nbsp;条/&#8288;月&nbsp;· 审核修改&nbsp;· 评论和私信回复&nbsp;· 线索转交&nbsp;· 月度数据复盘&nbsp;· 官网搜索优化&nbsp;· AI&nbsp;搜索优化</dd></div>
+<div><dt data-zh-hant="海外社媒平台">海外社媒平台</dt><dd><span class="z-ic"><img loading="lazy" decoding="async" src="media/platforms/facebook.png" alt="Facebook" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/instagram.png" alt="Instagram" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/linkedin.png" alt="LinkedIn" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/x.png" alt="X" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/pinterest.png" alt="Pinterest" width="30" height="30"><img loading="lazy" decoding="async" src="media/platforms/youtube.png" alt="YouTube" width="30" height="30"></span><span data-zh-hant="具體哪個平台，按您的買家在哪裡來選。">具体哪个平台，按您的买家在哪里来选。</span></dd></div>
+</dl>
+
+<div class="m-refund" data-no-zh style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FF934D; color: #1D1D1D">
 <span aria-hidden="true" style="flex: none; width: 64px; height: 64px; border-radius: 20px; background: #1D1D1D; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF934D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
 <div style="min-width: 0"><b style="display: block; font-size: clamp(26px, 3vw, 36px); font-weight: 800; line-height: 1.15" data-zh="不满意就退款" data-en="Not satisfied? Get a refund.">不满意就退款</b><span style="display: block; margin-top: 6px; font-size: 15px; font-weight: 600" data-zh="产品与服务品质是我们承诺“不满意就退款”的底气。" data-en="The quality of our product and service is what lets us promise a refund.">产品与服务品质是我们承诺“不满意就退款”的底气。</span></div>
 </div>
@@ -1033,7 +1112,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 
 
 <!-- 9 TEAM -->
-<section id="team" aria-label="Your team" style="padding: clamp(80px, 9vw, 128px) 0">
+<section id="team" aria-label="Your team" style="padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="margin-bottom: clamp(40px, 5vw, 64px)">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="团队配置" data-en="Your team">团队配置</span></div>
@@ -1083,10 +1162,16 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="创始团队与研究" data-en="Founders &amp; research">创始团队与研究</span></div>
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em" data-zh="由世界高水平 AI 团队打造" data-en="Built by a world-leading AI team.">由世界高水平 AI 团队打造</h2>
 </div>
-<p style="flex: 1 1 460px; min-width: 0; font-size: 17px; line-height: 1.75; color: #4D4541" data-zh="ToucHigh 的三位创始人十余年来一直在为全球最大的品牌，打造他们愿意付费的 AI 营销技术，并在该领域的权威学术会议上发表其背后的研究成果。ToucHigh，正是这些积淀与中国工厂出海需求的碰撞之作。" data-en="ToucHigh&#x27;s three founders have spent more than a decade building AI marketing that the world&#x27;s biggest brands pay for, and publishing the research behind it at the field&#x27;s top venues. ToucHigh is where that work meets the needs of Chinese sellers going global.">ToucHigh 的三位创始人十余年来一直在为全球最大的品牌，打造他们愿意付费的 AI 营销技术，并在该领域的权威学术会议上发表其背后的研究成果。ToucHigh，正是这些积淀与中国工厂出海需求的碰撞之作。</p>
+<p style="flex: 1 1 460px; min-width: 0; font-size: 17px; line-height: 1.75; color: #4D4541" data-zh="ToucHigh 的三位创始人十余年来一直在为全球最大的品牌，打造他们愿意付费的 AI 营销技术，并在该领域的权威学术会议上发表其背后的研究成果。ToucHigh，正是这些积淀与中国工厂出海需求的碰撞之作。" data-en="ToucHigh&#x27;s three founders have spent more than a decade building AI marketing that the world&#x27;s biggest brands pay for, and publishing the research behind it at the field&#x27;s top venues. ToucHigh is where that work meets the needs of Chinese sellers going global." data-no-zh>ToucHigh 的三位创始人十余年来一直在为全球最大的品牌，打造他们愿意付费的 AI 营销技术，并在该领域的权威学术会议上发表其背后的研究成果。ToucHigh，正是这些积淀与中国工厂出海需求的碰撞之作。</p>
+<p class="z-lead" data-zh-only data-zh-hant="ToucHigh 背後的 AI 引擎，已經在為全球品牌和代理機構做行銷。">ToucHigh 背后的 AI 引擎，已经在为全球品牌和代理机构做营销。</p>
 </div>
 
-<div class="th-fpanel" style="position: relative; overflow: hidden; border-radius: 28px; background: #1D1D1D">
+<div class="z-fs" data-zh-only>
+<div class="z-fa"><img loading="lazy" decoding="async" src="media/m/aleks.jpg" alt="" width="84" height="84"><div><h3>Prof. Aleks Farseev</h3><p data-zh-hant="首席科學官（CRO）">首席科学官（CRO）</p></div><p class="z-bio" data-zh-hant="新加坡國立大學 AI 博士，歐洲工商管理學院教授。">新加坡国立大学 AI 博士，欧洲工商管理学院教授。</p><a href="https://farseev.com" target="_blank" rel="noopener" data-zh-hant="farseev.com ↗">farseev.com ↗</a></div>
+<div class="z-fz"><img loading="lazy" decoding="async" src="media/m/zhao-kui.jpg" alt="" width="84" height="84"><div><h3>Zhao Kui <span data-zh-hant="趙奎">赵奎</span></h3><p data-zh-hant="執行長（CEO）">首席执行官（CEO）</p></div><p class="z-bio" data-zh-hant="AI 研究者與連續創業者，兼具前沿 AI 研究實力與千人以上跨國團隊領導經驗。">AI 研究者与连续创业者，兼具前沿 AI 研究实力与千人以上跨国团队领导经验。</p><a href="https://doi.org/10.1145/3767308.3839014" target="_blank" rel="noopener" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}" data-zh-hant="ACM MM 2026 論文 ↗">ACM MM 2026 论文 ↗</a></div>
+<div class="z-fk"><img loading="lazy" decoding="async" src="media/m/kirill.jpg" alt="" width="84" height="84"><div><h3>Kirill Lepikhin</h3><p data-zh-hant="技術長（CTO）">首席技术官（CTO）</p></div><p class="z-bio" data-zh-hant="AI 行銷技術專家，主導 ToucHigh 全部自動化工程。">AI 营销技术专家，主导 ToucHigh 全部自动化工程。</p><a href="https://www.semanticscholar.org/author/81215966" target="_blank" rel="noopener" data-zh-hant="論文列表 ↗">论文列表 ↗</a></div>
+</div>
+<div class="th-fpanel" data-no-zh style="position: relative; overflow: hidden; border-radius: 28px; background: #1D1D1D">
 <img loading="lazy" decoding="async" src="media/founders.jpg" alt="The three founders of ToucHigh: Prof. Aleks Farseev, Zhao Kui and Kirill Lepikhin." class="th-fimg">
 <div class="th-scrim" aria-hidden="true"></div>
 <div class="m-founders" style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 28px; padding: clamp(24px, 3vw, 40px); color: #FFFFFF">
@@ -1112,14 +1197,15 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </div>
 
 <div class="m-cred" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
-<ul style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: #1D1D1D">
+<ul class="z-badges" data-zh-only><li data-zh-hant="AI 市場行銷服務過寶潔、雀巢、奧迪和麥當勞">AI 市场营销服务过宝洁、雀巢、奥迪和麦当劳</li><li data-zh-hant="在 AI 市場行銷領域入選 Gartner Cool Vendor">在 AI 市场营销领域入选 Gartner Cool Vendor</li><li data-zh-hant="Google AI First 專案成員">Google AI First 项目成员</li></ul>
+<ul style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: #1D1D1D" data-no-zh>
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span data-zh="AI 市场营销服务过宝洁、雀巢、奥迪和麦当劳" data-en="Their AI marketing has run for P&amp;G, Nestlé, Audi and McDonald&#x27;s">AI 市场营销服务过宝洁、雀巢、奥迪和麦当劳</span></li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span data-zh="AI 市场营销领域入选 Gartner Cool Vendor，发表超 30 篇 AI 论文" data-en="A Gartner Cool Vendor in Marketing AI, with 30+ peer-reviewed AI papers">AI 市场营销领域入选 Gartner Cool Vendor，发表超 30 篇 AI 论文</span></li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span data-zh="研究成果通过 ACM SIGIR 和 AAAI 同行评审" data-en="Research peer-reviewed at ACM SIGIR and AAAI">研究成果通过 ACM SIGIR 和 AAAI 同行评审</span></li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
 <a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers data-zh="阅读 ToucHigh 的研究论文 →" data-en="Read ToucHigh&#x27;s research papers →" onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">阅读 ToucHigh 的研究论文 →</a>
-<a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600" data-zh="了解 Farseev 教授 ↗" data-en="About Prof. Farseev ↗">了解 Farseev 教授 ↗</a>
+<a class="th-btn" href="https://farseev.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid #D0C4BF; color: #1D1D1D; font-size: 15px; font-weight: 600" data-zh="了解 Farseev 教授 ↗" data-en="About Prof. Farseev ↗" data-no-zh>了解 Farseev 教授 ↗</a>
 </div>
 </div>
 
@@ -1154,7 +1240,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 </section>
 
 <!-- 11 BLOG (content kept) -->
-<section id="blog" aria-label="From the blog" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0">
+<section id="blog" aria-label="From the blog" style="background: #FEF1EC; padding: clamp(80px, 9vw, 128px) 0" data-no-zh>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px)">
 <div class="m-head" style="margin-bottom: clamp(40px, 5vw, 56px)">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="博客精选" data-en="From the blog">博客精选</span></div>
@@ -1180,23 +1266,31 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <div style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #4D4541"><span style="width: 8px; height: 8px; border-radius: 2px; background: #FF934D"></span><span data-zh="答疑解惑" data-en="Answers">答疑解惑</span></div>
 <h2 style="margin-top: 18px; font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em" data-zh="大家的常见问题" data-en="Questions we get asked">大家的常见问题</h2>
 </div>
+<div class="z-qa" data-zh-only>
+<div class="z-q"><h3 data-zh-hant="不滿意可以退款嗎？">不满意可以退款吗？</h3><p data-zh-hant="可以。不滿意就退款，具體辦法寫進合同。">可以。不满意就退款，具体办法写进合同。</p></div>
+<div class="z-q"><h3 data-zh-hant="ToucHigh 能保證訂單嗎？">ToucHigh 能保证订单吗？</h3><p data-zh-hant="不保證訂單。我們僅承諾線索：三個月 200 條。線索指的是通過我們運營的渠道找來、留下姓名和一種聯繫方式的海外買家。報價、談判和成交在您。">不保证订单。我们仅承诺线索：三个月 200 条。线索指的是通过我们运营的渠道找来、留下姓名和一种联系方式的海外买家。报价、谈判和成交在您。</p></div>
+<div class="z-q"><h3 data-zh-hant="我需要做什麼？">我需要做什么？</h3><p data-zh-hant="由一位中文客戶經理對接您。入駐時給我們素材，把我們加為社媒帳號的管理員，不用交密碼。之後每月按清單拍一批影片素材，審一次次月內容日曆。有買家來詢價時，由您的業務員接手。">由一位中文客户经理对接您。入驻时给我们素材，把我们加为社媒账号的管理员，不用交密码。之后每月按清单拍一批视频素材，审一次次月内容日历。有买家来询价时，由您的业务员接手。</p></div>
+<div class="z-q"><h3 data-zh-hant="廠裡沒人會英文怎麼辦？">厂里没人会英文怎么办？</h3><p data-zh-hant="評論和私信由我們回覆，但我們只做三件事：打招呼、問清需求、讓對方留下聯繫方式。價格、起訂量、交期這類問題，我們轉給您來答。">评论和私信由我们回复，但我们只做三件事：打招呼、问清需求、让对方留下联系方式。价格、起订量、交期这类问题，我们转给您来答。</p></div>
+<div class="z-q"><h3 data-zh-hant="廣告費包含在 US$750 裡嗎？">广告费包含在 4,980 元里吗？</h3><p data-zh-hant="不包含。US$750 是內容和運營的服務費。要不要投廣告、預算多少，由您來定。">不包含。4,980 元是内容和运营的服务费。要不要投广告、预算多少，由您来定。</p></div>
+<div class="z-q"><h3 data-zh-hant="怎麼付款？可以不續嗎？">怎么付款？可以不续吗？</h3><p data-zh-hant="按月付，每月 US$750。首月之後按月續約；不想續，到期前 3 個工作日書面通知即可。具體以合同為準。">按月付，每月 4,980 元。首月之后按月续约；不想续，到期前 3 个工作日书面通知即可。具体以合同为准。</p></div>
+</div>
 <div class="th-faq" style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #ECE0DB">
 <details open style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="ToucHigh 是做什么的？" data-en="What is ToucHigh?">ToucHigh 是做什么的？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="ToucHigh 专注于中国工厂海外社媒获客，4,980 元/月，按月付。&#10;&#10;我们替工厂运营 Facebook、Instagram 等海外社媒：看同行、定策略、每月做 15 条图文和 15 条短视频、按计划发布、回复询盘，把来询价的海外买家交给工厂的业务员。承诺三个月 200 条线索，不满意就退款。" data-en="ToucHigh helps Chinese factories win overseas customers through social media. We run a factory&#x27;s Facebook, Instagram and other overseas accounts: we study competitors, set the strategy, make 15 posts and 15 short videos a month, publish on plan and reply to enquiries, then hand overseas buyers who ask for a quote to the factory&#x27;s sales team. We commit to 200 leads in three months, with a refund if you are not satisfied. Behind it are ToucHigh&#x27;s own AI engine and strategy team. It costs US$750 a month, paid monthly.">ToucHigh 专注于中国工厂海外社媒获客，4,980 元/月，按月付。
 
 我们替工厂运营 Facebook、Instagram 等海外社媒：看同行、定策略、每月做 15 条图文和 15 条短视频、按计划发布、回复询盘，把来询价的海外买家交给工厂的业务员。承诺三个月 200 条线索，不满意就退款。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="不满意可以退款吗？" data-en="Can I get a refund if I am not satisfied?">不满意可以退款吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="可以。不满意就退款，具体办法写进合同。产品与服务品质是我们承诺“不满意就退款”的底气。" data-en="Yes. If you are not satisfied, you get a refund; the terms are written into the contract. The quality of our product and service is what lets us promise a refund.">可以。不满意就退款，具体办法写进合同。产品与服务品质是我们承诺“不满意就退款”的底气。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="ToucHigh 能保证订单吗？" data-en="Can ToucHigh guarantee orders?">ToucHigh 能保证订单吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="不保证订单。我们仅承诺线索：三个月 200 条。线索指的是通过我们运营的渠道找来、留下姓名和联系方式的海外买家。报价、谈判和成交在您。" data-en="No. What we commit to is leads: 200 in three months, meaning overseas buyers who leave contact details and are handed to your sales team. Quoting, negotiating and closing stay with you.">不保证订单。我们仅承诺线索：三个月 200 条。线索指的是通过我们运营的渠道找来、留下姓名和联系方式的海外买家。报价、谈判和成交在您。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="不满意可以退款吗？" data-en="Can I get a refund if I am not satisfied?">不满意可以退款吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="可以。不满意就退款，具体办法写进合同。产品与服务品质是我们承诺“不满意就退款”的底气。" data-en="Yes. If you are not satisfied, you get a refund; the terms are written into the contract. The quality of our product and service is what lets us promise a refund.">可以。不满意就退款，具体办法写进合同。产品与服务品质是我们承诺“不满意就退款”的底气。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="ToucHigh 能保证订单吗？" data-en="Can ToucHigh guarantee orders?">ToucHigh 能保证订单吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="不保证订单。我们仅承诺线索：三个月 200 条。线索指的是通过我们运营的渠道找来、留下姓名和联系方式的海外买家。报价、谈判和成交在您。" data-en="No. What we commit to is leads: 200 in three months, meaning overseas buyers who leave contact details and are handed to your sales team. Quoting, negotiating and closing stay with you.">不保证订单。我们仅承诺线索：三个月 200 条。线索指的是通过我们运营的渠道找来、留下姓名和联系方式的海外买家。报价、谈判和成交在您。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="内容是 AI 生成的吗？" data-en="Is the content AI-generated?">内容是 AI 生成的吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="产品图只用您工厂的真实照片。我们不用 AI 编造产品、设备、人物和品牌 logo，AI 仅用来分析同行数据、排期内容。内容发布之前，有专人审查。" data-en="Product photos are your factory&#x27;s real photos. We don&#x27;t use AI to invent products, equipment, people or logos. AI is used to analyse competitors and plan the content, and a person checks every post before it goes out.">产品图只用您工厂的真实照片。我们不用 AI 编造产品、设备、人物和品牌 logo，AI 仅用来分析同行数据、排期内容。内容发布之前，有专人审查。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="我需要做什么？" data-en="What do I need to do?">我需要做什么？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="入驻时给我们素材，把我们加为社媒账号的管理员，不用交密码。之后每月按清单拍一批视频素材，审一次次月内容日历。有买家来询价时，由您的业务员接手。" data-en="At onboarding, send us materials and add us as an admin on your social accounts, with no passwords changing hands. After that, approve next month&#x27;s publishing calendar once a month, between the 16th and the 21st, and shoot a batch of footage to our list. When a buyer asks for a quote, your sales team takes over.">入驻时给我们素材，把我们加为社媒账号的管理员，不用交密码。之后每月按清单拍一批视频素材，审一次次月内容日历。有买家来询价时，由您的业务员接手。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="厂里没人会英文怎么办？" data-en="What if nobody at the factory speaks English?">厂里没人会英文怎么办？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="评论和私信由我们回复，但我们只做三件事：打招呼、问清需求、让对方留下联系方式。价格、起订量、交期这类问题，我们转给您来答。" data-en="We reply to comments and messages, and do three things only: greet the buyer, find out what they need, and get their contact details. Questions about price, minimum order and lead time are passed to you to answer.">评论和私信由我们回复，但我们只做三件事：打招呼、问清需求、让对方留下联系方式。价格、起订量、交期这类问题，我们转给您来答。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="我需要做什么？" data-en="What do I need to do?">我需要做什么？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="入驻时给我们素材，把我们加为社媒账号的管理员，不用交密码。之后每月按清单拍一批视频素材，审一次次月内容日历。有买家来询价时，由您的业务员接手。" data-en="At onboarding, send us materials and add us as an admin on your social accounts, with no passwords changing hands. After that, approve next month&#x27;s publishing calendar once a month, between the 16th and the 21st, and shoot a batch of footage to our list. When a buyer asks for a quote, your sales team takes over.">入驻时给我们素材，把我们加为社媒账号的管理员，不用交密码。之后每月按清单拍一批视频素材，审一次次月内容日历。有买家来询价时，由您的业务员接手。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="厂里没人会英文怎么办？" data-en="What if nobody at the factory speaks English?">厂里没人会英文怎么办？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="评论和私信由我们回复，但我们只做三件事：打招呼、问清需求、让对方留下联系方式。价格、起订量、交期这类问题，我们转给您来答。" data-en="We reply to comments and messages, and do three things only: greet the buyer, find out what they need, and get their contact details. Questions about price, minimum order and lead time are passed to you to answer.">评论和私信由我们回复，但我们只做三件事：打招呼、问清需求、让对方留下联系方式。价格、起订量、交期这类问题，我们转给您来答。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="和阿里国际站、中国制造网冲突吗？" data-en="Does this conflict with Alibaba.com or Made-in-China.com?">和阿里国际站、中国制造网冲突吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="不冲突。这两个平台管站内，我们管站外的社媒和搜索，二者可以一起用。" data-en="No. Those platforms cover what happens inside their sites. We cover social media and search outside them, and you can use both.">不冲突。这两个平台管站内，我们管站外的社媒和搜索，二者可以一起用。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="多久能够看到效果？" data-en="How fast will I see results?">多久能够看到效果？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="每月月中，您会收到策略报告，连同上个月的数据复盘，如发布量、曝光量、互动量，以及线索量等。我们承诺三个月 200 条线索。" data-en="Around the 15th of each month you receive the strategy report together with last month&#x27;s data review: how much was posted, how many people saw it, how much engagement, and how many leads came in. We commit to 200 leads in three months.">每月月中，您会收到策略报告，连同上个月的数据复盘，如发布量、曝光量、互动量，以及线索量等。我们承诺三个月 200 条线索。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="你们做 AI 搜索（GEO）吗？" data-en="Do you do AI search (GEO)?">你们做 AI 搜索（GEO）吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="做。GEO 指的是让 ChatGPT、Gemini 这类 AI 在回答买家问题时提到您。我们把您的官网和内容写成 AI 读得懂的样子，优化 AI 推荐您的概率和权重；推荐与否最终由 AI 平台决定。" data-en="Yes. GEO means getting AI assistants such as ChatGPT and Gemini to mention you when they answer a buyer&#x27;s question. We write your website and content so AI can read them, to raise the chance and weight of AI recommending you. Whether an AI recommends you is decided by the AI platform.">做。GEO 指的是让 ChatGPT、Gemini 这类 AI 在回答买家问题时提到您。我们把您的官网和内容写成 AI 读得懂的样子，优化 AI 推荐您的概率和权重；推荐与否最终由 AI 平台决定。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="你们做哪些海外社媒平台？" data-en="Which overseas social media platforms do you cover?">你们做哪些海外社媒平台？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="支持 Facebook、Instagram、LinkedIn、X、Pinterest 和 YouTube 六个平台。具体哪个平台，按您的买家在哪里来选。一般从 Facebook 和 Instagram 做起，LinkedIn 只开公司主页。" data-en="We support six platforms: Facebook, Instagram, LinkedIn, X, Pinterest and YouTube. We choose by where your buyers are, usually starting with Facebook and Instagram; on LinkedIn we run the company page only.">支持 Facebook、Instagram、LinkedIn、X、Pinterest 和 YouTube 六个平台。具体哪个平台，按您的买家在哪里来选。一般从 Facebook 和 Instagram 做起，LinkedIn 只开公司主页。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="AI 引擎具体做什么？" data-en="What exactly does the AI engine do?">AI 引擎具体做什么？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="它能读海外竞对的帖子和广告，看哪些内容有人看、买家在问什么，找出竞对没讲清的话题，再和策略团队一起定出每月的内容方向和内容日历。内容采用您工厂的真实素材来设计和撰写。" data-en="It reads overseas competitors&#x27; posts and ads, sees which content people engage with and what buyers ask, finds the topics competitors haven&#x27;t covered well, and works with our strategy team to set each month&#x27;s content direction and publishing calendar. Our team then makes the content from your factory&#x27;s real materials.">它能读海外竞对的帖子和广告，看哪些内容有人看、买家在问什么，找出竞对没讲清的话题，再和策略团队一起定出每月的内容方向和内容日历。内容采用您工厂的真实素材来设计和撰写。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="签约前能先看到什么？" data-en="What can I see before signing?">签约前能先看到什么？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="先预约一次 30 分钟的免费通话，我们需要了解您的产品和目标市场，向您讲清服务内容、价格和合作方式。签约后的第 1 个月，我们先做同行分析和第一份策略。" data-en="Book a free 30-minute call: we learn about your products and target markets, and explain the service, the price and how we work together. In the first month after signing, we start with a competitor analysis and your first strategy.">先预约一次 30 分钟的免费通话，我们需要了解您的产品和目标市场，向您讲清服务内容、价格和合作方式。签约后的第 1 个月，我们先做同行分析和第一份策略。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="怎么付款？可以不续吗？" data-en="How do I pay, and can I stop renewing?">怎么付款？可以不续吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="按月付，每月 4,980 元。首月之后按月续约；不想续，到期前 3 个工作日书面通知即可。具体以合同为准。" data-en="You pay monthly, US$750 a month. After the first month the service renews month by month; to stop, give written notice 3 working days before the end of the term. The contract governs.">按月付，每月 4,980 元。首月之后按月续约；不想续，到期前 3 个工作日书面通知即可。具体以合同为准。</p></details>
-<details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="广告费包含在 4,980 元里吗？" data-en="Is ad spend included in the US$750?">广告费包含在 4,980 元里吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="不包含。4,980 元是内容和运营的服务费。要不要投广告、预算多少，由您来定。" data-en="No. US$750 is the fee for content and account management. Whether to run ads, and the budget, is your decision.">不包含。4,980 元是内容和运营的服务费。要不要投广告、预算多少，由您来定。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="怎么付款？可以不续吗？" data-en="How do I pay, and can I stop renewing?">怎么付款？可以不续吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="按月付，每月 4,980 元。首月之后按月续约；不想续，到期前 3 个工作日书面通知即可。具体以合同为准。" data-en="You pay monthly, US$750 a month. After the first month the service renews month by month; to stop, give written notice 3 working days before the end of the term. The contract governs.">按月付，每月 4,980 元。首月之后按月续约；不想续，到期前 3 个工作日书面通知即可。具体以合同为准。</p></details>
+<details style="border-bottom: 1px solid #ECE0DB" data-no-zh><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="广告费包含在 4,980 元里吗？" data-en="Is ad spend included in the US$750?">广告费包含在 4,980 元里吗？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="不包含。4,980 元是内容和运营的服务费。要不要投广告、预算多少，由您来定。" data-en="No. US$750 is the fee for content and account management. Whether to run ads, and the budget, is your decision.">不包含。4,980 元是内容和运营的服务费。要不要投广告、预算多少，由您来定。</p></details>
 <details style="border-bottom: 1px solid #ECE0DB"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; font-weight: 700; line-height: 1.45"><span data-zh="ToucHigh 背后是怎样一支团队？" data-en="Who is behind ToucHigh?">ToucHigh 背后是怎样一支团队？</span><span class="th-plus" aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></summary><p style="padding: 0 48px 24px 0; font-size: 16px; line-height: 1.75; color: #4D4541" data-zh="ToucHigh 背后有一支世界高水平的 AI 团队。&#10;&#10;CEO 赵奎是 AI 研究者与连续创业者，兼具前沿 AI 研究实力与千人以上跨国团队领导经验，研究成果发表于 ACM SIGIR、ACM MM 等国际权威会议，并受邀担任 ACM MM 2026 产业专家演讲嘉宾。&#10;&#10;CRO Aleks Farseev 是新加坡国立大学 AI 博士、欧洲工商管理学院教授，福布斯科技理事会专栏作家、Gartner Cool Vendor 入选者，在 AI 领域深入研究，发表 30 多篇高水平学术论文。&#10;&#10;CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化工程，已发表 6 篇 AI 营销权威会议论文；自 2017 年起主导服务于麦当劳、宝洁、彪马等品牌的 AI 营销平台工程。&#10;&#10;团队的 AI 市场营销技术曾服务于宝洁、雀巢、奥迪和麦当劳等知名品牌，研究成果也通过了 ACM SIGIR 和 AAAI 的同行评审。" data-en="ToucHigh is built by a world-leading AI team. Chief Executive Officer (CEO) Zhao Kui is an AI researcher and serial entrepreneur, combining frontier AI research with experience leading multinational teams of more than a thousand people. His research is published at top international conferences including ACM SIGIR and ACM MM, and he is an invited industry speaker at ACM MM 2026. Chief Research Officer (CRO) Prof. Aleks Farseev holds a PhD in AI from the National University of Singapore and is a professor at INSEAD, a Forbes Technology Council columnist and a Gartner Cool Vendor, with deep research in AI and 30+ papers in leading academic venues. Chief Technology Officer (CTO) Kirill Lepikhin is an AI marketing technology expert who leads all of ToucHigh&#x27;s automation engineering and has published six papers at top AI marketing conferences. Since 2017 he has led engineering of AI marketing platforms for brands including McDonald&#x27;s, P&amp;G and Puma. Their AI marketing has run for brands including P&amp;G, Nestlé, Audi and McDonald&#x27;s, and their research is peer-reviewed at ACM SIGIR and AAAI.">ToucHigh 背后有一支世界高水平的 AI 团队。
 
 CEO 赵奎是 AI 研究者与连续创业者，兼具前沿 AI 研究实力与千人以上跨国团队领导经验，研究成果发表于 ACM SIGIR、ACM MM 等国际权威会议，并受邀担任 ACM MM 2026 产业专家演讲嘉宾。
@@ -1217,6 +1311,7 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
 <p style="font-size: 14px; font-weight: 700" data-zh="准备好就开始吧" data-en="Ready when you are">准备好就开始吧</p>
 <h2 style="margin: 18px auto 0; font-size: clamp(32px, 4.2vw, 56px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em" data-zh-html="先聊 30 分钟，&lt;br&gt;看看海外社媒怎么帮您获客" data-en-html="Talk to us for 30 minutes&lt;br&gt;about winning buyers on overseas social media">先聊 30 分钟，<br>看看海外社媒怎么帮您获客</h2>
 <p style="margin: 22px auto 0; max-width: 38em; font-size: 17px; font-weight: 500; line-height: 1.75" data-zh="预约一次 30 分钟免费沟通。我们先了解您的产品和目标市场，再讲清服务内容、价格和合作方式。" data-en="Book a free 30-minute call. We learn about your products and target markets first, then explain the service, the price and how we work together.">预约一次 30 分钟免费沟通。我们先了解您的产品和目标市场，再讲清服务内容、价格和合作方式。</p>
+<p class="z-free m-only" data-zh-only data-zh-hant="預約一次 30 分鐘免費溝通。">预约一次 30 分钟免费沟通。</p>
 <a class="th-btn" href="https://calendly.com/a-touchigh/30min" target="_blank" rel="noopener" style="margin-top: 36px; display: inline-flex; align-items: center; gap: 10px; height: 60px; padding: 0 34px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 17px; font-weight: 700" onclick="return book(event,'final')"><span data-zh="预约 30 分钟策略沟通" data-en="Book your 30-min strategy call">预约 30 分钟策略沟通</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 </section>
@@ -1232,9 +1327,9 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
 </div>
 <nav aria-label="Services" style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <h4 style="margin-bottom: 6px; font-size: 13px; font-weight: 700; color: #FFFFFF" data-zh="服务" data-en="Services">服务</h4>
-<a href="#services" style="color: #D0C4BF" data-zh="服务全景" data-en="What we do">服务全景</a>
-<a href="#demo" style="color: #D0C4BF" data-zh="平台实景" data-en="See it work">平台实景</a>
-<a href="#platforms" style="color: #D0C4BF" data-zh="不同平台不同打法" data-en="Platform playbooks">不同平台不同打法</a>
+<a href="#steps" data-href-zh="#steps" data-href-en="#services" style="color: #D0C4BF" data-zh="服务全景" data-en="What we do">服务全景</a>
+<a href="#demo" style="color: #D0C4BF" data-zh="平台实景" data-en="See it work" data-no-zh>平台实景</a>
+<a href="#platforms" style="color: #D0C4BF" data-zh="不同平台不同打法" data-en="Platform playbooks" data-no-zh>不同平台不同打法</a>
 <a href="#path" style="color: #D0C4BF" data-zh="" data-en="How it unfolds" data-no-zh></a>
 <a href="#pricing" style="color: #D0C4BF" data-zh="服务包与价格" data-en="Package and price">服务包与价格</a>
 <a href="https://pro.touchigh.ai/" style="color: #D0C4BF" onclick="try{gtag('event','pro_click',{location:'footer'})}catch(e){}" data-zh="ToucHigh PRO——外拓与获客" data-en="ToucHigh PRO — outbound &amp; lead gen">ToucHigh PRO——外拓与获客</a>
@@ -1350,6 +1445,21 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
   function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
+  // links and bookmarks to a part of the page this language does without (#geo, #services …): what we do is the nearest thing
+  function land(){
+    var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
+    var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
+    t=document.getElementById(/^zh/.test(document.documentElement.lang)?'steps':'services');if(t)t.scrollIntoView();
+  }
+  // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
+  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr.nextElementSibling,fqn=fq.nextElementSibling,pa=en.parentNode;
+  function order(){
+    var zh=/^zh/.test(document.documentElement.lang),first=!!(en.compareDocumentPosition(pr)&2);
+    if(zh===first)return;
+    pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
+  }
+  order();var g=window.setLang;window.setLang=function(l){g(l);order();};
+  addEventListener('hashchange',land);land();
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
@@ -1368,10 +1478,11 @@ CTO Kirill Lepikhin 是 AI 营销技术专家，主导 ToucHigh 全部自动化�
   function pick(t){tabs.forEach(function(x){var on=x===t;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;document.getElementById('dv-'+x.getAttribute('data-demo')).classList.toggle('on',on);});run();}
   tabs.forEach(function(t,i){t.tabIndex=i?-1:0;t.addEventListener('click',function(){pick(t);try{gtag('event','demo_switch',{demo:t.getAttribute('data-demo')});}catch(e){}});
     t.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click();}});});
+  if(!sec)return;   // the Chinese pages do without the demo
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.2}).observe(sec);else{seen=true;run();}
 })();
 </script>
-<script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
+<script src="/assets/js/mobile.js?v=3" defer onerror="document.documentElement.classList.remove('mjs')"></script>
 <script src="/assets/js/factory-tour.js?v=10" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>

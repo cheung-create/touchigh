@@ -364,6 +364,83 @@ html[dir="rtl"] #main .m-plist>.m-acc-h{padding:17px 18px 17px 44px!important}
 #main .m-final h2+p{font-size:15px!important}
 #main .m-final .th-btn{width:100%;margin-top:22px!important;justify-content:center;height:auto!important;min-height:58px;padding:10px 20px!important}
 
+/* ---- the short Chinese page (blocks named z-…; colours and type in #th-zh, index.html) ---- */
+#main #top .z-price{border-radius:22px}
+#main .z-price-top{padding:11px 16px;gap:8px}
+#main .z-price-top svg{width:20px;height:20px}
+#main .z-price-top b{font-size:17px}
+#main .z-price-top span{font-size:12.5px}
+#main .z-nums{padding:2px 16px 0}
+#main .z-nums li{padding:12px 0}
+#main .z-nums li:nth-child(even){padding-inline-start:16px}
+#main .z-nums b{font-size:clamp(22px,7.6vw,34px)}
+#main .z-nums li:nth-child(n+3) b{font-size:21px}
+#main .z-nums i{margin-inline-start:3px;font-size:13px}
+#main .z-nums li>span{margin-top:2px;font-size:13.5px}
+#main .z-price-x{padding:11px 16px 13px;font-size:12.5px;line-height:1.6}
+html[lang^="zh"] #main #top{padding-bottom:34px!important}
+html[lang^="zh"] #main #top .m-hero{padding-top:20px}
+html[lang^="zh"] #main #top h1{margin-top:8px!important;font-size:clamp(33px,10vw,42px)!important}
+/* first screen: the card, then the buttons */
+html[lang^="zh"] #main #top .m-hero{display:flex!important;flex-direction:column;flex-wrap:nowrap!important;gap:0!important}
+html[lang^="zh"] #main #top .m-hero>div{flex:none!important}
+html[lang^="zh"] #main #top .m-hero>div:first-child,html[lang^="zh"] #main #top .th-hero-side{display:contents!important}
+html[lang^="zh"] #main #top .m-pill,html[lang^="zh"] #main #top h1{order:0}
+html[lang^="zh"] #main #top .z-price{order:1;margin-top:16px}
+html[lang^="zh"] #main #top .m-cta{order:2;margin-top:14px!important;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+html[lang^="zh"] #main #top .m-cta a{min-height:54px!important;padding:6px 10px!important;font-size:15px!important;gap:6px!important}
+html[lang^="zh"] #main #top .m-cta a svg{display:none}
+html[lang^="zh"] #main #top .th-game{order:3;margin-top:14px;grid-template-columns:minmax(0,1fr) auto;padding:14px 16px;border-radius:18px;background:#FFDBC9}
+html[lang^="zh"] #main #top .th-game-t{font-size:17px}
+html[lang^="zh"] #main #top .th-game-b{height:auto;min-height:40px;margin:0;padding:4px 14px;font-size:14px;gap:6px}
+html[lang^="zh"] #main .z-h h2{font-size:clamp(23px,6.8vw,27px);font-weight:800;line-height:1.3}
+html[lang^="zh"] #main .z-h p{margin-top:6px;font-size:15px}
+html[lang^="zh"] #main #top .z-h{margin-top:32px}
+html[lang^="zh"] #main #steps{scroll-margin-top:14px}
+html[lang^="zh"] #main .z-lead{font-size:15px}
+html[lang^="zh"] #main section{padding-block:42px!important}
+html[lang^="zh"] #main #top{padding-top:0!important}
+html[lang^="zh"] #main #leadership{padding-top:42px!important}html[lang^="zh"] #main .m-final{padding-top:0!important}
+html[lang^="zh"] #main .m-head{margin-bottom:18px!important}
+html[lang^="zh"] #main #engine .m-case{margin-top:18px!important}
+html[lang^="zh"] #main #engine .m-dots{display:none!important}
+/* the package in one list, and the platforms */
+html[lang^="zh"] #main #pricing .m-mods{display:none!important}
+#main .z-foot{display:block;margin:0;padding:4px 18px;border-radius:18px;background:#FFFFFF}
+#main .z-foot>div{display:block;padding:13px 0;border-top:1px solid var(--ln)}
+#main .z-foot>div:first-child{border-top:0}
+#main .z-foot dt{font-size:15px;font-weight:700}
+#main .z-foot dd{margin:3px 0 0;font-size:14px;line-height:1.65;color:#4D4541}
+#main .z-ic{margin:8px 0}
+html[lang^="zh"] #main #faq{order:1}html[lang^="zh"] #main #pricing{order:2}   /* on phones the answers come right after the steps */
+#main .z-qa{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--ln)}
+#main .z-q{padding:16px 0;border:0;border-bottom:1px solid var(--ln);border-radius:0}
+#main .z-q h3{font-size:16.5px}
+#main .z-q p{margin-top:6px;font-size:14.5px;line-height:1.7}
+html[lang^="zh"] #main .th-faq:not(.m-allq)+.m-more{width:100%;margin-top:18px}
+html[lang^="zh"] #main .th-faq.m-allq details{display:block!important}
+/* founders: one row of three, same size */
+#main .z-fs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#main .z-fs>div{display:block;padding:0 0 12px;border-radius:18px;overflow:hidden;text-align:center}
+#main .z-fs .z-fz{order:-1}
+#main .z-fs img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:0}
+#main .z-fs h3{display:flex;flex-direction:column;justify-content:center;min-height:2.6em;margin-top:9px;padding:0 9px;font-size:14px;line-height:1.3}
+#main .z-fs h3 span{display:block;font-size:13px}
+#main .z-fs h3+p{margin-top:3px;padding:0 10px;font-size:12px;line-height:1.4;word-break:normal}
+#main .z-fs .z-bio,#main .z-fs a{display:none}
+#main .z-badges{display:block;font-size:14px}
+#main .z-badges li+li{margin-top:6px}
+html[lang^="zh"] #main .m-final h2~p:not(.z-free),html[lang^="zh"] #main .m-final p:has(+h2){display:none}
+html[lang^="zh"] #main .m-final>div{padding:20px 18px!important}
+html[lang^="zh"] #main .m-final h2{margin-top:0!important;font-size:20px!important}
+#main .m-final .z-free{display:block;margin:6px 0 -6px;font-size:14px;font-weight:500}
+#main #top .z-gs{font-size:12.5px}
+@media screen and (max-width:351px){
+  html[lang^="zh"] #main #top .m-cta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[lang^="zh"] #main #top .m-cta a{padding:6px 4px!important;font-size:14px!important;white-space:nowrap}
+  #main .z-price-top{flex-wrap:wrap;gap:0 8px}#main .z-price-top :is(b,span){white-space:nowrap}
+}
+
 /* ---- footer ---- */
 .th .th-foot{padding:44px 0 28px!important}
 .th .th-foot>div{padding:0 var(--pad)!important}

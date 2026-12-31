@@ -175,6 +175,65 @@ html[lang^="zh"] .m-pains>div>div:nth-of-type(1){flex:1}
 .th-papers li a{display:block;margin-top:4px;font-size:16px;font-weight:600;line-height:1.55;color:#1D1D1D}
 .th-papers li a:hover{color:#9A4600}
 html:has(.th-papers[open]){overflow:hidden}
+/* ---- the short Chinese home page: what it costs and brings first, each thing said once ---- */
+:where(.th [class^="z-"]),:where(.th [class^="z-"]) :where(h2,h3,p,ul){margin:0;padding:0}
+html[lang^="zh"] #main{display:flex;flex-direction:column;reading-flow:flex-visual;overflow-anchor:none}   /* no anchoring: the list behind "all questions" would open upwards */
+html[lang^="zh"] #pricing{order:1}html[lang^="zh"] #faq{order:2}html[lang^="zh"] #engine{order:3}html[lang^="zh"] #leadership{order:4}html[lang^="zh"] .m-final{order:5}   /* price and questions before the engine and the founders; order() below does the same to the page itself */
+html[lang^="zh"] #steps{scroll-margin-top:88px}
+.th .z-price{overflow:hidden;border-radius:28px;background:linear-gradient(#FF934D 32px,#1D1D1D 0);color:#FFFFFF}   /* orange behind the top corners */
+.th .z-price-top{display:flex;align-items:center;gap:10px;padding:16px 28px;background:#FF934D;color:#1D1D1D}
+.z-price-top svg{flex:none}.z-price-top b{font-size:20px;font-weight:800;line-height:1.3}.z-price-top span{margin-inline-start:auto;font-size:14px;font-weight:600}
+.th .z-nums{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);padding:8px 28px 0}
+.z-nums li{padding:20px 0;border-top:1px solid #413A36}.z-nums li:nth-child(-n+2){border-top:0}.z-nums li:nth-child(even){padding-inline-start:24px;border-inline-start:1px solid #413A36}
+.z-nums b{display:block;font-size:clamp(30px,2.8vw,42px);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:#FF934D;white-space:nowrap}
+.z-nums i{margin-inline-start:5px;font-size:15px;font-style:normal;font-weight:600;letter-spacing:0}.z-nums li>span{display:block;margin-top:6px;font-size:15px;font-weight:600}
+.z-nums li:nth-child(n+3) b{font-size:28px;color:#FFFFFF}
+.th .z-price-x{padding:16px 28px 22px;border-top:1px solid #413A36;font-size:14px;line-height:1.65;color:#D0C4BF}.z-price-x b{margin-inline-end:4px;color:#FFFFFF}
+html[lang^="zh"] .th-game{flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;min-height:0;padding:16px 20px 16px 28px;border-radius:24px;background:#FFF1EA}
+html[lang^="zh"] .th-game:hover{background:#FFE6D9}
+html[lang^="zh"] .th-game-faces{display:none}html[lang^="zh"] .th-game-t{font-size:20px;letter-spacing:0;line-height:1.35}
+.z-gs{grid-area:2/1;font-size:14px;line-height:1.5;color:#4D4541;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}html[lang^="zh"] .th-game-b{grid-area:1/2/3/3;margin:0;min-height:44px;padding:6px 18px;font-size:15px}
+html[lang^="zh"] #top .z-h{margin-top:32px}
+.z-h h2{font-size:clamp(28px,3vw,40px);font-weight:700;line-height:1.25;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+.z-h p{margin-top:10px;font-size:17px;line-height:1.7;color:#4D4541}
+.th .z-h .z-eb{margin:0 0 12px;font-size:14px;font-weight:700;color:#FF934D}
+.th .z-lead{flex:0 1 440px;font-size:17px;line-height:1.7;color:#4D4541;text-wrap:balance}
+.z-li{word-break:keep-all;overflow-wrap:anywhere}.z-ic{display:flex;gap:12px;margin-bottom:6px}.z-ic img{display:block;width:26px;height:26px;object-fit:contain}
+.th .z-qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.z-q{padding:26px 28px;border:1px solid #ECE0DB;border-radius:24px}.z-q h3{font-size:18px;font-weight:700;line-height:1.4}.z-q p{margin-top:10px;font-size:15px;line-height:1.75;color:#4D4541}
+@media screen{   /* on paper all questions are there */
+html[lang^="zh"].mjs .th-faq:not(.m-allq){display:none}
+html[lang^="zh"].mjs .th-faq:not(.m-allq)+.m-more{display:block;margin:24px auto 0;min-height:48px;padding:8px 28px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+}
+html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:2px}
+.th .z-fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.z-fs>div{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:14px 16px;align-items:center;padding:24px;border-radius:24px;background:#1D1D1D;color:#FFFFFF}
+.z-fs img{width:84px;height:84px;border-radius:18px;object-fit:cover}.z-fs h3{font-size:19px;font-weight:700;line-height:1.3}.z-fs h3 span{font-size:16px;font-weight:600}.z-fs h3+p{margin-top:4px;font-size:14px;font-weight:600;color:#FF934D}
+.z-fs .z-bio{grid-column:1/-1;align-self:start;font-size:15px;line-height:1.7;color:#E9DFDA}.z-fs a{grid-column:1/-1;justify-self:start;align-self:end;border-bottom:1px solid #8A7F7A;font-size:14px;font-weight:600;color:#FFFFFF}.z-fs a:hover{color:#FF934D}
+.th .z-badges{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;line-height:1.55;font-weight:500}
+.z-badges li{position:relative;padding-inline-start:18px}.z-badges li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FF934D}
+@media (min-width:768px){
+  html[lang^="zh"] #main>section{scroll-margin-top:24px}
+  html[lang^="zh"] #main>section{padding-block:clamp(56px,6vw,84px)!important}
+  html[lang^="zh"] #main>#top{padding-block:clamp(40px,4vw,60px) clamp(48px,5vw,72px)!important}
+  html[lang^="zh"] #main>#leadership{padding-top:0!important}html[lang^="zh"] #main>.m-final{padding-top:0!important}
+  html[lang^="zh"] #main .m-head,.z-dark{margin-bottom:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #main h2{font-size:clamp(28px,3vw,40px)!important}
+  html[lang^="zh"] #top .z-h{margin-top:clamp(44px,5vw,68px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px}
+  html[lang^="zh"] #top .z-h p{margin:0}
+  html[lang^="zh"] #top .m-steps{margin-top:24px!important}html[lang^="zh"] #top .m-steps li>span:not(:last-child){text-wrap:balance}
+  html[lang^="zh"] #engine .m-case{margin:0!important}
+  html[lang^="zh"] #pricing .m-mods{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%!important}
+  html[lang^="zh"] #pricing .m-mods>div>div{grid-template-columns:154px minmax(0,1fr) 22px!important}
+  html[lang^="zh"] #faq>div{display:block!important}
+  html[lang^="zh"] #faq .th-faq{margin-top:24px}
+  html[lang^="zh"] .m-final>div{padding-block:clamp(40px,4.4vw,60px)!important}
+}
+@media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
+@media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
+@media (min-width:768px) and (max-width:959px){.z-fs>div{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;padding:20px}}
+@media (max-width:959px){html[lang^="zh"] #pricing .m-mods{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:480px){.th-papers-top{padding:18px 20px 14px}.th-papers-top p{font-size:18px}.th-papers ul{padding:0 20px 16px}}
 </style>
 <style id="th-i18n-fit">
@@ -290,7 +349,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=7" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=8" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/es/#webpage","url":"https://touchigh.ai/es/","name":"ToucHigh — Captación de clientes en redes sociales internacionales para fábricas chinas","description":"ToucHigh gestiona las redes sociales internacionales de fábricas chinas: análisis de la competencia, estrategia mensual, 15 publicaciones y 15 vídeos cortos al mes, respuesta a consultas y entrega de contactos a su equipo de ventas. 200 contactos comprometidos en tres meses; si no queda satisfecho, le devolvemos el dinero. US$750 al mes.","inLanguage":"es","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1","#top h1 + p"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/es/#faq","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Qué es ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh ayuda a las fábricas chinas a conseguir clientes internacionales a través de las redes sociales. Gestionamos las cuentas de Facebook, Instagram y otras redes internacionales de la fábrica: estudiamos a la competencia, definimos la estrategia, creamos 15 publicaciones y 15 vídeos cortos al mes, publicamos según el plan y respondemos a las consultas, y pasamos al equipo de ventas de la fábrica a los compradores internacionales que piden presupuesto. Nos comprometemos a 200 contactos en tres meses, con reembolso si no queda satisfecho. Detrás están el motor de IA propio de ToucHigh y su equipo de estrategia. Cuesta US$750 al mes, pago mensual."}},{"@type":"Question","name":"¿Puedo obtener un reembolso si no estoy satisfecho?","acceptedAnswer":{"@type":"Answer","text":"Sí. Si no está satisfecho, le devolvemos el dinero; las condiciones figuran en el contrato. La calidad de nuestro producto y servicio es lo que nos permite prometer un reembolso."}},{"@type":"Question","name":"¿Puede ToucHigh garantizar pedidos?","acceptedAnswer":{"@type":"Answer","text":"No. Nos comprometemos con contactos: 200 en tres meses, es decir, compradores internacionales que dejan sus datos y se entregan a su equipo de ventas. Presupuestar, negociar y cerrar sigue en sus manos."}},{"@type":"Question","name":"¿El contenido lo genera la IA?","acceptedAnswer":{"@type":"Answer","text":"Las fotos de producto son fotos reales de su fábrica. No usamos IA para inventar productos, equipos, personas ni logotipos. La IA sirve para analizar a la competencia y planificar el contenido, y una persona revisa cada publicación antes de que salga."}},{"@type":"Question","name":"¿Qué tengo que hacer yo?","acceptedAnswer":{"@type":"Answer","text":"Al empezar, envíenos materiales y añádanos como administradores de sus cuentas sociales, sin compartir contraseñas. Después, apruebe una vez al mes, entre el 16 y el 21, el calendario de publicación del mes siguiente y grabe un lote de imágenes según nuestra lista. Cuando un comprador pida presupuesto, su equipo de ventas toma el relevo."}},{"@type":"Question","name":"¿Y si nadie en la fábrica habla inglés?","acceptedAnswer":{"@type":"Answer","text":"Nosotros respondemos a comentarios y mensajes, y solo hacemos tres cosas: saludar al comprador, averiguar qué necesita y obtener sus datos de contacto. Las preguntas sobre precio, pedido mínimo y plazo de entrega se las pasamos a usted para que las responda."}},{"@type":"Question","name":"¿Choca con Alibaba.com o Made-in-China.com?","acceptedAnswer":{"@type":"Answer","text":"No. Esas plataformas cubren lo que ocurre dentro de sus sitios. Nosotros cubrimos las redes sociales y la búsqueda fuera de ellos, y puede usar ambos."}},{"@type":"Question","name":"¿Cuándo veré resultados?","acceptedAnswer":{"@type":"Answer","text":"Hacia el día 15 de cada mes recibe el informe de estrategia junto con la revisión de datos del mes anterior: cuánto se publicó, cuántas personas lo vieron, cuánta interacción hubo y cuántos contactos llegaron. Nos comprometemos a 200 contactos en tres meses."}},{"@type":"Question","name":"¿Trabajan la búsqueda con IA (GEO)?","acceptedAnswer":{"@type":"Answer","text":"Sí. GEO consiste en que asistentes de IA como ChatGPT y Gemini le mencionen cuando responden a la pregunta de un comprador. Escribimos su web y su contenido para que la IA pueda leerlos, y así aumentar la probabilidad y el peso de que la IA le recomiende. Que una IA le recomiende o no lo decide la propia plataforma de IA."}},{"@type":"Question","name":"¿Qué redes sociales internacionales cubren?","acceptedAnswer":{"@type":"Answer","text":"Trabajamos seis plataformas: Facebook, Instagram, LinkedIn, X, Pinterest y YouTube. Elegimos según dónde están sus compradores, normalmente empezando por Facebook e Instagram; en LinkedIn solo gestionamos la página de empresa."}},{"@type":"Question","name":"¿Qué hace exactamente el motor de IA?","acceptedAnswer":{"@type":"Answer","text":"Lee las publicaciones y anuncios de los competidores internacionales, ve qué contenido genera interacción y qué preguntan los compradores, encuentra los temas que la competencia no ha tratado bien y, con nuestro equipo de estrategia, fija la línea de contenido y el calendario de publicación de cada mes. Después, nuestro equipo crea el contenido con los materiales reales de su fábrica."}},{"@type":"Question","name":"¿Qué puedo ver antes de firmar?","acceptedAnswer":{"@type":"Answer","text":"Reserve una llamada gratuita de 30 minutos: conocemos sus productos y mercados objetivo, y le explicamos el servicio, el precio y cómo trabajamos juntos. En el primer mes tras la firma, empezamos con un análisis de la competencia y su primera estrategia."}},{"@type":"Question","name":"¿Cómo se paga y puedo dejar de renovar?","acceptedAnswer":{"@type":"Answer","text":"Paga mensualmente, US$750 al mes. Tras el primer mes, el servicio se renueva mes a mes; para dejarlo, avise por escrito 3 días hábiles antes del final del periodo. Prevalece el contrato."}},{"@type":"Question","name":"¿La inversión publicitaria está incluida en los US$750?","acceptedAnswer":{"@type":"Answer","text":"No. Los US$750 son la tarifa por el contenido y la gestión de las cuentas. Si se hacen anuncios, y con qué presupuesto, lo decide usted."}},{"@type":"Question","name":"¿Quién está detrás de ToucHigh?","acceptedAnswer":{"@type":"Answer","text":"ToucHigh lo ha creado un equipo de IA de primer nivel mundial. El director ejecutivo (CEO), Zhao Kui, es investigador de IA y emprendedor en serie, y combina investigación de IA de vanguardia con la experiencia de dirigir equipos multinacionales de más de mil personas. Su investigación se ha publicado en los principales congresos internacionales, como ACM SIGIR y ACM MM, y es ponente invitado de la industria en ACM MM 2026. El director de investigación (CRO), el profesor Aleks Farseev, es doctor en IA por la Universidad Nacional de Singapur, profesor en INSEAD, columnista del Forbes Technology Council y Gartner Cool Vendor, con investigación profunda en IA y más de 30 artículos en publicaciones académicas de referencia. El director de tecnología (CTO), Kirill Lepikhin, es experto en tecnología de marketing con IA, dirige toda la ingeniería de automatización de ToucHigh y ha publicado seis artículos en los principales congresos de marketing con IA. Desde 2017 dirige la ingeniería de plataformas de marketing con IA para marcas como McDonald's, P&G y Puma. Su marketing con IA ha funcionado para marcas como P&G, Nestlé, Audi y McDonald's, y su investigación está revisada por pares en ACM SIGIR y AAAI."}}]}</script>
@@ -1326,6 +1385,21 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   function shut(){h.classList.remove('open');mb.setAttribute('aria-expanded','false');}
   function wide(){var r=row.getBoundingClientRect(),l=row.lastElementChild.getBoundingClientRect(),p=parseFloat(getComputedStyle(row).paddingLeft);return l.right>r.right-p+1||l.left<r.left+p-1;}
   function fit(){var o=h.classList.contains('open'),i=innerWidth<=900?3:0;for(;i<steps.length;i++){h.className='th-head '+steps[i];if(!wide())break;}if(o&&i>2)h.classList.add('open');else shut();}
+  // links and bookmarks to a part of the page this language does without (#geo, #services …): what we do is the nearest thing
+  function land(){
+    var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
+    var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
+    t=document.getElementById(/^zh/.test(document.documentElement.lang)?'steps':'services');if(t)t.scrollIntoView();
+  }
+  // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
+  var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr.nextElementSibling,fqn=fq.nextElementSibling,pa=en.parentNode;
+  function order(){
+    var zh=/^zh/.test(document.documentElement.lang),first=!!(en.compareDocumentPosition(pr)&2);
+    if(zh===first)return;
+    pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
+  }
+  order();var g=window.setLang;window.setLang=function(l){g(l);order();};
+  addEventListener('hashchange',land);land();
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
@@ -1344,10 +1418,11 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
   function pick(t){tabs.forEach(function(x){var on=x===t;x.classList.toggle('on',on);x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;document.getElementById('dv-'+x.getAttribute('data-demo')).classList.toggle('on',on);});run();}
   tabs.forEach(function(t,i){t.tabIndex=i?-1:0;t.addEventListener('click',function(){pick(t);try{gtag('event','demo_switch',{demo:t.getAttribute('data-demo')});}catch(e){}});
     t.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click();}});});
+  if(!sec)return;   // the Chinese pages do without the demo
   if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.2}).observe(sec);else{seen=true;run();}
 })();
 </script>
-<script src="/assets/js/mobile.js?v=2" defer onerror="document.documentElement.classList.remove('mjs')"></script>
+<script src="/assets/js/mobile.js?v=3" defer onerror="document.documentElement.classList.remove('mjs')"></script>
 <script src="/assets/js/factory-tour.js?v=10" defer></script>
 <script src="/assets/js/lead-form.js?v=4" defer></script>
 </body>
