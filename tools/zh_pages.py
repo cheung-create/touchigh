@@ -31,7 +31,7 @@ E = html.escape
 PAGES = {
     "services": {
         "parts": ("services", "platforms", "team"),
-        "last": "m-refund",   # block of another section, at the end of the last part
+        "last": ("m-mods", "m-refund"),   # blocks of the price section, at the end of the last part
         "name": ("服务内容", "服務內容"),
         "title": ("服务内容：工厂海外社媒代运营做什么-ToucHigh", "服務內容：工廠海外社媒代營運做什麼-ToucHigh"),
         "description": ("ToucHigh 替工厂做海外社媒：同行与策略、内容制作、发布与互动、复盘与搜索。Facebook、Instagram、LinkedIn、X、Pinterest、YouTube 各有打法，您只对接一位客户经理。",
@@ -52,7 +52,8 @@ PAGES = {
                         "從「貨能賣到海外」，到「海外買家認得您」。工廠自己做海外社媒常卡在哪三個地方，每月要花多少錢，和交給 ToucHigh 比一比。"),
     },
 }
-WORDS = {"home": ("首页", "首頁"), "crumbs": ("当前位置", "目前位置"), "next": ("接着看", "接著看"), "price": ("服务包与价格", "服務包與價格")}
+WORDS = {"home": ("首页", "首頁"), "crumbs": ("当前位置", "目前位置"), "next": ("接着看", "接著看"), "price": ("服务包与价格", "服務包與價格"),
+         "mods": ("服务包里有什么", "服務包裡有什麼")}
 
 
 def section(src, start):
@@ -84,9 +85,11 @@ def render(page, hl):
         s = section(body, r'<section id="%s"[^>]*>' % p)
         s = re.sub(r"<[a-zA-Z][^<>]*\sdata-zh-page(?=[\s>])[^<>]*>", lambda m: m.group(0).replace(" data-zh-only", ""), s)
         parts.append(localize.cut(s, "(?:data-no-zh|data-zh-only)"))
-    if "last" in PAGES[page]:
-        m = re.search(r'<div class="%s"[^>]*>' % PAGES[page]["last"], body)
+    for name in PAGES[page].get("last", ()):
+        m = re.search(r'<div class="%s"[^>]*>' % name, body)
         block = localize.cut(body[m.start():localize.find_close(body, "div", m.end())[1]], "data-no-zh")
+        if name == "m-mods":   # phones only: there the home page lists the items without these explanations
+            block = '<div class="m-only zs-mods"><h3>%s</h3>\n%s</div>' % (W["mods"], block)
         at = parts[-1].rindex("</div>")
         parts[-1] = parts[-1][:at] + block + "\n" + parts[-1][at:]
     parts[0] = re.sub(r"<h2\b(.*?)</h2>", r"<h1\1</h1>", parts[0], count=1, flags=re.S)
@@ -108,8 +111,8 @@ def render(page, hl):
         body = re.sub(r'(<img\b[^>]*?)\ssrc="[^"]*" data-src-zh="([^"]*)" data-src-en="[^"]*"', r'\1 src="\2"', body)
         body = localize.localize_body(body, hl, tm, missing)
         body = body.replace(">赵奎<", ">趙奎<")
-        if missing:
-            sys.exit("zh_pages.py: %s has %d untranslated texts: %s" % (path, len(missing), sorted(missing)[:3]))
+        if missing:   # as in the other languages: the build goes on, the text stays English until i18n/zh-hant.json has it
+            print("zh_pages.py: %s (%d untranslated): %s" % (path, len(missing), sorted(missing)[:3]))
     # links to a part of the home page lead there, unless this page has that part
     ids = set(re.findall(r'\sid="([^"]+)"', body))
     body = re.sub(r'(<a\b[^<>]*\shref=")#([\w-]+)"', lambda m: m.group(0) if m.group(2) in ids else '%s%s"' % (m.group(1), home + ("" if m.group(2) == "top" else "#" + m.group(2))), body)
@@ -117,7 +120,9 @@ def render(page, hl):
     body = re.sub(r'(\s(?:src|poster|href)=")(?!/|#|https?:|mailto:|tel:|data:|javascript:)([^"]+)"', r'\1/\2"', body)
     # one language per page: no switching in place
     body, n = re.subn(r"if\(p==='en'\|\|p==='zh'\) setLang\(p\);\s*else if\(saved==='en'\) setLang\('en'\);\s*else setLang\('zh'\);",
-                      "/* static %s page: no client-side language switch */" % hl, body)
+                      "/* static %s page: no client-side language switch */" % hl + ("" if i else
+                      "\n  // the home page opens in the language chosen last: whoever reads this page reads Chinese\n"
+                      "  addEventListener('pageshow',function(){try{localStorage.setItem('tl','zh')}catch(e){}});"), body)
     old = "var f=window.setLang;if(typeof f==='function'){window.setLang=function(l){f(l);sync();};}\n  sync();"
     tour = r'<script src="/assets/js/factory-tour\.js[^"]*" defer></script>\n'
     if n != 1 or old not in body or not re.search(tour, body):
@@ -149,6 +154,8 @@ def render(page, hl):
     head += "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in ld)
     if hl == "zh-Hant":
         head = head.replace("family=Noto+Sans+SC:", "family=%s:" % localize.FONTS[hl])
+        head = head.replace(SITE + "/og-cover.jpg", SITE + "/og-cover-en.jpg")   # as localize.py: the other picture is in Simplified Chinese
+        head = head.replace('<link rel="alternate" type="application/rss+xml" title="ToucHigh 博客" href="/blog/feed.xml">\n', "")
         head += localize.EXTRA_CSS % localize.FONT_CSS[hl] + "\n"
 
     # the language menu leads to the same content in every language, hreflang lists the two pages that hold only this
@@ -158,13 +165,14 @@ def render(page, hl):
 
 
 def main():
-    for page in ZH_PAGES:
-        for hl in ("zh-Hans", "zh-Hant"):
-            path = page_url(page, hl)
-            f = os.path.join(ROOT, file_for(path))
-            os.makedirs(os.path.dirname(f), exist_ok=True)
-            open(f, "w", encoding="utf-8").write(render(page, hl))
-            print("%-8s %-9s %s" % (L[hl]["code"], page, path))
+    done = [(page, hl, render(page, hl)) for page in ZH_PAGES for hl in ("zh-Hans", "zh-Hant")]   # all six before the first is written
+    for page, hl, out in done:
+        path = page_url(page, hl)
+        f = os.path.join(ROOT, file_for(path))
+        os.makedirs(os.path.dirname(f), exist_ok=True)
+        with open(f, "w", encoding="utf-8") as fh:
+            fh.write(out)
+        print("%-8s %-9s %s" % (L[hl]["code"], page, path))
 
 
 if __name__ == "__main__":

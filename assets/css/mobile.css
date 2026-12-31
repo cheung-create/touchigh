@@ -405,7 +405,7 @@ html[lang^="zh"] #main .m-head{margin-bottom:18px!important}
 html[lang^="zh"] #main:not(.zs) #engine .m-case{margin-top:18px!important}
 html[lang^="zh"] #main:not(.zs) #engine .m-dots{display:none!important}
 /* the package in one list, and the platforms */
-html[lang^="zh"] #main #pricing .m-mods{display:none!important}
+html[lang^="zh"] #main #pricing .m-mods{display:none!important}   /* their explanations are on /services/ */
 #main .z-foot{display:block;margin:0;padding:4px 18px;border-radius:18px;background:#FFFFFF}
 #main .z-foot>div{display:block;padding:13px 0;border-top:1px solid var(--ln)}
 #main .z-foot>div:first-child{border-top:0}
@@ -431,6 +431,9 @@ html[lang^="zh"] #main .m-final h2{margin-top:0!important;font-size:20px!importa
 }
 /* the pages that hold the rest (tools/zh_pages.py) */
 html[lang^="zh"] #main .z-go{margin-top:16px;font-size:15px}
+#main .m-head>.z-lead{margin-top:12px!important}#main .m-head>.z-lead>p:first-child{font-size:16px!important;line-height:1.7!important}
+#main .zs-mods{display:block;margin-top:26px}#main .zs-mods>h3{margin-bottom:12px;font-size:20px;font-weight:700}
+#main .zs-mods .m-mods>div{background:#FEF1EC!important}
 #main .zs-top{padding:12px var(--pad) 0;font-size:13px}
 html[lang^="zh"] #main.zs>section:first-of-type{padding-top:18px!important}
 html[lang^="zh"] #main.zs>:is(#services,#engine):first-of-type{margin-top:12px;padding-top:30px!important}

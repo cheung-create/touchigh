@@ -204,6 +204,14 @@ html[lang^="zh"] .zs>.m-final{order:2!important}
   html[lang^="zh"] #faq .th-faq{margin-top:24px}
   html[lang^="zh"] .m-final>div{padding-block:clamp(40px,4.4vw,60px)!important}
 }
+/* tablets: the founders' photo above the text, or the names lie across the faces */
+@media (min-width:821px) and (max-width:972px){
+  html[lang^="zh"] .th-fpanel{display:block;min-height:0}
+  html[lang^="zh"] .th-fimg{position:relative;height:300px;object-position:center 18%}
+  html[lang^="zh"] .th-scrim{display:none}
+}
+@media (min-width:768px) and (max-width:972px){html[lang^="zh"] .m-founders{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (min-width:901px) and (max-width:1111px){html[lang^="zh"] #engine .m-flow{grid-template-columns:repeat(2,minmax(0,1fr))!important}html[lang^="zh"] #engine .m-flow>li:nth-child(3)>.th-flow-arrow{display:none}}
 @media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
 @media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
@@ -321,7 +329,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=9" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=10" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/why-social/#webpage","url":"https://touchigh.ai/why-social/","name":"为什么工厂要做海外社媒？-ToucHigh","description":"从「货能卖到海外」，到「海外买家认得您」。工厂自己做海外社媒常卡在哪三个地方，每月要花多少钱，和交给 ToucHigh 比一比。","inLanguage":"zh-Hans","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/"},{"@type":"ListItem","position":2,"name":"为什么做海外社媒","item":"https://touchigh.ai/why-social/"}]}</script>
@@ -573,6 +581,8 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
   var p=new URLSearchParams(location.search).get('lang');
   var saved=null; try{ saved=localStorage.getItem('tl'); }catch(e){}
   /* static zh-Hans page: no client-side language switch */
+  // the home page opens in the language chosen last: whoever reads this page reads Chinese
+  addEventListener('pageshow',function(){try{localStorage.setItem('tl','zh')}catch(e){}});
   opened=true;
   loadCalendly();
 
@@ -599,8 +609,11 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
     var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
     var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
     var zh=/^zh/.test(document.documentElement.lang),own=/^(products|geo|social|demo)$/.test(id)?'ai-engine/':/^(services|platforms|team)$/.test(id)?'services/':id==='why'?'why-social/':'';
-    if(zh&&own){location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+'#'+id);return;}   // Chinese visitors: that part has its own page
-    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();
+    if(zh&&own){   // Chinese visitors: that part has its own page; campaign parameters go with them
+      var q=location.search.replace(/([?&])lang=[^&]*(&|$)/,'$1').replace(/[?&]$/,'');
+      location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+q+'#'+(/^(geo|social)$/.test(id)?'demo':id));return true;
+    }
+    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();return true;
   }
   // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
   var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr&&pr.nextElementSibling,fqn=fq&&fq.nextElementSibling,pa=en&&en.parentNode;
@@ -610,7 +623,13 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
     if(zh===first)return;
     pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
   }
-  order();var g=window.setLang;window.setLang=function(l){g(l);order();};
+  // English to Chinese on the same page: the Chinese one is much shorter, so show the same part again, on its own page if it has one, or the top
+  function again(){
+    if(land())return;
+    var t=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+    if(t&&t.getClientRects().length)t.scrollIntoView();else scrollTo(0,0);
+  }
+  order();var g=window.setLang;window.setLang=function(l){var en=/^en/.test(document.documentElement.lang);g(l);order();if(en&&l==='zh')again();};
   addEventListener('hashchange',land);land();
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});

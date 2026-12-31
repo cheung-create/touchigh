@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://touchigh.ai/zh-hant/services/">
 <meta property="og:title" content="服務內容：工廠海外社媒代營運做什麼-ToucHigh">
 <meta property="og:description" content="ToucHigh 替工廠做海外社媒：同行與策略、內容製作、發布與互動、復盤與搜尋。Facebook、Instagram、LinkedIn、X、Pinterest、YouTube 各有打法，您只對接一位客戶經理。">
-<meta property="og:image" content="https://touchigh.ai/og-cover.jpg">
+<meta property="og:image" content="https://touchigh.ai/og-cover-en.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,7 +37,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="服務內容：工廠海外社媒代營運做什麼-ToucHigh">
 <meta name="twitter:description" content="ToucHigh 替工廠做海外社媒：同行與策略、內容製作、發布與互動、復盤與搜尋。Facebook、Instagram、LinkedIn、X、Pinterest、YouTube 各有打法，您只對接一位客戶經理。">
-<meta name="twitter:image" content="https://touchigh.ai/og-cover.jpg">
+<meta name="twitter:image" content="https://touchigh.ai/og-cover-en.jpg">
 <meta name="twitter:image:alt" content="服務內容：工廠海外社媒代營運做什麼-ToucHigh">
 
 <!-- Icons / manifest -->
@@ -50,7 +50,6 @@
 
 <!-- Discovery: feed, sitemap, LLM indexes (AEO/GEO) -->
 <link rel="alternate" type="application/rss+xml" title="ToucHigh" href="/feed.xml">
-<link rel="alternate" type="application/rss+xml" title="ToucHigh 博客" href="/blog/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="ToucHigh Blog (English)" href="/blog/en/feed.xml">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLM index" href="/llms.txt">
@@ -204,6 +203,14 @@ html[lang^="zh"] .zs>.m-final{order:2!important}
   html[lang^="zh"] #faq .th-faq{margin-top:24px}
   html[lang^="zh"] .m-final>div{padding-block:clamp(40px,4.4vw,60px)!important}
 }
+/* tablets: the founders' photo above the text, or the names lie across the faces */
+@media (min-width:821px) and (max-width:972px){
+  html[lang^="zh"] .th-fpanel{display:block;min-height:0}
+  html[lang^="zh"] .th-fimg{position:relative;height:300px;object-position:center 18%}
+  html[lang^="zh"] .th-scrim{display:none}
+}
+@media (min-width:768px) and (max-width:972px){html[lang^="zh"] .m-founders{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (min-width:901px) and (max-width:1111px){html[lang^="zh"] #engine .m-flow{grid-template-columns:repeat(2,minmax(0,1fr))!important}html[lang^="zh"] #engine .m-flow>li:nth-child(3)>.th-flow-arrow{display:none}}
 @media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
 @media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
@@ -321,7 +328,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=9" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=10" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/zh-hant/services/#webpage","url":"https://touchigh.ai/zh-hant/services/","name":"服務內容：工廠海外社媒代營運做什麼-ToucHigh","description":"ToucHigh 替工廠做海外社媒：同行與策略、內容製作、發布與互動、復盤與搜尋。Facebook、Instagram、LinkedIn、X、Pinterest、YouTube 各有打法，您只對接一位客戶經理。","inLanguage":"zh-Hant","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToucHigh","item":"https://touchigh.ai/zh-hant/"},{"@type":"ListItem","position":2,"name":"服務內容","item":"https://touchigh.ai/zh-hant/services/"}]}</script>
@@ -547,6 +554,33 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
 </div>
 </div>
 <p class="m-note" style="margin-top: 20px; font-size: 13px; color: #726965">團隊配置按客戶情況調整。</p>
+<div class="m-only zs-mods"><h3>服務包裡有什麼</h3>
+<div class="m-mods" style="flex: 1.6 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div class="m-acc" style="border-radius: 24px; background: #FFFFFF; padding: 8px 28px 12px">
+<h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0">模組一：策略與帳號</h3>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">同行監測</b><span style="color: #4D4541">最多 8 家海外競爭對手數據分析</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">月度策略報告</b><span style="color: #4D4541">當月策略報告+次月內容日曆</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; font-size: 15px"><b style="font-weight: 600">帳號搭建</b><span style="color: #4D4541">社媒授權（無需密碼）+帳號資訊完善</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+</div>
+<div class="m-acc" style="border-radius: 24px; background: #FFFFFF; padding: 8px 28px 12px">
+<h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0">模組二：內容與發布</h3>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">圖文</b><span style="color: #4D4541">英文圖文，15 條/月</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">短影音</b><span style="color: #4D4541">用工廠拍的素材剪輯，15 條/月</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; font-size: 15px"><b style="font-weight: 600">審核修改</b><span style="color: #4D4541">內容日曆經您審訂，再發布</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+</div>
+<div class="m-acc" style="border-radius: 24px; background: #FFFFFF; padding: 8px 28px 12px">
+<h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0">模組三：互動與線索</h3>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">回覆評論和私信</b><span style="color: #4D4541">打招呼、問清需求、留下聯繫方式</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; font-size: 15px"><b style="font-weight: 600">線索轉交</b><span style="color: #4D4541">將線索轉給您的業務員</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div class="z-pl" style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">海外社媒平台</b><span style="color: #4D4541"><span class="z-ic"><img loading="lazy" decoding="async" src="/media/platforms/facebook.png" alt="Facebook" width="30" height="30"><img loading="lazy" decoding="async" src="/media/platforms/instagram.png" alt="Instagram" width="30" height="30"><img loading="lazy" decoding="async" src="/media/platforms/linkedin.png" alt="LinkedIn" width="30" height="30"><img loading="lazy" decoding="async" src="/media/platforms/x.png" alt="X" width="30" height="30"><img loading="lazy" decoding="async" src="/media/platforms/pinterest.png" alt="Pinterest" width="30" height="30"><img loading="lazy" decoding="async" src="/media/platforms/youtube.png" alt="YouTube" width="30" height="30"></span><span>具體哪個平台，按您的買家在哪裡來選。</span></span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+</div>
+<div class="m-acc" style="border-radius: 24px; background: #FFFFFF; padding: 8px 28px 12px">
+<h3 class="m-acc-h" style="padding: 20px 0 12px; font-size: 15px; font-weight: 700; color: #1D1D1D; border-bottom: 1px solid #F2E6E0">模組四：報告與搜尋</h3>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">月度數據復盤</b><span style="color: #4D4541">發布量、閱讀量、互動量、線索量</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #F8EBE6; font-size: 15px"><b style="font-weight: 600">官網搜尋優化（SEO）</b><span style="color: #4D4541">把買家常見問題寫成官網文章</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.6fr) 44px; gap: 16px; align-items: center; padding: 14px 0; font-size: 15px"><b style="font-weight: 600">AI 搜尋優化（GEO）</b><span style="color: #4D4541">優化 AI 推薦您的概率和權重</span><span role="img" aria-label="包含" style="justify-self: end; width: 22px; height: 22px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></div>
+</div>
+</div></div>
 <div class="m-refund" style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #FF934D; color: #1D1D1D">
 <span aria-hidden="true" style="flex: none; width: 64px; height: 64px; border-radius: 20px; background: #1D1D1D; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF934D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
 <div style="min-width: 0"><b style="display: block; font-size: clamp(26px, 3vw, 36px); font-weight: 800; line-height: 1.15">不滿意就退款</b><span style="display: block; margin-top: 6px; font-size: 15px; font-weight: 600">產品與服務品質是我們承諾「不滿意就退款」的底氣。</span></div>
@@ -695,8 +729,11 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
     var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
     var zh=/^zh/.test(document.documentElement.lang),own=/^(products|geo|social|demo)$/.test(id)?'ai-engine/':/^(services|platforms|team)$/.test(id)?'services/':id==='why'?'why-social/':'';
-    if(zh&&own){location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+'#'+id);return;}   // Chinese visitors: that part has its own page
-    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();
+    if(zh&&own){   // Chinese visitors: that part has its own page; campaign parameters go with them
+      var q=location.search.replace(/([?&])lang=[^&]*(&|$)/,'$1').replace(/[?&]$/,'');
+      location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+q+'#'+(/^(geo|social)$/.test(id)?'demo':id));return true;
+    }
+    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();return true;
   }
   // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
   var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr&&pr.nextElementSibling,fqn=fq&&fq.nextElementSibling,pa=en&&en.parentNode;
@@ -706,7 +743,13 @@ html[dir="rtl"] .skip{left:auto;right:-999px}html[dir="rtl"] .skip:focus{right:0
     if(zh===first)return;
     pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
   }
-  order();var g=window.setLang;window.setLang=function(l){g(l);order();};
+  // English to Chinese on the same page: the Chinese one is much shorter, so show the same part again, on its own page if it has one, or the top
+  function again(){
+    if(land())return;
+    var t=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+    if(t&&t.getClientRects().length)t.scrollIntoView();else scrollTo(0,0);
+  }
+  order();var g=window.setLang;window.setLang=function(l){var en=/^en/.test(document.documentElement.lang);g(l);order();if(en&&l==='zh')again();};
   addEventListener('hashchange',land);land();
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});

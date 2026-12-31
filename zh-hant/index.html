@@ -236,6 +236,14 @@ html[lang^="zh"] .zs>.m-final{order:2!important}
   html[lang^="zh"] #faq .th-faq{margin-top:24px}
   html[lang^="zh"] .m-final>div{padding-block:clamp(40px,4.4vw,60px)!important}
 }
+/* tablets: the founders' photo above the text, or the names lie across the faces */
+@media (min-width:821px) and (max-width:972px){
+  html[lang^="zh"] .th-fpanel{display:block;min-height:0}
+  html[lang^="zh"] .th-fimg{position:relative;height:300px;object-position:center 18%}
+  html[lang^="zh"] .th-scrim{display:none}
+}
+@media (min-width:768px) and (max-width:972px){html[lang^="zh"] .m-founders{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (min-width:901px) and (max-width:1111px){html[lang^="zh"] #engine .m-flow{grid-template-columns:repeat(2,minmax(0,1fr))!important}html[lang^="zh"] #engine .m-flow>li:nth-child(3)>.th-flow-arrow{display:none}}
 @media (min-width:768px) and (max-width:1110px){html[lang^="zh"] #top .m-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}html[lang^="zh"] #top .m-steps>li:nth-child(4)>span[aria-hidden]:first-child{display:none!important}}
 @media (max-width:1080px){.th .z-qa{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px) and (max-width:1099px){.th .z-lead{flex:1 1 100%}.z-ic{gap:7px}.z-ic img{width:22px;height:22px}.th .z-nums{grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));padding-top:0}.z-nums li:nth-child(n){border-top:0;padding-inline-start:0;border-inline-start:0}.z-nums li:nth-child(n+2){padding-inline-start:24px;border-inline-start:1px solid #413A36}}
@@ -355,7 +363,7 @@ html[dir="rtl"] header .th-navlinks~div{margin-left:0!important;margin-right:aut
 <!-- Phones (up to 767px) have their own layout: same text, same HTML, laid out by mobile.css and mobile.js. Nothing in them applies to wider screens or to print. -->
 <style>.m-only{display:none}</style>
 <script>document.documentElement.classList.add('mjs')</script>
-<link rel="stylesheet" href="/assets/css/mobile.css?v=9" media="screen and (max-width: 767px)">
+<link rel="stylesheet" href="/assets/css/mobile.css?v=10" media="screen and (max-width: 767px)">
 <script src="/assets/js/lang-menu.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://touchigh.ai/zh-hant/#webpage","url":"https://touchigh.ai/zh-hant/","name":"ToucHigh — 專注於中國工廠海外社群獲客","description":"ToucHigh 替中國工廠經營海外社群：同業分析、每月策略、每月 15 則圖文和 15 支短影音、回覆詢盤，並把線索交給您的業務。承諾三個月 200 條線索，不滿意就退款。每月 US$750。","inLanguage":"zh-Hant","isPartOf":{"@id":"https://touchigh.ai/#website"},"about":{"@id":"https://touchigh.ai/#org"},"primaryImageOfPage":"https://touchigh.ai/og-cover-en.jpg","speakable":{"@type":"SpeakableSpecification","cssSelector":["#top h1"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://touchigh.ai/zh-hant/#faq","inLanguage":"zh-Hant","mainEntity":[{"@type":"Question","name":"不滿意可以退款嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。不滿意就退款，具體辦法寫進合同。"}},{"@type":"Question","name":"ToucHigh 能保證訂單嗎？","acceptedAnswer":{"@type":"Answer","text":"不保證訂單。我們僅承諾線索：三個月 200 條。線索指的是通過我們運營的渠道找來、留下姓名和一種聯繫方式的海外買家。報價、談判和成交在您。"}},{"@type":"Question","name":"我需要做什麼？","acceptedAnswer":{"@type":"Answer","text":"由一位中文客戶經理對接您。入駐時給我們素材，把我們加為社媒帳號的管理員，不用交密碼。之後每月按清單拍一批影片素材，審一次次月內容日曆。有買家來詢價時，由您的業務員接手。"}},{"@type":"Question","name":"廠裡沒人會英文怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"評論和私信由我們回覆，但我們只做三件事：打招呼、問清需求、讓對方留下聯繫方式。價格、起訂量、交期這類問題，我們轉給您來答。"}},{"@type":"Question","name":"廣告費包含在 US$750 裡嗎？","acceptedAnswer":{"@type":"Answer","text":"不包含。US$750 是內容和運營的服務費。要不要投廣告、預算多少，由您來定。"}},{"@type":"Question","name":"怎麼付款？可以不續嗎？","acceptedAnswer":{"@type":"Answer","text":"按月付，每月 US$750。首月之後按月續約；不想續，到期前 3 個工作日書面通知即可。具體以合同為準。"}},{"@type":"Question","name":"ToucHigh 是什麼？","acceptedAnswer":{"@type":"Answer","text":"ToucHigh 專注於中國工廠海外社媒獲客，US$750/月，按月付。\n\n我們替工廠運營 Facebook、Instagram 等海外社媒：看同行、定策略、每月做 15 條圖文和 15 條短影音、按計畫發布、回覆詢盤，把來詢價的海外買家交給工廠的業務員。承諾三個月 200 條線索，不滿意就退款。"}},{"@type":"Question","name":"內容是 AI 生成的嗎？","acceptedAnswer":{"@type":"Answer","text":"產品圖只用您工廠的真實照片。我們不用 AI 編造產品、設備、人物和品牌 logo，AI 僅用來分析同行數據、排期內容。內容發布之前，有專人審查。"}},{"@type":"Question","name":"和阿里國際站、中國製造網衝突嗎？","acceptedAnswer":{"@type":"Answer","text":"不衝突。這兩個平台管站內，我們管站外的社媒和搜尋，二者可以一起用。"}},{"@type":"Question","name":"多久能夠看到效果？","acceptedAnswer":{"@type":"Answer","text":"每月月中，您會收到策略報告，連同上個月的數據復盤，如發布量、曝光量、互動量，以及線索量等。我們承諾三個月 200 條線索。"}},{"@type":"Question","name":"你們做 AI 搜尋（GEO）嗎？","acceptedAnswer":{"@type":"Answer","text":"做。GEO 指的是讓 ChatGPT、Gemini 這類 AI 在回答買家問題時提到您。我們把您的官網和內容寫成 AI 讀得懂的樣子，優化 AI 推薦您的概率和權重；推薦與否最終由 AI 平台決定。"}},{"@type":"Question","name":"你們做哪些海外社媒平台？","acceptedAnswer":{"@type":"Answer","text":"支援 Facebook、Instagram、LinkedIn、X、Pinterest 和 YouTube 六個平台。具體哪個平台，按您的買家在哪裡來選。一般從 Facebook 和 Instagram 做起，LinkedIn 只開公司主頁。"}},{"@type":"Question","name":"AI 引擎具體做什麼？","acceptedAnswer":{"@type":"Answer","text":"它能讀海外競爭對手的帖子和廣告，看哪些內容有人看、買家在問什麼，找出競爭對手沒講清的話題，再和策略團隊一起定出每月的內容方向和內容日曆。內容採用您工廠的真實素材來設計和撰寫。"}},{"@type":"Question","name":"簽約前能先看到什麼？","acceptedAnswer":{"@type":"Answer","text":"先預約一次 30 分鐘的免費通話，我們需要了解您的產品和目標市場，向您講清服務內容、價格和合作方式。簽約後的第 1 個月，我們先做同行分析和第一份策略。"}},{"@type":"Question","name":"ToucHigh 背後是怎樣一支團隊？","acceptedAnswer":{"@type":"Answer","text":"ToucHigh 背後有一支世界高水平的 AI 團隊。\n\nCEO 趙奎是 AI 研究者與連續創業者，兼具前沿 AI 研究實力與千人以上跨國團隊領導經驗，研究成果發表於 ACM SIGIR、ACM MM 等國際權威會議，並受邀擔任 ACM MM 2026 產業專家演講嘉賓。\n\nCRO Aleks Farseev 是新加坡國立大學 AI 博士、歐洲工商管理學院教授，福布斯科技理事會專欄作家、Gartner Cool Vendor 入選者，在 AI 領域深入研究，發表 30 多篇高水平學術論文。\n\nCTO Kirill Lepikhin 是 AI 行銷技術專家，主導 ToucHigh 全部自動化工程，已發表 6 篇 AI 行銷權威會議論文；自 2017 年起主導服務於麥當勞、寶潔、彪馬等品牌的 AI 行銷平台工程。\n\n團隊的 AI 市場行銷技術曾服務於寶潔、雀巢、奧迪和麥當勞等知名品牌，研究成果也通過了 ACM SIGIR 和 AAAI 的同行評審。"}}]}</script>
@@ -829,8 +837,11 @@ CTO Kirill Lepikhin 是 AI 行銷技術專家，主導 ToucHigh 全部自動化�
     var id=location.hash.slice(1);if(!/^(products|geo|social|demo|services|platforms|path|team|blog|why|steps)$/.test(id))return;
     var t=document.getElementById(id);if(t&&t.getClientRects().length)return;
     var zh=/^zh/.test(document.documentElement.lang),own=/^(products|geo|social|demo)$/.test(id)?'ai-engine/':/^(services|platforms|team)$/.test(id)?'services/':id==='why'?'why-social/':'';
-    if(zh&&own){location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+'#'+id);return;}   // Chinese visitors: that part has its own page
-    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();
+    if(zh&&own){   // Chinese visitors: that part has its own page; campaign parameters go with them
+      var q=location.search.replace(/([?&])lang=[^&]*(&|$)/,'$1').replace(/[?&]$/,'');
+      location.replace(h.querySelector('a[href$="/'+own+'"]').getAttribute('href')+q+'#'+(/^(geo|social)$/.test(id)?'demo':id));return true;
+    }
+    t=document.getElementById(zh?'steps':'services');if(t)t.scrollIntoView();return true;
   }
   // Chinese pages show the package and the questions before the engine: the same order in the page itself, for the tab key and screen readers
   var en=document.getElementById('engine'),pr=document.getElementById('pricing'),fq=document.getElementById('faq'),prn=pr&&pr.nextElementSibling,fqn=fq&&fq.nextElementSibling,pa=en&&en.parentNode;
@@ -840,7 +851,13 @@ CTO Kirill Lepikhin 是 AI 行銷技術專家，主導 ToucHigh 全部自動化�
     if(zh===first)return;
     pa.insertBefore(pr,zh?en:prn);pa.insertBefore(fq,zh?en:fqn);
   }
-  order();var g=window.setLang;window.setLang=function(l){g(l);order();};
+  // English to Chinese on the same page: the Chinese one is much shorter, so show the same part again, on its own page if it has one, or the top
+  function again(){
+    if(land())return;
+    var t=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+    if(t&&t.getClientRects().length)t.scrollIntoView();else scrollTo(0,0);
+  }
+  order();var g=window.setLang;window.setLang=function(l){var en=/^en/.test(document.documentElement.lang);g(l);order();if(en&&l==='zh')again();};
   addEventListener('hashchange',land);land();
   mb.addEventListener('click',function(){var o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
   h.querySelectorAll('.th-navlinks a').forEach(function(a){a.addEventListener('click',shut);});
