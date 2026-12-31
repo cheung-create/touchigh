@@ -419,8 +419,6 @@ html[lang^="zh"] #main #faq{order:1}html[lang^="zh"] #main #pricing{order:2}   /
 #main .z-q p{margin-top:6px;font-size:14.5px;line-height:1.7}
 html[lang^="zh"] #main .th-faq:not(.m-allq)+.m-more{width:100%;margin-top:18px}
 html[lang^="zh"] #main .th-faq.m-allq details{display:block!important}
-#main .z-badges{display:block;font-size:14px}
-#main .z-badges li+li{margin-top:6px}
 html[lang^="zh"] #main .m-final h2~p:not(.z-free),html[lang^="zh"] #main .m-final p:has(+h2){display:none}
 html[lang^="zh"] #main .m-final>div{padding:20px 18px!important}
 html[lang^="zh"] #main .m-final h2{margin-top:0!important;font-size:20px!important}

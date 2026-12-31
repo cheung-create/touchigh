@@ -31,6 +31,7 @@ E = html.escape
 PAGES = {
     "services": {
         "parts": ("services", "platforms", "team"),
+        "last": "m-refund",   # block of another section, at the end of the last part
         "name": ("服务内容", "服務內容"),
         "title": ("服务内容：工厂海外社媒代运营做什么-ToucHigh", "服務內容：工廠海外社媒代營運做什麼-ToucHigh"),
         "description": ("ToucHigh 替工厂做海外社媒：同行与策略、内容制作、发布与互动、复盘与搜索。Facebook、Instagram、LinkedIn、X、Pinterest、YouTube 各有打法，您只对接一位客户经理。",
@@ -69,7 +70,7 @@ def plain(body):
 
 def render(page, hl):
     i = 0 if hl == "zh-Hans" else 1
-    P = {k: v[i] for k, v in PAGES[page].items() if k != "parts"}
+    P = {k: v[i] for k, v in PAGES[page].items() if k not in ("parts", "last")}
     W = {k: v[i] for k, v in WORDS.items()}
     path, home = page_url(page, hl), page_url("home", hl)
     url = SITE + path
@@ -83,6 +84,11 @@ def render(page, hl):
         s = section(body, r'<section id="%s"[^>]*>' % p)
         s = re.sub(r"<[a-zA-Z][^<>]*\sdata-zh-page(?=[\s>])[^<>]*>", lambda m: m.group(0).replace(" data-zh-only", ""), s)
         parts.append(localize.cut(s, "(?:data-no-zh|data-zh-only)"))
+    if "last" in PAGES[page]:
+        m = re.search(r'<div class="%s"[^>]*>' % PAGES[page]["last"], body)
+        block = localize.cut(body[m.start():localize.find_close(body, "div", m.end())[1]], "data-no-zh")
+        at = parts[-1].rindex("</div>")
+        parts[-1] = parts[-1][:at] + block + "\n" + parts[-1][at:]
     parts[0] = re.sub(r"<h2\b(.*?)</h2>", r"<h1\1</h1>", parts[0], count=1, flags=re.S)
     final = localize.side(section(body, r'<section class="m-final"[^>]*>'), hl)
     crumbs = '<nav class="zs-top" aria-label="%s"><a href="%s">%s</a><span aria-hidden="true">›</span><span aria-current="page">%s</span></nav>' % (W["crumbs"], home, W["home"], P["name"])

@@ -207,8 +207,6 @@ html[lang^="zh"].mjs .th-faq:not(.m-allq){display:none}
 html[lang^="zh"].mjs .th-faq:not(.m-allq)+.m-more{display:block;margin:24px auto 0;min-height:48px;padding:8px 28px;border:1px solid #D0C4BF;border-radius:999px;background:#FFFFFF;color:#1D1D1D;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 }
 html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:2px}
-.th .z-badges{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;line-height:1.55;font-weight:500}
-.z-badges li{position:relative;padding-inline-start:18px}.z-badges li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FF934D}
 /* a link from a part of the short page to the page that tells all of it */
 .th .z-go{margin-top:22px;font-size:16px;font-weight:600;line-height:1.5}.z-go a{border-bottom:2px solid #FF934D;padding-bottom:2px}#engine .z-go a{color:#FFFFFF}#engine .z-go a:hover{color:#FF934D}
 .z-lead .z-go{margin-top:10px}
@@ -218,6 +216,7 @@ html[lang^="zh"] .m-more:focus-visible{outline:3px solid #1D1D1D;outline-offset:
 .zs-more b{margin-inline-end:8px;font-weight:700}.zs-more a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid #D0C4BF;border-radius:999px;font-weight:600}.zs-more a:hover{border-color:#1D1D1D}
 .th .zs-lead{max-width:44em;margin:18px auto 0;font-size:15px;line-height:1.75;color:#D0C4BF}
 .th-navlinks a[aria-current]{font-weight:700}
+.zs .m-refund{background:#FFF1EA!important}
 html[lang^="zh"] .zs>section{order:0!important}
 html[lang^="zh"] .zs>.m-final{order:2!important}
 @media (min-width:768px){
@@ -659,7 +658,11 @@ CTO Kirill Lepikhin 是 AI 行銷技術專家，主導 ToucHigh 全部自動化�
 </div>
 
 <div class="m-cred" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
-<ul class="z-badges"><li>AI 市場行銷服務過寶潔、雀巢、奧迪和麥當勞</li><li>在 AI 市場行銷領域入選 Gartner Cool Vendor</li><li>Google AI First 專案成員</li></ul>
+<ul style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.55; color: #1D1D1D">
+<li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>AI 市場行銷服務過寶潔、雀巢、奧迪和麥當勞</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>AI 市場行銷領域入選 Gartner Cool Vendor，發表超 30 篇 AI 論文</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 1px; width: 20px; height: 20px; border-radius: 50%; background: #FF934D; display: flex; align-items: center; justify-content: center"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span>研究成果通過 ACM SIGIR 和 AAAI 同行評審</span></li>
+</ul>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
 <a class="th-btn" href="https://dl.acm.org/doi/10.1145/3805712.3808371" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px; background: #1D1D1D; color: #FFFFFF; font-size: 15px; font-weight: 600" data-papers onclick="try{gtag('event','paper_click',{location:'leadership'})}catch(e){}">閱讀 ToucHigh 的研究論文 →</a>
 </div>
