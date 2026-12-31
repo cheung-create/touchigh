@@ -143,7 +143,7 @@ def home_parts():
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
         "zh_only": {_attr(t, "data-zh"): _attr(t, "data-zh-hant") for t in re.findall(r"<a\s[^>]*\sdata-zh-only[^>]*>", nav + foot)},   # links only they have
         "no_zh": {_attr(t, "data-en") for t in re.findall(r"<a\s[^>]*\sdata-no-zh[^>]*>", nav + foot)},   # links the Chinese pages leave out
-        "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]*)" data-en="([^"]*)"', s)},
+        "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]+)" data-en="([^"]*)"', s)},   # an empty data-zh: left out of the Chinese pages
     }
     return _HOME
 

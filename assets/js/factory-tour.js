@@ -56,9 +56,9 @@
       if (!tour || tour.lang !== l) tour = build(l, r[0], r[1]);
       if (from) { try { history.pushState(null, '', '#factory'); } catch (e) {} }   /* the browser's Back closes the tour */
       tour.open(id, step, from);
-    }).catch(function () {   /* no data: show the same six steps on the page */
+    }).catch(function () {   /* no data: show the steps on the page, in the part this language has */
       ready();
-      var p = document.getElementById('path');
+      var p = ['path', 'steps', 'services'].map(function (i) { return document.getElementById(i); }).filter(function (e) { return e && e.getClientRects().length; })[0];
       if (from && p) p.scrollIntoView();
     });
   }
