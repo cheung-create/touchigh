@@ -136,7 +136,7 @@ def home_parts():
         "cta_h": (_attr(h2, "data-zh-html"), _attr(h2, "data-en-html")),
         "cta_p": (_attr(p, "data-zh"), _attr(p, "data-en")),
         "no_zh": {_attr(t, "data-en") for t in re.findall(r"<a\s[^>]*\sdata-no-zh[^>]*>", nav + foot)},   # links the Chinese pages leave out
-        "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]*)" data-en="([^"]*)"', s)},
+        "pairs": {html.unescape(e): html.unescape(z) for z, e in re.findall(r'data-zh="([^"]+)" data-en="([^"]*)"', s)},   # an empty data-zh: left out of the Chinese pages
     }
     return _HOME
 

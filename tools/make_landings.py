@@ -59,7 +59,8 @@ EXTRA_CSS = """
 .reads a span{font-size:14px;color:var(--g500)}
 .pro-band{background:var(--ink);color:#fff;border-radius:var(--r-l);padding:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
 .pro-band h2{color:#fff}.pro-band p{color:var(--g200)}
-html[lang^="zh"] :is(h1,h2,h3){text-wrap:balance}
+html[lang^="zh"] :is(h1,h2,h3,.reads b){text-wrap:pretty}
+html[lang^="zh"] h1 .accent{display:inline-block}
 .pro-band .checks li{color:#fff}
 .pro-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}
 @media(max-width:960px){.reads{grid-template-columns:1fr}.pro-band{grid-template-columns:1fr;padding:28px}}
